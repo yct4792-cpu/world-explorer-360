@@ -66,7 +66,7 @@ data = {
 }
 blob = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 libs = '\n'.join(rd(f'vendor/{n}') for n in ['d3-array.min.js', 'd3-geo.min.js', 'topojson-client.min.js'])
-app = '\n'.join(rd(f'src/{n}') for n in ['core.js', 'globe.js', 'maps.js', 'country.js', 'pages.js'])
+app = '\n'.join(rd(f'src/{n}') for n in ['core.js', 'popup.js', 'globe.js', 'maps.js', 'country.js', 'pages.js'])
 html = rd('src/index.html')
 for key, val in {'/*CSS*/': rd('src/style.css'), '/*LIBS*/': libs, '/*APP*/': app,
                  '"__DATA__"': blob(data), '"__TEX__"': blob({'earth': uri('vendor/earth.jpg', 'image/jpeg'), 'topo': uri('vendor/topo.png', 'image/png')})}.items():

@@ -53,9 +53,8 @@ function closeModal() { $('#modal').hidden = true; $('#mBody').innerHTML = ''; i
 $('#mClose').addEventListener('click', closeModal);
 $('#modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#modal').hidden) closeModal(); });
-const ext = (url, label) => `<a class="chip" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>`;
+const ext = (url, label) => `<a class="chip" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
 const wikiLink = title => 'https://en.wikipedia.org/w/index.php?search=' + encodeURIComponent(title);
-const ytSearch = q => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
 const osm = (lat, lon, z = 10) => `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=${z}/${lat}/${lon}`;
 
 /* ---------- live Wikipedia (works outside locked-down previews) ---------- */
@@ -108,7 +107,7 @@ const lazyPics = root => picIO && $$('.pic[data-wiki]', root).forEach(el => picI
 function detail({title, sub, body = '', wikiTitle, links = [], save}) {
   const el = openModal(title, `${sub ? `<p class="muted small">${esc(sub)}</p>` : ''}${body}
     <div id="wk" class="callout" style="--c:#2a6fdb"><p class="muted">${T('Loading from Wikipedia…', '正在从维基百科载入…')}</p></div>
-    <div class="links">${save ? `<button type="button" class="chip" id="mSave"></button>` : ''}${wikiTitle ? ext(wikiLink(wikiTitle), T('Wikipedia', '维基百科')) : ''}${links.join('')}</div>`);
+    <div class="links">${save ? `<button type="button" class="chip" id="mSave"></button>` : ''}${wikiTitle ? ext(wikiLink(wikiTitle), T('Full article', '维基百科全文')) : ''}${links.join('')}</div>`);
   if (save) {
     const b = $('#mSave', el), draw = () => b.textContent = isSaved(save.id) ? T('★ Saved', '★ 已收藏') : T('☆ Bookmark', '☆ 收藏');
     b.onclick = () => { toggleSave(save); draw(); }; draw();
@@ -119,7 +118,7 @@ function detail({title, sub, body = '', wikiTitle, links = [], save}) {
     if (!box.isConnected) return;
     const img = s.thumbnail ? `<img class="wimg" src="${esc(s.thumbnail.source)}" alt="${esc(s.title)}">` : '';
     box.innerHTML = `${img}<h4>${esc(s.title)}${s.closest ? ` <span class="muted small">${T('(closest search match, may not be the same subject)', '（最接近的搜索结果，可能并非同一对象）')}</span>` : ''}</h4><p>${esc(s.extract || '')}</p><p class="src">${T('Live text and photo from Wikipedia (CC BY-SA). Photo credits are on the article.', '文字与图片实时来自维基百科（CC BY-SA），图片版权见条目。')}</p>`;
-  }).catch(() => { if (box.isConnected) box.innerHTML = `<p class="muted">${T('The live article could not be loaded here (offline, or this preview blocks outside pages). Use the Wikipedia button.', '此处无法实时载入条目（离线，或预览环境禁止访问外部网页）。请点击“维基百科”按钮。')}</p>`; });
+  }).catch(() => { if (box.isConnected) box.innerHTML = `<p class="muted">${T('The live summary could not be loaded here (offline, or this preview blocks outside pages).', '此处无法实时载入摘要（离线，或预览环境禁止访问外部网页）。')}</p>`; });
   return el;
 }
 

@@ -25,10 +25,12 @@ for f in sorted(os.listdir(folder)):
 if os.path.isdir(os.path.join(folder, 'lib')):
     core += ['lib/' + f for f in sorted(os.listdir(os.path.join(folder, 'lib')))]
 slug = 'world-explorer-360'
+import hashlib
+stamp = hashlib.md5(open(os.path.join(folder, 'index.html'), 'rb').read()).hexdigest()[:8]
 open(os.path.join(folder, 'sw.js'), 'w', encoding='utf-8').write(f'''// 离线缓存：本站文件先用缓存打开，同时在后台取新版本更新缓存
-const C = '{slug}-v1';
+const C = '{slug}-{stamp}';
 const CORE = {json.dumps(core, ensure_ascii=False)};
-self.addEventListener('install', e => {{ e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); }});
+self.addEventListener('install', e => {{ e.waitUntil(caches.open(C).then(c => c.addAll(CORE.map(u => new Request(u, {{cache: 'reload'}})))).then(() => self.skipWaiting())); }});
 self.addEventListener('activate', e => {{ e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('{slug}-') && k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); }});
 self.addEventListener('fetch', e => {{
   const u = new URL(e.request.url);

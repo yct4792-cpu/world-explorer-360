@@ -1,62 +1,617 @@
-{"iso3":"JAM",
-"intro":["Jamaica is a mountainous Caribbean island south of Cuba whose cultural reach far exceeds its size. It gave the world reggae, ska, dancehall and the Rastafari movement, along with some of history's fastest sprinters. Misty coffee slopes in the Blue Mountains, limestone hills once held by Maroon communities and beach resorts on the north coast share one compact, energetic country.","牙买加是古巴以南的加勒比多山岛国，其文化影响力远超国土面积。雷鬼、斯卡、舞厅音乐和拉斯塔法里运动都诞生于此，这里还培养出史上跑得最快的短跑选手。蓝山云雾缭绕的咖啡坡地、昔日马龙人据守的石灰岩山丘，以及北海岸的海滩度假地，共同构成这个小巧而充满活力的国家。"],
-"history":[
-["Before 1494","Taíno homeland","泰诺人的家园","Taíno villagers fished and farmed cassava. The island's name comes from their word Xaymaca, often translated as land of wood and water.","泰诺人在此捕鱼、种植木薯。岛名源自他们的词语“Xaymaca”，常译为“林水之地”。"],
-["1494","Columbus lands","哥伦布登陆","Christopher Columbus reached Jamaica on his second voyage, and Spanish settlement followed in the early 1500s.","哥伦布在第二次航行中抵达牙买加，16世纪初西班牙人开始定居。"],
-["1655","English conquest","英国占领","An English expedition seized the island from Spain. Many enslaved people escaped to the hills and formed or joined Maroon communities.","英国远征军从西班牙手中夺取该岛。许多奴隶逃入山区，组成或加入马龙人社群。"],
-["1692","Port Royal earthquake","皇家港地震","An earthquake and tsunami sank much of Port Royal, a wealthy trading town once notorious for buccaneers. Kingston grew in its place.","地震和海啸使皇家港大部分沉入海中，这座富裕的贸易城镇曾因海盗而闻名。金斯敦随后兴起。"],
-["1739-1740","Maroon treaties","马龙人条约","After years of warfare, the British signed treaties recognising the freedom and lands of the Leeward and Windward Maroons.","经过多年战争，英国签订条约，承认背风和向风马龙人的自由与土地。"],
-["1831-1838","Revolt and emancipation","起义与解放","The Baptist War led by Sam Sharpe helped speed abolition. Slavery was abolished in 1834, with full freedom in 1838.","萨姆·夏普领导的“浸信会战争”加速了废奴进程。奴隶制于1834年废除，1838年实现完全自由。"],
-["1865","Morant Bay rebellion","莫兰特湾起义","A protest led by Paul Bogle was brutally suppressed, and Jamaica soon became a Crown colony.","保罗·博格尔领导的抗议遭到残酷镇压，牙买加随后成为直辖殖民地。"],
-["1938-1944","Labour unrest and the vote","工潮与普选","Strikes gave rise to trade unions and the two main parties. Universal adult suffrage came in 1944.","罢工催生了工会和两大政党，1944年实现成人普选。"],
-["1962","Independence","独立","Jamaica left the West Indies Federation and became independent on 6 August.","牙买加退出西印度联邦，于8月6日独立。"],
-["2025","Hurricane Melissa","飓风梅丽莎","In October a Category 5 hurricane struck the southwest, one of the strongest Atlantic landfalls on record, causing severe damage.","10月，五级飓风袭击西南部，是大西洋有记录以来最强的登陆飓风之一，造成严重破坏。"]],
-"politics":{"system":["Jamaica is a parliamentary democracy and Commonwealth realm. A prime minister leads the government, with an elected House of Representatives and an appointed Senate; the People's National Party and Jamaica Labour Party have dominated since the 1940s.","牙买加是议会民主制国家和英联邦王国。总理领导政府，议会由民选众议院和任命的参议院组成；自20世纪40年代以来，人民民族党和牙买加工党一直占主导地位。"],"relations":["Jamaica is a founding member of CARICOM and hosts the International Seabed Authority in Kingston. It keeps close ties with the United States, the United Kingdom, Canada and its large diaspora.","牙买加是加勒比共同体创始成员，国际海底管理局总部设在金斯敦。它与美国、英国、加拿大及庞大的海外侨民保持密切联系。"],"challenges":["Violent crime, hurricane recovery, energy costs and youth employment are leading concerns. Whether to replace the monarch with a Jamaican president is an active constitutional debate.","暴力犯罪、飓风灾后重建、能源成本和青年就业是主要问题。是否以牙买加总统取代君主，也是当前宪制讨论的热点。"]},
-"society":{"customs":["A clear good morning or good afternoon is expected before any request. Church on Sunday, respect for elders and quick wit in Patois are part of social life.","开口求助前应先礼貌问好。周日上教堂、尊敬长辈以及用土语机智应答，都是社交生活的一部分。"],"education":["Schooling follows a British-influenced system with Caribbean exams at secondary level. The University of the West Indies has a major campus at Mona in Kingston.","教育体系受英国影响，中学阶段参加加勒比地区统考。西印度大学在金斯敦莫纳设有重要校区。"],"health":["Public hospitals and health centres have charged no user fees since 2008, though waiting times can be long. Private care and herbal remedies are also widely used.","公立医院和卫生中心自2008年起免收就诊费，但等候时间可能较长。私立医疗和草药疗法也很普遍。"]},
-"culture":{"dress":["The quadrille dress in red-checked bandana cloth with a matching headwrap is the national costume. Rastafari dress often features red, gold and green.","国服是用红格子“班丹娜”布制成的方舞裙，配同款头巾。拉斯塔法里服饰常见红、金、绿三色。"],"architecture":["Georgian buildings adapted to the tropics, with verandas and shuttered windows, survive in Falmouth and Spanish Town. Plantation great houses and colourful wooden homes add variety.","适应热带气候的乔治亚式建筑带有游廊和百叶窗，在法尔茅斯和西班牙镇仍可见到。种植园大宅和彩色木屋更添多样风貌。"],"music":["Jamaica created mento, ska, rocksteady, reggae, dub and dancehall. UNESCO listed reggae as intangible heritage in 2018.","牙买加创造了门托、斯卡、慢拍摇滚、雷鬼、配音乐和舞厅音乐。2018年，雷鬼列入联合国教科文组织非物质文化遗产。"],"arts":["Kingston has a lively art scene shaped by sculptor Edna Manley. Poets such as Louise Bennett raised Patois to a respected literary language.","金斯敦艺术氛围活跃，深受雕塑家埃德娜·曼利影响。路易丝·贝内特等诗人使土语成为受人尊重的文学语言。"],"lifestyle":["Street dances, dominoes, cricket, football and school athletics bring communities together. Rural life centres on small farms, markets and church.","街头舞会、多米诺骨牌、板球、足球和校园田径把社区凝聚在一起。乡村生活则以小农场、集市和教堂为中心。"]},
-"festivals":[
-["Rebel Salute","反叛礼赞音乐节",1,"A roots reggae festival held in January that sells no alcohol or meat.","1月举行的根源雷鬼音乐节，现场不售酒精和肉类。","Rebel Salute"],
-["Accompong Maroon Festival","阿康蓬马龙人节",1,"On 6 January the Accompong Maroons mark their treaty with drumming, dancing and feasting.","1月6日，阿康蓬马龙人以击鼓、舞蹈和宴席纪念与英国的条约。","Accompong"],
-["Reggae Sumfest","雷鬼夏日音乐节",7,"Large reggae and dancehall festival in Montego Bay.","在蒙特哥贝举行的大型雷鬼与舞厅音乐节。","Reggae Sumfest"],
-["Emancipation and Independence","解放日与独立日",8,"From 1 to 6 August, vigils, parades and the Grand Gala celebrate freedom and nationhood.","8月1日至6日，以守夜、游行和盛大晚会庆祝自由与建国。","Independence Day (Jamaica)"]],
-"food":[
-{"n":["Ackee and saltfish","阿奇果炒咸鱼"],"wiki":"Ackee and saltfish","type":"dish","d":["The national dish: ackee fruit sautéed with salt cod, onion and peppers.","国菜：阿奇果与咸鳕鱼、洋葱和甜椒同炒。"]},
-{"n":["Jerk chicken","牙买加烟熏烤鸡"],"wiki":"Jerk (cooking)","type":"street","d":["Meat rubbed with allspice and Scotch bonnet, cooked slowly over pimento wood; linked to Maroon cooking.","用多香果和苏格兰帽辣椒腌制，以多香果木慢烤，与马龙人的烹饪传统有关。"]},
-{"n":["Jamaican patty","牙买加馅饼"],"wiki":"Jamaican patty","type":"street","d":["Golden flaky pastry with spiced beef or other fillings, often eaten inside soft coco bread.","金黄酥脆的馅饼，内有辣味牛肉等馅料，常夹在松软的椰奶面包中吃。"]},
-{"n":["Curry goat","咖喱山羊肉"],"wiki":"Goat curry","type":"dish","d":["A party favourite that reflects Indian influence, served with rice and peas.","体现印度影响的聚会名菜，配豆子米饭食用。"]},
-{"n":["Gizzada","椰丝挞"],"wiki":"Gizzada","type":"sweet","d":["Small tart with a pinched crust and spiced coconut filling.","边缘捏花的小挞，内填香料椰丝。"]},
-{"n":["Blue Mountain coffee","蓝山咖啡"],"wiki":"Jamaican Blue Mountain Coffee","type":"drink","d":["Mild, prized coffee grown at altitude in the eastern mountains.","产于东部高山的名贵咖啡，口感温和。"]}],
-"ingredients":["Allspice (pimento), Scotch bonnet, thyme, scallion, coconut milk, yam, breadfruit, callaloo, salt cod and ackee.","多香果、苏格兰帽辣椒、百里香、青葱、椰奶、山药、面包果、卡拉卢菜、咸鳕鱼和阿奇果。"],
-"cuisines":["Boston Bay in the northeast is famed for jerk, Middle Quarters for peppered shrimp and the south coast for fried fish with bammy. Indian, Chinese and Rastafari ital cooking are all part of the mix.","东北部的波士顿湾以烟熏烤肉闻名，米德尔夸特斯以辣虾著称，南海岸则以炸鱼配木薯饼见长。印度菜、中国菜和拉斯塔法里素食也融入其中。"],
-"landmarks":[
-{"n":["Bob Marley Museum","鲍勃·马利博物馆"],"wiki":"Bob Marley Museum","lat":18.02,"lon":-76.78,"d":["The singer's former Kingston home and studio.","这位歌手在金斯敦的故居和录音室。"]},
-{"n":["Dunn's River Falls","邓恩河瀑布"],"wiki":"Dunn's River Falls","lat":18.415,"lon":-77.137,"d":["Terraced limestone falls near Ocho Rios that visitors climb from the beach.","奥乔里奥斯附近的石灰岩阶梯瀑布，游客可从海滩向上攀登。"]},
-{"n":["Port Royal","皇家港"],"wiki":"Port Royal","lat":17.937,"lon":-76.841,"d":["Partly submerged 17th-century town, now a UNESCO site with Fort Charles.","部分沉入海中的17世纪城镇，现为世界遗产，保留有查尔斯堡。"]},
-{"n":["Rose Hall","玫瑰庄园"],"wiki":"Rose Hall, Montego Bay","lat":18.517,"lon":-77.817,"d":["Restored plantation great house near Montego Bay, known for the White Witch legend.","蒙特哥贝附近修复的种植园大宅，以“白女巫”传说闻名。"]},
-{"n":["Negril","内格里尔"],"wiki":"Negril","lat":18.27,"lon":-78.35,"d":["Western resort with a long white beach and sunset cliffs.","西部度假地，拥有绵长的白沙滩和观日落的悬崖。"]}],
-"gems":[
-{"n":["Accompong","阿康蓬"],"wiki":"Accompong","lat":18.233,"lon":-77.75,"d":["Self-governing Maroon village on the edge of Cockpit Country.","位于科克皮特地区边缘、实行自治的马龙人村庄。"]},
-{"n":["Blue Lagoon","蓝色潟湖"],"wiki":"Blue Lagoon (Jamaica)","lat":18.17,"lon":-76.387,"d":["Deep spring-fed lagoon near Port Antonio whose colour shifts through the day.","安东尼奥港附近由泉水补给的深潟湖，颜色随一天时光变化。"]},
-{"n":["Treasure Beach","珍宝海滩"],"wiki":"Treasure Beach, Jamaica","lat":17.887,"lon":-77.763,"d":["Low-key fishing community on the dry south coast.","干燥的南海岸上宁静的渔村社区。"]}],
-"travel":{"season":["December to April is driest. Hurricanes are most likely from August to October, and parts of the southwest are recovering from the 2025 storm.","12月至次年4月最干燥。飓风多发于8月至10月，西南部分地区仍在从2025年的风灾中恢复。"],"transport":["Fly to Montego Bay or Kingston. Knutsford Express coaches, licensed taxis and hire cars link the main towns; driving is on the left.","可飞往蒙特哥贝或金斯敦。长途巴士、持牌出租车和租车连接主要城镇，车辆靠左行驶。"],"itinerary":[["1-2","Kingston: Bob Marley Museum, National Gallery and Port Royal","金斯敦：鲍勃·马利博物馆、国家美术馆和皇家港"],["3-4","Blue Mountains: coffee farms and a sunrise hike","蓝山：咖啡农场与日出徒步"],["5-6","Port Antonio: Blue Lagoon and Boston Bay jerk","安东尼奥港：蓝色潟湖与波士顿湾烤肉"],["7-8","Ocho Rios and Dunn's River Falls","奥乔里奥斯与邓恩河瀑布"],["9-10","Montego Bay or Negril beaches","蒙特哥贝或内格里尔海滩"]],"budget":[60,150,350]},
-"wildlife":[
-{"n":["Red-billed streamertail","红嘴长尾蜂鸟"],"wiki":"Red-billed streamertail","d":["The doctor bird, an endemic hummingbird with long tail streamers.","俗称“医生鸟”，是拥有长尾羽的特有蜂鸟。"]},
-{"n":["Homerus swallowtail","荷马凤蝶"],"wiki":"Papilio homerus","d":["The largest butterfly in the Americas, found only in Jamaica.","美洲最大的蝴蝶，仅见于牙买加。"]},
-{"n":["Jamaican iguana","牙买加鬣蜥"],"wiki":"Jamaican iguana","d":["Critically endangered lizard rediscovered in the Hellshire Hills in 1990.","极危蜥蜴，1990年在赫尔希尔丘陵重新发现。"]},
-{"n":["Jamaican boa","牙买加虹蚺"],"wiki":"Jamaican boa","d":["Non-venomous endemic snake, locally called the yellow snake.","无毒的特有蛇类，当地称为“黄蛇”。"]}],
-"parks":[
-{"n":["Blue and John Crow Mountains National Park","蓝山和约翰·克罗山国家公园"],"wiki":"Blue and John Crow Mountains National Park","lat":18.05,"lon":-76.55,"d":["Cloud forest with Windward Maroon heritage, listed by UNESCO in 2015.","拥有云雾林和向风马龙人遗产，2015年列入世界遗产。"]},
-{"n":["Montego Bay Marine Park","蒙特哥贝海洋公园"],"wiki":"Montego Bay Marine Park","lat":18.48,"lon":-77.93,"d":["Protects reefs, seagrass and mangroves beside the resort city.","保护度假城市旁的珊瑚礁、海草床和红树林。"]}],
-"nature":{"ecosystems":["Cloud forest, the karst cones of Cockpit Country, dry coastal forest, wetlands and coral reefs support many endemic species.","云雾林、科克皮特地区的喀斯特峰丛、沿海干旱林、湿地和珊瑚礁孕育了众多特有物种。"],"challenges":["Bauxite mining near Cockpit Country is contested over its impact on forest and water. Reef decline, sewage, waste and stronger storms are further concerns.","科克皮特地区附近的铝土矿开采因影响森林和水源而备受争议。珊瑚礁退化、污水、垃圾和更强的风暴也令人担忧。"]},
-"people":[
-{"n":["Nanny of the Maroons","马龙人的南妮"],"wiki":"Nanny of the Maroons","cat":"leader","life":"c. 1686-c. 1760","d":["Windward Maroon leader and national hero who resisted British forces.","向风马龙人领袖、民族英雄，率众抵抗英军。"]},
-{"n":["Marcus Garvey","马库斯·加维"],"wiki":"Marcus Garvey","cat":"thought","life":"1887-1940","d":["Pan-Africanist who founded the Universal Negro Improvement Association.","泛非主义者，创立世界黑人进步协会。"]},
-{"n":["Mary Seacole","玛丽·西科尔"],"wiki":"Mary Seacole","cat":"other","life":"1805-1881","d":["Kingston-born healer who cared for soldiers in the Crimean War.","生于金斯敦的医护者，在克里米亚战争中照料士兵。"]},
-{"n":["Louise Bennett-Coverley","路易丝·贝内特-科弗利"],"wiki":"Louise Bennett-Coverley","cat":"arts","life":"1919-2006","d":["Miss Lou, the poet and performer who celebrated Jamaican Patois.","人称“露小姐”的诗人和表演家，大力弘扬牙买加土语。"]},
-{"n":["Bob Marley","鲍勃·马利"],"wiki":"Bob Marley","cat":"arts","life":"1945-1981","d":["Singer and songwriter who carried reggae around the world.","把雷鬼音乐带向世界的歌手和词曲作者。"]},
-{"n":["Stuart Hall","斯图亚特·霍尔"],"wiki":"Stuart Hall (cultural theorist)","cat":"thought","life":"1932-2014","d":["Kingston-born scholar who helped found British cultural studies.","生于金斯敦的学者，英国文化研究的奠基人之一。"]},
-{"n":["Thomas Lecky","托马斯·莱基"],"wiki":"Thomas Lecky","cat":"science","life":"1904-1994","d":["Scientist who bred the Jamaica Hope dairy cow for tropical conditions.","科学家，培育出适应热带环境的“牙买加希望”奶牛。"]},
-{"n":["Usain Bolt","尤塞恩·博尔特"],"wiki":"Usain Bolt","cat":"sport","life":"b. 1986","d":["Sprinter with eight Olympic golds and the 100 m and 200 m world records.","短跑名将，获八枚奥运金牌，保持100米和200米世界纪录。"]}],
-"zh":{"climate":"热带气候，炎热潮湿；内陆温和","terrain":"大部分为山地，沿海平原狭窄且不连续","resources":"铝土矿、氧化铝、石膏、石灰石","hazards":"飓风（尤其是7月至11月）","ethnic":"黑人92.1%，混血6.1%，东印度裔0.8%，其他0.4%，未说明0.7%（2011年估计）","languages":"英语、牙买加土语","religions":"新教64.8%（包括基督复临安息日会12.0%、五旬节派11.0%、其他神的教会9.2%、新约神的教会7.2%、浸信会6.7%、牙买加神的教会4.8%、预言神的教会4.5%、圣公会2.8%、联合教会2.1%、卫理公会1.6%、复兴派1.4%、弟兄会0.9%、摩拉维亚弟兄会0.7%），罗马天主教2.2%，耶和华见证人1.9%，拉斯塔法里1.1%，其他6.5%，无宗教21.3%，未说明2.3%（2011年估计）","govType":"君主立宪制下的议会民主制；英联邦王国","independence":"1962年8月6日（脱离英国）","holiday":"独立日，8月6日（1962年）","symbols":"绿黑色长尾蜂鸟（鸟）、愈创木","colors":"绿、黄、黑","industries":"农业、采矿、制造、建筑、金融和保险服务、旅游、电信","agri":"甘蔗、山羊奶、山药、鸡肉、橙子、椰子、香蕉、大蕉、南瓜、菠萝（2023年）","expGoods":"氧化铝、成品油、天然气、烈酒、加工水果和坚果（2023年）","impGoods":"成品油、天然气、汽车、原油、塑料制品（2023年）","expPartners":"美国37%，俄罗斯7%，拉脱维亚7%，冰岛7%，英国5%（2023年）","impPartners":"美国39%，中国11%，巴西4%，哥伦比亚4%，日本4%（2023年）","envIssues":"森林砍伐严重；沿海水域受工业废物、污水和石油泄漏污染；珊瑚礁受损；金斯敦车辆尾气造成空气污染；土地侵蚀","overview":"中高收入的加勒比岛国经济体；农业和旅游业为重点；犯罪率、青年失业率和贫困率较高；易受自然灾害和全球大宗商品价格冲击；在降低公共债务和将通胀控制在目标范围内方面取得进展","highest":"蓝山峰 2,256米","lowest":"加勒比海 0米"},
-"unescoZh":{"1356":"蓝山和约翰·克罗山","1595":"17世纪皇家港考古建筑群"},
-"video":null}
+{
+ "iso3": "JAM",
+ "intro": [
+  "Jamaica is a mountainous Caribbean island south of Cuba whose cultural reach far exceeds its size. It gave the world reggae, ska, dancehall and the Rastafari movement, along with some of history's fastest sprinters. Misty coffee slopes in the Blue Mountains, limestone hills once held by Maroon communities and beach resorts on the north coast share one compact, energetic country.",
+  "牙买加是古巴以南的加勒比多山岛国，其文化影响力远超国土面积。雷鬼、斯卡、舞厅音乐和拉斯塔法里运动都诞生于此，这里还培养出史上跑得最快的短跑选手。蓝山云雾缭绕的咖啡坡地、昔日马龙人据守的石灰岩山丘，以及北海岸的海滩度假地，共同构成这个小巧而充满活力的国家。"
+ ],
+ "history": [
+  [
+   "Before 1494",
+   "Taíno homeland",
+   "泰诺人的家园",
+   "Taíno villagers fished and farmed cassava. The island's name comes from their word Xaymaca, often translated as land of wood and water.",
+   "泰诺人在此捕鱼、种植木薯。岛名源自他们的词语“Xaymaca”，常译为“林水之地”。"
+  ],
+  [
+   "1494",
+   "Columbus lands",
+   "哥伦布登陆",
+   "Christopher Columbus reached Jamaica on his second voyage, and Spanish settlement followed in the early 1500s.",
+   "哥伦布在第二次航行中抵达牙买加，16世纪初西班牙人开始定居。"
+  ],
+  [
+   "1655",
+   "English conquest",
+   "英国占领",
+   "An English expedition seized the island from Spain. Many enslaved people escaped to the hills and formed or joined Maroon communities.",
+   "英国远征军从西班牙手中夺取该岛。许多奴隶逃入山区，组成或加入马龙人社群。"
+  ],
+  [
+   "1692",
+   "Port Royal earthquake",
+   "皇家港地震",
+   "An earthquake and tsunami sank much of Port Royal, a wealthy trading town once notorious for buccaneers. Kingston grew in its place.",
+   "地震和海啸使皇家港大部分沉入海中，这座富裕的贸易城镇曾因海盗而闻名。金斯敦随后兴起。"
+  ],
+  [
+   "1739-1740",
+   "Maroon treaties",
+   "马龙人条约",
+   "After years of warfare, the British signed treaties recognising the freedom and lands of the Leeward and Windward Maroons.",
+   "经过多年战争，英国签订条约，承认背风和向风马龙人的自由与土地。"
+  ],
+  [
+   "1831-1838",
+   "Revolt and emancipation",
+   "起义与解放",
+   "The Baptist War led by Sam Sharpe helped speed abolition. Slavery was abolished in 1834, with full freedom in 1838.",
+   "萨姆·夏普领导的“浸信会战争”加速了废奴进程。奴隶制于1834年废除，1838年实现完全自由。"
+  ],
+  [
+   "1865",
+   "Morant Bay rebellion",
+   "莫兰特湾起义",
+   "A protest led by Paul Bogle was brutally suppressed, and Jamaica soon became a Crown colony.",
+   "保罗·博格尔领导的抗议遭到残酷镇压，牙买加随后成为直辖殖民地。"
+  ],
+  [
+   "1938-1944",
+   "Labour unrest and the vote",
+   "工潮与普选",
+   "Strikes gave rise to trade unions and the two main parties. Universal adult suffrage came in 1944.",
+   "罢工催生了工会和两大政党，1944年实现成人普选。"
+  ],
+  [
+   "1962",
+   "Independence",
+   "独立",
+   "Jamaica left the West Indies Federation and became independent on 6 August.",
+   "牙买加退出西印度联邦，于8月6日独立。"
+  ],
+  [
+   "2025",
+   "Hurricane Melissa",
+   "飓风梅丽莎",
+   "In October a Category 5 hurricane struck the southwest, one of the strongest Atlantic landfalls on record, causing severe damage.",
+   "10月，五级飓风袭击西南部，是大西洋有记录以来最强的登陆飓风之一，造成严重破坏。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Jamaica is a parliamentary democracy and Commonwealth realm. A prime minister leads the government, with an elected House of Representatives and an appointed Senate; the People's National Party and Jamaica Labour Party have dominated since the 1940s.",
+   "牙买加是议会民主制国家和英联邦王国。总理领导政府，议会由民选众议院和任命的参议院组成；自20世纪40年代以来，人民民族党和牙买加工党一直占主导地位。"
+  ],
+  "relations": [
+   "Jamaica is a founding member of CARICOM and hosts the International Seabed Authority in Kingston. It keeps close ties with the United States, the United Kingdom, Canada and its large diaspora.",
+   "牙买加是加勒比共同体创始成员，国际海底管理局总部设在金斯敦。它与美国、英国、加拿大及庞大的海外侨民保持密切联系。"
+  ],
+  "challenges": [
+   "Violent crime, hurricane recovery, energy costs and youth employment are leading concerns. Whether to replace the monarch with a Jamaican president is an active constitutional debate.",
+   "暴力犯罪、飓风灾后重建、能源成本和青年就业是主要问题。是否以牙买加总统取代君主，也是当前宪制讨论的热点。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "A clear good morning or good afternoon is expected before any request. Church on Sunday, respect for elders and quick wit in Patois are part of social life.",
+   "开口求助前应先礼貌问好。周日上教堂、尊敬长辈以及用土语机智应答，都是社交生活的一部分。"
+  ],
+  "education": [
+   "Schooling follows a British-influenced system with Caribbean exams at secondary level. The University of the West Indies has a major campus at Mona in Kingston.",
+   "教育体系受英国影响，中学阶段参加加勒比地区统考。西印度大学在金斯敦莫纳设有重要校区。"
+  ],
+  "health": [
+   "Public hospitals and health centres have charged no user fees since 2008, though waiting times can be long. Private care and herbal remedies are also widely used.",
+   "公立医院和卫生中心自2008年起免收就诊费，但等候时间可能较长。私立医疗和草药疗法也很普遍。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The quadrille dress in red-checked bandana cloth with a matching headwrap is the national costume. Rastafari dress often features red, gold and green.",
+   "国服是用红格子“班丹娜”布制成的方舞裙，配同款头巾。拉斯塔法里服饰常见红、金、绿三色。"
+  ],
+  "architecture": [
+   "Georgian buildings adapted to the tropics, with verandas and shuttered windows, survive in Falmouth and Spanish Town. Plantation great houses and colourful wooden homes add variety.",
+   "适应热带气候的乔治亚式建筑带有游廊和百叶窗，在法尔茅斯和西班牙镇仍可见到。种植园大宅和彩色木屋更添多样风貌。"
+  ],
+  "music": [
+   "Jamaica created mento, ska, rocksteady, reggae, dub and dancehall. UNESCO listed reggae as intangible heritage in 2018.",
+   "牙买加创造了门托、斯卡、慢拍摇滚、雷鬼、配音乐和舞厅音乐。2018年，雷鬼列入联合国教科文组织非物质文化遗产。"
+  ],
+  "arts": [
+   "Kingston has a lively art scene shaped by sculptor Edna Manley. Poets such as Louise Bennett raised Patois to a respected literary language.",
+   "金斯敦艺术氛围活跃，深受雕塑家埃德娜·曼利影响。路易丝·贝内特等诗人使土语成为受人尊重的文学语言。"
+  ],
+  "lifestyle": [
+   "Street dances, dominoes, cricket, football and school athletics bring communities together. Rural life centres on small farms, markets and church.",
+   "街头舞会、多米诺骨牌、板球、足球和校园田径把社区凝聚在一起。乡村生活则以小农场、集市和教堂为中心。"
+  ]
+ },
+ "festivals": [
+  [
+   "Rebel Salute",
+   "反叛礼赞音乐节",
+   1,
+   "A roots reggae festival held in January that sells no alcohol or meat.",
+   "1月举行的根源雷鬼音乐节，现场不售酒精和肉类。",
+   "Rebel Salute"
+  ],
+  [
+   "Accompong Maroon Festival",
+   "阿康蓬马龙人节",
+   1,
+   "On 6 January the Accompong Maroons mark their treaty with drumming, dancing and feasting.",
+   "1月6日，阿康蓬马龙人以击鼓、舞蹈和宴席纪念与英国的条约。",
+   "Accompong"
+  ],
+  [
+   "Reggae Sumfest",
+   "雷鬼夏日音乐节",
+   7,
+   "Large reggae and dancehall festival in Montego Bay.",
+   "在蒙特哥贝举行的大型雷鬼与舞厅音乐节。",
+   "Reggae Sumfest"
+  ],
+  [
+   "Emancipation and Independence",
+   "解放日与独立日",
+   8,
+   "From 1 to 6 August, vigils, parades and the Grand Gala celebrate freedom and nationhood.",
+   "8月1日至6日，以守夜、游行和盛大晚会庆祝自由与建国。",
+   "Independence Day (Jamaica)"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Ackee and saltfish",
+    "阿奇果炒咸鱼"
+   ],
+   "wiki": "Ackee and saltfish",
+   "type": "dish",
+   "d": [
+    "The national dish: ackee fruit sautéed with salt cod, onion and peppers.",
+    "国菜：阿奇果与咸鳕鱼、洋葱和甜椒同炒。"
+   ]
+  },
+  {
+   "n": [
+    "Jerk chicken",
+    "牙买加烟熏烤鸡"
+   ],
+   "wiki": "Jerk (cooking)",
+   "type": "street",
+   "d": [
+    "Meat rubbed with allspice and Scotch bonnet, cooked slowly over pimento wood; linked to Maroon cooking.",
+    "用多香果和苏格兰帽辣椒腌制，以多香果木慢烤，与马龙人的烹饪传统有关。"
+   ]
+  },
+  {
+   "n": [
+    "Jamaican patty",
+    "牙买加馅饼"
+   ],
+   "wiki": "Jamaican patty",
+   "type": "street",
+   "d": [
+    "Golden flaky pastry with spiced beef or other fillings, often eaten inside soft coco bread.",
+    "金黄酥脆的馅饼，内有辣味牛肉等馅料，常夹在松软的椰奶面包中吃。"
+   ]
+  },
+  {
+   "n": [
+    "Curry goat",
+    "咖喱山羊肉"
+   ],
+   "wiki": "Goat curry",
+   "type": "dish",
+   "d": [
+    "A party favourite that reflects Indian influence, served with rice and peas.",
+    "体现印度影响的聚会名菜，配豆子米饭食用。"
+   ]
+  },
+  {
+   "n": [
+    "Gizzada",
+    "椰丝挞"
+   ],
+   "wiki": "Gizzada",
+   "type": "sweet",
+   "d": [
+    "Small tart with a pinched crust and spiced coconut filling.",
+    "边缘捏花的小挞，内填香料椰丝。"
+   ]
+  },
+  {
+   "n": [
+    "Blue Mountain coffee",
+    "蓝山咖啡"
+   ],
+   "wiki": "Jamaican Blue Mountain Coffee",
+   "type": "drink",
+   "d": [
+    "Mild, prized coffee grown at altitude in the eastern mountains.",
+    "产于东部高山的名贵咖啡，口感温和。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Allspice (pimento), Scotch bonnet, thyme, scallion, coconut milk, yam, breadfruit, callaloo, salt cod and ackee.",
+  "多香果、苏格兰帽辣椒、百里香、青葱、椰奶、山药、面包果、卡拉卢菜、咸鳕鱼和阿奇果。"
+ ],
+ "cuisines": [
+  "Boston Bay in the northeast is famed for jerk, Middle Quarters for peppered shrimp and the south coast for fried fish with bammy. Indian, Chinese and Rastafari ital cooking are all part of the mix.",
+  "东北部的波士顿湾以烟熏烤肉闻名，米德尔夸特斯以辣虾著称，南海岸则以炸鱼配木薯饼见长。印度菜、中国菜和拉斯塔法里素食也融入其中。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Bob Marley Museum",
+    "鲍勃·马利博物馆"
+   ],
+   "wiki": "Bob Marley Museum",
+   "lat": 18.02,
+   "lon": -76.78,
+   "d": [
+    "The singer's former Kingston home and studio.",
+    "这位歌手在金斯敦的故居和录音室。"
+   ]
+  },
+  {
+   "n": [
+    "Dunn's River Falls",
+    "邓恩河瀑布"
+   ],
+   "wiki": "Dunn's River Falls",
+   "lat": 18.415,
+   "lon": -77.137,
+   "d": [
+    "Terraced limestone falls near Ocho Rios that visitors climb from the beach.",
+    "奥乔里奥斯附近的石灰岩阶梯瀑布，游客可从海滩向上攀登。"
+   ]
+  },
+  {
+   "n": [
+    "Port Royal",
+    "皇家港"
+   ],
+   "wiki": "Port Royal",
+   "lat": 17.937,
+   "lon": -76.841,
+   "d": [
+    "Partly submerged 17th-century town, now a UNESCO site with Fort Charles.",
+    "部分沉入海中的17世纪城镇，现为世界遗产，保留有查尔斯堡。"
+   ]
+  },
+  {
+   "n": [
+    "Rose Hall",
+    "玫瑰庄园"
+   ],
+   "wiki": "Rose Hall, Montego Bay",
+   "lat": 18.517,
+   "lon": -77.817,
+   "d": [
+    "Restored plantation great house near Montego Bay, known for the White Witch legend.",
+    "蒙特哥贝附近修复的种植园大宅，以“白女巫”传说闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Negril",
+    "内格里尔"
+   ],
+   "wiki": "Negril",
+   "lat": 18.27,
+   "lon": -78.35,
+   "d": [
+    "Western resort with a long white beach and sunset cliffs.",
+    "西部度假地，拥有绵长的白沙滩和观日落的悬崖。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Accompong",
+    "阿康蓬"
+   ],
+   "wiki": "Accompong",
+   "lat": 18.233,
+   "lon": -77.75,
+   "d": [
+    "Self-governing Maroon village on the edge of Cockpit Country.",
+    "位于科克皮特地区边缘、实行自治的马龙人村庄。"
+   ]
+  },
+  {
+   "n": [
+    "Blue Lagoon",
+    "蓝色潟湖"
+   ],
+   "wiki": "Blue Lagoon (Jamaica)",
+   "lat": 18.17,
+   "lon": -76.387,
+   "d": [
+    "Deep spring-fed lagoon near Port Antonio whose colour shifts through the day.",
+    "安东尼奥港附近由泉水补给的深潟湖，颜色随一天时光变化。"
+   ]
+  },
+  {
+   "n": [
+    "Treasure Beach",
+    "珍宝海滩"
+   ],
+   "wiki": "Treasure Beach, Jamaica",
+   "lat": 17.887,
+   "lon": -77.763,
+   "d": [
+    "Low-key fishing community on the dry south coast.",
+    "干燥的南海岸上宁静的渔村社区。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "December to April is driest. Hurricanes are most likely from August to October, and parts of the southwest are recovering from the 2025 storm.",
+   "12月至次年4月最干燥。飓风多发于8月至10月，西南部分地区仍在从2025年的风灾中恢复。"
+  ],
+  "transport": [
+   "Fly to Montego Bay or Kingston. Knutsford Express coaches, licensed taxis and hire cars link the main towns; driving is on the left.",
+   "可飞往蒙特哥贝或金斯敦。长途巴士、持牌出租车和租车连接主要城镇，车辆靠左行驶。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Kingston: Bob Marley Museum, National Gallery and Port Royal",
+    "金斯敦：鲍勃·马利博物馆、国家美术馆和皇家港"
+   ],
+   [
+    "3-4",
+    "Blue Mountains: coffee farms and a sunrise hike",
+    "蓝山：咖啡农场与日出徒步"
+   ],
+   [
+    "5-6",
+    "Port Antonio: Blue Lagoon and Boston Bay jerk",
+    "安东尼奥港：蓝色潟湖与波士顿湾烤肉"
+   ],
+   [
+    "7-8",
+    "Ocho Rios and Dunn's River Falls",
+    "奥乔里奥斯与邓恩河瀑布"
+   ],
+   [
+    "9-10",
+    "Montego Bay or Negril beaches",
+    "蒙特哥贝或内格里尔海滩"
+   ]
+  ],
+  "budget": [
+   60,
+   150,
+   350
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Red-billed streamertail",
+    "红嘴长尾蜂鸟"
+   ],
+   "wiki": "Red-billed streamertail",
+   "d": [
+    "The doctor bird, an endemic hummingbird with long tail streamers.",
+    "俗称“医生鸟”，是拥有长尾羽的特有蜂鸟。"
+   ]
+  },
+  {
+   "n": [
+    "Homerus swallowtail",
+    "荷马凤蝶"
+   ],
+   "wiki": "Papilio homerus",
+   "d": [
+    "The largest butterfly in the Americas, found only in Jamaica.",
+    "美洲最大的蝴蝶，仅见于牙买加。"
+   ]
+  },
+  {
+   "n": [
+    "Jamaican iguana",
+    "牙买加鬣蜥"
+   ],
+   "wiki": "Jamaican iguana",
+   "d": [
+    "Critically endangered lizard rediscovered in the Hellshire Hills in 1990.",
+    "极危蜥蜴，1990年在赫尔希尔丘陵重新发现。"
+   ]
+  },
+  {
+   "n": [
+    "Jamaican boa",
+    "牙买加虹蚺"
+   ],
+   "wiki": "Jamaican boa",
+   "d": [
+    "Non-venomous endemic snake, locally called the yellow snake.",
+    "无毒的特有蛇类，当地称为“黄蛇”。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Blue and John Crow Mountains National Park",
+    "蓝山和约翰·克罗山国家公园"
+   ],
+   "wiki": "Blue and John Crow Mountains National Park",
+   "lat": 18.05,
+   "lon": -76.55,
+   "d": [
+    "Cloud forest with Windward Maroon heritage, listed by UNESCO in 2015.",
+    "拥有云雾林和向风马龙人遗产，2015年列入世界遗产。"
+   ]
+  },
+  {
+   "n": [
+    "Montego Bay Marine Park",
+    "蒙特哥贝海洋公园"
+   ],
+   "wiki": "Montego Bay Marine Park",
+   "lat": 18.48,
+   "lon": -77.93,
+   "d": [
+    "Protects reefs, seagrass and mangroves beside the resort city.",
+    "保护度假城市旁的珊瑚礁、海草床和红树林。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Cloud forest, the karst cones of Cockpit Country, dry coastal forest, wetlands and coral reefs support many endemic species.",
+   "云雾林、科克皮特地区的喀斯特峰丛、沿海干旱林、湿地和珊瑚礁孕育了众多特有物种。"
+  ],
+  "challenges": [
+   "Bauxite mining near Cockpit Country is contested over its impact on forest and water. Reef decline, sewage, waste and stronger storms are further concerns.",
+   "科克皮特地区附近的铝土矿开采因影响森林和水源而备受争议。珊瑚礁退化、污水、垃圾和更强的风暴也令人担忧。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Nanny of the Maroons",
+    "马龙人的南妮"
+   ],
+   "wiki": "Nanny of the Maroons",
+   "cat": "leader",
+   "life": "c. 1686-c. 1760",
+   "d": [
+    "Windward Maroon leader and national hero who resisted British forces.",
+    "向风马龙人领袖、民族英雄，率众抵抗英军。"
+   ]
+  },
+  {
+   "n": [
+    "Marcus Garvey",
+    "马库斯·加维"
+   ],
+   "wiki": "Marcus Garvey",
+   "cat": "thought",
+   "life": "1887-1940",
+   "d": [
+    "Pan-Africanist who founded the Universal Negro Improvement Association.",
+    "泛非主义者，创立世界黑人进步协会。"
+   ]
+  },
+  {
+   "n": [
+    "Mary Seacole",
+    "玛丽·西科尔"
+   ],
+   "wiki": "Mary Seacole",
+   "cat": "other",
+   "life": "1805-1881",
+   "d": [
+    "Kingston-born healer who cared for soldiers in the Crimean War.",
+    "生于金斯敦的医护者，在克里米亚战争中照料士兵。"
+   ]
+  },
+  {
+   "n": [
+    "Louise Bennett-Coverley",
+    "路易丝·贝内特-科弗利"
+   ],
+   "wiki": "Louise Bennett-Coverley",
+   "cat": "arts",
+   "life": "1919-2006",
+   "d": [
+    "Miss Lou, the poet and performer who celebrated Jamaican Patois.",
+    "人称“露小姐”的诗人和表演家，大力弘扬牙买加土语。"
+   ]
+  },
+  {
+   "n": [
+    "Bob Marley",
+    "鲍勃·马利"
+   ],
+   "wiki": "Bob Marley",
+   "cat": "arts",
+   "life": "1945-1981",
+   "d": [
+    "Singer and songwriter who carried reggae around the world.",
+    "把雷鬼音乐带向世界的歌手和词曲作者。"
+   ]
+  },
+  {
+   "n": [
+    "Stuart Hall",
+    "斯图亚特·霍尔"
+   ],
+   "wiki": "Stuart Hall (cultural theorist)",
+   "cat": "thought",
+   "life": "1932-2014",
+   "d": [
+    "Kingston-born scholar who helped found British cultural studies.",
+    "生于金斯敦的学者，英国文化研究的奠基人之一。"
+   ]
+  },
+  {
+   "n": [
+    "Thomas Lecky",
+    "托马斯·莱基"
+   ],
+   "wiki": "Thomas Lecky",
+   "cat": "science",
+   "life": "1904-1994",
+   "d": [
+    "Scientist who bred the Jamaica Hope dairy cow for tropical conditions.",
+    "科学家，培育出适应热带环境的“牙买加希望”奶牛。"
+   ]
+  },
+  {
+   "n": [
+    "Usain Bolt",
+    "尤塞恩·博尔特"
+   ],
+   "wiki": "Usain Bolt",
+   "cat": "sport",
+   "life": "b. 1986",
+   "d": [
+    "Sprinter with eight Olympic golds and the 100 m and 200 m world records.",
+    "短跑名将，获八枚奥运金牌，保持100米和200米世界纪录。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带气候，炎热潮湿；内陆温和",
+  "terrain": "大部分为山地，沿海平原狭窄且不连续",
+  "resources": "铝土矿、氧化铝、石膏、石灰石",
+  "hazards": "飓风（尤其是7月至11月）",
+  "ethnic": "黑人92.1%，混血6.1%，东印度裔0.8%，其他0.4%，未说明0.7%（2011年估计）",
+  "languages": "英语、牙买加土语",
+  "religions": "新教64.8%（包括基督复临安息日会12.0%、五旬节派11.0%、其他神的教会9.2%、新约神的教会7.2%、浸信会6.7%、牙买加神的教会4.8%、预言神的教会4.5%、圣公会2.8%、联合教会2.1%、卫理公会1.6%、复兴派1.4%、弟兄会0.9%、摩拉维亚弟兄会0.7%），罗马天主教2.2%，耶和华见证人1.9%，拉斯塔法里1.1%，其他6.5%，无宗教21.3%，未说明2.3%（2011年估计）",
+  "govType": "君主立宪制下的议会民主制；英联邦王国",
+  "independence": "1962年8月6日（脱离英国）",
+  "holiday": "独立日，8月6日（1962年）",
+  "symbols": "绿黑色长尾蜂鸟（鸟）、愈创木",
+  "colors": "绿、黄、黑",
+  "industries": "农业、采矿、制造、建筑、金融和保险服务、旅游、电信",
+  "agri": "甘蔗、山羊奶、山药、鸡肉、橙子、椰子、香蕉、大蕉、南瓜、菠萝（2023年）",
+  "expGoods": "氧化铝、成品油、天然气、烈酒、加工水果和坚果（2023年）",
+  "impGoods": "成品油、天然气、汽车、原油、塑料制品（2023年）",
+  "expPartners": "美国37%，俄罗斯7%，拉脱维亚7%，冰岛7%，英国5%（2023年）",
+  "impPartners": "美国39%，中国11%，巴西4%，哥伦比亚4%，日本4%（2023年）",
+  "envIssues": "森林砍伐严重；沿海水域受工业废物、污水和石油泄漏污染；珊瑚礁受损；金斯敦车辆尾气造成空气污染；土地侵蚀",
+  "overview": "中高收入的加勒比岛国经济体；农业和旅游业为重点；犯罪率、青年失业率和贫困率较高；易受自然灾害和全球大宗商品价格冲击；在降低公共债务和将通胀控制在目标范围内方面取得进展",
+  "highest": "蓝山峰 2,256米",
+  "lowest": "加勒比海 0米"
+ },
+ "unescoZh": {
+  "1356": "蓝山和约翰·克罗山",
+  "1595": "17世纪皇家港考古建筑群"
+ },
+ "video": {
+  "id": "B37wANRAP2I",
+  "title": "Jamaica's South Coast: Hidden Gems, Culture & Coastline"
+ }
+}

@@ -186,7 +186,7 @@ function route(keep) {
   const view = $('#view'), [name, arg, sec] = location.hash.replace(/^#\/?/, '').split('/');
   const r = ['globe', 'countries', 'compare', 'search', 'saved', 'about', 'c'].includes(name) ? name : 'globe';
   if (cleanup) { cleanup(); cleanup = null; }
-  closeModal();
+  closeModal(); closePop();
   const y = keep === true ? scrollY : 0;
   const fresh = view.cloneNode(false); view.replaceWith(fresh); // drops old listeners
   $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.r === (r === 'c' ? 'countries' : r === 'about' ? 'saved' : r)));
@@ -207,7 +207,7 @@ const theme = t => { document.documentElement.dataset.theme = t; let m = $('meta
 theme(store.get('theme', 'light'));
 $('#btnTheme').onclick = () => { const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; store.set('theme', t); theme(t); if (/globe|^$/.test(location.hash.replace(/^#\/?/, '').split('/')[0]) || location.hash.startsWith('#/c/')) route(true); };
 $('#btnLang').onclick = () => { LANG = LANG === 'en' ? 'zh' : 'en'; store.set('lang', LANG); route(true); };
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); closeModal(); window.scrollTo({top: 0, behavior: 'smooth'}); } });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); closeModal(); closePop(); window.scrollTo({top: 0, behavior: 'smooth'}); } });
 window.addEventListener('hashchange', () => route());
 route();
 if (!store.set('probe', 1)) toast(T('Saving is unavailable here; notes last until you close the page.', '此处无法保存；笔记在关闭页面后会丢失。'));

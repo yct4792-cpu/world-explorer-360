@@ -197,8 +197,8 @@ function viewCountry(view, k, jump) {
 
   const vid = p.video;
   sections.video = `
-    ${vid ? `<div class="video" id="video" style="background-image:url('https://i.ytimg.com/vi/${esc(vid.id)}/hqdefault.jpg')"><button type="button" aria-label="${T('Play video', '播放视频')}">▶</button></div><p><b>${esc(vid.title)}</b><br><span class="small muted">${T('A third-party YouTube video, found by search; its content has not been reviewed.', '第三方 YouTube 视频（经搜索找到），内容未经审看。')}</span></p>` : `<p>${T('No single video is embedded for this country. Use the search link.', '本国暂未嵌入视频，请使用搜索链接。')}</p>`}
-    <div class="links">${vid ? ext('https://www.youtube.com/watch?v=' + vid.id, T('Watch on YouTube', '在 YouTube 观看')) : ''}${ext(ytSearch(c.name + ' travel documentary'), T('Search more videos', '搜索更多视频'))}</div>
+    ${vid ? `<div class="video" id="video" style="background-image:url('https://i.ytimg.com/vi/${esc(vid.id)}/hqdefault.jpg')"><button type="button" aria-label="${T('Play video', '播放视频')}">▶</button></div><p><b>${esc(vid.title)}</b><br><span class="small muted">${T('A third-party YouTube video, found by search; its content has not been reviewed.', '第三方 YouTube 视频（经搜索找到），内容未经审看。')}</span></p>` : `<p>${T('No video is embedded for this country.', '本国暂未嵌入视频。')}</p>`}
+    ${vid ? `<p class="small muted">${T('Will not play? ', '无法播放？')}<a data-out href="https://www.youtube.com/watch?v=${esc(vid.id)}" target="_blank" rel="noopener">${T('Open on YouTube ↗', '在 YouTube 打开 ↗')}</a></p>` : ''}
     <h3 style="margin-top:18px">${T('References', '参考资料')}</h3>
     <div class="links">${ext('https://en.wikipedia.org/wiki/' + encodeURIComponent(c.name.replace(/ /g, '_')), 'Wikipedia (EN)')}${ext('https://zh.wikipedia.org/w/index.php?variant=zh-cn&search=' + encodeURIComponent(c.zh || c.name), '维基百科（中文）')}${c.fbFile ? ext('https://github.com/factbook/factbook.json/blob/master/' + c.fbFile, T('World Factbook data file (archive)', '《世界概况》数据存档')) : ''}${c.unesco.length ? ext('https://whc.unesco.org/en/statesparties/' + c.iso2.toLowerCase(), T('UNESCO country page', '教科文组织国家页面')) : ''}${ext(osm(c.latlng[0], c.latlng[1], 5), 'OpenStreetMap')}</div>
     <p class="src">${T('Written sections (history, culture, food, travel, people and so on) were written by an AI from general knowledge and have not been fact-checked line by line. Please verify anything important.', '文字栏目（历史、文化、美食、旅游、名人等）由 AI 依据一般知识撰写，未经逐条核实。重要信息请自行查证。')}</p>`;
@@ -218,7 +218,7 @@ function viewCountry(view, k, jump) {
       <div class="row" style="margin-top:12px"><button type="button" id="bm"></button><button type="button" id="seeglobe">🌍 ${T('On the globe', '在地球仪上看')}</button><a class="chip" href="#/compare" id="cmp">📊 ${T('Compare', '比较')}</a></div>
     </div>${hero ? `<div class="heropic pic-hero"><div class="pic" data-wiki="${esc(hero.wiki)}" style="--c:#2a6fdb;position:absolute;inset:0;aspect-ratio:auto">🏞️</div><span style="position:relative">${esc(P(hero.n))}</span></div>` : ''}</div>
     <div class="bubbles">${bubble(T('Capital', '首都'), c.capital.join(', ') || '—', '', '#d9472f')}${indB(c, 'population', T('Population', '人口'), '', '#7a4bb0')}${indB(c, 'areaTotal', T('Area', '面积'), T(' km²', ' 平方公里'), '#2e8b57')}${indB(c, 'gdpPC', T('GDP per person (PPP)', '人均GDP（购买力平价）'), '$', '#0f7f82')}${indB(c, 'lifeExp', T('Life expectancy', '预期寿命'), T(' yrs', '岁'), '#c2407a')}${bubble(T('Currency', '货币'), c.currencies.map(x => x.code).join(', ') || '—', c.currencies.map(x => x.name).join(', '), '#d8720f')}</div>
-    ${LOCKED ? `<div class="callout warn"><p class="small">${T('This preview blocks outside sites, so photos, live Wikipedia text and in-page video do not show. They load in the downloaded file or the installed app.', '此预览环境禁止访问外部网站，因此图片、维基百科实时内容和内嵌视频无法显示；下载版文件或安装后的应用中可以加载。')}</p></div>` : ''}
+    ${LOCKED ? `<div class="callout warn"><p class="small">${T('This preview blocks outside sites, so photos, videos, maps and Wikipedia pop-ups do not load. They work in the installed app or the web address.', '此预览环境禁止访问外部网站，因此图片、视频、地图和维基百科弹窗无法加载；安装后的应用或网页版可以正常使用。')}</p></div>` : ''}
     <div class="subnav"><div class="scroller" id="subnav">${SECS.map(([id, en, z]) => `<button type="button" class="chip" data-go="${id}">${T(en, z)}</button>`).join('')}</div></div>
     ${SECS.map(([id, en, z, col], i) => `<section class="sec" id="s-${id}" style="--c:${col}"><div class="sech"><span class="num">${i + 1}</span><h2>${T(en, z)}</h2>${iso(ART[id], T(en, z))}</div>${sections[id]}</section>`).join('')}
   </div>`;
@@ -235,10 +235,10 @@ function viewCountry(view, k, jump) {
     const it = e.target.closest('[data-item]');
     if (it) {
       const [g, i] = it.dataset.item.split(':');
-      if (g === 'festivals') { const f = p.festivals[+i]; return detail({title: T(f[0], f[1]), sub: cname(c), body: `<p>${esc(T(f[3], f[4]))}</p>`, wikiTitle: f[5], links: [ext(ytSearch(f[0] + ' ' + c.name), 'YouTube')], save: {id: `i:${k}:${g}:${i}`, type: 'item', iso: k, g, i: +i}}); }
+      if (g === 'festivals') { const f = p.festivals[+i]; return detail({title: T(f[0], f[1]), sub: cname(c), body: `<p>${esc(T(f[3], f[4]))}</p>`, wikiTitle: f[5], links: [], save: {id: `i:${k}:${g}:${i}`, type: 'item', iso: k, g, i: +i}}); }
       return itemPopup(k, g, +i);
     }
-    const h = e.target.closest('[data-h]'); if (h) { const x = p.history[+h.dataset.h]; return detail({title: T(x[1], x[2]), sub: `${cname(c)} · ${x[0]}`, body: `<p>${esc(T(x[3], x[4]))}</p>`, wikiTitle: x[1] + ' ' + c.name, links: [ext(wikiLink('History of ' + c.name), T('History on Wikipedia', '维基百科历史条目'))]}); }
+    const h = e.target.closest('[data-h]'); if (h) { const x = p.history[+h.dataset.h]; return detail({title: T(x[1], x[2]), sub: `${cname(c)} · ${x[0]}`, body: `<p>${esc(T(x[3], x[4]))}</p>`, wikiTitle: x[1] + ' ' + c.name, links: [ext(wikiLink('History of ' + c.name), T('History article', '历史条目全文'))]}); }
   });
   $('#tl').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.target.click(); } });
   $('#cats').onclick = e => { const b = e.target.closest('[data-cat]'); if (!b) return; $$('#cats .chip').forEach(x => x.classList.toggle('on', x === b)); $$('#people .pcard').forEach((el, i) => el.style.display = !b.dataset.cat || p.people[i].cat === b.dataset.cat ? '' : 'none'); };
@@ -252,7 +252,7 @@ function viewCountry(view, k, jump) {
   };
   if (vid) $('#video button').onclick = () => {
     if (location.protocol.startsWith('http') && !LOCKED) $('#video').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(vid.id)}?autoplay=1" title="${esc(vid.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
-    else { const a = document.createElement('a'); a.href = 'https://www.youtube.com/watch?v=' + vid.id; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); }
+    else openLink('https://www.youtube.com/watch?v=' + vid.id, vid.title);
   };
   const note_ = $('#note'); note_.value = store.get('note.' + k, ''); note_.oninput = () => store.set('note.' + k, note_.value);
   const drawLinks = () => { const a = store.get('links.' + k, []); $('#mylinks').innerHTML = a.map((l, i) => `<div class="row" style="margin-bottom:6px">${ext(l.u, l.t)}<button type="button" data-del="${i}" aria-label="${T('Remove', '删除')}">✕</button></div>`).join('') || `<p class="small muted">${T('None yet.', '暂无。')}</p>`; };
@@ -279,7 +279,7 @@ const ITEM_SEC = {food: 'food', landmarks: 'travel', gems: 'travel', wildlife: '
 function itemPopup(k, g, i) {
   const c = C[k], x = c.p[g][i];
   detail({title: P(x.n), sub: cname(c) + (x.life ? ' · ' + x.life : ''), body: `<p>${esc(P(x.d))}</p>`, wikiTitle: x.wiki,
-    links: [ext(ytSearch(x.n[0] + ' ' + c.name), 'YouTube'), 'lat' in x ? ext(osm(x.lat, x.lon), T('Map', '地图')) : ''], save: {id: `i:${k}:${g}:${i}`, type: 'item', iso: k, g, i}});
+    links: ['lat' in x ? ext(osm(x.lat, x.lon), T('Map', '地图')) : ''], save: {id: `i:${k}:${g}:${i}`, type: 'item', iso: k, g, i}});
 }
 /* rivers whose path crosses a country (checked on their points) */
 const riverCache = {};
