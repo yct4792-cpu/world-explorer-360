@@ -1,0 +1,655 @@
+{
+ "iso3": "KHM",
+ "intro": [
+  "Cambodia is a mostly flat, fertile kingdom in Southeast Asia, shaped by the Mekong River and the great Tonlé Sap lake. From the 9th to the 15th century the Khmer Empire built Angkor, one of the largest pre-industrial cities. After the tragedy of the Khmer Rouge years, the country has rebuilt its communities, arts and economy.",
+  "柬埔寨是东南亚王国，地势大多平坦肥沃，由湄公河与洞里萨湖塑造。9世纪至15世纪，高棉帝国建造了吴哥——前工业时代最大的城市之一。历经红色高棉时期的悲剧后，该国重建了社区、艺术与经济。"
+ ],
+ "history": [
+  [
+   "1st-6th centuries",
+   "Funan",
+   "扶南",
+   "An Indianised trading realm flourished in the lower Mekong, with Angkor Borei as a major centre.",
+   "受印度文化影响的贸易国家在湄公河下游兴盛，吴哥博雷为重要中心。"
+  ],
+  [
+   "7th century",
+   "Chenla and Ishanapura",
+   "真腊与伊奢那补罗",
+   "King Isanavarman I ruled from Sambor Prei Kuk, known for early brick temples.",
+   "伊奢那跋摩一世以三波坡雷古为都，该地以早期砖塔闻名。"
+  ],
+  [
+   "802",
+   "Khmer Empire",
+   "高棉帝国",
+   "Jayavarman II was proclaimed universal ruler on Phnom Kulen, the traditional start of the Angkor era.",
+   "阇耶跋摩二世在荔枝山宣告为转轮王，传统上视为吴哥时代的开端。"
+  ],
+  [
+   "12th century",
+   "Angkor Wat and Angkor Thom",
+   "吴哥窟与吴哥城",
+   "Suryavarman II built Angkor Wat; Jayavarman VII later built Angkor Thom, the Bayon and many hospitals.",
+   "苏利耶跋摩二世建吴哥窟；其后阇耶跋摩七世兴建吴哥城、巴戎寺和众多医院。"
+  ],
+  [
+   "1431",
+   "Fall of Angkor",
+   "吴哥陷落",
+   "After Siamese attacks the court moved south, eventually to the Phnom Penh area.",
+   "暹罗攻打后，王廷南迁，最终移至金边一带。"
+  ],
+  [
+   "1863",
+   "French protectorate",
+   "法国保护国",
+   "King Norodom accepted French protection; Cambodia later joined French Indochina.",
+   "诺罗敦国王接受法国保护，柬埔寨后并入法属印度支那。"
+  ],
+  [
+   "1953",
+   "Independence",
+   "独立",
+   "Cambodia gained independence from France on 9 November 1953 under Norodom Sihanouk.",
+   "1953年11月9日，柬埔寨在诺罗敦·西哈努克领导下脱离法国独立。"
+  ],
+  [
+   "1970-1975",
+   "Coup and war",
+   "政变与战争",
+   "Sihanouk was deposed in 1970. Civil war and heavy US bombing linked to the Vietnam War devastated the countryside.",
+   "1970年西哈努克被废黜。内战以及与越战相关的美军大规模轰炸摧残了乡村。"
+  ],
+  [
+   "1975-1979",
+   "Khmer Rouge",
+   "红色高棉时期",
+   "The Khmer Rouge regime emptied cities and caused the deaths of an estimated 1.5 to 2 million people. Vietnamese-led forces overthrew it in January 1979.",
+   "红色高棉政权清空城市，估计造成150万至200万人死亡。1979年1月，越南主导的军队将其推翻。"
+  ],
+  [
+   "1991-1993",
+   "Paris accords and monarchy",
+   "巴黎协定与恢复君主制",
+   "Peace agreements brought a UN mission, elections and a restored constitutional monarchy.",
+   "和平协定带来联合国特派团、选举和君主立宪制的恢复。"
+  ],
+  [
+   "1999-2022",
+   "ASEAN and tribunal",
+   "加入东盟与特别法庭",
+   "Cambodia joined ASEAN in 1999. A UN-backed court convicted senior Khmer Rouge leaders and completed its judicial work in 2022.",
+   "柬埔寨于1999年加入东盟。联合国支持的法庭判定红色高棉高层有罪，并于2022年完成审判工作。"
+  ],
+  [
+   "2023-2025",
+   "New leadership and border conflict",
+   "领导层更替与边境冲突",
+   "The premiership changed hands in 2023 after nearly four decades. Deadly clashes with Thailand over disputed border areas broke out in 2025.",
+   "2023年，执政近四十年的首相卸任交接。2025年，与泰国在争议边境地区爆发造成人员死亡的冲突。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Cambodia is a constitutional monarchy with an elected National Assembly and an indirectly chosen Senate. The king is selected by a throne council, while the prime minister holds executive power. The Cambodian People's Party has been dominant for decades.",
+   "柬埔寨为君主立宪制国家，设有民选国民议会和间接选举产生的参议院。国王由王位委员会推选，首相掌握行政权。柬埔寨人民党数十年来占主导地位。"
+  ],
+  "relations": [
+   "It belongs to ASEAN, the UN, WTO and the Francophonie. China is a major investor and defence partner, the United States is a key export market, and links with Vietnam are close.",
+   "该国是东盟、联合国、世贸组织和法语国家组织成员。中国是主要投资方和防务伙伴，美国是重要出口市场，与越南关系密切。"
+  ],
+  "challenges": [
+   "Land rights, online scam centres, restrictions on opposition and media, and reliance on garment exports are widely discussed. Cambodia and Thailand differ over parts of their land border and temples and over maritime claims.",
+   "土地权益、网络诈骗园区、对反对派和媒体的限制以及对成衣出口的依赖备受关注。柬、泰两国在部分陆地边界、寺庙和海域主张上存在分歧。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "The sampeah, palms pressed together with a slight bow, is the traditional greeting. Do not touch heads or point feet at people or Buddha images; cover shoulders and knees at temples.",
+   "传统问候为双手合十微躬的“合十礼”。勿触碰他人头部，勿将脚指向人或佛像；入寺须遮盖肩膀和膝盖。"
+  ],
+  "education": [
+   "Nine years of basic schooling are guaranteed by law, and enrolment has recovered strongly since the 1970s. Dropout in secondary school and rural teacher shortages persist.",
+   "法律保障九年基础教育，自20世纪70年代以来入学率大幅恢复，但中学辍学和农村师资短缺仍存在。"
+  ],
+  "health": [
+   "Public clinics are widespread but many people use private care. Health Equity Funds help poorer patients; malaria has fallen sharply, while serious cases often go abroad.",
+   "公立诊所分布广泛，但许多人选择私人医疗。健康公平基金帮助贫困患者；疟疾大幅下降，重症患者常赴国外就医。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The sampot is a wrapped lower garment worn by men and women, in silk for ceremonies. The checked krama scarf serves as a hat, towel or sling.",
+   "“桑博”是男女皆穿的下身围裹布，礼仪场合用丝绸。格子布“克罗玛”可作头巾、毛巾或背带。"
+  ],
+  "architecture": [
+   "Khmer temples represent the cosmic Mount Meru in towers, galleries and moats. Wooden stilt houses, French colonial villas and 1960s New Khmer Architecture are also notable.",
+   "高棉寺庙以塔、回廊和护城河象征须弥山。高脚木屋、法式殖民别墅和20世纪60年代“新高棉建筑”同样著名。"
+  ],
+  "music": [
+   "Royal ballet with its curved hand gestures is accompanied by the pinpeat orchestra. Chapei dang veng is a long-necked lute used in narrative singing.",
+   "以弯曲手势著称的皇家芭蕾由“宾碧”乐队伴奏。长颈琴“查贝”用于说唱叙事。"
+  ],
+  "arts": [
+   "Sbek thom shadow puppets, stone carving, silk ikat and silverwork are treasured. The Reamker is the Khmer telling of the Ramayana.",
+   "大型皮影“斯贝克托姆”、石雕、扎染丝绸和银器备受珍视。“Reamker”是高棉版的《罗摩衍那》。"
+  ],
+  "lifestyle": [
+   "Most families have rural roots, and rice farming, pagodas and extended kin remain important. In towns, mornings begin at markets and noodle stalls and evenings bring riverside gatherings.",
+   "多数家庭根在乡村，稻作、佛寺和大家族仍很重要。城镇清晨始于市场和米粉摊，傍晚人们聚于河畔。"
+  ]
+ },
+ "festivals": [
+  [
+   "Khmer New Year",
+   "高棉新年",
+   4,
+   "Three days in mid-April of temple visits, games, water and powder.",
+   "4月中旬为期三天，人们拜佛、游戏、泼水抹粉。",
+   "Cambodian New Year"
+  ],
+  [
+   "Pchum Ben",
+   "亡人节",
+   0,
+   "Around September or October, families offer food at pagodas for their ancestors.",
+   "约9月或10月，人们到寺院布施食物，祭奠祖先。",
+   "Pchum Ben"
+  ],
+  [
+   "Water Festival",
+   "送水节",
+   11,
+   "Bon Om Touk marks the reversal of the Tonlé Sap's flow with boat races, usually in November.",
+   "通常在11月，以赛龙舟庆祝洞里萨河水流转向。",
+   "Bon Om Touk"
+  ],
+  [
+   "Royal Ploughing Ceremony",
+   "御耕节",
+   5,
+   "Sacred oxen choose grains to foretell the harvest.",
+   "圣牛挑选谷物以预测年成。",
+   "Royal Ploughing Ceremony"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Fish amok",
+    "椰浆蒸鱼（阿莫克）"
+   ],
+   "wiki": "Amok (dish)",
+   "type": "dish",
+   "d": [
+    "Fish steamed in a coconut curry custard in banana leaf.",
+    "以蕉叶盛装、椰浆咖喱蒸制的鱼羹。"
+   ]
+  },
+  {
+   "n": [
+    "Beef lok lak",
+    "骰子牛肉（洛拉克）"
+   ],
+   "wiki": "Lok lak",
+   "type": "dish",
+   "d": [
+    "Stir-fried beef cubes with lime and Kampot pepper dip.",
+    "炒牛肉粒，蘸青柠贡布胡椒汁。"
+   ]
+  },
+  {
+   "n": [
+    "Num banh chok",
+    "高棉米线"
+   ],
+   "wiki": "Num banhchok",
+   "type": "street",
+   "d": [
+    "Fresh rice noodles with green fish curry and herbs, a favourite breakfast.",
+    "新鲜米线浇绿色鱼咖喱和香草，是受欢迎的早餐。"
+   ]
+  },
+  {
+   "n": [
+    "Kuyteav",
+    "粿条"
+   ],
+   "wiki": "Kuyteav",
+   "type": "street",
+   "d": [
+    "Pork or beef broth with rice noodles, sold from dawn.",
+    "猪骨或牛肉汤粿条，清晨开售。"
+   ]
+  },
+  {
+   "n": [
+    "Fried spider",
+    "炸蜘蛛"
+   ],
+   "wiki": "Fried spider",
+   "type": "street",
+   "d": [
+    "Crisp tarantulas sold as a snack, especially at Skuon.",
+    "酥脆的炸狼蛛小吃，以斯昆镇最有名。"
+   ]
+  },
+  {
+   "n": [
+    "Sugarcane juice",
+    "甘蔗汁"
+   ],
+   "wiki": "Sugarcane juice",
+   "type": "drink",
+   "d": [
+    "Freshly pressed and served over ice at roadside carts.",
+    "路边小车现榨加冰的饮品。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Jasmine rice, freshwater fish, prahok fermented fish, lemongrass, turmeric, galangal, lime, palm sugar, coconut and Kampot pepper.",
+  "茉莉香米、淡水鱼、“布拉霍”发酵鱼酱、香茅、姜黄、南姜、青柠、棕榈糖、椰子和贡布胡椒。"
+ ],
+ "cuisines": [
+  "Tonlé Sap communities rely on fish and prahok, the coast at Kep and Kampot is known for crab and pepper, and highland peoples use bamboo cooking and wild plants. French, Chinese and Vietnamese influences are clear in towns.",
+  "洞里萨湖区以鱼和鱼酱为主，沿海的白马和贡布以螃蟹和胡椒闻名，高地民族用竹筒烹饪并采野菜。城镇则明显受法、中、越影响。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Angkor Wat",
+    "吴哥窟"
+   ],
+   "wiki": "Angkor Wat",
+   "lat": 13.4125,
+   "lon": 103.867,
+   "d": [
+    "A vast 12th-century temple, first dedicated to Vishnu and later Buddhist, shown on the national flag.",
+    "12世纪的宏伟寺庙，初奉毗湿奴，后成佛寺，图案见于国旗。"
+   ]
+  },
+  {
+   "n": [
+    "Bayon",
+    "巴戎寺"
+   ],
+   "wiki": "Bayon",
+   "lat": 13.4413,
+   "lon": 103.8587,
+   "d": [
+    "Temple of serene stone faces at the centre of Angkor Thom.",
+    "吴哥城中心以宁静石面像闻名的寺庙。"
+   ]
+  },
+  {
+   "n": [
+    "Ta Prohm",
+    "塔普伦寺"
+   ],
+   "wiki": "Ta Prohm",
+   "lat": 13.435,
+   "lon": 103.8893,
+   "d": [
+    "A monastery left entwined with giant tree roots.",
+    "被巨树根系缠绕的寺院。"
+   ]
+  },
+  {
+   "n": [
+    "Royal Palace, Phnom Penh",
+    "金边王宫"
+   ],
+   "wiki": "Royal Palace of Cambodia",
+   "lat": 11.5639,
+   "lon": 104.931,
+   "d": [
+    "The royal residence and Silver Pagoda beside the river.",
+    "河畔的王室居所和银阁寺。"
+   ]
+  },
+  {
+   "n": [
+    "Tuol Sleng Genocide Museum",
+    "吐斯廉屠杀博物馆"
+   ],
+   "wiki": "Tuol Sleng Genocide Museum",
+   "lat": 11.5494,
+   "lon": 104.9177,
+   "d": [
+    "A former school turned prison, now a memorial to Khmer Rouge victims.",
+    "由学校改成的监狱，现为红色高棉受难者纪念馆。"
+   ]
+  },
+  {
+   "n": [
+    "Preah Vihear Temple",
+    "柏威夏寺"
+   ],
+   "wiki": "Preah Vihear Temple",
+   "lat": 14.3906,
+   "lon": 104.6803,
+   "d": [
+    "A clifftop temple near the Thai border; check safety advice before planning a visit.",
+    "临近泰国边境的崖顶寺庙；出行前请查询安全信息。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Sambor Prei Kuk",
+    "三波坡雷古"
+   ],
+   "wiki": "Sambor Prei Kuk",
+   "lat": 12.871,
+   "lon": 105.043,
+   "d": [
+    "Early brick temples in forest near Kampong Thom.",
+    "磅同附近森林中的早期砖塔寺庙群。"
+   ]
+  },
+  {
+   "n": [
+    "Koh Ker",
+    "贡开"
+   ],
+   "wiki": "Koh Ker",
+   "lat": 13.783,
+   "lon": 104.537,
+   "d": [
+    "A brief 10th-century capital with a stepped pyramid.",
+    "10世纪短暂的都城，有阶梯金字塔。"
+   ]
+  },
+  {
+   "n": [
+    "Kampot",
+    "贡布"
+   ],
+   "wiki": "Kampot (town)",
+   "lat": 10.61,
+   "lon": 104.181,
+   "d": [
+    "A riverside town with old shophouses, pepper farms and Bokor nearby.",
+    "河畔小城，有老式店屋、胡椒园，邻近波哥山。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "November to February is cool and dry; March-May is very hot. The green season from June to October is quieter, with afternoon rain.",
+   "11月至2月凉爽干燥，3至5月酷热。6至10月为绿季，游客较少，午后有雨。"
+  ],
+  "transport": [
+   "International airports serve Phnom Penh, Siem Reap and Sihanoukville. Buses and minivans link cities, and tuk-tuks are booked by app. Check current rules for land crossings with Thailand.",
+   "金边、暹粒和西哈努克市设有国际机场。城市间有巴士和小巴，可用应用叫嘟嘟车。泰柬陆路口岸请查询最新规定。"
+  ],
+  "itinerary": [
+   [
+    "1-4",
+    "Siem Reap: Angkor temples and Tonlé Sap",
+    "暹粒：吴哥寺庙群与洞里萨湖"
+   ],
+   [
+    "5",
+    "Sambor Prei Kuk on the way south",
+    "南下途经三波坡雷古"
+   ],
+   [
+    "6-7",
+    "Phnom Penh palace, museums and riverfront",
+    "金边王宫、博物馆与河滨"
+   ],
+   [
+    "8-10",
+    "Kampot, Kep and an island stay",
+    "贡布、白马与海岛"
+   ]
+  ],
+  "budget": [
+   25,
+   65,
+   180
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Irrawaddy dolphin",
+    "伊洛瓦底江豚"
+   ],
+   "wiki": "Irrawaddy dolphin",
+   "d": [
+    "A small Mekong population lives near Kratié and Stung Treng.",
+    "桔井和上丁附近的湄公河有小规模种群。"
+   ]
+  },
+  {
+   "n": [
+    "Giant ibis",
+    "巨鹮"
+   ],
+   "wiki": "Giant ibis",
+   "d": [
+    "The national bird and one of the world's rarest.",
+    "国鸟，世界最稀有鸟类之一。"
+   ]
+  },
+  {
+   "n": [
+    "Asian elephant",
+    "亚洲象"
+   ],
+   "wiki": "Asian elephant",
+   "d": [
+    "Survives in the Cardamom and eastern forests.",
+    "残存于豆蔻山脉和东部森林。"
+   ]
+  },
+  {
+   "n": [
+    "Mekong giant catfish",
+    "湄公河巨鲶"
+   ],
+   "wiki": "Mekong giant catfish",
+   "d": [
+    "A critically endangered giant of the Mekong and Tonlé Sap.",
+    "湄公河与洞里萨湖的极危巨型鱼类。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Virachey National Park",
+    "维拉杰国家公园"
+   ],
+   "wiki": "Virachey National Park",
+   "lat": 14.2,
+   "lon": 107.0,
+   "d": [
+    "Remote highland forest near Laos and Vietnam.",
+    "邻近老挝和越南的偏远高地森林。"
+   ]
+  },
+  {
+   "n": [
+    "Phnom Kulen National Park",
+    "荔枝山国家公园"
+   ],
+   "wiki": "Phnom Kulen",
+   "lat": 13.57,
+   "lon": 104.11,
+   "d": [
+    "Sacred hill with waterfall, riverbed carvings and a reclining Buddha.",
+    "圣山，有瀑布、河床石刻和卧佛。"
+   ]
+  },
+  {
+   "n": [
+    "Preah Monivong Bokor National Park",
+    "波哥国家公园"
+   ],
+   "wiki": "Preah Monivong Bokor National Park",
+   "lat": 10.64,
+   "lon": 104.03,
+   "d": [
+    "Misty plateau with a former French hill station.",
+    "云雾缭绕的高原，有法国时期避暑地旧址。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "The Tonlé Sap swells several-fold each rainy season, feeding flooded forest and fisheries. Dry forests, the Cardamom rainforest and coastal mangroves add variety.",
+   "洞里萨湖每逢雨季扩大数倍，滋养淹水林和渔业。干燥林、豆蔻山雨林和沿海红树林增添多样性。"
+  ],
+  "challenges": [
+   "Illegal logging, sand mining, dams upstream, overfishing and climate change threaten forests and the lake's flood pulse. Landmines remain in some rural areas.",
+   "非法伐木、采砂、上游水坝、过度捕捞和气候变化威胁森林与湖泊的涨落规律。部分农村仍有地雷残留。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Jayavarman II",
+    "阇耶跋摩二世"
+   ],
+   "wiki": "Jayavarman II",
+   "cat": "leader",
+   "life": "died c. 850",
+   "d": [
+    "Regarded as the founder of the Khmer Empire.",
+    "被视为高棉帝国的创建者。"
+   ]
+  },
+  {
+   "n": [
+    "Suryavarman II",
+    "苏利耶跋摩二世"
+   ],
+   "wiki": "Suryavarman II",
+   "cat": "leader",
+   "life": "reigned 1113-c. 1150",
+   "d": [
+    "King who built Angkor Wat.",
+    "建造吴哥窟的国王。"
+   ]
+  },
+  {
+   "n": [
+    "Jayavarman VII",
+    "阇耶跋摩七世"
+   ],
+   "wiki": "Jayavarman VII",
+   "cat": "leader",
+   "life": "c. 1122-1218",
+   "d": [
+    "Buddhist king who built the Bayon, roads and hospitals.",
+    "信奉佛教的国王，兴建巴戎寺、道路和医院。"
+   ]
+  },
+  {
+   "n": [
+    "Norodom Sihanouk",
+    "诺罗敦·西哈努克"
+   ],
+   "wiki": "Norodom Sihanouk",
+   "cat": "leader",
+   "life": "1922-2012",
+   "d": [
+    "King, prime minister and film-maker who led the country to independence.",
+    "曾任国王、首相并拍摄电影，带领国家走向独立。"
+   ]
+  },
+  {
+   "n": [
+    "Vann Molyvann",
+    "万·莫利万"
+   ],
+   "wiki": "Vann Molyvann",
+   "cat": "arts",
+   "life": "1926-2017",
+   "d": [
+    "Leading architect of New Khmer Architecture.",
+    "“新高棉建筑”的代表建筑师。"
+   ]
+  },
+  {
+   "n": [
+    "Sinn Sisamouth",
+    "辛·西萨穆"
+   ],
+   "wiki": "Sinn Sisamouth",
+   "cat": "arts",
+   "life": "c. 1932-1976",
+   "d": [
+    "Hugely popular singer who died in the Khmer Rouge era.",
+    "极受欢迎的歌手，死于红色高棉时期。"
+   ]
+  },
+  {
+   "n": [
+    "Haing S. Ngor",
+    "吴汉润"
+   ],
+   "wiki": "Haing S. Ngor",
+   "cat": "arts",
+   "life": "1940-1996",
+   "d": [
+    "Doctor and survivor who won an Oscar for The Killing Fields.",
+    "医生、幸存者，凭《战火屠城》（又译《杀戮战场》）获奥斯卡奖。"
+   ]
+  },
+  {
+   "n": [
+    "Sorn Seavmey",
+    "索恩·西美"
+   ],
+   "wiki": "Sorn Seavmey",
+   "cat": "sport",
+   "life": "b. 1995",
+   "d": [
+    "Taekwondo fighter who won Cambodia's first Asian Games gold in 2014.",
+    "跆拳道运动员，2014年为柬埔寨赢得首枚亚运金牌。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带气候；雨季（季风期，5月至11月）；旱季（12月至4月）；季节性温差小",
+  "terrain": "大部分为低平原；西南部和北部为山地",
+  "resources": "石油和天然气、木材、宝石、铁矿石、锰、磷酸盐、水力潜力、可耕地",
+  "hazards": "季风降雨（6月至11月）；洪水；偶有干旱",
+  "ethnic": "高棉族95.4%，占族2.4%，华人1.5%，其他0.7%（2019-20年估计）",
+  "languages": "高棉语（官方语言）95.8%，少数民族语言2.9%，汉语0.6%，越南语0.5%，其他0.2%（2019年估计）",
+  "religions": "佛教徒（官方宗教）97.1%，穆斯林2%，基督徒0.3%，其他0.5%（2019年估计）",
+  "govType": "议会制君主立宪国",
+  "independence": "1953年11月9日（脱离法国）",
+  "holiday": "独立日，11月9日（1953年）",
+  "symbols": "吴哥窟、林牛（野牛）",
+  "colors": "红色、蓝色",
+  "industries": "旅游、服装、建筑、碾米、渔业、木材和木制品、橡胶、水泥、宝石开采、纺织",
+  "agri": "木薯、大米、玉米、甘蔗、蔬菜、油棕果、橡胶、香蕉、黄麻、猪肉（2023年）",
+  "expGoods": "服装、半导体、箱包、鞋类、黄金（2023年）",
+  "impGoods": "成品油、织物、黄金、塑料制品、合成织物（2023年）",
+  "expPartners": "美国36%、德国6%、中国6%、日本6%、泰国5%（2023年）",
+  "impPartners": "中国39%、泰国20%、越南12%、新加坡6%、印度尼西亚3%（2023年）",
+  "envIssues": "非法伐木和露天采矿造成栖息地和生物多样性丧失；红树林沼泽遭破坏；水土流失；农村地区饮用水获取有限；非法捕鱼和过度捕捞；森林砍伐导致沿海生态系统泥沙淤积",
+  "overview": "东南亚增长最快的经济体之一；旅游和服装出口回升；制造业和建筑业规模可观；新贸易协定扩大农产品市场；公共债务较多；投资新建港口和道路",
+  "highest": "奥拉山 1,810米",
+  "lowest": "泰国湾 0米"
+ },
+ "unescoZh": {
+  "668": "吴哥窟（吴哥古迹）",
+  "1224": "柏威夏寺",
+  "1532": "伊奢那补罗考古遗址的古寺庙区——三波坡雷古",
+  "1667": "贡开：古代林伽补罗（乔戈吉尔）考古遗址",
+  "1748": "柬埔寨记忆场所：从镇压中心到和平与反思之地"
+ },
+ "video": {
+  "id": "Mc8jWBPic8w",
+  "title": "Wonders of CAMBODIA"
+ }
+}

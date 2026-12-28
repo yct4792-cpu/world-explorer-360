@@ -1,0 +1,666 @@
+{
+ "iso3": "ZAF",
+ "intro": [
+  "South Africa sits at the tip of the continent where the Atlantic and Indian Oceans meet. Early human fossils, San rock art, gold and diamond rushes, apartheid and its peaceful defeat at the ballot box in 1994 have all shaped it. With twelve official languages, big-game parks, vineyards and Table Mountain, it is often called the 'Rainbow Nation'.",
+  "南非位于非洲大陆南端，大西洋与印度洋在此相会。早期人类化石、桑人岩画、淘金热与钻石热、种族隔离及其在1994年投票箱前的和平终结，共同塑造了这个国家。它拥有十二种官方语言、大型野生动物公园、葡萄酒庄和桌山，常被称为“彩虹之国”。"
+ ],
+ "history": [
+  [
+   "Over 2 million years ago",
+   "Early human ancestors",
+   "早期人类祖先",
+   "Caves near Johannesburg preserve fossils such as 'Mrs Ples' and 'Little Foot'.",
+   "约翰内斯堡附近的洞穴保存了“普莱斯夫人”和“小脚”等化石。"
+  ],
+  [
+   "c. 1220–1290",
+   "Mapungubwe",
+   "马蓬古布韦",
+   "A hilltop kingdom on the Limpopo traded gold and ivory with the Indian Ocean coast.",
+   "林波波河畔的山顶王国，与印度洋沿岸进行黄金和象牙贸易。"
+  ],
+  [
+   "1652",
+   "Dutch at the Cape",
+   "荷兰人到达开普",
+   "Jan van Riebeeck set up a supply station for the Dutch East India Company. Settlers took Khoekhoe land and brought enslaved people from Asia and Africa.",
+   "扬·范里贝克为荷兰东印度公司建立补给站。移民侵占科伊人土地，并从亚洲和非洲运来奴隶。"
+  ],
+  [
+   "1816–1838",
+   "Zulu kingdom and Great Trek",
+   "祖鲁王国与大迁徙",
+   "Shaka built a powerful Zulu state. From the 1830s Boers left the British-ruled Cape and founded republics inland.",
+   "沙卡建立强大的祖鲁国家。19世纪30年代起，布尔人离开英国统治的开普，在内陆建立共和国。"
+  ],
+  [
+   "1867–1886",
+   "Diamonds and gold",
+   "钻石与黄金",
+   "Diamonds near Kimberley and gold on the Witwatersrand drew fortune seekers, mining companies and migrant labour.",
+   "金伯利附近的钻石和威特沃特斯兰德的黄金吸引了淘金者、矿业公司和外来劳工。"
+  ],
+  [
+   "1899–1910",
+   "South African War and Union",
+   "南非战争与联邦成立",
+   "Britain defeated the Boer republics by 1902. The Union of South Africa in 1910 left most Black people without political rights.",
+   "英国于1902年击败布尔共和国。1910年成立的南非联邦将多数黑人排除在政治权利之外。"
+  ],
+  [
+   "1948",
+   "Apartheid begins",
+   "种族隔离开始",
+   "The National Party government classified people by race and controlled where they could live, work and study.",
+   "国民党政府按种族划分人口，控制其居住、工作和求学地点。"
+  ],
+  [
+   "1960–1976",
+   "Sharpeville and Soweto",
+   "沙佩维尔与索韦托",
+   "Police killed 69 protesters at Sharpeville in 1960. Student protests in Soweto in 1976 renewed the struggle at home and abroad.",
+   "1960年警察在沙佩维尔打死69名抗议者。1976年索韦托学生抗议重新点燃国内外的反抗浪潮。"
+  ],
+  [
+   "1990–1996",
+   "Freedom and a new constitution",
+   "自由与新宪法",
+   "Nelson Mandela left prison in 1990 and won the first election open to all in April 1994. A new constitution was signed in 1996.",
+   "纳尔逊·曼德拉1990年出狱，并在1994年4月首次全民选举中获胜。1996年新宪法签署。"
+  ],
+  [
+   "2024",
+   "Coalition government",
+   "联合政府",
+   "The African National Congress lost its majority for the first time since 1994 and formed a government of national unity with other parties.",
+   "非洲人国民大会自1994年以来首次失去议会多数，与其他政党组成民族团结政府。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Voters elect the National Assembly by proportional representation, and it chooses the president, who is head of state and government. Nine provinces have their own legislatures, and a strong Constitutional Court protects the 1996 constitution.",
+   "选民以比例代表制选出国民议会，由其选举总统，总统兼任国家元首和政府首脑。九个省各有立法机构，强有力的宪法法院维护1996年宪法。"
+  ],
+  "relations": [
+   "South Africa is a member of the African Union, SADC, the Commonwealth, BRICS and the G20, whose 2025 presidency it held. Its case against Israel at the International Court of Justice and disputes with the United States have drawn wide attention.",
+   "南非是非洲联盟、南部非洲发展共同体、英联邦、金砖国家和二十国集团成员，并担任2025年二十国集团主席国。其在国际法院对以色列提起的诉讼以及与美国的分歧备受关注。"
+  ],
+  "challenges": [
+   "Unemployment and inequality are among the highest recorded in the world. Crime, corruption, weak rail and port services, water supply and debates on land reform and migration are ongoing issues.",
+   "失业率和贫富差距居世界最高之列。犯罪、腐败、铁路和港口效率低下、供水问题以及土地改革与移民的争论持续存在。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Ubuntu, the idea that people are people through others, is widely valued. Greetings matter, tipping is normal, and many homes welcome guests with a braai.",
+   "“乌班图”即“我因他人而为人”的理念广受重视。人们重视问候，付小费很普遍，许多家庭以烤肉招待客人。"
+  ],
+  "education": [
+   "Schooling is compulsory from grade R to grade 9. Quality varies widely, a legacy of segregation. The University of Cape Town and Wits are among Africa's leading universities.",
+   "从学前班（R年级）至九年级为义务教育。由于种族隔离的遗留影响，教学质量差距很大。开普敦大学和金山大学是非洲顶尖高校。"
+  ],
+  "health": [
+   "Public hospitals serve most people while a minority use well-funded private care. The country runs the world's largest HIV treatment programme; a national health insurance law was signed in 2024 and is being contested.",
+   "多数人依靠公立医院，少数人使用资金充裕的私立医疗。该国拥有世界最大的艾滋病治疗计划；国民健康保险法于2024年签署，目前仍有争议。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Zulu beadwork, Xhosa blankets and headwraps, Ndebele neck rings and aprons, and printed shweshwe cotton mark weddings and heritage events.",
+   "祖鲁珠饰、科萨毛毯与头巾、恩德贝莱颈环与围裙，以及“施韦施韦”印花棉布，常见于婚礼和传统活动。"
+  ],
+  "architecture": [
+   "Whitewashed Cape Dutch gables, painted Ndebele houses, Zulu grass domes and Johannesburg's Art Deco towers show many influences.",
+   "粉白的开普荷兰式山墙、彩绘的恩德贝莱房屋、祖鲁草编圆屋和约翰内斯堡的装饰艺术高楼，体现多元影响。"
+  ],
+  "music": [
+   "Isicathamiya choirs, mbaqanga, kwaito and amapiano all began here, and gumboot dance grew out of the mines.",
+   "无伴奏合唱“伊西卡塔米亚”、姆巴坎加、奎托和阿马钢琴均发源于此，雨靴舞则诞生于矿山。"
+  ],
+  "arts": [
+   "Writers Nadine Gordimer and J. M. Coetzee won the Nobel Prize in Literature. William Kentridge and Esther Mahlangu are celebrated visual artists.",
+   "作家纳丁·戈迪默和J·M·库切获诺贝尔文学奖。威廉·肯特里奇和埃丝特·马赫兰古是著名视觉艺术家。"
+  ],
+  "lifestyle": [
+   "Sport, especially football, rugby and cricket, brings people together. Shared minibus taxis carry most commuters, and life differs sharply between suburbs, townships and villages.",
+   "足球、橄榄球和板球等体育把人们凝聚在一起。多数通勤者乘坐合乘小巴，郊区、城镇（黑人聚居区）和乡村的生活差异明显。"
+  ]
+ },
+ "festivals": [
+  [
+   "Freedom Day",
+   "自由日",
+   4,
+   "27 April recalls the first elections open to all in 1994.",
+   "4月27日，纪念1994年首次全民选举。",
+   "Freedom Day (South Africa)"
+  ],
+  [
+   "National Arts Festival",
+   "国家艺术节",
+   6,
+   "Makhanda hosts one of Africa's largest arts festivals in June and July.",
+   "六七月间在马坎达举行，是非洲最大的艺术节之一。",
+   "National Arts Festival"
+  ],
+  [
+   "Heritage Day",
+   "遗产日",
+   9,
+   "24 September celebrates the country's many cultures, often with a braai.",
+   "9月24日，颂扬多元文化，人们常以烤肉庆祝。",
+   "Heritage Day (South Africa)"
+  ],
+  [
+   "Cape Town Minstrel Carnival",
+   "开普敦吟游狂欢节",
+   1,
+   "Bright troupes sing and dance through the city around 2 January, a tradition linked to formerly enslaved communities.",
+   "1月2日前后，盛装队伍在城中载歌载舞，这一传统与昔日被奴役群体有关。",
+   "Kaapse Klopse"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Braai",
+    "南非烤肉"
+   ],
+   "wiki": "Braai",
+   "type": "dish",
+   "d": [
+    "Meat grilled over wood coals, as much a social event as a meal.",
+    "木炭烤肉，既是一餐，也是社交活动。"
+   ]
+  },
+  {
+   "n": [
+    "Bunny chow",
+    "兔子面包咖喱"
+   ],
+   "wiki": "Bunny chow",
+   "type": "street",
+   "d": [
+    "A hollowed loaf filled with curry, created by Durban's Indian community.",
+    "挖空的面包装满咖喱，由德班印度裔社群创制，与兔肉无关。"
+   ]
+  },
+  {
+   "n": [
+    "Bobotie",
+    "咖喱肉末烤蛋"
+   ],
+   "wiki": "Bobotie",
+   "type": "dish",
+   "d": [
+    "Spiced minced meat baked with an egg topping, from the Cape Malay kitchen.",
+    "加香料的肉末覆以蛋液烘烤，源自开普马来菜。"
+   ]
+  },
+  {
+   "n": [
+    "Biltong",
+    "风干肉"
+   ],
+   "wiki": "Biltong",
+   "type": "street",
+   "d": [
+    "Dried, cured meat seasoned with vinegar and coriander.",
+    "以醋和芫荽籽腌制的风干肉。"
+   ]
+  },
+  {
+   "n": [
+    "Pap and chakalaka",
+    "玉米糊配辣豆酱"
+   ],
+   "wiki": "Chakalaka",
+   "type": "dish",
+   "d": [
+    "Maize porridge with a spicy relish of vegetables and beans.",
+    "玉米糊配蔬菜与豆类制成的辣味酱。"
+   ]
+  },
+  {
+   "n": [
+    "Koeksister",
+    "糖浆麻花"
+   ],
+   "wiki": "Koeksister",
+   "type": "sweet",
+   "d": [
+    "Plaited fried dough soaked in ice-cold syrup.",
+    "编成辫状的油炸面团，浸入冰凉糖浆。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Maize meal, beef, lamb, boerewors sausage, snoek fish, beans, pumpkin, butternut, coriander, curry spices and wine.",
+  "玉米面、牛肉、羊肉、布尔香肠、杖鱼、豆类、南瓜、奶油南瓜、芫荽籽、咖喱香料和葡萄酒。"
+ ],
+ "cuisines": [
+  "The Cape is known for Malay curries, seafood and wine; Durban for Indian food; the interior for maize, beans and stews; and Karoo farms for lamb.",
+  "开普以马来咖喱、海鲜和葡萄酒闻名；德班以印度菜著称；内陆多玉米、豆类和炖菜；卡鲁牧场以羊肉闻名。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Table Mountain",
+    "桌山"
+   ],
+   "wiki": "Table Mountain",
+   "lat": -33.957,
+   "lon": 18.403,
+   "d": [
+    "Cape Town's flat-topped mountain, reached by trail or rotating cable car.",
+    "开普敦的平顶山，可徒步或乘旋转缆车登顶。"
+   ]
+  },
+  {
+   "n": [
+    "Robben Island",
+    "罗本岛"
+   ],
+   "wiki": "Robben Island",
+   "lat": -33.807,
+   "lon": 18.367,
+   "d": [
+    "Prison island where Nelson Mandela spent 18 of his 27 years in jail.",
+    "监狱岛，曼德拉27年牢狱生涯中有18年在此度过。"
+   ]
+  },
+  {
+   "n": [
+    "Cape of Good Hope",
+    "好望角"
+   ],
+   "wiki": "Cape of Good Hope",
+   "lat": -34.357,
+   "lon": 18.474,
+   "d": [
+    "Windy headland with cliffs, beaches and fynbos.",
+    "多风的海岬，有悬崖、海滩和凡波斯灌木。"
+   ]
+  },
+  {
+   "n": [
+    "Blyde River Canyon",
+    "布莱德河峡谷"
+   ],
+   "wiki": "Blyde River Canyon Nature Reserve",
+   "lat": -24.58,
+   "lon": 30.81,
+   "d": [
+    "A deep green canyon with the Three Rondavels peaks.",
+    "深邃葱翠的峡谷，有“三茅屋”山峰。"
+   ]
+  },
+  {
+   "n": [
+    "Apartheid Museum",
+    "种族隔离博物馆"
+   ],
+   "wiki": "Apartheid Museum",
+   "lat": -26.237,
+   "lon": 28.009,
+   "d": [
+    "Johannesburg museum on the rise and end of apartheid.",
+    "位于约翰内斯堡，讲述种族隔离的兴起与终结。"
+   ]
+  },
+  {
+   "n": [
+    "Cradle of Humankind (Sterkfontein)",
+    "人类摇篮（斯泰克方丹）"
+   ],
+   "wiki": "Cradle of Humankind",
+   "lat": -26.016,
+   "lon": 27.734,
+   "d": [
+    "Limestone caves with a rich record of early human ancestors.",
+    "石灰岩洞穴，保存丰富的早期人类祖先化石。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Valley of Desolation",
+    "荒凉谷"
+   ],
+   "wiki": "Camdeboo National Park",
+   "lat": -32.265,
+   "lon": 24.49,
+   "d": [
+    "Dolerite columns above the Karoo town of Graaff-Reinet.",
+    "卡鲁小镇赫拉夫-里内特上方的辉绿岩石柱。"
+   ]
+  },
+  {
+   "n": [
+    "Namaqualand flowers",
+    "纳马夸兰花海"
+   ],
+   "wiki": "Namaqualand",
+   "lat": -30.17,
+   "lon": 17.93,
+   "d": [
+    "Dry plains that burst into flower in August and September.",
+    "干旱平原在八九月间繁花盛开。"
+   ]
+  },
+  {
+   "n": [
+    "Mapungubwe Hill",
+    "马蓬古布韦山"
+   ],
+   "wiki": "Kingdom of Mapungubwe",
+   "lat": -22.212,
+   "lon": 29.387,
+   "d": [
+    "Site of a medieval kingdom where a small gold rhinoceros was found.",
+    "中世纪王国遗址，曾出土小型金犀牛。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "May to September is best for safaris in the north-east. November to March brings beach weather to Cape Town; whales visit from about June to November.",
+   "5月至9月最适合东北部观兽。11月至次年3月开普敦适合海滩；约6月至11月可观鲸。"
+  ],
+  "transport": [
+   "Johannesburg and Cape Town are the main air hubs. Domestic flights and hire cars suit long distances; the Gautrain serves Johannesburg and Pretoria. Ask locally about safe areas and avoid driving at night.",
+   "约翰内斯堡和开普敦是主要航空枢纽。长途适合国内航班和租车；豪登列车连接约翰内斯堡与比勒陀利亚。请向当地人了解安全区域，避免夜间驾车。"
+  ],
+  "itinerary": [
+   [
+    "1-4",
+    "Cape Town, Cape Peninsula and Robben Island",
+    "开普敦、开普半岛与罗本岛"
+   ],
+   [
+    "5",
+    "Stellenbosch winelands",
+    "斯泰伦博斯酒乡"
+   ],
+   [
+    "6-8",
+    "Garden Route: Knysna and Tsitsikamma",
+    "花园大道：克尼斯纳与齐齐卡马"
+   ],
+   [
+    "9-12",
+    "Kruger National Park and Panorama Route",
+    "克鲁格国家公园与全景路线"
+   ],
+   [
+    "13-14",
+    "Johannesburg, Soweto and the Cradle of Humankind",
+    "约翰内斯堡、索韦托与人类摇篮"
+   ]
+  ],
+  "budget": [
+   45,
+   130,
+   350
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Springbok",
+    "跳羚"
+   ],
+   "wiki": "Springbok",
+   "d": [
+    "The national animal, famous for its high stiff-legged leaps.",
+    "国兽，以直腿高跳著称。"
+   ]
+  },
+  {
+   "n": [
+    "African penguin",
+    "非洲企鹅"
+   ],
+   "wiki": "African penguin",
+   "d": [
+    "A critically endangered penguin with a colony at Boulders Beach.",
+    "极度濒危的企鹅，在巨石海滩有栖息群。"
+   ]
+  },
+  {
+   "n": [
+    "White rhinoceros",
+    "白犀"
+   ],
+   "wiki": "White rhinoceros",
+   "d": [
+    "South Africa holds most of the world's remaining white rhinos.",
+    "世界现存白犀大多在南非。"
+   ]
+  },
+  {
+   "n": [
+    "Southern right whale",
+    "南露脊鲸"
+   ],
+   "wiki": "Southern right whale",
+   "d": [
+    "Calves close to shore near Hermanus.",
+    "在赫曼努斯近岸产仔育幼。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Kruger National Park",
+    "克鲁格国家公园"
+   ],
+   "wiki": "Kruger National Park",
+   "lat": -24.0,
+   "lon": 31.5,
+   "d": [
+    "The flagship park, home to lion, leopard, elephant, rhino and buffalo.",
+    "旗舰公园，栖息着狮、豹、象、犀牛和水牛。"
+   ]
+  },
+  {
+   "n": [
+    "iSimangaliso Wetland Park",
+    "伊西曼加利索湿地公园"
+   ],
+   "wiki": "iSimangaliso Wetland Park",
+   "lat": -28.0,
+   "lon": 32.5,
+   "d": [
+    "Lakes, dunes and beaches with hippos, crocodiles and nesting turtles.",
+    "湖泊、沙丘与海滩，有河马、鳄鱼和产卵海龟。"
+   ]
+  },
+  {
+   "n": [
+    "Addo Elephant National Park",
+    "阿多大象国家公园"
+   ],
+   "wiki": "Addo Elephant National Park",
+   "lat": -33.48,
+   "lon": 25.75,
+   "d": [
+    "Set up in 1931 to save the last elephants of the area.",
+    "1931年为拯救当地最后的大象而设立。"
+   ]
+  },
+  {
+   "n": [
+    "uKhahlamba-Drakensberg Park",
+    "乌卡兰巴—德拉肯斯堡公园"
+   ],
+   "wiki": "UKhahlamba-Drakensberg Park",
+   "lat": -29.38,
+   "lon": 29.54,
+   "d": [
+    "Basalt cliffs with thousands of San paintings.",
+    "玄武岩峭壁，有数千幅桑人岩画。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "The Cape Floral Region is the smallest and one of the richest of the world's plant kingdoms. Elsewhere are savanna, grassland, semi-desert Karoo and subtropical coast.",
+   "开普植物区是世界上面积最小、物种最丰富的植物区系之一。其他地区有稀树草原、草原、半荒漠的卡鲁和亚热带海岸。"
+  ],
+  "challenges": [
+   "Coal-based power brings air pollution and emissions. Water shortages, acid mine drainage, invasive trees and rhino poaching add to the pressure.",
+   "以煤为主的电力带来空气污染和碳排放。缺水、酸性矿山废水、外来树种入侵和犀牛盗猎加剧压力。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Shaka",
+    "沙卡"
+   ],
+   "wiki": "Shaka",
+   "cat": "leader",
+   "life": "c. 1787-1828",
+   "d": [
+    "Founder of the Zulu kingdom.",
+    "祖鲁王国的缔造者。"
+   ]
+  },
+  {
+   "n": [
+    "Nelson Mandela",
+    "纳尔逊·曼德拉"
+   ],
+   "wiki": "Nelson Mandela",
+   "cat": "leader",
+   "life": "1918-2013",
+   "d": [
+    "Anti-apartheid leader, Nobel Peace laureate and president from 1994 to 1999.",
+    "反种族隔离领袖、诺贝尔和平奖得主，1994年至1999年任总统。"
+   ]
+  },
+  {
+   "n": [
+    "Desmond Tutu",
+    "德斯蒙德·图图"
+   ],
+   "wiki": "Desmond Tutu",
+   "cat": "thought",
+   "life": "1931-2021",
+   "d": [
+    "Anglican archbishop who chaired the Truth and Reconciliation Commission.",
+    "圣公会大主教，主持真相与和解委员会。"
+   ]
+  },
+  {
+   "n": [
+    "Steve Biko",
+    "史蒂夫·比科"
+   ],
+   "wiki": "Steve Biko",
+   "cat": "thought",
+   "life": "1946-1977",
+   "d": [
+    "Founder of the Black Consciousness Movement who died in police custody.",
+    "黑人觉醒运动创始人，在警方羁押中去世。"
+   ]
+  },
+  {
+   "n": [
+    "Miriam Makeba",
+    "米瑞安·马凯巴"
+   ],
+   "wiki": "Miriam Makeba",
+   "cat": "arts",
+   "life": "1932-2008",
+   "d": [
+    "Singer known as 'Mama Africa'.",
+    "被誉为“非洲妈妈”的歌手。"
+   ]
+  },
+  {
+   "n": [
+    "Nadine Gordimer",
+    "纳丁·戈迪默"
+   ],
+   "wiki": "Nadine Gordimer",
+   "cat": "arts",
+   "life": "1923-2014",
+   "d": [
+    "Novelist and winner of the 1991 Nobel Prize in Literature.",
+    "小说家，1991年诺贝尔文学奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Christiaan Barnard",
+    "克里斯蒂安·巴纳德"
+   ],
+   "wiki": "Christiaan Barnard",
+   "cat": "science",
+   "life": "1922-2001",
+   "d": [
+    "Surgeon who performed the first human-to-human heart transplant, in 1967.",
+    "1967年完成世界首例人对人心脏移植手术的外科医生。"
+   ]
+  },
+  {
+   "n": [
+    "Wayde van Niekerk",
+    "韦德·范尼凯克"
+   ],
+   "wiki": "Wayde van Niekerk",
+   "cat": "sport",
+   "life": "b. 1992",
+   "d": [
+    "Set the 400 m world record of 43.03 seconds at the 2016 Olympics.",
+    "2016年奥运会以43秒03创造400米世界纪录。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "大部分地区半干旱；东海岸为亚热带；白天晴朗，夜晚凉爽",
+  "terrain": "广阔的内陆高原，边缘为崎岖丘陵和狭窄的沿海平原",
+  "highest": "恩特莱迪峰（马法迪峰） 3,450米",
+  "lowest": "大西洋/印度洋 0米",
+  "resources": "黄金、铬、锑、煤、铁矿石、锰、镍、磷酸盐、锡、稀土元素、铀、宝石级钻石、铂、铜、钒、盐、天然气",
+  "hazards": "长期干旱；火山活动：形成爱德华王子群岛马里恩岛的火山是南非唯一的活火山",
+  "ethnic": "非洲黑人 80.9%、有色人 8.8%、白人 7.8%、印度裔/亚裔 2.6%（2021年估计）",
+  "languages": "祖鲁语（官方语言） 25.3%、科萨语（官方语言） 14.8%、阿非利卡语（官方语言） 12.2%、佩迪语（官方语言） 10.1%、茨瓦纳语（官方语言） 9.1%、英语（官方语言） 8.1%、索托语（官方语言） 7.9%、聪加语（官方语言） 3.6%、斯瓦蒂语（官方语言） 2.8%、文达语（官方语言） 2.5%、恩德贝莱语（官方语言） 1.6%、其他（包括官方语言南非手语以及科伊桑诸语） 2%（2018年估计）",
+  "religions": "基督徒 86%、祖先崇拜、部落、泛灵及其他非洲传统宗教 5.4%、穆斯林 1.9%、其他 1.5%、无特定信仰 5.2%（2015年估计）",
+  "govType": "议会制共和国",
+  "independence": "1910年5月31日（由开普、纳塔尔、德兰士瓦和奥兰治自由邦四个英国殖民地组成南非联邦）；1934年8月22日（《联邦地位法》）；1961年5月31日（宣布成立共和国）；1994年4月27日（多数人统治）",
+  "holiday": "自由日，4月27日（1994年）",
+  "symbols": "跳羚、帝王花",
+  "colors": "红、绿、蓝、黄、黑、白",
+  "industries": "采矿（世界最大的铂、金、铬生产国）、汽车装配、金属加工、机械、纺织、钢铁、化工、化肥、食品、商船修理",
+  "agri": "甘蔗、玉米、牛奶、大豆、土豆、小麦、葡萄、鸡肉、橙子、苹果（2023年）",
+  "expGoods": "黄金、铂、煤、汽车、铁矿石（2023年）",
+  "impGoods": "成品油、原油、黄金、汽车、广播设备（2023年）",
+  "expPartners": "中国 19%、美国 8%、德国 7%、印度 7%、英国 6%（2023年）",
+  "impPartners": "中国 21%、印度 7%、美国 7%、德国 6%、阿联酋 4%（2023年）",
+  "envIssues": "缺乏大型河流湖泊，淡水资源有限；农业径流和城市废物污染河流；空气污染导致酸雨；森林砍伐；土壤侵蚀；土地退化；荒漠化；固体废物污染；大量植物灭绝",
+  "overview": "中等偏高收入，南部非洲最大经济体；民族团结政府面临增长缓慢、财政缺口和结构性挑战；收入不平等、失业和贫困严重；推行改革以解决发电、运输和物流问题；关键矿产的主要生产国和出口国"
+ },
+ "unescoZh": {
+  "915": "南非古人类化石遗址",
+  "916": "罗布恩岛",
+  "914": "伊西曼加利索湿地公园—马普托国家公园",
+  "985": "马洛蒂—德拉肯斯堡公园",
+  "1099": "马蓬古布韦文化景观",
+  "1007": "开普植物保护区",
+  "1162": "弗里德堡陨石坑",
+  "1265": "理查德斯维德文化植物景观",
+  "1545": "蔻玛尼文化景观",
+  "1575": "巴伯顿玛空瓦山脉",
+  "1676": "人权、解放与和解：纳尔逊·曼德拉遗产地",
+  "1723": "现代人类行为的出现：南非更新世人类居住遗址"
+ },
+ "video": {
+  "id": "ITuxoCwt060",
+  "title": "South Africa Travel Documentary - Road trip along the Garden Route"
+ }
+}

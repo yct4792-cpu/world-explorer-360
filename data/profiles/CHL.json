@@ -1,0 +1,661 @@
+{
+ "iso3": "CHL",
+ "video": {
+  "id": "vLRMCPkUY-U",
+  "title": "Wonders of Chile"
+ },
+ "history": [
+  [
+   "c. 5000 BC",
+   "Chinchorro mummies",
+   "新克罗木乃伊",
+   "Fishing communities on the northern coast began preserving their dead, some 2,000 years before the first Egyptian mummies.",
+   "北部沿海的渔猎社群开始人工保存逝者遗体，比最早的埃及木乃伊早约两千年。"
+  ],
+  [
+   "15th century",
+   "The Inca frontier",
+   "印加边界",
+   "The Inca Empire expanded into northern and central Chile but was halted by the Mapuche in the south.",
+   "印加帝国扩张到智利北部和中部，但在南部受阻于马普切人。"
+  ],
+  [
+   "1541",
+   "Santiago founded",
+   "圣地亚哥建城",
+   "Pedro de Valdivia founded the capital for Spain. Mapuche resistance kept much of the south independent for some three centuries.",
+   "佩德罗·德·瓦尔迪维亚为西班牙建立该城。马普切人的抵抗使南部大片地区保持独立约三百年。"
+  ],
+  [
+   "1810-1818",
+   "Independence",
+   "独立",
+   "A first junta met on 18 September 1810. After years of war, Bernardo O'Higgins proclaimed independence in February 1818.",
+   "1810年9月18日首个执政委员会成立。经过多年战争，贝尔纳多·奥希金斯于1818年2月宣布独立。"
+  ],
+  [
+   "1879-1884",
+   "War of the Pacific",
+   "太平洋战争",
+   "Chile defeated Peru and Bolivia and gained the nitrate-rich north, bringing great wealth.",
+   "智利击败秘鲁和玻利维亚，取得富含硝石的北部地区，带来巨大财富。"
+  ],
+  [
+   "1888",
+   "Rapa Nui annexed",
+   "吞并拉帕努伊",
+   "Chile annexed Easter Island under an agreement with its leaders, whose terms are still discussed by islanders.",
+   "智利与岛上首领签订协议并入复活节岛，协议内容至今仍为岛民所讨论。"
+  ],
+  [
+   "1960",
+   "Valdivia earthquake",
+   "瓦尔迪维亚大地震",
+   "At magnitude 9.5, it was the strongest earthquake ever recorded and sent a tsunami across the Pacific.",
+   "震级9.5，是有记录以来最强地震，引发的海啸横扫太平洋。"
+  ],
+  [
+   "1970-1973",
+   "Allende and the coup",
+   "阿连德与政变",
+   "Socialist Salvador Allende was elected president in 1970. On 11 September 1973 the armed forces overthrew him.",
+   "社会主义者萨尔瓦多·阿连德1970年当选总统。1973年9月11日，军方将其推翻。"
+  ],
+  [
+   "1973-1990",
+   "Military rule",
+   "军政府统治",
+   "General Augusto Pinochet's government killed or disappeared more than 3,000 people while introducing free-market reforms. Voters rejected his rule in a 1988 plebiscite.",
+   "皮诺切特将军的政府造成3000多人遇害或失踪，同时推行自由市场改革。1988年全民公决中，选民否决其继续执政。"
+  ],
+  [
+   "2019-2023",
+   "Protest and constitution votes",
+   "抗议与修宪公投",
+   "Mass protests over inequality led to two drafts of a new constitution. Voters rejected both, in 2022 and 2023.",
+   "因不平等引发的大规模抗议促成两份新宪法草案，选民在2022年和2023年先后予以否决。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Fiestas Patrias",
+   "国庆节",
+   9,
+   "On 18-19 September families fly kites, dance cueca and eat at open-air fondas.",
+   "9月18至19日，人们放风筝、跳奎卡舞，在露天“丰达”聚餐。",
+   "Fiestas Patrias (Chile)"
+  ],
+  [
+   "Fiesta de La Tirana",
+   "拉蒂拉纳节",
+   7,
+   "Masked dancers honour the Virgin of Carmen in a small Atacama town around 16 July.",
+   "7月16日前后，阿塔卡马一座小镇上戴面具的舞者向卡门圣母致敬。",
+   "Fiesta de La Tirana"
+  ],
+  [
+   "Tapati Rapa Nui",
+   "拉帕努伊塔帕蒂节",
+   2,
+   "Two weeks of Polynesian sport, song, body painting and carving on Easter Island.",
+   "复活节岛上为期两周的波利尼西亚竞技、歌唱、身体彩绘和雕刻活动。",
+   "Tapati rapa nui"
+  ],
+  [
+   "Viña del Mar Song Festival",
+   "比尼亚德尔马国际歌曲节",
+   2,
+   "One of Latin America's biggest music festivals, held since 1960.",
+   "拉丁美洲规模最大的音乐节之一，始于1960年。",
+   "Viña del Mar International Song Festival"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Pastel de choclo",
+    "玉米派"
+   ],
+   "wiki": "Pastel de choclo",
+   "type": "dish",
+   "d": [
+    "Minced beef, chicken, olives and egg baked under a sweet maize crust.",
+    "碎牛肉、鸡肉、橄榄和鸡蛋上铺甜玉米糊烤制。"
+   ]
+  },
+  {
+   "n": [
+    "Empanada de pino",
+    "皮诺馅饼"
+   ],
+   "wiki": "Empanada",
+   "type": "street",
+   "d": [
+    "A baked pastry with beef, onion, olive, egg and raisins, a must on national days.",
+    "烤馅饼，内有牛肉、洋葱、橄榄、鸡蛋和葡萄干，国庆节必吃。"
+   ]
+  },
+  {
+   "n": [
+    "Completo",
+    "智利热狗"
+   ],
+   "wiki": "Completo",
+   "type": "street",
+   "d": [
+    "A hot dog piled with mashed avocado, tomato, sauerkraut and mayonnaise.",
+    "热狗上堆满牛油果泥、番茄、酸菜和蛋黄酱。"
+   ]
+  },
+  {
+   "n": [
+    "Curanto",
+    "库兰托"
+   ],
+   "wiki": "Curanto",
+   "type": "dish",
+   "d": [
+    "Shellfish, meat and potatoes cooked over hot stones in a pit, from Chiloé.",
+    "来自奇洛埃，将贝类、肉和土豆放在坑中热石上焖熟。"
+   ]
+  },
+  {
+   "n": [
+    "Cazuela",
+    "卡苏埃拉炖汤"
+   ],
+   "wiki": "Cazuela",
+   "type": "dish",
+   "d": [
+    "A clear stew of meat, potato, pumpkin and corn on the cob.",
+    "清汤炖肉，加土豆、南瓜和玉米段。"
+   ]
+  },
+  {
+   "n": [
+    "Mote con huesillo",
+    "麦粒桃干甜饮"
+   ],
+   "wiki": "Mote con huesillo",
+   "type": "drink",
+   "d": [
+    "A cold summer drink of cooked wheat and dried peaches in sweet syrup.",
+    "夏季冷饮，以煮熟的麦粒和桃干浸于甜糖水中。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Moai of Rapa Nui",
+    "拉帕努伊摩艾石像"
+   ],
+   "wiki": "Moai",
+   "lat": -27.125,
+   "lon": -109.277,
+   "d": [
+    "Nearly 1,000 giant ancestor figures carved by Polynesian islanders; Ahu Tongariki has fifteen in a row.",
+    "波利尼西亚岛民雕刻的近千尊巨型祖先石像，汤加里基祭坛上有十五尊一字排开。"
+   ]
+  },
+  {
+   "n": [
+    "Torres del Paine",
+    "百内塔"
+   ],
+   "wiki": "Torres del Paine National Park",
+   "lat": -50.94,
+   "lon": -72.98,
+   "d": [
+    "Granite towers rising above glacial lakes and grassland.",
+    "花岗岩塔峰耸立于冰川湖和草原之上。"
+   ]
+  },
+  {
+   "n": [
+    "San Pedro de Atacama",
+    "圣佩德罗-德阿塔卡马"
+   ],
+   "wiki": "San Pedro de Atacama",
+   "lat": -22.911,
+   "lon": -68.2,
+   "d": [
+    "An oasis town near salt flats, geysers and the Valley of the Moon.",
+    "绿洲小镇，邻近盐沼、间歇泉和月亮谷。"
+   ]
+  },
+  {
+   "n": [
+    "Valparaíso",
+    "瓦尔帕莱索"
+   ],
+   "wiki": "Valparaíso",
+   "lat": -33.047,
+   "lon": -71.613,
+   "d": [
+    "A Pacific port of steep hills, old funiculars and street art.",
+    "太平洋港城，以陡峭山丘、老式缆车和街头艺术闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Churches of Chiloé",
+    "奇洛埃教堂群"
+   ],
+   "wiki": "Churches of Chiloé",
+   "lat": -42.48,
+   "lon": -73.76,
+   "d": [
+    "Wooden churches mixing European and Indigenous boatbuilding skills.",
+    "融合欧洲风格与原住民造船技艺的木结构教堂。"
+   ]
+  },
+  {
+   "n": [
+    "Plaza de Armas, Santiago",
+    "圣地亚哥武器广场"
+   ],
+   "wiki": "Plaza de Armas (Santiago)",
+   "lat": -33.438,
+   "lon": -70.65,
+   "d": [
+    "The historic centre of the capital, with its cathedral and old post office.",
+    "首都历史中心，周边有大教堂和旧邮政大楼。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Humberstone",
+    "亨伯斯通"
+   ],
+   "wiki": "Humberstone and Santa Laura Saltpeter Works",
+   "lat": -20.206,
+   "lon": -69.794,
+   "d": [
+    "A ghost town left by the nitrate industry in the desert.",
+    "硝石工业在沙漠中留下的“鬼城”。"
+   ]
+  },
+  {
+   "n": [
+    "Sewell",
+    "塞维尔"
+   ],
+   "wiki": "Sewell, Chile",
+   "lat": -34.084,
+   "lon": -70.383,
+   "d": [
+    "A colourful former copper-mining town built on Andean slopes and stairs.",
+    "建在安第斯陡坡与阶梯上的彩色铜矿旧镇。"
+   ]
+  },
+  {
+   "n": [
+    "Marble Caves",
+    "大理石洞穴"
+   ],
+   "wiki": "Marble Caves",
+   "lat": -46.65,
+   "lon": -72.62,
+   "d": [
+    "Swirling blue-white caverns in General Carrera Lake, visited by boat.",
+    "位于卡雷拉将军湖，蓝白纹理的洞穴，需乘船游览。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Torres del Paine National Park",
+    "百内国家公园"
+   ],
+   "wiki": "Torres del Paine National Park",
+   "lat": -51.0,
+   "lon": -73.1,
+   "d": [
+    "Chile's best-known hiking area, with glaciers and wildlife.",
+    "智利最著名的徒步胜地，冰川与野生动物并存。"
+   ]
+  },
+  {
+   "n": [
+    "Lauca National Park",
+    "劳卡国家公园"
+   ],
+   "wiki": "Lauca National Park",
+   "lat": -18.25,
+   "lon": -69.3,
+   "d": [
+    "High plateau with volcanoes, vicuñas and Lake Chungará.",
+    "高原上有火山、小羊驼和琼加拉湖。"
+   ]
+  },
+  {
+   "n": [
+    "Rapa Nui National Park",
+    "拉帕努伊国家公园"
+   ],
+   "wiki": "Rapa Nui National Park",
+   "lat": -27.12,
+   "lon": -109.35,
+   "d": [
+    "Protects the moai, quarries and ceremonial sites of Easter Island; managed by the island's Indigenous community.",
+    "保护复活节岛的摩艾石像、采石场和祭祀遗址，由岛上原住民社区管理。"
+   ]
+  },
+  {
+   "n": [
+    "Vicente Pérez Rosales National Park",
+    "比森特·佩雷斯·罗萨莱斯国家公园"
+   ],
+   "wiki": "Vicente Pérez Rosales National Park",
+   "lat": -41.1,
+   "lon": -72.2,
+   "d": [
+    "Chile's oldest existing national park, with Osorno volcano and emerald lakes.",
+    "智利现存最古老的国家公园，有奥索尔诺火山和翡翠色湖泊。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Huemul",
+    "南安第斯马驼鹿"
+   ],
+   "wiki": "South Andean deer",
+   "d": [
+    "An endangered Andean deer shown on the national coat of arms.",
+    "濒危的安第斯鹿类，出现在国徽上。"
+   ]
+  },
+  {
+   "n": [
+    "Puma",
+    "美洲狮"
+   ],
+   "wiki": "Cougar",
+   "d": [
+    "Often seen around Torres del Paine, where it hunts guanaco.",
+    "常见于百内一带，以原驼为食。"
+   ]
+  },
+  {
+   "n": [
+    "Humboldt penguin",
+    "洪堡企鹅"
+   ],
+   "wiki": "Humboldt penguin",
+   "d": [
+    "Breeds on the desert coasts of Chile and Peru.",
+    "在智利和秘鲁的荒漠海岸繁殖。"
+   ]
+  },
+  {
+   "n": [
+    "Pudú",
+    "普度鹿"
+   ],
+   "wiki": "Pudú",
+   "d": [
+    "One of the world's smallest deer, living in southern temperate forest.",
+    "世界上最小的鹿之一，生活在南部温带森林。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Lautaro",
+    "劳塔罗"
+   ],
+   "wiki": "Lautaro",
+   "cat": "leader",
+   "life": "c. 1534-1557",
+   "d": [
+    "Young Mapuche commander who defeated Spanish forces.",
+    "击败西班牙军队的年轻马普切统帅。"
+   ]
+  },
+  {
+   "n": [
+    "Bernardo O'Higgins",
+    "贝尔纳多·奥希金斯"
+   ],
+   "wiki": "Bernardo O'Higgins",
+   "cat": "leader",
+   "life": "1778-1842",
+   "d": [
+    "Independence leader and first head of the new state.",
+    "独立运动领袖，新国家的首位领导人。"
+   ]
+  },
+  {
+   "n": [
+    "Gabriela Mistral",
+    "加夫列拉·米斯特拉尔"
+   ],
+   "wiki": "Gabriela Mistral",
+   "cat": "arts",
+   "life": "1889-1957",
+   "d": [
+    "Poet and teacher, the first Latin American to win the Nobel Prize in Literature (1945).",
+    "诗人、教师，首位获诺贝尔文学奖的拉丁美洲人（1945年）。"
+   ]
+  },
+  {
+   "n": [
+    "Pablo Neruda",
+    "巴勃罗·聂鲁达"
+   ],
+   "wiki": "Pablo Neruda",
+   "cat": "arts",
+   "life": "1904-1973",
+   "d": [
+    "Poet of love and politics who won the Nobel Prize in 1971.",
+    "书写爱情与政治的诗人，1971年获诺贝尔文学奖。"
+   ]
+  },
+  {
+   "n": [
+    "Violeta Parra",
+    "比奥莱塔·帕拉"
+   ],
+   "wiki": "Violeta Parra",
+   "cat": "arts",
+   "life": "1917-1967",
+   "d": [
+    "Folk singer and artist who wrote Gracias a la vida.",
+    "民谣歌手、艺术家，创作《感谢生活》。"
+   ]
+  },
+  {
+   "n": [
+    "Humberto Maturana",
+    "温贝托·马图拉纳"
+   ],
+   "wiki": "Humberto Maturana",
+   "cat": "science",
+   "life": "1928-2021",
+   "d": [
+    "Biologist who developed the idea of autopoiesis with Francisco Varela.",
+    "生物学家，与弗朗西斯科·瓦雷拉共同提出“自创生”概念。"
+   ]
+  },
+  {
+   "n": [
+    "María Teresa Ruiz",
+    "玛丽亚·特雷莎·鲁伊斯"
+   ],
+   "wiki": "María Teresa Ruiz",
+   "cat": "science",
+   "life": "b. 1946",
+   "d": [
+    "Astronomer who discovered one of the first known free-floating brown dwarfs, Kelu-1.",
+    "天文学家，发现最早已知的孤立褐矮星之一Kelu-1。"
+   ]
+  },
+  {
+   "n": [
+    "Marcelo Ríos",
+    "马塞洛·里奥斯"
+   ],
+   "wiki": "Marcelo Ríos",
+   "cat": "sport",
+   "life": "b. 1975",
+   "d": [
+    "The first Latin American man to reach world number one in singles tennis, in 1998.",
+    "1998年成为首位登上男子网球单打世界第一的拉丁美洲选手。"
+   ]
+  }
+ ],
+ "intro": [
+  "Chile is a ribbon of land about 4,300 km long, squeezed between the Andes and the Pacific. It reaches from the Atacama, the driest non-polar desert on Earth, through vineyards and lakes to the glaciers of Patagonia, and includes remote Rapa Nui (Easter Island). Known for copper, wine and two Nobel-winning poets, it has some of the world's clearest night skies.",
+  "智利国土狭长，南北约4300公里，夹在安第斯山脉与太平洋之间。从地球上最干旱的非极地沙漠阿塔卡马，经葡萄园和湖区，一直延伸到巴塔哥尼亚冰川，还包括偏远的拉帕努伊岛（复活节岛）。智利以铜矿、葡萄酒和两位诺贝尔奖诗人闻名，并拥有全球最清澈的夜空之一。"
+ ],
+ "politics": {
+  "system": [
+   "A presidential republic whose president serves four years and cannot be re-elected for the next term. The National Congress, seated in Valparaíso, has a Chamber of Deputies and a Senate. The 1980 constitution remains in force after many reforms.",
+   "总统制共和国，总统任期四年，不得连任下一届。国会设在瓦尔帕莱索，由众议院和参议院组成。1980年宪法历经多次修订，仍然有效。"
+  ],
+  "relations": [
+   "A member of the UN, OECD, APEC, the Pacific Alliance and the CPTPP, with one of the world's widest networks of trade agreements. It has a long-running difference with Bolivia over sea access and claims a sector of Antarctica.",
+   "联合国、经合组织、亚太经合组织、太平洋联盟和CPTPP成员，拥有全球最广泛的贸易协定网络之一。与玻利维亚在出海口问题上长期存在分歧，并对南极部分扇区提出主张。"
+  ],
+  "challenges": [
+   "Public debate focuses on security, migration, pensions, health and inequality. Land claims and violence in Mapuche areas of the south, and water and lithium policy in the north, are further issues.",
+   "公众讨论集中在治安、移民、养老金、医疗和不平等。南部马普切地区的土地诉求与暴力事件，以及北部的水资源和锂矿政策也是重要议题。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Greetings include a handshake or one kiss on the right cheek. Once, the evening tea with bread, is a daily habit, and guests usually arrive a little late.",
+   "问候时握手或在右脸颊贴吻一次。傍晚配面包的茶点“翁塞”（once）是日常习惯，客人通常稍晚到达。"
+  ],
+  "education": [
+   "Schooling is compulsory for 12 years, in public, state-subsidised and private schools. Student protests helped expand free university places from 2016.",
+   "实行12年义务教育，学校分为公立、政府补贴和私立三类。学生抗议推动2016年起扩大免费大学名额。"
+  ],
+  "health": [
+   "People choose between the public fund Fonasa and private insurers called Isapres. Life expectancy is among the highest in the Americas, though waiting lists in the public system are long.",
+   "民众可选择公共保险Fonasa或私人保险Isapre。预期寿命居美洲前列，但公立体系候诊时间较长。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The huaso horseman wears a flat-topped hat, short jacket, striped poncho or chamanto and boots. Mapuche women are known for fine silver jewellery and woven cloth.",
+   "骑手“瓦索”戴平顶宽檐帽，穿短外套、条纹斗篷“查曼托”和马靴。马普切妇女以精美银饰和织物著称。"
+  ],
+  "architecture": [
+   "Chiloé's wooden churches and stilt houses, Valparaíso's painted hillside homes and the great moai platforms of Rapa Nui stand out. Modern buildings are engineered for earthquakes.",
+   "奇洛埃的木教堂和高脚屋、瓦尔帕莱索山坡上的彩绘房屋以及拉帕努伊的摩艾石像平台最具特色。现代建筑注重抗震设计。"
+  ],
+  "music": [
+   "The cueca, a handkerchief dance, is the national dance. The Nueva Canción movement of the 1960s, led by Violeta Parra and Víctor Jara, joined folk music with social themes.",
+   "手持手帕的奎卡舞是国舞。20世纪60年代由比奥莱塔·帕拉和维克多·哈拉引领的“新歌”运动，将民间音乐与社会题材结合。"
+  ],
+  "arts": [
+   "Chile calls itself a land of poets, with Nobel laureates Gabriela Mistral and Pablo Neruda. Crafts include Quinchamalí black pottery, Mapuche weaving and lapis lazuli jewellery.",
+   "智利自称“诗人之国”，有诺贝尔奖得主加夫列拉·米斯特拉尔和巴勃罗·聂鲁达。手工艺包括金查马利黑陶、马普切织物和青金石首饰。"
+  ],
+  "lifestyle": [
+   "Most people live in the central valley, many of them around Santiago. Family lunches, football, seaside holidays and trips to the mountains are popular.",
+   "大多数人住在中央谷地，许多集中在圣地亚哥周边。家庭午餐、足球、海滨度假和登山都很受欢迎。"
+  ]
+ },
+ "ingredients": [
+  "Seafood, beef, potatoes, maize, beans, pumpkin, avocado, merkén smoked chilli, grapes, wine and cherries.",
+  "海鲜、牛肉、土豆、玉米、豆类、南瓜、牛油果、梅尔肯烟熏辣椒粉、葡萄、葡萄酒和樱桃。"
+ ],
+ "cuisines": [
+  "The north uses quinoa and Andean herbs, the centre is known for maize dishes and wine, Chiloé for potatoes and shellfish, the southern lakes for German-style cakes and Patagonia for spit-roasted lamb.",
+  "北部多用藜麦和安第斯香草，中部以玉米菜肴和葡萄酒著称，奇洛埃盛产土豆和贝类，南部湖区有德式蛋糕，巴塔哥尼亚则以炭火烤全羊闻名。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Zones run from hyper-arid desert to Mediterranean scrub, Valdivian temperate rainforest, sub-Antarctic forest and ice fields. The cold Humboldt Current feeds rich fisheries.",
+   "从极端干旱沙漠到地中海型灌丛、瓦尔迪维亚温带雨林、亚南极森林和冰原。寒冷的洪堡洋流滋养着丰富的渔业资源。"
+  ],
+  "challenges": [
+   "A long drought in central Chile, wildfires, water use by mining and farming, coastal industrial pollution and salmon-farm impacts are leading concerns.",
+   "主要问题有中部长期干旱、山火、采矿和农业用水、沿海工业污染以及三文鱼养殖的影响。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "November to March is best for Patagonia, September to November and March to May for Santiago and wine country. The Atacama can be visited all year; skiing runs from June to September.",
+   "11月至次年3月最适合巴塔哥尼亚；9月至11月和3月至5月适合圣地亚哥和葡萄酒产区。阿塔卡马全年可游，滑雪季为6月至9月。"
+  ],
+  "transport": [
+   "Santiago airport is the main hub. Domestic flights cover the great distances, buses are modern and frequent, and ferries serve the southern fjords. Rapa Nui is reached by a flight of about five and a half hours.",
+   "圣地亚哥机场是主要枢纽。长途靠国内航班，巴士现代且班次多，南部峡湾有渡轮。飞往拉帕努伊约需五个半小时。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Santiago and nearby vineyards",
+    "圣地亚哥及周边酒庄"
+   ],
+   [
+    "3",
+    "Valparaíso",
+    "瓦尔帕莱索"
+   ],
+   [
+    "4-6",
+    "San Pedro de Atacama: salt flats, geysers and stargazing",
+    "圣佩德罗-德阿塔卡马：盐沼、间歇泉与观星"
+   ],
+   [
+    "7-10",
+    "Puerto Natales and Torres del Paine",
+    "纳塔莱斯港与百内国家公园"
+   ],
+   [
+    "11-14",
+    "Rapa Nui, or Chiloé and the Lake District",
+    "拉帕努伊，或奇洛埃与湖区"
+   ]
+  ],
+  "budget": [
+   50,
+   130,
+   300
+  ]
+ },
+ "zh": {
+  "climate": "温带气候；北部为沙漠；中部为地中海气候；南部凉爽潮湿",
+  "terrain": "低矮的海岸山脉、肥沃的中央谷地、东部崎岖的安第斯山脉",
+  "highest": "奥霍斯-德尔萨拉多山 6,893米（世界最高火山）",
+  "lowest": "太平洋 0米",
+  "resources": "铜、木材、铁矿石、硝酸盐、贵金属、钼、水电",
+  "hazards": "强烈地震；活火山；海啸。火山活动：安第斯山脉沿线有三十多座活火山，火山活动显著；拉斯卡尔火山（5,592米，最近一次喷发为2007年）是智利北部安第斯最活跃的火山；智利中部的亚伊马火山（3,125米，最近一次喷发为2009年）也十分活跃；柴滕火山2008年喷发导致大规模疏散；其他历史上著名的活火山还有哈德森、卡尔布科、科帕韦、瓜亚蒂里、尤耶亚科、奇廉、普耶韦、圣佩德罗和比亚里卡等",
+  "ethnic": "白人及非原住民88.9%，马普切人9.1%，艾马拉人0.7%，其他原住民群体1%（包括拉帕努伊人、阿塔卡马人、克丘亚人、科利亚人、迪亚吉塔人、卡韦斯卡尔人、雅甘人），未说明0.3%（2012年估计）",
+  "languages": "西班牙语99.5%（官方），英语10.2%，原住民语言1%（包括马普切语、艾马拉语、克丘亚语、拉帕努伊语），其他2.3%，未说明0.2%（2012年估计）",
+  "religions": "天主教57%，无宗教25.7%，福音派或新教16.2%，其他基督徒及与基督有关的传统1.3%；不足1%：佛教、东正教、耶稣基督后期圣徒教会、伊斯兰教、犹太教、其他宗教、无宗教（2024年）",
+  "govType": "总统制共和国",
+  "independence": "1810年9月18日（脱离西班牙）",
+  "holiday": "独立日，9月18日（1810年）",
+  "symbols": "南安第斯马驼鹿（山鹿）、安第斯神鹫",
+  "colors": "红、白、蓝",
+  "industries": "铜、锂、其他矿产、食品、鱼类加工、钢铁、木材及木制品、运输设备、水泥、纺织",
+  "agri": "葡萄、牛奶、苹果、小麦、番茄、土豆、鸡肉、玉米、甜菜、猪肉（2023年）",
+  "expGoods": "铜矿石、精炼铜、鱼类、碳酸盐、核果（2023年）",
+  "impGoods": "成品油、原油、汽车、服装、卡车（2023年）",
+  "expPartners": "中国39%，美国16%，日本7%，韩国6%，巴西4%（2023年）",
+  "impPartners": "中国23%，美国20%，巴西10%，阿根廷7%，德国5%（2023年）",
+  "envIssues": "工业和车辆排放造成的空气污染；未处理污水造成的水污染；噪声污染；垃圾处理不当；土壤退化；大面积森林砍伐；采矿造成的污染和生态退化；野生动物保护",
+  "overview": "出口导向型经济；主要产铜国；虽受新冠疫情冲击，但因流动性增加和疫苗快速推广而较快反弹；贫困减少但不平等依然存在；公共债务上升但仍可控；近期政治暴力对经济造成负面影响"
+ },
+ "unescoZh": {
+  "715": "拉帕努伊国家公园",
+  "971": "奇洛埃教堂",
+  "959": "瓦尔帕莱索港口城市历史区",
+  "1178": "亨伯斯通和圣劳拉硝石采石场",
+  "1214": "塞维尔铜矿城",
+  "1459": "印加路网",
+  "1634": "阿里卡和帕里纳科塔大区的新克罗文化聚落与木乃伊制作"
+ }
+}

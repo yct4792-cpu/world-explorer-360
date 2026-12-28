@@ -1,0 +1,654 @@
+{
+ "iso3": "PER",
+ "video": {
+  "id": "PjDTdrfoPxw",
+  "title": "Wonders of Peru"
+ },
+ "history": [
+  [
+   "c. 3000 BC",
+   "Caral",
+   "卡拉尔",
+   "One of the oldest cities in the Americas grew up in the Supe valley, with stepped pyramids and sunken plazas.",
+   "美洲最古老的城市之一在苏佩河谷兴起，建有阶梯金字塔和下沉广场。"
+  ],
+  [
+   "c. 900-200 BC",
+   "Chavín culture",
+   "查文文化",
+   "The temple of Chavín de Huántar drew pilgrims and spread a shared art style.",
+   "查文德万塔尔神庙吸引朝圣者，并传播了共同的艺术风格。"
+  ],
+  [
+   "c. 100-1450",
+   "Nazca, Moche and Chimú",
+   "纳斯卡、莫切与奇穆",
+   "Coastal cultures made giant ground drawings, fine portrait pottery and the vast mud-brick city of Chan Chan.",
+   "沿海文化创造了巨型地画、精美的人像陶器和庞大的土坯城市昌昌。"
+  ],
+  [
+   "c. 1438-1532",
+   "Inca Empire",
+   "印加帝国",
+   "From Cusco the Inca built the largest empire of the ancient Americas, tied together by some 30,000 km of roads.",
+   "印加人以库斯科为中心，建立古代美洲最大的帝国，由约3万公里道路网相连。"
+  ],
+  [
+   "1532-1572",
+   "Spanish conquest",
+   "西班牙征服",
+   "Francisco Pizarro captured the emperor Atahualpa at Cajamarca. The last Inca stronghold at Vilcabamba fell in 1572.",
+   "弗朗西斯科·皮萨罗在卡哈马卡俘获皇帝阿塔瓦尔帕。1572年，印加最后据点比尔卡班巴陷落。"
+  ],
+  [
+   "1780-1781",
+   "Túpac Amaru II",
+   "图帕克·阿马鲁二世起义",
+   "José Gabriel Condorcanqui led a huge revolt against colonial abuses and was executed in Cusco.",
+   "何塞·加夫列尔·孔多尔坎基领导大规模起义反抗殖民压迫，在库斯科被处决。"
+  ],
+  [
+   "1821-1824",
+   "Independence",
+   "独立",
+   "José de San Martín proclaimed independence on 28 July 1821. The battle of Ayacucho in 1824 ended Spanish power in South America.",
+   "何塞·德·圣马丁于1821年7月28日宣布独立。1824年阿亚库乔战役终结了西班牙在南美洲的统治。"
+  ],
+  [
+   "1879-1884",
+   "War of the Pacific",
+   "太平洋战争",
+   "Chile defeated Peru and Bolivia and occupied Lima; Peru lost southern provinces.",
+   "智利击败秘鲁和玻利维亚并占领利马，秘鲁失去南部省份。"
+  ],
+  [
+   "1980-2000",
+   "Internal conflict",
+   "国内冲突",
+   "Fighting between the Shining Path, the MRTA and state forces killed an estimated 69,000 people, most of them Quechua speakers.",
+   "“光辉道路”、图帕克·阿马鲁革命运动与国家军队之间的冲突估计造成约6.9万人死亡，多数为讲克丘亚语的民众。"
+  ],
+  [
+   "2016-2026",
+   "Political instability",
+   "政局动荡",
+   "Clashes between Congress and the presidency brought a rapid series of leaders. A two-chamber Congress returned in July 2026 after more than three decades.",
+   "国会与总统之间的冲突导致领导人频繁更替。2026年7月，时隔三十多年恢复两院制国会。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Inti Raymi",
+   "太阳节",
+   6,
+   "On 24 June thousands re-enact the Inca festival of the sun in Cusco.",
+   "6月24日，数千人在库斯科重现印加太阳祭典。",
+   "Inti Raymi"
+  ],
+  [
+   "Virgen de la Candelaria",
+   "坎德拉里亚圣母节",
+   2,
+   "Puno fills with dancers and brass bands in early February; recognised by UNESCO.",
+   "2月初，普诺遍布舞者和铜管乐队，已列入联合国教科文组织名录。",
+   "Fiesta de la Candelaria (Puno)"
+  ],
+  [
+   "Lord of Miracles",
+   "奇迹之主节",
+   10,
+   "Vast crowds in purple follow a sacred image through Lima.",
+   "身着紫衣的庞大人群追随圣像穿行利马。",
+   "Lord of Miracles"
+  ],
+  [
+   "Fiestas Patrias",
+   "国庆节",
+   7,
+   "Independence is marked on 28-29 July with parades and concerts.",
+   "7月28至29日以阅兵和音乐会庆祝独立。",
+   "Fiestas Patrias (Peru)"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Ceviche",
+    "酸橘汁腌鱼"
+   ],
+   "wiki": "Ceviche",
+   "type": "dish",
+   "d": [
+    "Raw fish cured in lime juice with chilli and onion, served with sweet potato and maize; on UNESCO's heritage list.",
+    "生鱼用青柠汁、辣椒和洋葱腌制，配红薯和玉米，已列入联合国教科文组织名录。"
+   ]
+  },
+  {
+   "n": [
+    "Lomo saltado",
+    "炒牛柳"
+   ],
+   "wiki": "Lomo saltado",
+   "type": "dish",
+   "d": [
+    "Beef stir-fried with onion, tomato and soy sauce, with chips and rice: a Chinese-Peruvian classic.",
+    "牛肉与洋葱、番茄、酱油同炒，配薯条和米饭，是中秘融合经典。"
+   ]
+  },
+  {
+   "n": [
+    "Ají de gallina",
+    "辣椒奶油鸡"
+   ],
+   "wiki": "Ají de gallina",
+   "type": "dish",
+   "d": [
+    "Shredded chicken in a creamy sauce of yellow chilli, bread and nuts.",
+    "鸡丝拌以黄辣椒、面包和坚果制成的浓郁酱汁。"
+   ]
+  },
+  {
+   "n": [
+    "Anticuchos",
+    "烤牛心串"
+   ],
+   "wiki": "Anticucho",
+   "type": "street",
+   "d": [
+    "Grilled beef-heart skewers with an Afro-Peruvian heritage.",
+    "带有非裔秘鲁渊源的炭烤牛心串。"
+   ]
+  },
+  {
+   "n": [
+    "Picarones",
+    "南瓜甜甜圈"
+   ],
+   "wiki": "Picarones",
+   "type": "street",
+   "d": [
+    "Ring-shaped fritters of squash and sweet potato with cane syrup.",
+    "以南瓜和红薯制成的环形炸点，淋甘蔗糖浆。"
+   ]
+  },
+  {
+   "n": [
+    "Pisco sour",
+    "皮斯科酸酒"
+   ],
+   "wiki": "Pisco sour",
+   "type": "drink",
+   "d": [
+    "Grape brandy shaken with lime, syrup, egg white and bitters.",
+    "葡萄蒸馏酒加青柠、糖浆、蛋清和苦精摇制而成。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Machu Picchu",
+    "马丘比丘"
+   ],
+   "wiki": "Machu Picchu",
+   "lat": -13.163,
+   "lon": -72.545,
+   "d": [
+    "A 15th-century Inca estate on a mountain ridge above the Urubamba River.",
+    "建于15世纪的印加王室庄园，坐落在乌鲁班巴河上方的山脊。"
+   ]
+  },
+  {
+   "n": [
+    "Cusco",
+    "库斯科"
+   ],
+   "wiki": "Cusco",
+   "lat": -13.517,
+   "lon": -71.979,
+   "d": [
+    "The former Inca capital, where colonial churches rise on Inca foundations.",
+    "昔日印加首都，殖民教堂矗立于印加石基之上。"
+   ]
+  },
+  {
+   "n": [
+    "Nazca Lines",
+    "纳斯卡线条"
+   ],
+   "wiki": "Nazca Lines",
+   "lat": -14.739,
+   "lon": -75.13,
+   "d": [
+    "Huge desert drawings of animals, plants and shapes, best seen from the air.",
+    "沙漠中的巨型动植物和几何图案，空中观赏最佳。"
+   ]
+  },
+  {
+   "n": [
+    "Chan Chan",
+    "昌昌"
+   ],
+   "wiki": "Chan Chan",
+   "lat": -8.106,
+   "lon": -79.075,
+   "d": [
+    "The Chimú capital, one of the largest mud-brick cities ever built.",
+    "奇穆王国都城，史上最大的土坯城市之一。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Titicaca",
+    "的的喀喀湖"
+   ],
+   "wiki": "Lake Titicaca",
+   "lat": -15.82,
+   "lon": -69.65,
+   "d": [
+    "A high lake where the Uros people live on islands made of reeds.",
+    "高原大湖，乌罗斯人居住在芦苇编成的浮岛上。"
+   ]
+  },
+  {
+   "n": [
+    "Historic Centre of Lima",
+    "利马历史中心"
+   ],
+   "wiki": "Historic Centre of Lima",
+   "lat": -12.046,
+   "lon": -77.03,
+   "d": [
+    "Grand squares, balconies and the San Francisco monastery with its catacombs.",
+    "宏伟广场、木阳台以及带地下墓穴的圣弗朗西斯科修道院。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Kuélap",
+    "奎拉普"
+   ],
+   "wiki": "Kuélap",
+   "lat": -6.418,
+   "lon": -77.923,
+   "d": [
+    "A walled Chachapoya settlement in the cloud forest, reached by cable car.",
+    "云雾林中的查查波亚石墙聚落，可乘缆车前往。"
+   ]
+  },
+  {
+   "n": [
+    "Choquequirao",
+    "乔克基拉奥"
+   ],
+   "wiki": "Choquequirao",
+   "lat": -13.39,
+   "lon": -72.87,
+   "d": [
+    "A remote Inca city reached by a demanding multi-day trek.",
+    "需艰苦徒步数日才能抵达的偏远印加古城。"
+   ]
+  },
+  {
+   "n": [
+    "Huacachina",
+    "瓦卡奇纳"
+   ],
+   "wiki": "Huacachina",
+   "lat": -14.088,
+   "lon": -75.763,
+   "d": [
+    "A desert oasis ringed by towering sand dunes near Ica.",
+    "伊卡附近被高大沙丘环绕的沙漠绿洲。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Manú National Park",
+    "马努国家公园"
+   ],
+   "wiki": "Manú National Park",
+   "lat": -11.86,
+   "lon": -71.72,
+   "d": [
+    "Runs from high grassland to lowland jungle with more than 1,000 bird species.",
+    "从高山草原延伸到低地丛林，鸟类超过1000种。"
+   ]
+  },
+  {
+   "n": [
+    "Huascarán National Park",
+    "瓦斯卡兰国家公园"
+   ],
+   "wiki": "Huascarán National Park",
+   "lat": -9.33,
+   "lon": -77.4,
+   "d": [
+    "Protects the Cordillera Blanca, the highest tropical mountain range.",
+    "保护世界最高的热带山脉——布兰卡山脉。"
+   ]
+  },
+  {
+   "n": [
+    "Paracas National Reserve",
+    "帕拉卡斯国家保护区"
+   ],
+   "wiki": "Paracas National Reserve",
+   "lat": -13.87,
+   "lon": -76.27,
+   "d": [
+    "Desert cliffs and seas full of sea lions, penguins and seabirds.",
+    "荒漠悬崖与海域，海狮、企鹅和海鸟云集。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Vicuña",
+    "小羊驼"
+   ],
+   "wiki": "Vicuña",
+   "d": [
+    "The national animal, protected for its extremely fine wool.",
+    "国兽，因毛质极细而受到保护。"
+   ]
+  },
+  {
+   "n": [
+    "Andean cock-of-the-rock",
+    "安第斯动冠伞鸟"
+   ],
+   "wiki": "Andean cock-of-the-rock",
+   "d": [
+    "The national bird, whose bright orange males dance in groups.",
+    "国鸟，雄鸟羽色橙红，成群起舞求偶。"
+   ]
+  },
+  {
+   "n": [
+    "Andean condor",
+    "安第斯神鹫"
+   ],
+   "wiki": "Andean condor",
+   "d": [
+    "Often watched as it glides through the Colca Canyon.",
+    "常可在科尔卡峡谷观赏其翱翔。"
+   ]
+  },
+  {
+   "n": [
+    "Inca tern",
+    "印加燕鸥"
+   ],
+   "wiki": "Inca tern",
+   "d": [
+    "A grey seabird with a white moustache, found along the cold coast.",
+    "长着白色“胡须”的灰色海鸟，见于寒冷海岸。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Pachacuti",
+    "帕查库特克"
+   ],
+   "wiki": "Pachacuti",
+   "cat": "leader",
+   "life": "d. c. 1471",
+   "d": [
+    "Inca ruler who turned Cusco into an empire and is linked with Machu Picchu.",
+    "将库斯科王国扩展为帝国的印加统治者，马丘比丘与其相关。"
+   ]
+  },
+  {
+   "n": [
+    "Túpac Amaru II",
+    "图帕克·阿马鲁二世"
+   ],
+   "wiki": "Túpac Amaru II",
+   "cat": "leader",
+   "life": "1738-1781",
+   "d": [
+    "Leader of the great Andean rebellion of 1780.",
+    "1780年安第斯大起义的领袖。"
+   ]
+  },
+  {
+   "n": [
+    "Inca Garcilaso de la Vega",
+    "印卡·加西拉索·德拉维加"
+   ],
+   "wiki": "Inca Garcilaso de la Vega",
+   "cat": "thought",
+   "life": "1539-1616",
+   "d": [
+    "Writer of Inca and Spanish parents who recorded Inca history.",
+    "印加与西班牙混血作家，记述了印加历史。"
+   ]
+  },
+  {
+   "n": [
+    "César Vallejo",
+    "塞萨尔·巴列霍"
+   ],
+   "wiki": "César Vallejo",
+   "cat": "arts",
+   "life": "1892-1938",
+   "d": [
+    "Innovative poet of Trilce.",
+    "富有创新的诗人，著有《特里尔塞》。"
+   ]
+  },
+  {
+   "n": [
+    "Mario Vargas Llosa",
+    "马里奥·巴尔加斯·略萨"
+   ],
+   "wiki": "Mario Vargas Llosa",
+   "cat": "arts",
+   "life": "1936-2025",
+   "d": [
+    "Novelist who won the Nobel Prize in Literature in 2010.",
+    "小说家，2010年诺贝尔文学奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Julio C. Tello",
+    "胡利奥·C·特略"
+   ],
+   "wiki": "Julio C. Tello",
+   "cat": "science",
+   "life": "1880-1947",
+   "d": [
+    "Quechua-speaking scholar called the father of Peruvian archaeology.",
+    "讲克丘亚语的学者，被称为秘鲁考古学之父。"
+   ]
+  },
+  {
+   "n": [
+    "Maria Reiche",
+    "玛丽亚·赖歇"
+   ],
+   "wiki": "Maria Reiche",
+   "cat": "science",
+   "life": "1903-1998",
+   "d": [
+    "German-born mathematician who studied and protected the Nazca Lines.",
+    "德国出生的数学家，毕生研究并保护纳斯卡线条。"
+   ]
+  },
+  {
+   "n": [
+    "Teófilo Cubillas",
+    "特奥菲洛·库比利亚斯"
+   ],
+   "wiki": "Teófilo Cubillas",
+   "cat": "sport",
+   "life": "b. 1949",
+   "d": [
+    "Footballer who scored five goals at each of the 1970 and 1978 World Cups.",
+    "足球运动员，在1970年和1978年世界杯上各进五球。"
+   ]
+  }
+ ],
+ "intro": [
+  "Peru was home to some of the world's oldest cities and to the heart of the Inca Empire. It joins three contrasting regions: a desert coast washed by a cold, fish-rich ocean, the high Andes, and the Amazon forest that covers more than half the country. Machu Picchu, the Nazca Lines, Quechua traditions and celebrated food draw travellers from everywhere.",
+  "秘鲁孕育过世界上最古老的一批城市，也是印加帝国的心脏。它由三个迥异的区域组成：濒临寒冷而渔产丰富海洋的沙漠海岸、高耸的安第斯山区，以及覆盖国土一半以上的亚马孙森林。马丘比丘、纳斯卡线条、克丘亚传统和享誉世界的美食吸引着八方来客。"
+ ],
+ "politics": {
+  "system": [
+   "A presidential republic with presidents elected for five years and barred from immediate re-election. Since July 2026 Congress has had two chambers again, a 60-seat Senate and a 130-seat Chamber of Deputies, and it can remove a president by a large majority vote.",
+   "总统制共和国，总统任期五年，不得连任。自2026年7月起，国会恢复两院制，由60席的参议院和130席的众议院组成，可经大比例多数表决罢免总统。"
+  ],
+  "relations": [
+   "A member of the UN, OAS, APEC, the Andean Community, the Pacific Alliance and the CPTPP. China and the US are the main partners, and the Chinese-built port of Chancay opened in 2024.",
+   "联合国、美洲国家组织、亚太经合组织、安第斯共同体、太平洋联盟和CPTPP成员。中国和美国是其主要伙伴，由中资建设的钱凯港于2024年开港。"
+  ],
+  "challenges": [
+   "Frequent changes of leader, corruption cases, extortion and crime, and gaps between Lima and rural regions weaken trust. Mining projects often meet local protest over water and land.",
+   "领导人频繁更替、腐败案件、敲诈勒索等犯罪，以及利马与农村地区的差距削弱了公众信任。采矿项目常因水源和土地问题遭当地抗议。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "A cheek kiss is common in cities, while a light handshake is usual in the Andes. Ask before photographing people in traditional dress, and avoid touching or removing anything at ancient sites.",
+   "城市里常行贴面吻，安第斯地区则多轻轻握手。拍摄身着传统服饰的人前应征得同意，在古迹切勿触摸或带走任何物品。"
+  ],
+  "education": [
+   "Basic education is free and compulsory, and Indigenous languages are used in some bilingual schools. Rural Andean and Amazon schools lag behind cities.",
+   "基础教育免费且义务，部分双语学校使用原住民语言授课。安第斯和亚马孙农村学校落后于城市。"
+  ],
+  "health": [
+   "Care is split between the public insurance scheme SIS, the workers' system EsSalud and private clinics. Coverage is wide, but staff and equipment are concentrated in Lima.",
+   "医疗由公共保险SIS、职工体系EsSalud和私人诊所分担。覆盖面广，但人员和设备集中在利马。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Andean women wear layered pollera skirts, woven lliclla shawls and hats that show their community. Men use ponchos and the knitted chullo cap with earflaps.",
+   "安第斯妇女穿多层大摆裙，披织花披肩“利克利亚”，帽式显示所属社区。男子穿斗篷，戴有护耳的针织帽“丘约”。"
+  ],
+  "architecture": [
+   "Inca walls of tightly fitted stone survive in Cusco beneath Spanish churches. Arequipa is built in white volcanic stone, and Lima keeps carved wooden balconies.",
+   "库斯科的西班牙教堂之下仍保存着严丝合缝的印加石墙。阿雷基帕以白色火山岩建成，利马则保留雕花木阳台。"
+  ],
+  "music": [
+   "Huayno songs with flute, harp and charango belong to the Andes. On the coast, the vals criollo and Afro-Peruvian rhythms use the cajón box drum; the marinera is a graceful national dance.",
+   "瓦伊诺歌谣以笛子、竖琴和恰兰戈伴奏，属于安第斯。沿海的克里奥尔圆舞曲和非裔秘鲁节奏使用箱鼓“卡洪”，优雅的玛丽内拉是国舞。"
+  ],
+  "arts": [
+   "Weaving goes back thousands of years, and Ayacucho is famous for painted retablo boxes. Modern writers include César Vallejo and Mario Vargas Llosa.",
+   "织造传统可追溯数千年，阿亚库乔以彩绘木匣“雷塔布罗”闻名。现代作家有塞萨尔·巴列霍和马里奥·巴尔加斯·略萨。"
+  ],
+  "lifestyle": [
+   "About a third of the people live in greater Lima, a city of many regional communities. In the Andes, shared work known as ayni and market days still shape village life.",
+   "约三分之一人口居住在大利马，这里汇集各地移民社群。安第斯地区的互助劳动“艾尼”和集市日仍影响着乡村生活。"
+  ]
+ },
+ "ingredients": [
+  "Thousands of potato varieties, maize, quinoa, ají amarillo chilli, lime, fish, sweet potato, beans, cassava, avocado and native herbs such as huacatay.",
+  "数千种土豆、玉米、藜麦、黄辣椒、青柠、鱼、红薯、豆类、木薯、牛油果以及瓦卡泰等本地香草。"
+ ],
+ "cuisines": [
+  "The coast is known for seafood and criollo dishes, the Andes for pachamanca earth-oven meats, soups and guinea pig, and the Amazon for juane rice parcels and grilled fish. Chinese chifa and Japanese nikkei cooking are national favourites.",
+  "沿海以海鲜和克里奥尔菜闻名，安第斯有地灶焖肉“帕恰曼卡”、汤品和豚鼠，亚马孙有叶包饭“胡安内”和烤鱼。中式“奇法”和日裔“尼凯”料理深受全国喜爱。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Peru has most of the world's life zones, including coastal desert with fog oases called lomas, puna grassland, cloud forest and Amazon rainforest.",
+   "秘鲁拥有世界上大多数生命地带，包括有雾气绿洲“洛马斯”的沿海荒漠、高寒草原、云雾林和亚马孙雨林。"
+  ],
+  "challenges": [
+   "Tropical glaciers are melting, threatening water supplies. Illegal gold mining in Madre de Dios, deforestation, El Niño floods and oil spills are other concerns.",
+   "热带冰川消融威胁供水。马德雷德迪奥斯的非法采金、毁林、厄尔尼诺洪灾和石油泄漏也令人担忧。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "May to September is dry in the Andes and ideal for trekking. December to April is sunny on the coast but wet in the mountains, and the Inca Trail closes each February.",
+   "5月至9月安第斯山区干燥，最适合徒步。12月至次年4月沿海晴朗而山区多雨，印加古道每年2月关闭。"
+  ],
+  "transport": [
+   "Lima's Jorge Chávez airport is the main hub. Domestic flights reach Cusco, Arequipa and Iquitos, long-distance buses are comfortable, and trains run to Machu Picchu. Allow time to adjust to altitude.",
+   "利马豪尔赫·查韦斯机场是主要枢纽。国内航班通往库斯科、阿雷基帕和伊基托斯，长途巴士舒适，火车可达马丘比丘。请预留适应高原的时间。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Lima: old centre, museums and food",
+    "利马：老城、博物馆与美食"
+   ],
+   [
+    "3-4",
+    "Paracas, Huacachina and the Nazca Lines",
+    "帕拉卡斯、瓦卡奇纳与纳斯卡线条"
+   ],
+   [
+    "5-6",
+    "Arequipa and the Colca Canyon",
+    "阿雷基帕与科尔卡峡谷"
+   ],
+   [
+    "7-8",
+    "Puno and Lake Titicaca",
+    "普诺与的的喀喀湖"
+   ],
+   [
+    "9-13",
+    "Cusco, the Sacred Valley and Machu Picchu",
+    "库斯科、圣谷与马丘比丘"
+   ]
+  ],
+  "budget": [
+   40,
+   110,
+   270
+  ]
+ },
+ "zh": {
+  "climate": "从东部热带气候到西部干旱沙漠；安第斯山区为温带至严寒气候",
+  "terrain": "西部沿海平原（科斯塔），中部高耸崎岖的安第斯山脉（谢拉），东部亚马孙盆地低地丛林（塞尔瓦）",
+  "highest": "瓦斯卡兰山 6,746米",
+  "lowest": "太平洋 0米",
+  "resources": "铜、银、金、石油、木材、鱼类、铁矿石、煤、磷酸盐、钾盐、水电、天然气",
+  "hazards": "地震、海啸、洪水、山体滑坡、轻微火山活动。火山活动：位于安第斯山脉；乌维纳斯火山（5,672米）是该国最活跃的火山；其他历史上活跃的火山包括米斯蒂、瓦伊纳普蒂纳、萨班卡亚和尤卡马内",
+  "ethnic": "梅斯蒂索人（原住民与白人混血）60.2%，原住民25.8%，白人5.9%，非洲裔3.6%，其他（包括华裔和日裔）1.2%，未说明3.3%（2017年估计）",
+  "languages": "西班牙语（官方）82.9%，克丘亚语（官方）13.6%，艾马拉语（官方）1.6%，阿沙宁卡语0.3%，其他本土语言（包括众多小型亚马孙语言）0.8%，其他0.2%，无0.1%，未说明0.7%（2017年估计）",
+  "religions": "天主教76%，福音派基督教15.7%，无宗教5.1%，其他宗教3.2%（2017年估计）",
+  "govType": "总统制共和国",
+  "independence": "1821年7月28日（脱离西班牙）",
+  "holiday": "独立日，7月28日至29日（1821年）",
+  "symbols": "小羊驼（美洲驼的近亲）",
+  "colors": "红、白",
+  "industries": "矿产开采和精炼；钢铁、金属加工；石油开采和精炼、天然气及天然气液化；渔业和鱼类加工、水泥、玻璃、纺织、服装、食品加工、啤酒、软饮料、橡胶、机械、电气机械、化工、家具",
+  "agri": "甘蔗、土豆、水稻、香蕉、牛奶、玉米、鸡肉、油棕果、木薯、葡萄（2023年）",
+  "expGoods": "铜矿石、黄金、精炼铜、成品油、葡萄（2023年）",
+  "impGoods": "成品油、原油、汽车、卡车、广播设备（2023年）",
+  "expPartners": "中国34%，美国14%，加拿大5%，印度4%，瑞士4%（2023年）",
+  "impPartners": "中国26%，美国21%，巴西7%，阿根廷5%，墨西哥3%（2023年）",
+  "envIssues": "森林砍伐（部分源于非法采伐）；过度放牧导致水土流失；荒漠化；利马空气污染；城市和采矿废弃物污染河流和沿海水域；过度捕捞",
+  "overview": "中高收入的南美经济体；疫情后强劲反弹，但受政治不确定性和气候风险制约；出口由矿产开采和农业推动；非正规部门庞大，公共服务获取不均；财政状况和金融部门稳定"
+ },
+ "unescoZh": {
+  "273": "库斯科古城",
+  "274": "马丘比丘古神庙",
+  "330": "夏文考古遗址",
+  "333": "瓦斯卡兰国家公园",
+  "366": "昌昌城考古地区",
+  "402": "马努国家公园",
+  "500": "利马的历史中心",
+  "548": "里奥阿比塞奥国家公园",
+  "700": "纳斯卡和帕尔帕的线条图",
+  "1016": "阿雷基帕城历史中心",
+  "1269": "苏佩-卡拉尔圣城",
+  "1459": "印加路网",
+  "1624": "长基罗天文考古建筑群"
+ }
+}

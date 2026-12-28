@@ -1,0 +1,627 @@
+{
+ "iso3": "GUY",
+ "video": {
+  "id": "61lWj4p8oGI",
+  "title": "GUYANA: South America's Forgotten Wilderness"
+ },
+ "history": [
+  [
+   "before 1600",
+   "Land of many waters",
+   "众水之地",
+   "Indigenous peoples including the Lokono, Kalina, Warao and Makushi lived along the rivers; the name Guyana is often explained as land of many waters.",
+   "洛科诺、卡利纳、瓦劳和马库西等原住民沿河而居；“圭亚那”一名常被解释为“众水之地”。"
+  ],
+  [
+   "1616",
+   "Dutch settlement",
+   "荷兰人定居",
+   "The Dutch built a fort at Kyk-Over-Al and later set up the colonies of Essequibo, Berbice and Demerara.",
+   "荷兰人在基克-奥弗-阿尔修建要塞，后建立埃塞奎博、伯比斯和德梅拉拉殖民地。"
+  ],
+  [
+   "1763",
+   "Berbice uprising",
+   "伯比斯起义",
+   "Enslaved Africans led by Cuffy took control of much of the colony for about a year. The date, 23 February, is now Republic Day.",
+   "库菲领导的被奴役非洲人控制殖民地大部分地区约一年。起义日2月23日如今为共和国日。"
+  ],
+  [
+   "1814-1831",
+   "British Guiana",
+   "英属圭亚那",
+   "Britain gained the three colonies formally in 1814 and joined them as British Guiana in 1831.",
+   "英国于1814年正式取得三个殖民地，1831年合并为英属圭亚那。"
+  ],
+  [
+   "1834-1917",
+   "Emancipation and indenture",
+   "解放与契约劳工",
+   "After slavery ended, planters brought indentured workers, mainly from India from 1838, and also from Madeira and China.",
+   "奴隶制结束后，种植园主引进契约劳工，主要来自印度（1838年起），也有来自马德拉和中国的。"
+  ],
+  [
+   "1899",
+   "Boundary award",
+   "边界仲裁",
+   "An arbitration tribunal fixed the border with Venezuela. Venezuela later declared the award void, and the matter is now before the International Court of Justice.",
+   "仲裁庭划定与委内瑞拉的边界。委内瑞拉后来宣布裁决无效，该案现由国际法院审理。"
+  ],
+  [
+   "1966-1970",
+   "Independence and republic",
+   "独立与共和",
+   "Independence from Britain came on 26 May 1966. The country became a Co-operative Republic in 1970.",
+   "1966年5月26日脱离英国独立，1970年成为合作共和国。"
+  ],
+  [
+   "1978",
+   "Jonestown",
+   "琼斯敦事件",
+   "More than 900 members of an American religious group, the Peoples Temple, died at a remote settlement.",
+   "美国宗教团体“人民圣殿”900多名成员在一处偏远定居点死亡。"
+  ],
+  [
+   "1992",
+   "Competitive elections",
+   "竞争性选举",
+   "Elections judged free and fair by observers ended 28 years of rule by one party.",
+   "观察员认为自由公正的选举，结束了一党连续28年的执政。"
+  ],
+  [
+   "2015-2019",
+   "Oil discovered",
+   "发现石油",
+   "Large offshore oil fields were found in 2015, and production began in December 2019, making the economy one of the world's fastest growing.",
+   "2015年发现大型近海油田，2019年12月投产，使该国成为世界经济增长最快的国家之一。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Mashramani",
+   "马什拉马尼节",
+   2,
+   "Costume bands and music mark Republic Day on 23 February; the name is said to mean celebration after hard work.",
+   "2月23日共和国日，盛装队伍与音乐齐聚；其名据说意为“辛劳后的庆祝”。",
+   "Mashramani"
+  ],
+  [
+   "Phagwah",
+   "洒红节",
+   3,
+   "The Hindu spring festival of coloured powder and water is a national holiday.",
+   "印度教的春节，抛洒彩粉和彩水，为全国公共假日。",
+   "Holi"
+  ],
+  [
+   "Emancipation Day",
+   "解放日",
+   8,
+   "On 1 August African dress, food and drumming recall the end of slavery.",
+   "8月1日以非洲服饰、美食和鼓乐纪念奴隶制终结。",
+   "Emancipation Day"
+  ],
+  [
+   "Diwali",
+   "排灯节",
+   0,
+   "Homes are lit with clay lamps and motorcades of light pass through coastal towns in October or November.",
+   "10月或11月，家家点亮陶灯，灯饰车队穿行于沿海城镇。",
+   "Diwali"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Pepperpot",
+    "胡椒罐炖肉"
+   ],
+   "wiki": "Guyana Pepperpot",
+   "type": "dish",
+   "d": [
+    "An Indigenous-origin meat stew darkened with cassareep, a cassava syrup; the classic Christmas breakfast.",
+    "源自原住民的炖肉，用木薯浓汁“卡萨里普”上色，是传统的圣诞早餐。"
+   ]
+  },
+  {
+   "n": [
+    "Cook-up rice",
+    "大锅饭"
+   ],
+   "wiki": "Cook-up rice",
+   "type": "dish",
+   "d": [
+    "Rice cooked in coconut milk with peas and meat in one pot.",
+    "用椰奶将米饭、豆类和肉同锅煮成。"
+   ]
+  },
+  {
+   "n": [
+    "Curry and roti",
+    "咖喱配煎饼"
+   ],
+   "wiki": "Roti",
+   "type": "dish",
+   "d": [
+    "Spiced chicken, goat or vegetables with soft flaky roti from the Indian tradition.",
+    "源自印度传统，香料鸡肉、羊肉或蔬菜配柔软起酥的薄饼。"
+   ]
+  },
+  {
+   "n": [
+    "Metemgee",
+    "椰奶薯蓣炖菜"
+   ],
+   "wiki": "Metemgee",
+   "type": "dish",
+   "d": [
+    "Root vegetables, plantain and dumplings simmered in coconut milk, with fish.",
+    "根茎类蔬菜、大蕉和面团以椰奶煮成，配鱼食用。"
+   ]
+  },
+  {
+   "n": [
+    "Pholourie",
+    "豆粉炸球"
+   ],
+   "wiki": "Pholourie",
+   "type": "street",
+   "d": [
+    "Fried split-pea balls eaten with mango sour.",
+    "豌豆粉炸成的小球，蘸芒果酸酱食用。"
+   ]
+  },
+  {
+   "n": [
+    "Pine tart",
+    "菠萝酥角"
+   ],
+   "wiki": "Pine tart",
+   "type": "sweet",
+   "d": [
+    "A triangular pastry filled with pineapple jam, sold in bakeries.",
+    "三角形酥点，内夹菠萝酱，面包店常见。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Kaieteur Falls",
+    "凯厄图尔瀑布"
+   ],
+   "wiki": "Kaieteur Falls",
+   "lat": 5.175,
+   "lon": -59.48,
+   "d": [
+    "A single drop of about 226 m on the Potaro River, one of the most powerful waterfalls in the world.",
+    "波塔罗河上单级落差约226米，是世界上最具气势的瀑布之一。"
+   ]
+  },
+  {
+   "n": [
+    "St George's Cathedral",
+    "圣乔治大教堂"
+   ],
+   "wiki": "St. George's Cathedral, Georgetown",
+   "lat": 6.813,
+   "lon": -58.163,
+   "d": [
+    "A soaring wooden Anglican cathedral in Georgetown, completed in the 1890s.",
+    "乔治敦高耸的木结构圣公会教堂，19世纪90年代建成。"
+   ]
+  },
+  {
+   "n": [
+    "Stabroek Market",
+    "斯塔布鲁克市场"
+   ],
+   "wiki": "Stabroek Market",
+   "lat": 6.808,
+   "lon": -58.168,
+   "d": [
+    "A busy riverside market beneath an iron clock tower.",
+    "铁制钟楼下的繁忙河畔市场。"
+   ]
+  },
+  {
+   "n": [
+    "Iwokrama Canopy Walkway",
+    "伊沃克拉马树冠步道"
+   ],
+   "wiki": "Iwokrama Forest",
+   "lat": 4.25,
+   "lon": -58.91,
+   "d": [
+    "Suspension bridges high in the rainforest, good for spotting birds and monkeys.",
+    "雨林高处的悬索步道，适合观赏鸟类和猴子。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Roraima",
+    "罗赖马山"
+   ],
+   "wiki": "Mount Roraima",
+   "lat": 5.143,
+   "lon": -60.762,
+   "d": [
+    "A flat-topped mountain where Guyana, Venezuela and Brazil meet.",
+    "圭亚那、委内瑞拉和巴西三国交界处的平顶山。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Shell Beach",
+    "贝壳海滩"
+   ],
+   "wiki": "Shell Beach (Guyana)",
+   "lat": 8.2,
+   "lon": -59.75,
+   "d": [
+    "A remote north-western shore of broken shells where sea turtles nest.",
+    "西北部由碎贝壳构成的偏远海岸，是海龟产卵地。"
+   ]
+  },
+  {
+   "n": [
+    "Rupununi savanna",
+    "鲁普努尼稀树草原"
+   ],
+   "wiki": "Rupununi savannah",
+   "lat": 3.4,
+   "lon": -59.5,
+   "d": [
+    "Open grassland with cattle ranches, Indigenous villages and giant anteaters.",
+    "开阔草原上有牧场、原住民村庄和大食蚁兽。"
+   ]
+  },
+  {
+   "n": [
+    "Fort Zeelandia",
+    "泽兰迪亚堡"
+   ],
+   "wiki": "Fort Zeelandia (Guyana)",
+   "lat": 6.88,
+   "lon": -58.5,
+   "d": [
+    "Dutch brick fort on an island in the Essequibo River.",
+    "埃塞奎博河岛上的荷兰砖砌要塞。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Kaieteur National Park",
+    "凯厄图尔国家公园"
+   ],
+   "wiki": "Kaieteur National Park",
+   "lat": 5.17,
+   "lon": -59.48,
+   "d": [
+    "Cloudy forest around the falls, home of tiny golden frogs living in giant bromeliads.",
+    "瀑布周围雾气缭绕的森林，巨型凤梨科植物中栖息着小金蛙。"
+   ]
+  },
+  {
+   "n": [
+    "Iwokrama Forest",
+    "伊沃克拉马森林"
+   ],
+   "wiki": "Iwokrama Forest",
+   "lat": 4.4,
+   "lon": -58.8,
+   "d": [
+    "Nearly one million acres given to research and sustainable use in 1996.",
+    "近一百万英亩森林，1996年起用于科研和可持续利用。"
+   ]
+  },
+  {
+   "n": [
+    "Kanuku Mountains Protected Area",
+    "卡努库山保护区"
+   ],
+   "wiki": "Kanuku Mountains",
+   "lat": 3.2,
+   "lon": -59.4,
+   "d": [
+    "Forested mountains rich in birds and mammals beside the savanna.",
+    "紧邻草原的森林山地，鸟类和哺乳动物丰富。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Hoatzin",
+    "麝雉"
+   ],
+   "wiki": "Hoatzin",
+   "d": [
+    "The national bird, locally the Canje pheasant, whose chicks have claws on their wings.",
+    "国鸟，当地称坎杰雉，雏鸟翅上有爪。"
+   ]
+  },
+  {
+   "n": [
+    "Giant otter",
+    "巨獭"
+   ],
+   "wiki": "Giant otter",
+   "d": [
+    "A river hunter up to about 1.8 m long.",
+    "河中猎手，体长可达约1.8米。"
+   ]
+  },
+  {
+   "n": [
+    "Harpy eagle",
+    "角雕"
+   ],
+   "wiki": "Harpy eagle",
+   "d": [
+    "One of the world's most powerful eagles, hunting sloths and monkeys in the canopy.",
+    "世界上最强壮的鹰类之一，在树冠层捕食树懒和猴子。"
+   ]
+  },
+  {
+   "n": [
+    "Arapaima",
+    "巨骨舌鱼"
+   ],
+   "wiki": "Arapaima",
+   "d": [
+    "A giant air-breathing fish of the Rupununi rivers.",
+    "鲁普努尼河流中的巨型呼吸空气鱼类。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Cuffy",
+    "库菲"
+   ],
+   "wiki": "Cuffy (person)",
+   "cat": "leader",
+   "life": "d. 1763",
+   "d": [
+    "Leader of the Berbice uprising and a national hero.",
+    "伯比斯起义领袖，民族英雄。"
+   ]
+  },
+  {
+   "n": [
+    "Cheddi Jagan",
+    "切迪·贾根"
+   ],
+   "wiki": "Cheddi Jagan",
+   "cat": "leader",
+   "life": "1918-1997",
+   "d": [
+    "Independence-era politician, premier and later president.",
+    "独立时期政治家，曾任总理，后任总统。"
+   ]
+  },
+  {
+   "n": [
+    "Forbes Burnham",
+    "福布斯·伯纳姆"
+   ],
+   "wiki": "Forbes Burnham",
+   "cat": "leader",
+   "life": "1923-1985",
+   "d": [
+    "Led the country to independence and governed until his death.",
+    "带领国家走向独立，执政至去世。"
+   ]
+  },
+  {
+   "n": [
+    "Walter Rodney",
+    "沃尔特·罗德尼"
+   ],
+   "wiki": "Walter Rodney",
+   "cat": "thought",
+   "life": "1942-1980",
+   "d": [
+    "Historian and activist who wrote How Europe Underdeveloped Africa.",
+    "历史学家、活动家，著有《欧洲如何使非洲欠发达》。"
+   ]
+  },
+  {
+   "n": [
+    "Wilson Harris",
+    "威尔逊·哈里斯"
+   ],
+   "wiki": "Wilson Harris",
+   "cat": "arts",
+   "life": "1921-2018",
+   "d": [
+    "Novelist of Palace of the Peacock.",
+    "小说家，著有《孔雀宫》。"
+   ]
+  },
+  {
+   "n": [
+    "Martin Carter",
+    "马丁·卡特"
+   ],
+   "wiki": "Martin Carter (poet)",
+   "cat": "arts",
+   "life": "1927-1997",
+   "d": [
+    "Poet whose Poems of Resistance spoke for the freedom movement.",
+    "诗人，《抵抗诗篇》为自由运动发声。"
+   ]
+  },
+  {
+   "n": [
+    "Clive Lloyd",
+    "克莱夫·劳埃德"
+   ],
+   "wiki": "Clive Lloyd",
+   "cat": "sport",
+   "life": "b. 1944",
+   "d": [
+    "Cricketer who captained the West Indies to World Cup wins in 1975 and 1979.",
+    "板球运动员，率西印度群岛队赢得1975年和1979年世界杯。"
+   ]
+  },
+  {
+   "n": [
+    "Shivnarine Chanderpaul",
+    "希夫纳林·钱德保罗"
+   ],
+   "wiki": "Shivnarine Chanderpaul",
+   "cat": "sport",
+   "life": "b. 1974",
+   "d": [
+    "Batsman who scored more than 11,000 Test runs for the West Indies.",
+    "板球击球手，为西印度群岛队在测试赛中得分逾1.1万。"
+   ]
+  }
+ ],
+ "intro": [
+  "Guyana is the only South American country with English as its official language, and it feels as Caribbean as it does continental. Most people live on a narrow, low-lying coast protected by sea walls, while rainforest and savanna cover the interior. Indo-Guyanese, Afro-Guyanese, Indigenous and other communities share its food, festivals and cricket, and offshore oil is changing the economy fast.",
+  "圭亚那是南美洲唯一以英语为官方语言的国家，兼具加勒比与大陆风情。大多数人居住在由海堤保护的狭窄低洼海岸，内陆则遍布雨林和稀树草原。印度裔、非洲裔、原住民等族群共享美食、节庆和板球文化，近海石油正迅速改变该国经济。"
+ ],
+ "politics": {
+  "system": [
+   "A republic in which the president, both head of state and head of government, comes from the list winning most votes in elections to the 65-seat National Assembly. Terms last up to five years, and a president may serve two.",
+   "共和制国家，总统兼任国家元首和政府首脑，由65席国民议会选举中得票最多的名单产生。任期最长五年，最多两任。"
+  ],
+  "relations": [
+   "A member of the UN, the Commonwealth and CARICOM, whose headquarters are in Georgetown. Venezuela claims the Essequibo region, about two-thirds of the country, which Guyana administers and regards as its own under the 1899 award.",
+   "联合国、英联邦和加勒比共同体成员，后者总部设在乔治敦。委内瑞拉对约占圭亚那国土三分之二的埃塞奎博地区提出主权要求；该地区由圭亚那管辖，圭亚那依据1899年裁决认定其为本国领土。"
+  ],
+  "challenges": [
+   "Key issues are sharing oil wealth fairly, avoiding dependence on one export, protecting a coast below high-tide level and easing long-standing ethnic voting patterns.",
+   "主要问题包括公平分配石油财富、避免依赖单一出口、保护低于高潮位的海岸，以及缓和长期按族群投票的格局。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "People greet each other with good morning or good afternoon before any request. Religious holidays of Christians, Hindus and Muslims are shared by neighbours of all faiths.",
+   "提出请求前先道早安或午安。基督教、印度教和伊斯兰教的节日由各信仰的邻里共同庆祝。"
+  ],
+  "education": [
+   "Public schooling is free from nursery to secondary level, and tuition at the University of Guyana is now covered by the state. Reaching villages in the interior is difficult.",
+   "从幼儿园到中学公立教育免费，圭亚那大学学费如今也由国家承担。为内陆村庄提供教育较为困难。"
+  ],
+  "health": [
+   "Public hospitals and health centres are free, with the main hospital in Georgetown. Interior communities rely on health posts and medical flights, and many nurses have moved abroad.",
+   "公立医院和保健中心免费，主要医院在乔治敦。内陆社区依靠卫生站和医疗航班，许多护士移居国外。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Clothing is light and Western in style. Saris and shalwar kameez appear at Hindu and Muslim events, African prints at Emancipation Day, and feather headdresses at Indigenous celebrations.",
+   "日常穿轻便西式服装。印度教和穆斯林活动中可见纱丽和沙尔瓦卡米兹，解放日穿非洲印花布，原住民庆典则戴羽冠。"
+  ],
+  "architecture": [
+   "Georgetown is known for white wooden buildings on stilts with louvred windows, among them St George's Cathedral. The Umana Yana is a large thatched meeting house in Wai-Wai style.",
+   "乔治敦以架高的白色木构建筑和百叶窗闻名，圣乔治大教堂即为代表。乌马纳亚纳是瓦伊瓦伊风格的大型茅草会堂。"
+  ],
+  "music": [
+   "Calypso, soca, reggae and chutney, an Indo-Caribbean dance music, fill parties. Masquerade bands with flutes and drums perform around Christmas.",
+   "卡利普索、索卡、雷鬼以及印度裔加勒比舞曲“酸辣酱音乐”（chutney）活跃于聚会。圣诞节前后有长笛和鼓伴奏的假面乐队表演。"
+  ],
+  "arts": [
+   "Writers such as Wilson Harris, Martin Carter and Edgar Mittelholzer are well known. Indigenous crafts include nibbi-vine furniture, balata figures and basketry.",
+   "著名作家有威尔逊·哈里斯、马丁·卡特和埃德加·米特尔霍尔策。原住民手工艺包括藤制家具、巴拉塔胶塑像和编篮。"
+  ],
+  "lifestyle": [
+   "Life centres on family, cricket, markets such as Stabroek, and evening limes, or relaxed gatherings, by the sea wall. Many families have relatives in New York, Toronto or London.",
+   "生活围绕家庭、板球和斯塔布鲁克等市场，傍晚人们在海堤旁悠闲聚会。许多家庭在纽约、多伦多或伦敦有亲属。"
+  ]
+ },
+ "ingredients": [
+  "Rice, cassava, coconut, plantain, split peas, fish, shrimp, chicken, wiri wiri peppers, thyme, curry spices and pineapple.",
+  "米、木薯、椰子、大蕉、豌豆瓣、鱼、虾、鸡肉、维里维里辣椒、百里香、咖喱香料和菠萝。"
+ ],
+ "cuisines": [
+  "Coastal cooking blends Indian curries, African one-pot dishes, Chinese fried rice and Portuguese garlic pork. In the interior, cassava bread, river fish and tuma pot, a peppery fish broth, are staples.",
+  "沿海饮食融合印度咖喱、非洲一锅炖、中式炒饭和葡式蒜香猪肉。内陆以木薯饼、河鱼和辣鱼汤“图马锅”为主食。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Rainforest covers most of the land, with mangroves on the coast, white-sand forest, tepui highlands and the seasonally flooded Rupununi savanna.",
+   "雨林覆盖大部分国土，沿海有红树林，另有白沙森林、平顶山高地和季节性泛滥的鲁普努尼草原。"
+  ],
+  "challenges": [
+   "Gold mining causes forest loss and mercury pollution. The low coast is exposed to sea-level rise, and offshore oil raises concerns about spills. The country sells carbon credits to fund forest protection.",
+   "采金造成毁林和汞污染。低洼海岸面临海平面上升威胁，近海石油也引发漏油担忧。该国通过出售碳信用为森林保护筹资。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "February to April and August to November are drier. Easter brings kite-flying on the coast and a rodeo in Lethem.",
+   "2月至4月和8月至11月较为干燥。复活节期间，沿海放风筝，莱瑟姆举行牛仔竞技。"
+  ],
+  "transport": [
+   "Cheddi Jagan airport near Georgetown has flights to North America and the Caribbean. Minibuses run along the coast; small planes, river boats and four-wheel drives are needed for the interior.",
+   "乔治敦附近的切迪·贾根机场有飞往北美和加勒比的航班。沿海有小巴，前往内陆则需小型飞机、河船和四驱车。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Georgetown: cathedral, market, museum and botanical gardens",
+    "乔治敦：大教堂、市场、博物馆和植物园"
+   ],
+   [
+    "3",
+    "Flight to Kaieteur Falls",
+    "飞往凯厄图尔瀑布"
+   ],
+   [
+    "4-6",
+    "Iwokrama rainforest and canopy walkway",
+    "伊沃克拉马雨林与树冠步道"
+   ],
+   [
+    "7-9",
+    "Rupununi savanna lodges and villages",
+    "鲁普努尼草原营地与村庄"
+   ],
+   [
+    "10",
+    "Essequibo River islands",
+    "埃塞奎博河诸岛"
+   ]
+  ],
+  "budget": [
+   60,
+   150,
+   320
+  ]
+ },
+ "zh": {
+  "climate": "热带气候；炎热潮湿，受东北信风调节；有两个雨季（5月至8月，11月至1月）",
+  "terrain": "大部分为起伏的高地；沿海为低平原；南部为稀树草原",
+  "highest": "罗赖马山的拉贝林托斯-德尔诺尔特 2,775米",
+  "lowest": "大西洋 0米",
+  "resources": "铝土矿、金、钻石、硬木木材、虾、鱼类",
+  "hazards": "雨季有山洪威胁",
+  "ethnic": "东印度裔39.8%，非洲裔29.3%，混血19.9%，原住民10.5%，其他0.5%（包括葡萄牙裔、华裔、白人）（2012年估计）",
+  "languages": "英语（官方）、圭亚那克里奥尔语、美洲原住民语言（包括加勒比语系和阿拉瓦克语系语言）、印度语言（包括加勒比印度斯坦语，为印地语方言）、汉语（2014年估计）",
+  "religions": "新教34.8%（五旬节派22.8%，基督复临安息日会5.4%，圣公会5.2%，循道会1.4%），印度教24.8%，其他基督教20.8%，罗马天主教7.1%，伊斯兰教6.8%，耶和华见证人1.3%，拉斯塔法里教0.5%，其他0.9%，无宗教3.1%（2012年估计）",
+  "govType": "议会制共和国",
+  "independence": "1966年5月26日（脱离英国）",
+  "holiday": "共和国日，2月23日（1970年）",
+  "symbols": "坎杰雉（麝雉）、美洲豹、王莲",
+  "colors": "红、黄、绿、黑、白",
+  "industries": "铝土矿、制糖、碾米、木材、纺织、金矿开采",
+  "agri": "水稻、甘蔗、大蕉、木薯、木瓜、南瓜、鸡肉、牛奶、姜、茄子（2023年）",
+  "expGoods": "原油、铁路货运集装箱、黄金、船舶、大米（2023年）",
+  "impGoods": "成品油、船舶、工程车辆、挖掘机械、汽车（2023年）",
+  "expPartners": "美国20%，特立尼达和多巴哥11%，荷兰10%，新加坡10%，德国7%（2023年）",
+  "impPartners": "美国28%，中国13%，特立尼达和多巴哥11%，巴西5%，巴哈马4%（2023年）",
+  "envIssues": "污水及农业/工业化学品造成的水污染；森林砍伐",
+  "overview": "以油气为驱动的南美小型出口经济体；利用大面积森林获取碳信用抵消以鼓励保护；金融部门不断加强；铝土矿和黄金资源丰富"
+ },
+ "unescoZh": {}
+}

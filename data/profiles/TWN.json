@@ -1,0 +1,641 @@
+{
+ "iso3": "TWN",
+ "intro": [
+  "Taiwan is a mountainous island in the western Pacific, with smaller islands including Penghu, Kinmen and Matsu under the same administration. It has its own elected government, while its political status is disputed. Indigenous Austronesian cultures, Chinese traditions, Japanese-era influences and modern high-tech industry meet here, along with famous night markets and steep, forested peaks.",
+  "台湾是西太平洋上的多山岛屿，同一行政当局还管辖澎湖、金门和马祖等岛屿。当地有自行选举产生的政府，其政治地位存在争议。南岛语系原住民文化、中华传统、日治时期影响与现代高科技产业在此交汇，还有著名的夜市和陡峭苍翠的山峰。"
+ ],
+ "history": [
+  [
+   "Thousands of years ago",
+   "Austronesian peoples",
+   "南岛语系族群",
+   "Indigenous communities developed on the island, which many linguists see as the starting point of Austronesian expansion.",
+   "原住民族群在岛上发展，许多语言学家认为这里是南岛语系扩散的起点。"
+  ],
+  [
+   "1624-1662",
+   "Dutch and Spanish outposts",
+   "荷兰与西班牙据点",
+   "The Dutch East India Company ruled from Tainan, while Spain held bases in the north from 1626 to 1642.",
+   "荷兰东印度公司以台南为据点统治，西班牙则在1626年至1642年占据北部。"
+  ],
+  [
+   "1662",
+   "Koxinga",
+   "郑成功",
+   "Ming loyalist Zheng Chenggong expelled the Dutch and set up a government in Tainan.",
+   "明朝遗臣郑成功驱逐荷兰人，在台南建立政权。"
+  ],
+  [
+   "1683-1895",
+   "Qing rule",
+   "清朝统治",
+   "The Qing dynasty annexed Taiwan, and migration from Fujian and Guangdong grew. It became a province in the 1880s.",
+   "清朝将台湾纳入版图，来自福建和广东的移民增加，19世纪80年代建省。"
+  ],
+  [
+   "1895-1945",
+   "Japanese rule",
+   "日本统治",
+   "China ceded Taiwan to Japan after the First Sino-Japanese War. Railways and industry expanded, and uprisings were suppressed.",
+   "甲午战争后，清朝将台湾割让给日本。铁路和工业得到发展，反抗遭到镇压。"
+  ],
+  [
+   "1945-1949",
+   "Republic of China administration",
+   "中华民国接管",
+   "The Republic of China took control in 1945. The 28 February 1947 uprising was violently put down, and the ROC government moved to Taipei in 1949 after the civil war.",
+   "1945年中华民国政府接管台湾。1947年二二八事件遭武力镇压；1949年国共内战后，中华民国政府迁至台北。"
+  ],
+  [
+   "1949-1987",
+   "Martial law and growth",
+   "戒严与经济起飞",
+   "Decades of martial law coincided with land reform and rapid export-led industrialisation.",
+   "数十年的戒严时期，同时推行土地改革并实现出口带动的快速工业化。"
+  ],
+  [
+   "1971",
+   "UN seat changes",
+   "联合国席位变更",
+   "UN General Assembly Resolution 2758 recognised the People's Republic of China as representing China at the UN.",
+   "联合国大会第2758号决议承认中华人民共和国为中国在联合国的代表。"
+  ],
+  [
+   "1987-2000",
+   "Democratisation",
+   "民主化",
+   "Martial law ended in 1987, the first direct presidential election was held in 1996, and power changed parties in 2000.",
+   "1987年解除戒严，1996年首次直接选举总统，2000年实现政党轮替。"
+  ],
+  [
+   "1999",
+   "Jiji earthquake",
+   "九二一大地震",
+   "A magnitude 7-plus earthquake on 21 September killed more than 2,000 people.",
+   "9月21日发生7级以上强震，造成两千多人死亡。"
+  ],
+  [
+   "2019-2024",
+   "Recent events",
+   "近年动态",
+   "Same-sex marriage was legalised in 2019. A 2024 election kept the same party in the presidency while no party won a legislative majority.",
+   "2019年同性婚姻合法化。2024年选举后总统仍由同一政党担任，立法机构则无政党过半。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Taiwan is governed under the constitution of the Republic of China as a semi-presidential democracy. Voters elect a president and a one-chamber Legislative Yuan; a premier heads the cabinet. Five branches, or yuans, share power.",
+   "台湾依据中华民国宪法施政，实行半总统制民主。选民选举总统和一院制立法院，行政院长领导内阁，权力由五院分掌。"
+  ],
+  "relations": [
+   "The People's Republic of China claims Taiwan as part of its territory; the government in Taipei rejects PRC rule. Taiwan is not a UN member and has formal ties with a small number of states, but takes part in the WTO and APEC and keeps broad unofficial relations.",
+   "中华人民共和国主张台湾是其领土的一部分；台北当局不接受中华人民共和国的管辖。台湾不是联合国会员，仅与少数国家有正式关系，但参加世贸组织和亚太经合组织，并保持广泛的非官方关系。"
+  ],
+  "challenges": [
+   "Cross-strait tension, military activity nearby and differing views at home on relations with Beijing dominate security debate. Energy imports, housing costs, low birth rates and party division are domestic concerns.",
+   "两岸紧张、周边军事活动以及岛内对与北京关系的不同看法主导安全议题。能源依赖进口、房价、低生育率和政党分歧是内部关切。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Remove shoes at home, give gifts with both hands and queue on public transport. Do not stand chopsticks upright in rice. Eating and drinking are banned on the Taipei Metro.",
+   "进屋脱鞋，双手送礼，乘车排队。勿将筷子直插饭中。台北捷运内禁止饮食。"
+  ],
+  "education": [
+   "Twelve years of basic education are provided, with nine compulsory. Competition is strong, attainment is high and lessons use Mandarin with local and indigenous language classes.",
+   "实行十二年基本教育，其中九年为义务教育。竞争激烈、教育程度高，以国语授课，并设有本土语言和原住民族语课程。"
+  ],
+  "health": [
+   "A single-payer National Health Insurance launched in 1995 covers nearly all residents with a smart card and low fees.",
+   "1995年推行的单一支付者全民健康保险几乎覆盖全体居民，凭健保卡就医，费用低廉。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Indigenous groups wear distinctive woven red, black and white garments with beads. Hakka blue shirts and floral cotton prints are other well-known styles.",
+   "原住民各族有独特的红、黑、白织布服饰和珠饰。客家蓝衫和花布也很有代表性。"
+  ],
+  "architecture": [
+   "Ornate southern Fujian-style temples, Japanese-era brick buildings, slate indigenous houses and towers such as Taipei 101 stand side by side.",
+   "闽南风格的华丽庙宇、日治时期砖造建筑、原住民石板屋与台北101等高楼并存。"
+  ],
+  "music": [
+   "Nanguan and beiguan ensembles, Taiwanese opera and indigenous polyphonic singing are heritage forms. Mandopop has long had a hub in Taipei.",
+   "南管、北管、歌仔戏和原住民多声部合唱是传统艺术。台北长期是华语流行音乐中心。"
+  ],
+  "arts": [
+   "Glove puppetry, wood carving, Yingge ceramics and calligraphy are popular. New Taiwanese Cinema brought directors international recognition.",
+   "布袋戏、木雕、莺歌陶瓷和书法广受喜爱。台湾新电影使多位导演获得国际认可。"
+  ],
+  "lifestyle": [
+   "Breakfast shops, tea drinks, convenience stores and night markets are part of the daily rhythm. Hot springs, cycling and hiking are popular escapes.",
+   "早餐店、手摇茶饮、便利店和夜市是日常节奏的一部分。泡温泉、骑车和登山是热门休闲。"
+  ]
+ },
+ "festivals": [
+  [
+   "Lunar New Year",
+   "春节",
+   0,
+   "Family reunions, red envelopes and temple visits, followed by the Lantern Festival.",
+   "全家团圆、发红包、到庙里上香，随后是元宵节。",
+   "Chinese New Year"
+  ],
+  [
+   "Pingxi Sky Lantern Festival",
+   "平溪天灯节",
+   2,
+   "Lanterns carrying wishes rise over Pingxi around the Lantern Festival.",
+   "元宵节前后，写满愿望的天灯从平溪升空。",
+   "Sky lantern"
+  ],
+  [
+   "Dragon Boat Festival",
+   "端午节",
+   0,
+   "Boat races and sticky rice dumplings on the fifth day of the fifth lunar month.",
+   "农历五月初五，赛龙舟、吃粽子。",
+   "Dragon Boat Festival"
+  ],
+  [
+   "Amis Harvest Festival",
+   "阿美族丰年祭",
+   8,
+   "Indigenous villages on the east coast hold dances and rites in July and August.",
+   "7至8月，东海岸原住民部落举行歌舞和祭仪。",
+   "Amis people"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Beef noodle soup",
+    "牛肉面"
+   ],
+   "wiki": "Beef noodle soup",
+   "type": "dish",
+   "d": [
+    "Braised beef and wheat noodles in rich soy or clear broth.",
+    "红烧或清炖汤底配炖牛肉和面条。"
+   ]
+  },
+  {
+   "n": [
+    "Lu rou fan",
+    "卤肉饭"
+   ],
+   "wiki": "Minced pork rice",
+   "type": "dish",
+   "d": [
+    "Rice topped with soy-braised minced pork.",
+    "米饭浇上酱油卤制的肉燥。"
+   ]
+  },
+  {
+   "n": [
+    "Oyster omelette",
+    "蚵仔煎"
+   ],
+   "wiki": "Oyster omelette",
+   "type": "street",
+   "d": [
+    "Small oysters, egg and starch fried on a hot plate with sweet-savoury sauce.",
+    "小牡蛎、鸡蛋与地瓜粉浆在铁板上煎制，淋甜咸酱汁。"
+   ]
+  },
+  {
+   "n": [
+    "Stinky tofu",
+    "臭豆腐"
+   ],
+   "wiki": "Stinky tofu",
+   "type": "street",
+   "d": [
+    "Fermented tofu, often deep-fried and served with pickled cabbage.",
+    "发酵豆腐，常油炸后配泡菜。"
+   ]
+  },
+  {
+   "n": [
+    "Pineapple cake",
+    "凤梨酥"
+   ],
+   "wiki": "Pineapple cake",
+   "type": "sweet",
+   "d": [
+    "Buttery pastry with pineapple or winter-melon filling, a popular gift.",
+    "奶香酥皮包裹凤梨或冬瓜馅，是热门伴手礼。"
+   ]
+  },
+  {
+   "n": [
+    "Bubble tea",
+    "珍珠奶茶"
+   ],
+   "wiki": "Bubble tea",
+   "type": "drink",
+   "d": [
+    "Milk tea with chewy tapioca pearls, created in Taiwan in the 1980s.",
+    "加入弹牙粉圆的奶茶，20世纪80年代诞生于台湾。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, pork, seafood, soy sauce, basil, garlic, fried shallots, sweet potato, bamboo shoots, tea and tropical fruit.",
+  "大米、猪肉、海鲜、酱油、九层塔、大蒜、油葱酥、番薯、竹笋、茶和热带水果。"
+ ],
+ "cuisines": [
+  "Tainan food is slightly sweet and full of traditional snacks. Hakka cooking favours preserved and salty flavours, indigenous dishes use millet, game and mountain pepper, and Taipei gathers cuisines from across China.",
+  "台南口味偏甜，传统小吃丰富；客家菜偏爱腌渍咸香；原住民菜用小米、野味和马告；台北则汇集中国各地菜系。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Taipei 101",
+    "台北101"
+   ],
+   "wiki": "Taipei 101",
+   "lat": 25.0336,
+   "lon": 121.5646,
+   "d": [
+    "The world's tallest building from 2004 to 2010, with a giant damper that steadies it.",
+    "2004年至2010年为世界最高建筑，内有巨型阻尼器保持稳定。"
+   ]
+  },
+  {
+   "n": [
+    "National Palace Museum",
+    "台北故宫博物院"
+   ],
+   "wiki": "National Palace Museum",
+   "lat": 25.1024,
+   "lon": 121.5485,
+   "d": [
+    "One of the richest collections of Chinese imperial art.",
+    "中国皇家艺术收藏最丰富的博物馆之一。"
+   ]
+  },
+  {
+   "n": [
+    "Sun Moon Lake",
+    "日月潭"
+   ],
+   "wiki": "Sun Moon Lake",
+   "lat": 23.866,
+   "lon": 120.915,
+   "d": [
+    "A mountain lake ringed by temples and cycle paths, home of the Thao people.",
+    "环绕庙宇和自行车道的高山湖泊，是邵族的家园。"
+   ]
+  },
+  {
+   "n": [
+    "Taroko Gorge",
+    "太鲁阁峡谷"
+   ],
+   "wiki": "Taroko Gorge",
+   "lat": 24.158,
+   "lon": 121.622,
+   "d": [
+    "Marble cliffs cut by the Liwu River; access has been limited since the April 2024 earthquake.",
+    "立雾溪切割而成的大理石峡谷；2024年4月地震后开放受限。"
+   ]
+  },
+  {
+   "n": [
+    "Jiufen",
+    "九份"
+   ],
+   "wiki": "Jiufen",
+   "lat": 25.1097,
+   "lon": 121.845,
+   "d": [
+    "A former gold-mining town with lantern-lit stairways above the sea.",
+    "昔日金矿山城，灯笼阶梯俯瞰大海。"
+   ]
+  },
+  {
+   "n": [
+    "Fo Guang Shan Buddha Museum",
+    "佛光山佛陀纪念馆"
+   ],
+   "wiki": "Fo Guang Shan Buddha Museum",
+   "lat": 22.757,
+   "lon": 120.44,
+   "d": [
+    "A vast Buddhist complex near Kaohsiung with a giant seated Buddha.",
+    "高雄附近的大型佛教建筑群，有巨型坐佛。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Orchid Island",
+    "兰屿"
+   ],
+   "wiki": "Orchid Island",
+   "lat": 22.05,
+   "lon": 121.55,
+   "d": [
+    "Island home of the Tao people, known for flying-fish traditions and painted boats.",
+    "达悟族的岛屿家园，以飞鱼文化和彩绘拼板舟闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Lukang",
+    "鹿港"
+   ],
+   "wiki": "Lukang, Changhua",
+   "lat": 24.057,
+   "lon": 120.434,
+   "d": [
+    "An old port town of temples, lanes and craft workshops.",
+    "古老港镇，保存庙宇、巷弄和工艺作坊。"
+   ]
+  },
+  {
+   "n": [
+    "Penghu",
+    "澎湖"
+   ],
+   "wiki": "Penghu",
+   "lat": 23.57,
+   "lon": 119.58,
+   "d": [
+    "Basalt islands with fishing villages, stone weirs and beaches.",
+    "玄武岩群岛，有渔村、石沪和海滩。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "October to April is cooler; March-May and October-November are ideal. Typhoons are most likely from July to September.",
+   "10月至次年4月较凉爽，3至5月和10至11月最理想。台风多发于7至9月。"
+  ],
+  "transport": [
+   "Fly to Taoyuan, Songshan or Kaohsiung. High-speed rail links Taipei and Kaohsiung in under two hours; an island-wide railway and EasyCard make travel simple.",
+   "可飞抵桃园、松山或高雄。高铁不到两小时连接台北与高雄；环岛铁路和悠游卡使出行便捷。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Taipei, Jiufen and Yehliu",
+    "台北、九份与野柳"
+   ],
+   [
+    "4-5",
+    "Hualien and the east coast",
+    "花莲与东海岸"
+   ],
+   [
+    "6-7",
+    "Kaohsiung and Tainan",
+    "高雄与台南"
+   ],
+   [
+    "8-10",
+    "Alishan and Sun Moon Lake, return to Taipei",
+    "阿里山与日月潭，返回台北"
+   ]
+  ],
+  "budget": [
+   45,
+   110,
+   260
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Formosan black bear",
+    "台湾黑熊"
+   ],
+   "wiki": "Formosan black bear",
+   "d": [
+    "An endemic bear with a pale V on its chest.",
+    "胸前有浅色V形斑的特有亚种。"
+   ]
+  },
+  {
+   "n": [
+    "Formosan sika deer",
+    "台湾梅花鹿"
+   ],
+   "wiki": "Formosan sika deer",
+   "d": [
+    "Reintroduced in Kenting after disappearing from the wild.",
+    "野外消失后在垦丁重新引入。"
+   ]
+  },
+  {
+   "n": [
+    "Taiwan blue magpie",
+    "台湾蓝鹊"
+   ],
+   "wiki": "Taiwan blue magpie",
+   "d": [
+    "A brilliantly coloured endemic forest bird.",
+    "色彩艳丽的特有森林鸟类。"
+   ]
+  },
+  {
+   "n": [
+    "Formosan landlocked salmon",
+    "樱花钩吻鲑"
+   ],
+   "wiki": "Formosan landlocked salmon",
+   "d": [
+    "A rare cold-water fish surviving in high mountain streams.",
+    "残存于高山溪流的稀有冷水鱼。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Taroko National Park",
+    "太鲁阁国家公园"
+   ],
+   "wiki": "Taroko National Park",
+   "lat": 24.17,
+   "lon": 121.49,
+   "d": [
+    "Marble gorge and high peaks in the east; check which areas are open.",
+    "东部的大理石峡谷与高山；请留意开放区域。"
+   ]
+  },
+  {
+   "n": [
+    "Yushan National Park",
+    "玉山国家公园"
+   ],
+   "wiki": "Yushan National Park",
+   "lat": 23.47,
+   "lon": 120.957,
+   "d": [
+    "Protects the highest summit and rich forests.",
+    "保护最高峰及丰富森林。"
+   ]
+  },
+  {
+   "n": [
+    "Kenting National Park",
+    "垦丁国家公园"
+   ],
+   "wiki": "Kenting National Park",
+   "lat": 21.98,
+   "lon": 120.8,
+   "d": [
+    "Coral coast and tropical forest at the southern tip.",
+    "最南端的珊瑚海岸与热带森林。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Within a short distance the island rises from mangroves and coral reefs through subtropical forest to alpine conifers.",
+   "在很短的距离内，全岛从红树林和珊瑚礁上升，经亚热带森林直至高山针叶林。"
+  ],
+  "challenges": [
+   "Typhoons, landslides, coastal erosion and industrial air pollution are serious challenges. Habitat loss affects leopard cats, and reefs suffer from bleaching.",
+   "台风、山崩、海岸侵蚀和工业空气污染是严峻挑战。栖息地丧失影响石虎，珊瑚礁出现白化。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Koxinga",
+    "郑成功"
+   ],
+   "wiki": "Koxinga",
+   "cat": "leader",
+   "life": "1624-1662",
+   "d": [
+    "Ming loyalist commander who ended Dutch rule in Taiwan.",
+    "结束荷兰在台统治的明朝将领。"
+   ]
+  },
+  {
+   "n": [
+    "Mona Rudao",
+    "莫那·鲁道"
+   ],
+   "wiki": "Mona Rudao",
+   "cat": "leader",
+   "life": "c. 1880-1930",
+   "d": [
+    "Seediq leader of the 1930 Wushe uprising against Japanese rule.",
+    "赛德克族领袖，领导1930年反抗日本统治的雾社事件。"
+   ]
+  },
+  {
+   "n": [
+    "Chiang Wei-shui",
+    "蒋渭水"
+   ],
+   "wiki": "Chiang Wei-shui",
+   "cat": "leader",
+   "life": "1891-1931",
+   "d": [
+    "Doctor and social activist who founded the Taiwanese Cultural Association.",
+    "医生、社会运动家，创立台湾文化协会。"
+   ]
+  },
+  {
+   "n": [
+    "Chiang Kai-shek",
+    "蒋介石"
+   ],
+   "wiki": "Chiang Kai-shek",
+   "cat": "leader",
+   "life": "1887-1975",
+   "d": [
+    "Led the Republic of China government on Taiwan from 1949; his legacy is debated.",
+    "1949年起领导在台湾的中华民国政府，历史评价不一。"
+   ]
+  },
+  {
+   "n": [
+    "Teresa Teng",
+    "邓丽君"
+   ],
+   "wiki": "Teresa Teng",
+   "cat": "arts",
+   "life": "1953-1995",
+   "d": [
+    "Singer beloved across the Chinese-speaking world and beyond.",
+    "深受华语世界及其他地区喜爱的歌手。"
+   ]
+  },
+  {
+   "n": [
+    "Yuan T. Lee",
+    "李远哲"
+   ],
+   "wiki": "Yuan T. Lee",
+   "cat": "science",
+   "life": "b. 1936",
+   "d": [
+    "Chemist who shared the 1986 Nobel Prize.",
+    "化学家，1986年诺贝尔化学奖共同得主。"
+   ]
+  },
+  {
+   "n": [
+    "Ang Lee",
+    "李安"
+   ],
+   "wiki": "Ang Lee",
+   "cat": "arts",
+   "life": "b. 1954",
+   "d": [
+    "Oscar-winning director of Crouching Tiger, Hidden Dragon and Life of Pi.",
+    "奥斯卡获奖导演，作品有《卧虎藏龙》和《少年派的奇幻漂流》。"
+   ]
+  },
+  {
+   "n": [
+    "Tai Tzu-ying",
+    "戴资颖"
+   ],
+   "wiki": "Tai Tzu-ying",
+   "cat": "sport",
+   "life": "b. 1994",
+   "d": [
+    "Badminton player, former world number one and Olympic silver medallist.",
+    "羽毛球运动员，曾居世界第一，奥运银牌得主。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带海洋性气候；西南季风期间（6月至8月）为雨季；全年多云且云量持续广泛",
+  "terrain": "东部三分之二大部分为崎岖山地；西部为平坦至缓缓起伏的平原",
+  "resources": "少量煤炭、天然气、石灰石、大理石、石棉、可耕地",
+  "hazards": "地震；台风；火山活动：台湾东部的龟山岛（401米）是唯一有历史活动记录的火山，但已有数百年未喷发",
+  "ethnic": "汉族（包括约占台湾人口70%的河洛人、客家人，以及其他源自中国大陆的群体）95%以上，马来-波利尼西亚语系原住民族2.3%",
+  "languages": "国语（官方语言）、闽南语、客家话、约16种原住民族语言",
+  "religions": "佛教徒35.3%，道教徒33.2%，基督徒3.9%，民间信仰（包括儒教）约10%，无信仰或未说明18.2%（2005年估计）",
+  "govType": "半总统制共和国",
+  "holiday": "双十节（国庆日），10月10日（1911年）",
+  "symbols": "蓝底上带有12道光芒的白日",
+  "colors": "蓝色、白色、红色",
+  "industries": "电子、通信和信息技术产品、炼油、化工、纺织、钢铁、机械、水泥、食品加工、车辆、消费品、医药",
+  "agri": "大米、蔬菜、猪肉、鸡肉、卷心菜、牛奶、甘蔗、热带水果、菠萝、鸡蛋（2023年）",
+  "expGoods": "集成电路、机械零件、广播设备、计算机、塑料（2023年）",
+  "impGoods": "集成电路、原油、机械、天然气、煤炭（2023年）",
+  "expPartners": "中国20%、美国17%、香港13%、新加坡9%、日本7%（2023年）",
+  "impPartners": "中国21%、日本13%、美国11%、韩国9%、澳大利亚5%（2023年）",
+  "envIssues": "空气污染；工业排放和未处理污水造成的水污染；饮用水源污染；濒危物种贸易；低放射性废物处置",
+  "overview": "东亚高收入经济体；拥有最先进的计算机芯片制造业；中国日益增加的干预威胁市场能力；最低工资上涨；长期存在的区域社会经济不平等",
+  "highest": "玉山 3,952米",
+  "lowest": "南海 0米"
+ },
+ "unescoZh": {},
+ "video": {
+  "id": "MGD-dzcqYZ0",
+  "title": "Taiwan Travel Documentary 🇹🇼 - Our Entire 5-Day Getaway! - YouTube"
+ }
+}

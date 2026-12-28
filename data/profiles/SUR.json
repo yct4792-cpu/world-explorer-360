@@ -1,0 +1,618 @@
+{
+ "iso3": "SUR",
+ "video": {
+  "id": "IB8Denfa3o0",
+  "title": "SURINAME: Hidden Rainforests, River Villages and Colonial Streets"
+ },
+ "history": [
+  [
+   "before 1600",
+   "Indigenous homelands",
+   "原住民家园",
+   "Arawak (Lokono), Carib (Kalina) and other peoples lived along the coast and rivers.",
+   "阿拉瓦克人（洛科诺）、加勒比人（卡利纳）等民族沿海岸和河流而居。"
+  ],
+  [
+   "1650-1667",
+   "English then Dutch",
+   "从英国到荷兰",
+   "English planters settled in 1650. In 1667 the Treaty of Breda left Suriname to the Dutch and New Amsterdam, now New York, to the English.",
+   "英国种植园主于1650年定居。1667年《布雷达条约》使苏里南归荷兰，新阿姆斯特丹（今纽约）归英国。"
+  ],
+  [
+   "1760-1767",
+   "Maroon peace treaties",
+   "马龙人和平条约",
+   "Communities of people who had escaped slavery, such as the Ndyuka and Saamaka, won treaties recognising their freedom.",
+   "恩久卡、萨拉马卡等由逃离奴役者组成的社群，迫使殖民当局签约承认其自由。"
+  ],
+  [
+   "1863",
+   "Slavery abolished",
+   "废除奴隶制",
+   "Emancipation came on 1 July 1863, but freed people had to work under contract for ten more years.",
+   "1863年7月1日宣布解放，但获释者仍须按合同再劳动十年。"
+  ],
+  [
+   "1873-1939",
+   "Workers from Asia",
+   "亚洲劳工到来",
+   "Indentured workers arrived from British India from 1873 and from Java from 1890, following earlier Chinese arrivals.",
+   "继早先的中国劳工之后，1873年起有英属印度契约劳工到来，1890年起又有爪哇劳工。"
+  ],
+  [
+   "1954",
+   "Self-government",
+   "自治",
+   "Suriname became a self-governing part of the Kingdom of the Netherlands.",
+   "苏里南成为荷兰王国内的自治部分。"
+  ],
+  [
+   "1975",
+   "Independence",
+   "独立",
+   "Independence came on 25 November. Many people moved to the Netherlands around this time.",
+   "11月25日独立，此前后许多人移居荷兰。"
+  ],
+  [
+   "1980-1992",
+   "Coups and civil war",
+   "政变与内战",
+   "Sergeants led by Dési Bouterse seized power in 1980. Fifteen critics were killed in December 1982, and a war in the interior lasted from 1986 to 1992.",
+   "1980年，德西·鲍特瑟领导的军士夺权。1982年12月，15名批评者遇害；1986至1992年内陆爆发战争。"
+  ],
+  [
+   "2010-2020",
+   "Bouterse as elected president",
+   "鲍特瑟当选总统",
+   "Bouterse returned as elected president. In 2023 his conviction for the 1982 killings was confirmed; he died in 2024.",
+   "鲍特瑟经选举重返总统职位。2023年，法院维持其对1982年杀戮事件的有罪判决；他于2024年去世。"
+  ],
+  [
+   "2020s",
+   "Debt and offshore oil",
+   "债务与近海石油",
+   "The country restructured its debt under an IMF programme, and a large offshore oil project was approved in 2024.",
+   "该国在国际货币基金组织计划下重组债务，2024年批准大型近海石油项目。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Keti Koti",
+   "凯蒂科蒂节",
+   7,
+   "On 1 July, chains are broken: people in koto dress celebrate the end of slavery.",
+   "7月1日意为“挣断锁链”，人们身穿科托服饰庆祝奴隶制终结。",
+   "Keti Koti"
+  ],
+  [
+   "Holi Phagwa",
+   "洒红节",
+   3,
+   "A national holiday when people of every background throw coloured powder.",
+   "全国公共假日，各族群民众互洒彩粉。",
+   "Holi"
+  ],
+  [
+   "Independence Day (Srefidensi)",
+   "独立日",
+   11,
+   "Parades and concerts on 25 November.",
+   "11月25日举行阅兵和音乐会。",
+   "Independence Day (Suriname)"
+  ],
+  [
+   "Owru Yari",
+   "除夕庆典",
+   12,
+   "Long strings of firecrackers and street parties see out the old year in Paramaribo.",
+   "帕拉马里博以长串鞭炮和街头派对辞旧迎新。",
+   "Culture of Suriname"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Pom",
+    "波姆"
+   ],
+   "wiki": "Pom (dish)",
+   "type": "dish",
+   "d": [
+    "An oven dish of chicken and grated tayer root with citrus; no birthday is complete without it.",
+    "鸡肉与磨碎的芋类根茎加柑橘汁烤制，生日聚会必不可少。"
+   ]
+  },
+  {
+   "n": [
+    "Roti",
+    "印度薄饼卷"
+   ],
+   "wiki": "Roti",
+   "type": "dish",
+   "d": [
+    "Flatbread with curried chicken, potato and long beans, brought by Indian workers.",
+    "印度劳工带来的薄饼，配咖喱鸡、土豆和长豆角。"
+   ]
+  },
+  {
+   "n": [
+    "Bara",
+    "炸豆饼"
+   ],
+   "wiki": "Vada (food)",
+   "type": "street",
+   "d": [
+    "A savoury fritter of lentil flour and leaves with chutney.",
+    "用豆粉和菜叶炸成的咸点，配酸辣酱。"
+   ]
+  },
+  {
+   "n": [
+    "Saoto soup",
+    "爪哇鸡丝汤"
+   ],
+   "wiki": "Soto (food)",
+   "type": "street",
+   "d": [
+    "Javanese-Surinamese chicken broth with bean sprouts, egg and crisp potato.",
+    "爪哇裔的鸡汤，加豆芽、鸡蛋和脆薯丝。"
+   ]
+  },
+  {
+   "n": [
+    "Moksi alesi",
+    "什锦饭"
+   ],
+   "wiki": "Moksi alesi",
+   "type": "dish",
+   "d": [
+    "Mixed rice cooked with beans, salted meat, shrimp or fish.",
+    "米饭与豆类、咸肉、虾或鱼同煮。"
+   ]
+  },
+  {
+   "n": [
+    "Bojo",
+    "椰子木薯糕"
+   ],
+   "wiki": "Bojo",
+   "type": "sweet",
+   "d": [
+    "A flourless cake of cassava and coconut.",
+    "不用面粉，以木薯和椰子制成的蛋糕。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Paramaribo Inner City",
+    "帕拉马里博老城"
+   ],
+   "wiki": "Paramaribo",
+   "lat": 5.826,
+   "lon": -55.15,
+   "d": [
+    "Dutch colonial timber streets along the Suriname River.",
+    "苏里南河畔的荷兰殖民时期木构街区。"
+   ]
+  },
+  {
+   "n": [
+    "Fort Zeelandia",
+    "泽兰迪亚堡"
+   ],
+   "wiki": "Fort Zeelandia (Paramaribo)",
+   "lat": 5.825,
+   "lon": -55.149,
+   "d": [
+    "A 17th-century fort that now houses the national museum.",
+    "17世纪要塞，现为国家博物馆。"
+   ]
+  },
+  {
+   "n": [
+    "Saint Peter and Paul Basilica",
+    "圣彼得和圣保罗大教堂"
+   ],
+   "wiki": "Cathedral-Basilica of St. Peter and St. Paul, Paramaribo",
+   "lat": 5.83,
+   "lon": -55.155,
+   "d": [
+    "A cathedral of unpainted cedar inside, opened in 1885.",
+    "内部为未上漆的雪松木，1885年启用。"
+   ]
+  },
+  {
+   "n": [
+    "Jodensavanne",
+    "约登萨瓦纳"
+   ],
+   "wiki": "Jodensavanne",
+   "lat": 5.43,
+   "lon": -54.98,
+   "d": [
+    "Remains of a Jewish plantation settlement founded in the 1680s, with a brick synagogue and cemeteries.",
+    "17世纪80年代建立的犹太种植园聚落遗址，有砖砌会堂和墓地。"
+   ]
+  },
+  {
+   "n": [
+    "Brokopondo Reservoir",
+    "布罗科蓬多水库"
+   ],
+   "wiki": "Brokopondo Reservoir",
+   "lat": 4.8,
+   "lon": -55.05,
+   "d": [
+    "A vast artificial lake with drowned trees, made in the 1960s for the Afobaka dam.",
+    "20世纪60年代为阿福巴卡大坝形成的广阔人工湖，水中矗立着枯树。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Galibi Nature Reserve",
+    "加利比自然保护区"
+   ],
+   "wiki": "Galibi Nature Reserve",
+   "lat": 5.75,
+   "lon": -54.0,
+   "d": [
+    "A beach where green and leatherback turtles nest from about February to August.",
+    "绿海龟和棱皮龟约2月至8月在此海滩产卵。"
+   ]
+  },
+  {
+   "n": [
+    "Commewijne plantations",
+    "科默韦讷种植园"
+   ],
+   "wiki": "Commewijne District",
+   "lat": 5.8,
+   "lon": -55.0,
+   "d": [
+    "Old sugar and coffee estates that are easily explored by bicycle and boat.",
+    "昔日的甘蔗和咖啡庄园，适合骑车和乘船游览。"
+   ]
+  },
+  {
+   "n": [
+    "Upper Suriname River villages",
+    "上苏里南河村落"
+   ],
+   "wiki": "Saramaka people",
+   "lat": 4.0,
+   "lon": -55.5,
+   "d": [
+    "Saamaka Maroon communities with riverside lodges, reached by dugout boat.",
+    "萨拉马卡马龙人社区，有河畔旅舍，需乘独木舟抵达。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Central Suriname Nature Reserve",
+    "中央苏里南自然保护区"
+   ],
+   "wiki": "Central Suriname Nature Reserve",
+   "lat": 4.0,
+   "lon": -56.5,
+   "d": [
+    "About 1.6 million hectares of untouched forest and granite domes.",
+    "约160万公顷未受干扰的森林和花岗岩穹丘。"
+   ]
+  },
+  {
+   "n": [
+    "Brownsberg Nature Park",
+    "布朗斯山自然公园"
+   ],
+   "wiki": "Brownsberg Nature Park",
+   "lat": 4.95,
+   "lon": -55.18,
+   "d": [
+    "A forest plateau with waterfalls and monkeys above Brokopondo lake.",
+    "布罗科蓬多湖上方的森林高原，有瀑布和猴群。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Guianan cock-of-the-rock",
+    "圭亚那动冠伞鸟"
+   ],
+   "wiki": "Guianan cock-of-the-rock",
+   "d": [
+    "Vivid orange males display on the forest floor.",
+    "雄鸟鲜橙色，在林间地面求偶炫耀。"
+   ]
+  },
+  {
+   "n": [
+    "Leatherback sea turtle",
+    "棱皮龟"
+   ],
+   "wiki": "Leatherback sea turtle",
+   "d": [
+    "The largest turtle on Earth nests on the eastern beaches.",
+    "地球上最大的海龟，在东部海滩产卵。"
+   ]
+  },
+  {
+   "n": [
+    "Blue poison dart frog",
+    "蓝箭毒蛙"
+   ],
+   "wiki": "Blue poison dart frog",
+   "d": [
+    "A bright blue frog from forest patches in the southern Sipaliwini savanna.",
+    "来自南部锡帕利维尼草原林块的亮蓝色小蛙。"
+   ]
+  },
+  {
+   "n": [
+    "Guiana dolphin",
+    "圭亚那白海豚"
+   ],
+   "wiki": "Guiana dolphin",
+   "d": [
+    "Seen in the river mouth near Paramaribo.",
+    "可在帕拉马里博附近河口看到。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Boni",
+    "博尼"
+   ],
+   "wiki": "Boni (guerrilla leader)",
+   "cat": "leader",
+   "life": "c. 1730-1793",
+   "d": [
+    "Maroon leader who fought the colonial army for years.",
+    "与殖民军长期作战的马龙人领袖。"
+   ]
+  },
+  {
+   "n": [
+    "Anton de Kom",
+    "安东·德科姆"
+   ],
+   "wiki": "Anton de Kom",
+   "cat": "thought",
+   "life": "1898-1945",
+   "d": [
+    "Anti-colonial writer of We Slaves of Suriname and member of the Dutch resistance.",
+    "反殖民作家，著有《我们苏里南的奴隶》，曾参加荷兰抵抗运动。"
+   ]
+  },
+  {
+   "n": [
+    "Johan Ferrier",
+    "约翰·费里尔"
+   ],
+   "wiki": "Johan Ferrier",
+   "cat": "leader",
+   "life": "1910-2010",
+   "d": [
+    "Last governor and first president of Suriname.",
+    "苏里南末任总督和首任总统。"
+   ]
+  },
+  {
+   "n": [
+    "Jan Ernst Matzeliger",
+    "扬·恩斯特·马策利格"
+   ],
+   "wiki": "Jan Ernst Matzeliger",
+   "cat": "science",
+   "life": "1852-1889",
+   "d": [
+    "Paramaribo-born inventor whose lasting machine transformed shoemaking in the US.",
+    "帕拉马里博出生的发明家，其绷帮机改变了美国制鞋业。"
+   ]
+  },
+  {
+   "n": [
+    "Cynthia McLeod",
+    "辛西娅·麦克劳德"
+   ],
+   "wiki": "Cynthia McLeod",
+   "cat": "arts",
+   "life": "b. 1936",
+   "d": [
+    "Historical novelist of The Cost of Sugar.",
+    "历史小说家，著有《糖的代价》。"
+   ]
+  },
+  {
+   "n": [
+    "Astrid Roemer",
+    "阿斯特丽德·罗默"
+   ],
+   "wiki": "Astrid Roemer",
+   "cat": "arts",
+   "life": "b. 1947",
+   "d": [
+    "Writer awarded the Dutch Literature Prize in 2021.",
+    "作家，2021年获荷兰语文学奖。"
+   ]
+  },
+  {
+   "n": [
+    "Anthony Nesty",
+    "安东尼·内斯蒂"
+   ],
+   "wiki": "Anthony Nesty",
+   "cat": "sport",
+   "life": "b. 1967",
+   "d": [
+    "Swimmer who won Suriname's first Olympic gold, in 1988.",
+    "游泳运动员，1988年夺得苏里南首枚奥运金牌。"
+   ]
+  },
+  {
+   "n": [
+    "Letitia Vriesde",
+    "莱蒂西娅·弗里斯德"
+   ],
+   "wiki": "Letitia Vriesde",
+   "cat": "sport",
+   "life": "b. 1964",
+   "d": [
+    "Middle-distance runner and world championship medallist.",
+    "中距离跑运动员，世锦赛奖牌得主。"
+   ]
+  }
+ ],
+ "intro": [
+  "Suriname, on the north-east shoulder of South America, is the continent's smallest sovereign state and one of the most forested countries in the world. Its people trace their roots to India, Africa, Java, China, Europe and the Indigenous nations of the Guianas. Dutch is the official language, Sranan Tongo the common one, and Paramaribo's wooden old town is a World Heritage site.",
+  "苏里南位于南美洲东北部，是该大洲面积最小的主权国家，也是世界森林覆盖率最高的国家之一。国民的祖先来自印度、非洲、爪哇、中国、欧洲以及圭亚那地区的原住民族。荷兰语为官方语言，苏里南汤加语为通用语，帕拉马里博的木构老城是世界遗产。"
+ ],
+ "politics": {
+  "system": [
+   "A republic with a 51-seat National Assembly elected every five years. The Assembly chooses the president by a two-thirds vote; if that fails, a wider People's Assembly decides. Coalitions between parties are normal.",
+   "共和制国家，51席的国民议会每五年选举一次。议会以三分之二多数选出总统，若未成功则由范围更广的联合人民大会决定。多党联合执政是常态。"
+  ],
+  "relations": [
+   "A member of the UN, CARICOM, the OAS and the Organisation of Islamic Cooperation, with close ties to the Netherlands. It has unresolved border claims with Guyana (the New River Triangle) and French Guiana.",
+   "联合国、加勒比共同体、美洲国家组织和伊斯兰合作组织成员，与荷兰关系密切。与圭亚那（新河三角地带）和法属圭亚那存在未决边界主张。"
+  ],
+  "challenges": [
+   "Priorities are repairing public finances, managing future oil income openly, limiting illegal gold mining and settling land rights for Indigenous and Maroon communities.",
+   "重点包括修复公共财政、透明管理未来石油收入、遏制非法采金，以及解决原住民和马龙社区的土地权利。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Shoes are often taken off at the door, and visitors are quickly offered food. A handshake is usual, with one to three cheek kisses among friends. A mosque and a synagogue stand side by side in Paramaribo, a symbol of tolerance.",
+   "进门常脱鞋，客人很快会受到饮食款待。通常握手，朋友间贴面吻一至三次。帕拉马里博的清真寺与犹太会堂比邻而立，象征宽容。"
+  ],
+  "education": [
+   "Schooling is in Dutch and largely free, with church-run schools beside state ones. The Anton de Kom University is the main university.",
+   "以荷兰语授课，大多免费，公立学校之外还有教会学校。安东·德科姆大学是主要高校。"
+  ],
+  "health": [
+   "A national insurance law covers basic care, and a medical mission serves interior villages by clinic and aircraft. Specialists are concentrated in Paramaribo.",
+   "国家保险法保障基本医疗，医疗传教机构通过诊所和飞机服务内陆村庄。专科医生集中在帕拉马里博。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The Creole koto, a wide pleated dress with a folded headscarf called angisa, can send messages through its folds. Saris, Javanese batik and Maroon pangi cloths are also worn.",
+   "克里奥尔妇女的宽褶长裙“科托”配折叠头巾“安吉萨”，折法可传达信息。纱丽、爪哇蜡染和马龙人的“潘吉”布也很常见。"
+  ],
+  "architecture": [
+   "Paramaribo's white timber houses on brick bases adapt Dutch design to the tropics. The Saint Peter and Paul Basilica is one of the largest wooden buildings in the Americas.",
+   "帕拉马里博的白色木屋建于砖基之上，使荷兰风格适应热带环境。圣彼得和圣保罗大教堂是美洲最大的木结构建筑之一。"
+  ],
+  "music": [
+   "Kaseko mixes African rhythm, brass and calypso; kawina is its older drum-led cousin. Baithak gana and Javanese gamelan belong to other communities.",
+   "卡塞科融合非洲节奏、铜管乐和卡利普索，更早的卡维纳以鼓乐为主。拜塔克歌谣和爪哇加麦兰则属于其他社群。"
+  ],
+  "arts": [
+   "Maroon woodcarving and patchwork are admired for their bold patterns. Anton de Kom, Astrid Roemer and Cynthia McLeod are leading writers.",
+   "马龙人的木雕和拼布以大胆图案受到赞赏。安东·德科姆、阿斯特丽德·罗默和辛西娅·麦克劳德是代表性作家。"
+  ],
+  "lifestyle": [
+   "Most people live on the coast around Paramaribo. Sunday outings to river resorts, songbird-singing contests and shared festivals of many faiths are typical.",
+   "大多数人居住在帕拉马里博周边沿海。周日到河边度假、鸣禽歌唱比赛以及共庆各宗教节日是当地特色。"
+  ]
+ },
+ "ingredients": [
+  "Rice, cassava, plantain, long beans, tayer, chicken, salted beef, shrimp, coconut, Madame Jeanette chilli, peanuts and citrus.",
+  "米、木薯、大蕉、长豆角、芋类根茎、鸡肉、咸牛肉、虾、椰子、珍妮特夫人辣椒、花生和柑橘。"
+ ],
+ "cuisines": [
+  "Creole one-pot dishes, Hindustani curries, Javanese noodles and satay, Chinese roast meats and Jewish-influenced baking are eaten by everyone. In the interior, cassava bread and river fish are staples.",
+  "克里奥尔一锅炖、印度斯坦咖喱、爪哇面食和沙爹、中式烧味以及受犹太影响的烘焙为全民共享。内陆以木薯饼和河鱼为主。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "More than 90% of the land is forest, with mangrove and mudflat coasts that feed millions of shorebirds, swamps, and savanna patches in the south.",
+   "90%以上国土为森林，沿海红树林和泥滩为数百万只滨鸟提供食物，另有沼泽，南部有零星草原。"
+  ],
+  "challenges": [
+   "Small-scale gold mining pollutes rivers with mercury and clears forest. Sea-level rise threatens the low coast, where most people live.",
+   "小规模采金造成汞污染和毁林。海平面上升威胁着大多数人居住的低洼海岸。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "February to April and August to early December are the drier seasons. August to November is best for the interior.",
+   "2月至4月和8月至12月初较干燥，8月至11月最适合前往内陆。"
+  ],
+  "transport": [
+   "Johan Adolf Pengel airport has flights from Amsterdam and the Caribbean. Minibuses and taxis serve the coast; small planes and boats reach the interior. Driving is on the left.",
+   "约翰·阿道夫·彭赫尔机场有来自阿姆斯特丹和加勒比的航班。沿海有小巴和出租车，内陆靠小型飞机和船只。车辆靠左行驶。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Paramaribo old town and markets",
+    "帕拉马里博老城与市场"
+   ],
+   [
+    "3",
+    "Commewijne plantations and dolphin trip",
+    "科默韦讷种植园与观豚游"
+   ],
+   [
+    "4-6",
+    "Upper Suriname River lodge",
+    "上苏里南河旅舍"
+   ],
+   [
+    "7",
+    "Brownsberg Nature Park",
+    "布朗斯山自然公园"
+   ],
+   [
+    "8-9",
+    "Galibi turtles in season, or Jodensavanne",
+    "应季赴加利比观海龟，或游约登萨瓦纳"
+   ]
+  ],
+  "budget": [
+   45,
+   100,
+   220
+  ]
+ },
+ "zh": {
+  "climate": "热带气候，受信风调节",
+  "terrain": "大部分为起伏丘陵；沿海平原狭窄，多沼泽",
+  "highest": "朱莉安娜峰 1,230米",
+  "lowest": "沿海平原某未命名地点 -2米",
+  "resources": "木材、水电、鱼类、高岭土、虾、铝土矿、金，以及少量镍、铜、铂、铁矿石",
+  "hazards": "洪水",
+  "ethnic": "印度斯坦人（当地也称“东印度人”，其祖先于19世纪后半叶从印度北部移居而来）27.4%，马龙人（其非洲祖先于17和18世纪作为奴隶被带到该国，后逃往内陆）21.7%，克里奥尔人（白人与黑人混血）15.7%，爪哇人13.7%，混血13.4%，其他7.6%，未说明0.6%（2012年估计）",
+  "languages": "荷兰语（官方）、英语（广泛使用）、苏里南汤加语（苏里南语，有时称“塔基-塔基”，是克里奥尔人和许多年轻人的母语）、加勒比印度斯坦语（印地语方言）、爪哇语",
+  "religions": "新教23.6%（包括福音派11.2%，摩拉维亚教会11.2%，归正宗0.7%，路德宗0.5%），印度教22.3%，罗马天主教21.6%，伊斯兰教13.8%，其他基督教3.2%，温蒂教1.8%，耶和华见证人1.2%，其他1.7%，无宗教7.5%，未说明3.2%（2012年估计）",
+  "govType": "总统制共和国",
+  "independence": "1975年11月25日（脱离荷兰）",
+  "holiday": "独立日，11月25日（1975年）",
+  "symbols": "王棕、法亚洛比花（龙船花）",
+  "colors": "绿、白、红、黄",
+  "industries": "金矿开采、石油、木材、食品加工、渔业",
+  "agri": "水稻、甘蔗、橙子、蔬菜、鸡肉、木薯、大蕉、菠萝、鸡蛋、柑橘类水果（2023年）",
+  "expGoods": "黄金、鱼类、成品油、木材、烟草（2023年）",
+  "impGoods": "成品油、船舶、挖掘机械、卡车、烟草（2023年）",
+  "expPartners": "瑞士49%，阿联酋28%，圭亚那5%，美国4%，法国3%（2023年）",
+  "impPartners": "美国22%，中国12%，荷兰11%，特立尼达和多巴哥9%，圭亚那8%（2023年）",
+  "envIssues": "森林砍伐；小规模采矿活动污染内陆水道",
+  "overview": "中高收入的南美经济体；实行新的浮动货币制度；重要的铝制品、黄金和油气出口国；有新的国际货币基金组织经济复苏与财政可持续计划；硬木产业存在争议"
+ },
+ "unescoZh": {
+  "1017": "苏里南中心自然保护区",
+  "940": "帕拉马里博内城历史区",
+  "1680": "约登萨瓦纳考古遗址：约登萨瓦纳定居点和卡西波拉溪墓地"
+ }
+}

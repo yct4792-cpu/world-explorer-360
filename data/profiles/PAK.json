@@ -1,0 +1,88 @@
+{
+"iso3":"PAK",
+"intro":["Pakistan stretches from the Arabian Sea to the Karakoram, where K2, the world's second-highest mountain, rises above vast glaciers. The Indus River waters its farmland and once nourished one of the earliest urban civilisations. One of the world's most populous countries, it brings together Punjabi, Pashtun, Sindhi, Baloch and many other cultures.","巴基斯坦从阿拉伯海一直延伸到喀喇昆仑山，世界第二高峰乔戈里峰耸立于广阔冰川之上。印度河灌溉着农田，也曾孕育世界最早的城市文明之一。作为世界人口大国之一，它汇聚了旁遮普、普什图、信德、俾路支等多种文化。"],
+"history":[
+["c. 7000 BCE","Mehrgarh","梅赫尔格尔","Farmers settled at Mehrgarh in Balochistan, one of the earliest known farming sites in South Asia.","农耕者定居于俾路支的梅赫尔格尔，这是南亚已知最早的农业遗址之一。"],
+["c. 2600-1900 BCE","Indus Valley Civilisation","印度河流域文明","Planned cities such as Mohenjo-daro and Harappa had drains, brick houses and a script that is still undeciphered.","摩亨佐-达罗和哈拉帕等规划城市拥有排水系统和砖房，其文字至今尚未破译。"],
+["c. 1st-5th century CE","Gandhara","犍陀罗","Under the Kushans and others, Taxila and the Peshawar valley became centres of Buddhist learning and Greco-Buddhist art.","在贵霜等政权统治下，塔克西拉和白沙瓦谷地成为佛教学术与希腊式佛教艺术的中心。"],
+["711-712","Arab conquest of Sindh","阿拉伯人征服信德","An Umayyad army under Muhammad ibn al-Qasim took Sindh, bringing it into the Islamic world.","倭马亚王朝将领穆罕默德·本·卡西姆率军占领信德，使其进入伊斯兰世界。"],
+["1526-1857","Mughal era","莫卧儿时代","Mughal emperors made Lahore one of their capitals and built its fort, gardens and mosques. Their power faded in the 18th century.","莫卧儿皇帝以拉合尔为都城之一，修建城堡、花园和清真寺。其势力在18世纪衰落。"],
+["1843-1849","British annexation","英国吞并","Britain annexed Sindh in 1843 and Punjab in 1849 after wars with local rulers.","英国与当地统治者交战后，于1843年吞并信德，1849年吞并旁遮普。"],
+["1947","Independence and Partition","独立与分治","Pakistan was created on 14 August 1947. Partition displaced millions and cost hundreds of thousands of lives or more.","1947年8月14日巴基斯坦建国。印巴分治使数百万人流离失所，数十万甚至更多人丧生。"],
+["1971","Separation of Bangladesh","孟加拉国独立","After a war in the east and conflict with India, East Pakistan became Bangladesh.","经历东部战争及与印度的冲突后，东巴基斯坦成为孟加拉国。"],
+["1973","Constitution","宪法","The current constitution set up a federal parliamentary system. It has been suspended and amended several times, including during military rule.","现行宪法确立联邦议会制，其间曾数次被中止和修订，包括军人执政时期。"],
+["1998","Nuclear tests","核试验","Pakistan carried out nuclear tests in May 1998, shortly after India's tests.","1998年5月，继印度核试验后不久，巴基斯坦进行了核试验。"],
+["2022","Severe floods","特大洪灾","Record monsoon rain flooded large areas, killed over 1,700 people and affected about 33 million.","破纪录的季风降雨淹没大片地区，1700多人遇难，约3300万人受灾。"]
+],
+"politics":{"system":["Pakistan is a federal parliamentary republic with four provinces and the capital territory. The prime minister heads the government; parliament consists of the National Assembly and the Senate, which with the provincial assemblies elect the president. The military has played a major role in public life and ruled directly during several periods.","巴基斯坦是联邦议会制共和国，由四个省和首都区组成。总理领导政府；议会由国民议会和参议院组成，与省议会共同选举总统。军方在公共事务中作用重大，并曾数度直接执政。"],
+"relations":["Pakistan belongs to the UN, the Commonwealth, SAARC, the Organisation of Islamic Cooperation and the Shanghai Cooperation Organisation. It has close ties with China, including the China-Pakistan Economic Corridor, and important links with the Gulf states, Turkey and the United States.","巴基斯坦是联合国、英联邦、南亚区域合作联盟、伊斯兰合作组织和上海合作组织成员。它与中国关系密切，包括中巴经济走廊，与海湾国家、土耳其和美国也有重要联系。"],
+"challenges":["Kashmir is claimed by both India and Pakistan and divided by a Line of Control; the two sides exchanged strikes in May 2025 before a ceasefire. Militancy, tensions with Afghanistan, debt, energy supply and climate disasters are further concerns.","印度和巴基斯坦均对克什米尔主张主权，该地区以控制线分隔；2025年5月双方互相打击，随后停火。武装活动、与阿富汗的紧张关系、债务、能源供应和气候灾害也是主要问题。"]},
+"society":{"customs":["Hospitality is a point of honour, and guests are usually offered tea. Dress modestly, use the right hand for eating, and let women offer a handshake first. Offices and shops adjust their hours in Ramadan.","好客是一种荣誉，客人通常会受到奉茶招待。着装应端庄，用右手进食，与女性握手应由对方先伸手。斋月期间办公和营业时间会调整。"],
+"education":["The constitution promises free education from age 5 to 16, but many children, especially rural girls, remain out of school. Public, private and religious schools operate side by side.","宪法保障5至16岁免费教育，但仍有许多儿童失学，尤其是农村女孩。公立、私立和宗教学校并存。"],
+"health":["Provinces run public hospitals and clinics, while private providers deliver much of the care. Lady Health Workers bring basic services to homes. Pakistan is one of the last countries where wild polio still circulates.","各省管理公立医院和诊所，私营机构提供大量医疗服务。“女性卫生工作者”将基本服务送到家庭。巴基斯坦是野生脊髓灰质炎病毒仍在传播的最后几个国家之一。"]},
+"culture":{"dress":["Shalwar kameez, a long shirt with loose trousers, is worn by men and women. Sindhi ajrak shawls, Pashtun pakol caps and Balochi embroidery show regional identity.","男女都穿沙瓦尔·卡米兹，即长衫配宽松裤。信德的阿吉拉克披巾、普什图的帕科尔帽和俾路支刺绣体现地方特色。"],
+"architecture":["Heritage ranges from Indus brick cities and Buddhist monasteries to Mughal mosques with tile and marble. Multan's blue-tiled shrines and the wooden forts of Hunza and Baltistan are distinctive.","建筑遗产从印度河砖城、佛教寺院到饰以瓷砖和大理石的莫卧儿清真寺。木尔坦的蓝釉陵墓以及罕萨和巴尔蒂斯坦的木构城堡独具特色。"],
+"music":["Qawwali, the devotional music of Sufi shrines, is known worldwide. Ghazal, folk songs, bhangra, the attan dance and the television series Coke Studio are also popular.","苏菲圣陵的虔诚音乐卡瓦利享誉世界。加扎勒、民歌、彭戈拉舞、阿坦舞和电视节目《可口可乐音乐工作室》也很受欢迎。"],
+"arts":["Urdu poetry has a wide audience, led by Iqbal and Faiz. Crafts include truck art, blue pottery, carpets, ajrak block printing and calligraphy.","乌尔都语诗歌广受喜爱，以伊克巴尔和法伊兹为代表。工艺包括卡车彩绘、蓝陶、地毯、阿吉拉克雕版印染和书法。"],
+"lifestyle":["Extended families, shared meals and sweet milky tea are part of daily life. Cricket is a national passion, played in streets and stadiums alike.","大家庭、共享餐食和香甜奶茶是日常生活的一部分。板球是全民热爱的运动，街头和体育场随处可见。"]},
+"festivals":[
+["Eid al-Fitr","开斋节",0,"Families mark the end of Ramadan with prayers, sweets such as sheer khurma, gifts and visits.","家人以祈祷、奶香椰枣粉丝等甜品、礼物和走访庆祝斋月结束。","Eid al-Fitr"],
+["Pakistan Day","巴基斯坦日",3,"23 March recalls the Lahore Resolution of 1940 and the first constitution of 1956.","3月23日纪念1940年拉合尔决议和1956年首部宪法。","Pakistan Day"],
+["Independence Day","独立日",8,"Flags, lights and patriotic songs fill the streets on 14 August.","8月14日，街头巷尾悬挂国旗、张灯结彩、高唱爱国歌曲。","Independence Day (Pakistan)"],
+["Chilam Joshi","奇拉姆·乔西节",5,"The Kalash people of Chitral welcome spring with dance, music and milk offerings.","吉德拉尔的卡拉什人以舞蹈、音乐和献奶迎接春天。","Chilam Joshi"]
+],
+"food":[
+{"n":["Biryani","印度香饭（比尔亚尼）"],"wiki":"Biryani","type":"dish","d":["Layered spiced rice with meat; the Sindhi and Karachi versions are especially hot and tangy.","香料米饭与肉层层叠焖，信德和卡拉奇风味尤为酸辣。"]},
+{"n":["Nihari","尼哈里炖牛肉"],"wiki":"Nihari","type":"dish","d":["Beef shank stewed overnight with spices, traditionally eaten for breakfast with naan.","牛腱加香料整夜慢炖，传统上配馕作早餐。"]},
+{"n":["Karahi","铁锅咖喱（卡拉希）"],"wiki":"Karahi","type":"dish","d":["Chicken or mutton cooked fast in a wok-like pan with tomatoes, ginger and green chillies.","鸡肉或羊肉在类似炒锅的铁锅中与番茄、姜和青椒快速烹制。"]},
+{"n":["Chapli kebab","恰普利烤肉饼"],"wiki":"Chapli kebab","type":"street","d":["A flat, spiced minced-meat patty from Peshawar, fried and served with naan.","来自白沙瓦的香料肉末扁饼，煎炸后配馕食用。"]},
+{"n":["Gol gappa","脆球（戈尔加帕）"],"wiki":"Panipuri","type":"street","d":["Crisp hollow shells filled with chickpeas, potato and tangy spiced water.","酥脆空心球，填入鹰嘴豆、土豆和酸辣香料水。"]},
+{"n":["Gajar ka halwa","胡萝卜甜糕"],"wiki":"Gajar ka halwa","type":"sweet","d":["A winter dessert of grated carrot slowly cooked with milk, sugar and nuts.","冬季甜品，胡萝卜丝加牛奶、糖和坚果慢煮而成。"]}
+],
+"ingredients":["Wheat, basmati rice, beef, mutton, chicken, lentils, yoghurt, ghee, onions, tomatoes, chilli, cumin and cardamom.","小麦、印度香米、牛肉、羊肉、鸡肉、扁豆、酸奶、酥油、洋葱、番茄、辣椒、孜然和小豆蔻。"],
+"cuisines":["Punjab favours rich gravies, tandoor breads and lassi, while Sindh is known for fish and spicy rice. Khyber Pakhtunkhwa and Balochistan prefer lightly spiced grilled meat such as sajji; the north uses apricots, buckwheat and noodles.","旁遮普偏爱浓郁酱汁、馕坑面饼和拉西；信德以鱼和辣味米饭闻名。开伯尔-普赫图赫瓦和俾路支喜爱“萨吉”等调味较淡的烤肉；北部则常用杏子、荞麦和面条。"],
+"landmarks":[
+{"n":["Mohenjo-daro","摩亨佐-达罗"],"wiki":"Mohenjo-daro","lat":27.329,"lon":68.139,"d":["Ruins of a planned Indus city with streets, drains and the Great Bath, over 4,000 years old.","4000多年前印度河文明的规划城市遗址，有街道、排水系统和大浴场。"]},
+{"n":["Badshahi Mosque","巴德夏希清真寺"],"wiki":"Badshahi Mosque","lat":31.588,"lon":74.3107,"d":["A vast red sandstone mosque in Lahore, completed under Aurangzeb in 1673.","位于拉合尔的宏伟红砂岩清真寺，1673年奥朗则布在位时建成。"]},
+{"n":["Lahore Fort","拉合尔古堡"],"wiki":"Lahore Fort","lat":31.588,"lon":74.315,"d":["Mughal citadel with palaces, gates and the mirrored Sheesh Mahal.","莫卧儿城堡，内有宫殿、城门和镶镜的镜宫。"]},
+{"n":["Faisal Mosque","费萨尔清真寺"],"wiki":"Faisal Mosque","lat":33.7299,"lon":73.0372,"d":["Islamabad's tent-shaped mosque, designed by the Turkish architect Vedat Dalokay.","伊斯兰堡的帐篷形清真寺，由土耳其建筑师韦达特·达洛卡伊设计。"]},
+{"n":["K2","乔戈里峰"],"wiki":"K2","lat":35.8825,"lon":76.5133,"d":["The world's second-highest peak, 8,611 m, reached by trekking the Baltoro Glacier.","世界第二高峰，海拔8611米，可沿巴尔托洛冰川徒步前往。"]},
+{"n":["Baltit Fort, Hunza","罕萨巴尔提特堡"],"wiki":"Baltit Fort","lat":36.3255,"lon":74.67,"d":["A former royal fort above Karimabad, facing the snow peak Rakaposhi.","俯瞰卡里马巴德的昔日王堡，面对拉卡波希雪峰。"]}
+],
+"gems":[
+{"n":["Hingol National Park","辛格尔国家公园"],"wiki":"Hingol National Park","lat":25.5,"lon":65.5,"d":["Mud volcanoes, wind-carved cliffs and the Hinglaj Mata Hindu shrine on the Makran coast.","莫克兰海岸上的泥火山、风蚀崖壁和印度教圣地辛格拉杰·玛塔神庙。"]},
+{"n":["Kalash Valleys","卡拉什谷地"],"wiki":"Kalash Valleys","lat":35.7,"lon":71.69,"d":["Three mountain valleys in Chitral, home to the Kalash people and their distinctive faith.","吉德拉尔的三条山谷，卡拉什人在此保持独特信仰。"]},
+{"n":["Derawar Fort","德拉瓦尔堡"],"wiki":"Derawar Fort","lat":28.768,"lon":71.334,"d":["Forty massive bastions rise from the Cholistan Desert.","四十座巨大棱堡耸立于乔利斯坦沙漠中。"]}
+],
+"travel":{"season":["October to March is best for the plains and coast; May to September suits the northern mountains. Check government travel advice, since some border and Balochistan areas are restricted or unsafe.","平原和沿海以10月至次年3月为佳；北部山区适合5月至9月。请查阅官方旅行建议，部分边境和俾路支地区受限或不安全。"],
+"transport":["International airports include Islamabad, Lahore and Karachi. Motorways and trains link the main cities; the Karakoram Highway runs north to the Chinese border.","国际机场包括伊斯兰堡、拉合尔和卡拉奇。高速公路和铁路连接主要城市，喀喇昆仑公路向北通往中国边境。"],
+"itinerary":[["1-3","Lahore: fort, Badshahi Mosque and food streets","拉合尔：古堡、巴德夏希清真寺和美食街"],["4-5","Islamabad and Taxila","伊斯兰堡与塔克西拉"],["6-10","Hunza Valley along the Karakoram Highway","沿喀喇昆仑公路游罕萨谷地"],["11-12","Skardu and Deosai (summer only)","斯卡都与德奥赛高原（仅夏季）"],["13-14","Return to Islamabad or fly to Karachi","返回伊斯兰堡或飞往卡拉奇"]],
+"budget":[25,60,170]},
+"wildlife":[
+{"n":["Markhor","捻角山羊"],"wiki":"Markhor","d":["The national animal, a wild goat with corkscrew horns that lives on steep slopes.","国兽，一种长有螺旋角的野山羊，栖息于陡坡。"]},
+{"n":["Indus river dolphin","印度河豚"],"wiki":"Indus river dolphin","d":["A nearly blind freshwater dolphin found mainly in the lower Indus.","几乎失明的淡水豚，主要分布于印度河下游。"]},
+{"n":["Snow leopard","雪豹"],"wiki":"Snow leopard","d":["Lives in the high Karakoram, Hindu Kush and Himalaya.","栖息于喀喇昆仑、兴都库什和喜马拉雅高山。"]},
+{"n":["Himalayan brown bear","喜马拉雅棕熊"],"wiki":"Himalayan brown bear","d":["A small population survives on the Deosai Plateau.","德奥赛高原上仍有少量种群。"]}
+],
+"parks":[
+{"n":["Deosai National Park","德奥赛国家公园"],"wiki":"Deosai National Park","lat":35.0,"lon":75.4,"d":["A high plateau of about 4,000 m, covered with wildflowers in summer.","海拔约4000米的高原，夏季野花遍地。"]},
+{"n":["Khunjerab National Park","红其拉甫国家公园"],"wiki":"Khunjerab National Park","lat":36.7,"lon":75.3,"d":["A high-altitude park by the Chinese border, home to ibex and Marco Polo sheep.","毗邻中国边境的高海拔公园，栖息着北山羊和马可·波罗羊。"]},
+{"n":["Margalla Hills National Park","马尔加拉山国家公园"],"wiki":"Margalla Hills National Park","lat":33.74,"lon":73.05,"d":["Forested hills with hiking trails on the edge of Islamabad.","伊斯兰堡边缘的林木丘陵，设有徒步小径。"]}
+],
+"nature":{"ecosystems":["Habitats range from Indus delta mangroves and the Thar and Cholistan deserts to conifer forests, alpine plateaus and some of the longest glaciers outside the polar regions.","生境从印度河三角洲红树林、塔尔和乔利斯坦沙漠，到针叶林、高山高原，以及极地以外最长的一些冰川。"],
+"challenges":["Water scarcity, heatwaves, floods, glacial lake outbursts and winter smog in Punjab are pressing. Deforestation and overuse of groundwater add to the strain.","缺水、热浪、洪水、冰湖溃决和旁遮普冬季雾霾问题紧迫。森林砍伐和地下水超采加重了压力。"]},
+"people":[
+{"n":["Muhammad Ali Jinnah","穆罕默德·阿里·真纳"],"wiki":"Muhammad Ali Jinnah","cat":"leader","life":"1876-1948","d":["Founder of Pakistan and its first governor-general.","巴基斯坦国父和首任总督。"]},
+{"n":["Muhammad Iqbal","穆罕默德·伊克巴尔"],"wiki":"Muhammad Iqbal","cat":"thought","life":"1877-1938","d":["Poet-philosopher whose ideas inspired the movement for Pakistan.","诗人哲学家，其思想激励了巴基斯坦建国运动。"]},
+{"n":["Abdus Salam","阿卜杜勒·萨拉姆"],"wiki":"Abdus Salam","cat":"science","life":"1926-1996","d":["Physicist who shared the 1979 Nobel Prize for electroweak theory.","物理学家，因电弱统一理论共同获得1979年诺贝尔物理学奖。"]},
+{"n":["Benazir Bhutto","贝娜齐尔·布托"],"wiki":"Benazir Bhutto","cat":"leader","life":"1953-2007","d":["Twice prime minister and the first woman elected to head the government of a Muslim-majority country.","两度出任总理，是穆斯林人口占多数国家中首位民选女性政府首脑。"]},
+{"n":["Nusrat Fateh Ali Khan","努斯拉特·法泰赫·阿里·汗"],"wiki":"Nusrat Fateh Ali Khan","cat":"arts","life":"1948-1997","d":["Singer who brought qawwali to audiences around the world.","将卡瓦利音乐带给世界听众的歌唱家。"]},
+{"n":["Faiz Ahmad Faiz","法伊兹·艾哈迈德·法伊兹"],"wiki":"Faiz Ahmad Faiz","cat":"arts","life":"1911-1984","d":["One of the most celebrated modern Urdu poets.","最负盛名的现代乌尔都语诗人之一。"]},
+{"n":["Abdul Sattar Edhi","阿卜杜勒·萨塔尔·埃迪"],"wiki":"Abdul Sattar Edhi","cat":"other","life":"1928-2016","d":["Humanitarian who founded a nationwide volunteer ambulance and welfare network.","人道主义者，创立全国性的志愿救护车和福利网络。"]},
+{"n":["Malala Yousafzai","马拉拉·优素福扎伊"],"wiki":"Malala Yousafzai","cat":"other","life":"b. 1997","d":["Advocate for girls' education and the youngest Nobel laureate, awarded the Peace Prize in 2014.","女童教育倡导者，2014年获诺贝尔和平奖，是最年轻的诺贝尔奖得主。"]},
+{"n":["Jahangir Khan","贾汉吉尔·汗"],"wiki":"Jahangir Khan","cat":"sport","life":"b. 1963","d":["Squash champion who won a record ten British Open titles.","壁球冠军，十夺英国公开赛冠军，创下纪录。"]}
+],
+"zh":{"climate":"大部分为炎热干燥的沙漠气候；西北部温和；北部严寒","terrain":"分为三大地理区域：北部高地、中部和东部的印度河平原，以及南部和西部的俾路支高原","resources":"可耕地、储量丰富的天然气、有限的石油、劣质煤、铁矿、铜、盐、石灰石","hazards":"地震频繁，偶有强震，尤以北部和西部为甚；大雨后印度河沿岸洪水（7月和8月）","ethnic":"旁遮普人44.7%，普什图人（帕坦人）15.4%，信德人14.1%，萨莱基人8.4%，穆哈吉尔人7.6%，俾路支人3.6%，其他6.3%","languages":"旁遮普语38.8%，普什图语18.2%，信德语14.6%，萨莱基语（旁遮普语变体）12.2%，乌尔都语7.1%，俾路支语3%，欣德科语2.4%，布拉灰语1.2%，其他2.4%","religions":"穆斯林96.4%，印度教徒1.6%，基督徒1.4%；不足1%：表列种姓、卡迪亚尼/艾哈迈迪亚、其他、锡克教徒（2020年估计）","govType":"联邦议会制共和国","independence":"1947年8月14日（脱离英属印度）","holiday":"巴基斯坦日，3月23日，亦称巴基斯坦决议日（1940年）或共和国日（1956年）","symbols":"新月两角之间的五角星、茉莉花","colors":"绿、白","industries":"纺织和服装、食品加工、制药、外科器械、建筑材料、纸制品、化肥、虾类","agri":"甘蔗、水牛奶、小麦、牛奶、大米、玉米、土豆、棉花、芒果/番石榴、鸡肉（2023年）","expGoods":"服装、织物、成品油、大米、棉织物（2023年）","impGoods":"天然气、成品油、原油、棕榈油、塑料（2023年）","expPartners":"美国14%，阿联酋10%，中国9%，德国7%，英国6%（2023年）","impPartners":"中国25%，卡塔尔11%，阿联酋9%，沙特阿拉伯8%，印度尼西亚6%（2023年）","envIssues":"未处理污水、工业废物和农业径流造成水污染；天然淡水资源有限；大部分人口无法获得饮用水；森林砍伐；土壤侵蚀；荒漠化；城市空气污染和噪声污染","overview":"中低收入南亚经济体；债务极高；腐败普遍；与印度和阿富汗的地区争端阻碍投资；通胀回落、国际货币基金组织纾困计划和强劲的农业产出正缓慢推动经济复苏","highest":"K2（戈德温-奥斯汀峰）8,611米","lowest":"阿拉伯海 0米"},
+"unescoZh":{"138":"摩亨佐达罗考古遗迹","140":"塔克特依巴依佛教遗址和萨尔依巴赫洛古遗址","139":"塔克西拉","171":"拉合尔古堡和夏利玛尔公园","143":"塔塔城马克利历史建筑","586":"罗赫达斯要塞"},
+"video":{"id":"ZitTLgQsp8Y","title":"Wonders of Pakistan"}
+}

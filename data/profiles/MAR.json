@@ -1,0 +1,670 @@
+{
+ "iso3": "MAR",
+ "history": [
+  [
+   "c. 300,000 years ago",
+   "Jebel Irhoud",
+   "杰贝尔依罗",
+   "Fossils found here are among the oldest known remains attributed to Homo sapiens.",
+   "此地出土的化石属于已知最古老的智人遗存之一。"
+  ],
+  [
+   "1st century BCE–3rd century CE",
+   "Mauretania and Rome",
+   "毛里塔尼亚与罗马",
+   "The Amazigh kingdom of Mauretania was annexed by Rome, and Volubilis grew as a prosperous city.",
+   "阿马齐格人的毛里塔尼亚王国被罗马吞并，瓦卢比利斯发展为繁荣城市。"
+  ],
+  [
+   "788–789",
+   "Idrisid state",
+   "伊德里斯王朝",
+   "Idris I founded a Muslim dynasty, and Fez grew into a leading centre of trade and learning.",
+   "伊德里斯一世建立穆斯林王朝，非斯逐渐成为重要的商贸与学术中心。"
+  ],
+  [
+   "11th–13th century",
+   "Almoravids and Almohads",
+   "穆拉比特与穆瓦希德王朝",
+   "Two Amazigh dynasties, with Marrakesh as a capital, ruled much of north-west Africa and Muslim Spain.",
+   "两个阿马齐格王朝以马拉喀什为都城，先后统治西北非大部和穆斯林西班牙。"
+  ],
+  [
+   "1578",
+   "Battle of the Three Kings",
+   "三王之战",
+   "Saadian forces defeated a Portuguese-led invasion at Ksar el-Kebir; Ahmad al-Mansur then became sultan.",
+   "萨阿德王朝军队在凯比尔堡击败葡萄牙率领的入侵，艾哈迈德·曼苏尔随后成为苏丹。"
+  ],
+  [
+   "1660s",
+   "Alaouite dynasty",
+   "阿拉维王朝",
+   "The Alaouites, who still reign today, reunited the country. Moulay Ismail later made Meknes his capital.",
+   "至今仍在位的阿拉维王朝重新统一国家，穆莱·伊斯梅尔后来定都梅克内斯。"
+  ],
+  [
+   "1912",
+   "French and Spanish protectorates",
+   "法国与西班牙保护国",
+   "The Treaty of Fez established French control, while Spain administered zones in the north and far south.",
+   "《非斯条约》确立法国控制，西班牙则管理北部和最南部地区。"
+  ],
+  [
+   "1956",
+   "Independence",
+   "独立",
+   "Morocco regained independence after a nationalist movement and the return of Sultan Mohammed V from exile.",
+   "经过民族主义运动和苏丹穆罕默德五世流亡归来，摩洛哥恢复独立。"
+  ],
+  [
+   "1975",
+   "Green March and Western Sahara",
+   "“绿色进军”与西撒哈拉",
+   "About 350,000 Moroccans marched into the Spanish-held territory. War with the Polisario Front lasted until a 1991 ceasefire, and the dispute continues.",
+   "约35万摩洛哥人进入西班牙控制的领土。与波利萨里奥阵线的战争持续至1991年停火，争端至今未决。"
+  ],
+  [
+   "2011",
+   "Constitutional reform",
+   "宪法改革",
+   "After protests, voters approved a constitution that strengthened the prime minister's role and made Tamazight an official language.",
+   "抗议之后，公投通过新宪法，加强首相职权，并将塔马齐格特语定为官方语言。"
+  ],
+  [
+   "2023",
+   "Al Haouz earthquake",
+   "豪兹地震",
+   "A strong earthquake on 8 September killed nearly 3,000 people, mostly in High Atlas villages.",
+   "9月8日的强烈地震造成近3,000人死亡，多数在高阿特拉斯山村。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Morocco is a constitutional monarchy with an elected two-chamber parliament. The king keeps wide powers over defence, religion and major policy, and appoints the head of government from the party that wins most seats in the lower house.",
+   "摩洛哥为君主立宪制国家，设民选两院制议会。国王在国防、宗教和重大政策上保有广泛权力，并从众议院第一大党中任命政府首脑。"
+  ],
+  "relations": [
+   "Morocco is in the UN and Arab League and rejoined the African Union in 2017. Morocco claims Western Sahara and proposes autonomy under its sovereignty, while the Polisario Front seeks self-determination including independence. The UN lists it as a non-self-governing territory and continues to support negotiations.",
+   "摩洛哥是联合国和阿拉伯国家联盟成员，2017年重返非洲联盟。摩洛哥主张对西撒哈拉拥有主权，提议在其主权下实行自治；波利萨里奥阵线则寻求包括独立在内的自决。联合国将其列为非自治领土，并继续支持谈判。"
+  ],
+  "challenges": [
+   "Youth unemployment, rural inequality, drought and post-earthquake rebuilding are key concerns. Youth-led protests in 2025 called for better public health and education services.",
+   "青年失业、城乡差距、干旱和震后重建是主要问题。2025年由青年发起的抗议要求改善公共卫生和教育服务。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Mint tea is a sign of welcome. Use the right hand for shared food, bargain politely in souks and dress modestly in rural areas. Most mosques are not open to non-Muslim visitors, but Casablanca's Hassan II Mosque offers tours.",
+   "薄荷茶象征欢迎。共食时用右手，在集市礼貌议价，在乡村着装宜得体。多数清真寺不对非穆斯林开放，但卡萨布兰卡的哈桑二世清真寺提供导览。"
+  ],
+  "education": [
+   "School enrolment has risen strongly, and Arabic, Tamazight and French are all used. Gaps remain between city and countryside. Al-Qarawiyyin in Fez is often called one of the world's oldest continuing centres of higher learning.",
+   "入学率显著提高，教学使用阿拉伯语、塔马齐格特语和法语，但城乡仍有差距。非斯的卡鲁因大学常被称为世界上持续办学最久的高等学府之一。"
+  ],
+  "health": [
+   "Compulsory health insurance is being widened to cover more people. Doctors are concentrated in large cities, and access is harder in mountain and rural areas.",
+   "强制医疗保险正扩大覆盖面。医生集中于大城市，山区和农村就医较难。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The hooded djellaba is worn by men and women, and the elegant caftan or two-piece takchita at weddings. Leather babouche slippers and Amazigh silver jewellery are famous.",
+   "男女皆穿带帽长袍“吉拉巴”，婚礼上则穿优雅的卡夫坦或两件式“塔克希塔”。皮制巴布什拖鞋和阿马齐格银饰十分有名。"
+  ],
+  "architecture": [
+   "Look for zellij tilework, carved cedar, horseshoe arches and riad houses built around courtyards. Earthen ksars and kasbahs line the southern valleys, and Casablanca has notable Art Deco buildings.",
+   "值得欣赏的有“泽利格”瓷砖拼花、雪松木雕、马蹄形拱门和围绕庭院的“里亚德”宅邸。南部河谷遍布土筑古堡，卡萨布兰卡则有著名的装饰艺术建筑。"
+  ],
+  "music": [
+   "Gnawa music, with its deep guembri lute and metal castanets, joined UNESCO's heritage list in 2019. Andalusi orchestras, chaabi and Amazigh ahwash dances are also widespread.",
+   "格纳瓦音乐以低沉的“甘布里”琴和金属响板著称，2019年列入联合国教科文组织非遗名录。安达卢西亚乐团、沙比和阿马齐格“阿赫瓦什”舞也很普遍。"
+  ],
+  "arts": [
+   "Fez pottery, Marrakesh leather, carpets, brass, woodcarving and calligraphy are leading crafts. Storytellers still draw listeners, and Moroccan authors write in Arabic, French and Tamazight.",
+   "非斯陶瓷、马拉喀什皮具、地毯、铜器、木雕和书法是主要工艺。说书人仍吸引听众，摩洛哥作家以阿拉伯语、法语和塔马齐格特语写作。"
+  ],
+  "lifestyle": [
+   "Markets, neighbourhood ovens, hammams and cafés are part of everyday life. Friday couscous brings families together, and football inspires great enthusiasm.",
+   "市集、街坊烤炉、公共浴室和咖啡馆是日常生活的一部分。周五的古斯古斯让家人团聚，足球激发巨大热情。"
+  ]
+ },
+ "festivals": [
+  [
+   "Gnaoua World Music Festival",
+   "格纳瓦世界音乐节",
+   6,
+   "Essaouira hosts Gnawa masters and international musicians in open-air concerts, usually in June.",
+   "通常在6月，格纳瓦大师与国际音乐人齐聚索维拉，举行露天音乐会。",
+   "Gnaoua World Music Festival"
+  ],
+  [
+   "Rose Festival",
+   "玫瑰节",
+   5,
+   "Kalaat M'Gouna celebrates the harvest of fragrant Damask roses with parades and music.",
+   "凯拉特姆古纳以游行和音乐庆祝芳香的大马士革玫瑰丰收。",
+   "Kalaat M'Gouna"
+  ],
+  [
+   "Imilchil Marriage Festival",
+   "伊米勒希尔婚礼节",
+   9,
+   "Amazigh communities meet for a large market, music and wedding traditions in the High Atlas.",
+   "阿马齐格社群在高阿特拉斯山区相聚，有大型集市、音乐和婚俗活动。",
+   "Imilchil"
+  ],
+  [
+   "Fes Festival of World Sacred Music",
+   "非斯世界圣乐节",
+   0,
+   "Performers from many faith traditions meet in the historic city of Fez, often in May or June.",
+   "来自多种信仰传统的表演者会聚古城非斯，常在5月或6月举行。",
+   "Fes Festival of World Sacred Music"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Tagine",
+    "塔吉锅"
+   ],
+   "wiki": "Tagine",
+   "type": "dish",
+   "d": [
+    "Slow-cooked meat, fish or vegetables with spices, named after its conical clay pot.",
+    "以锥形陶锅命名的慢炖菜，用肉、鱼或蔬菜配香料烹制。"
+   ]
+  },
+  {
+   "n": [
+    "Couscous",
+    "古斯古斯"
+   ],
+   "wiki": "Couscous",
+   "type": "dish",
+   "d": [
+    "Hand-rolled steamed semolina with vegetables and broth, traditionally eaten on Fridays.",
+    "手搓蒸粗麦粉配蔬菜和汤汁，传统上在周五食用。"
+   ]
+  },
+  {
+   "n": [
+    "Pastilla",
+    "巴斯蒂亚馅饼"
+   ],
+   "wiki": "Pastilla",
+   "type": "dish",
+   "d": [
+    "Crisp pastry with pigeon or chicken, almonds, cinnamon and sugar.",
+    "酥皮包鸽肉或鸡肉、杏仁，撒肉桂与糖。"
+   ]
+  },
+  {
+   "n": [
+    "Harira",
+    "哈里拉汤"
+   ],
+   "wiki": "Harira",
+   "type": "street",
+   "d": [
+    "A tomato, lentil and chickpea soup, especially popular at sunset during Ramadan.",
+    "番茄、扁豆和鹰嘴豆浓汤，斋月日落时尤受欢迎。"
+   ]
+  },
+  {
+   "n": [
+    "Sfenj",
+    "斯芬吉炸面圈"
+   ],
+   "wiki": "Sfenj",
+   "type": "street",
+   "d": [
+    "Light, chewy doughnuts fried to order and eaten with sugar or honey.",
+    "现炸的松软有嚼劲的面圈，蘸糖或蜂蜜。"
+   ]
+  },
+  {
+   "n": [
+    "Mint tea",
+    "薄荷茶"
+   ],
+   "wiki": "Maghrebi mint tea",
+   "type": "drink",
+   "d": [
+    "Green tea with fresh mint and sugar, poured from a height.",
+    "绿茶加新鲜薄荷与糖，从高处倾注。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Medina of Fez",
+    "非斯老城"
+   ],
+   "wiki": "Fes el Bali",
+   "lat": 34.065,
+   "lon": -4.973,
+   "d": [
+    "A huge car-free medieval maze of madrasas, tanneries and workshops.",
+    "宏大的中世纪无车迷宫，遍布经学院、皮革染坊和作坊。"
+   ]
+  },
+  {
+   "n": [
+    "Jemaa el-Fnaa, Marrakesh",
+    "马拉喀什德吉玛广场"
+   ],
+   "wiki": "Jemaa el-Fnaa",
+   "lat": 31.626,
+   "lon": -7.989,
+   "d": [
+    "A famous square of food stalls, musicians and storytellers beside the souks.",
+    "紧邻集市的著名广场，汇集小吃摊、乐手和说书人。"
+   ]
+  },
+  {
+   "n": [
+    "Hassan II Mosque",
+    "哈桑二世清真寺"
+   ],
+   "wiki": "Hassan II Mosque",
+   "lat": 33.608,
+   "lon": -7.633,
+   "d": [
+    "Casablanca's oceanfront mosque, completed in 1993, has one of the world's tallest minarets.",
+    "卡萨布兰卡的海滨清真寺，1993年落成，拥有世界最高的宣礼塔之一。"
+   ]
+  },
+  {
+   "n": [
+    "Aït Benhaddou",
+    "阿伊特·本·哈杜"
+   ],
+   "wiki": "Aït Benhaddou",
+   "lat": 31.047,
+   "lon": -7.13,
+   "d": [
+    "A fortified earthen village on an old caravan route, seen in many films.",
+    "古商路上的土筑防御村寨，常见于电影。"
+   ]
+  },
+  {
+   "n": [
+    "Chefchaouen",
+    "舍夫沙万"
+   ],
+   "wiki": "Chefchaouen",
+   "lat": 35.169,
+   "lon": -5.264,
+   "d": [
+    "A Rif mountain town known for its blue-painted lanes.",
+    "里夫山区小镇，以蓝色巷弄闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Volubilis",
+    "瓦卢比利斯"
+   ],
+   "wiki": "Volubilis",
+   "lat": 34.073,
+   "lon": -5.555,
+   "d": [
+    "Roman ruins with fine mosaics set among olive groves and farmland.",
+    "橄榄林与农田间的罗马遗址，有精美马赛克。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Taghazout and Paradise Valley",
+    "塔加祖特与天堂谷"
+   ],
+   "wiki": "Taghazout",
+   "lat": 30.545,
+   "lon": -9.71,
+   "d": [
+    "A surf village near Agadir with palm-lined rock pools inland.",
+    "阿加迪尔附近的冲浪村，内陆有棕榈环绕的岩池。"
+   ]
+  },
+  {
+   "n": [
+    "Akchour waterfalls",
+    "阿克舒尔瀑布"
+   ],
+   "wiki": "Talassemtane National Park",
+   "lat": 35.24,
+   "lon": -5.17,
+   "d": [
+    "Clear pools, waterfalls and a natural rock bridge near Chefchaouen.",
+    "舍夫沙万附近的清澈水潭、瀑布和天然石桥。"
+   ]
+  },
+  {
+   "n": [
+    "Tafraoute",
+    "塔夫劳特"
+   ],
+   "wiki": "Tafraoute",
+   "lat": 29.72,
+   "lon": -8.975,
+   "d": [
+    "Pink granite cliffs and almond blossom in the Anti-Atlas.",
+    "小阿特拉斯山中的粉红花岗岩与杏花。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-2",
+    "Casablanca and Rabat",
+    "卡萨布兰卡与拉巴特"
+   ],
+   [
+    "3-5",
+    "Fez, Meknes and Volubilis",
+    "非斯、梅克内斯与瓦卢比利斯"
+   ],
+   [
+    "6-8",
+    "Merzouga dunes, Todra Gorge and Dades Valley",
+    "梅尔祖卡沙丘、托德拉峡谷与达代斯河谷"
+   ],
+   [
+    "9-10",
+    "Aït Benhaddou and the High Atlas",
+    "阿伊特·本·哈杜与高阿特拉斯山"
+   ],
+   [
+    "11-13",
+    "Marrakesh with a trip to Essaouira",
+    "马拉喀什，并前往索维拉"
+   ]
+  ],
+  "season": [
+   "March to May and September to November suit most places. Summer is good for the coast and high mountains; winter brings snow to the Atlas and mild desert days.",
+   "3月至5月和9月至11月适合大多数地区。夏季宜海滨与高山，冬季阿特拉斯山有雪，沙漠白天温和。"
+  ],
+  "transport": [
+   "Fly into Casablanca, Marrakesh, Fez or Tangier, or take a ferry from Spain. Al Boraq high-speed trains run between Tangier and Casablanca; other trains, buses and shared grand taxis cover most towns.",
+   "可飞抵卡萨布兰卡、马拉喀什、非斯或丹吉尔，或从西班牙乘渡轮。“布拉克”高铁往返丹吉尔与卡萨布兰卡，其他火车、巴士和拼座大出租车覆盖多数城镇。"
+  ],
+  "budget": [
+   35,
+   90,
+   250
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Barbary macaque",
+    "巴巴里猕猴"
+   ],
+   "wiki": "Barbary macaque",
+   "d": [
+    "A tailless monkey of the Middle Atlas cedar forests, endangered by habitat loss and illegal trade.",
+    "中阿特拉斯雪松林中的无尾猴，因栖息地丧失和非法贸易而濒危。"
+   ]
+  },
+  {
+   "n": [
+    "Northern bald ibis",
+    "隐鹮"
+   ],
+   "wiki": "Northern bald ibis",
+   "d": [
+    "Most of the world's wild birds live along Morocco's Atlantic coast near Agadir.",
+    "全球大多数野生个体生活在摩洛哥阿加迪尔附近的大西洋海岸。"
+   ]
+  },
+  {
+   "n": [
+    "Barbary sheep",
+    "蛮羊"
+   ],
+   "wiki": "Barbary sheep",
+   "d": [
+    "A sturdy wild relative of goats that climbs rocky slopes.",
+    "与山羊亲缘相近的健壮野生动物，善攀岩坡。"
+   ]
+  },
+  {
+   "n": [
+    "Dorcas gazelle",
+    "小鹿瞪羚"
+   ],
+   "wiki": "Dorcas gazelle",
+   "d": [
+    "A small desert gazelle protected in southern reserves.",
+    "在南部保护区受到保护的小型沙漠瞪羚。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Toubkal National Park",
+    "图卜卡勒国家公园"
+   ],
+   "wiki": "Toubkal National Park",
+   "lat": 31.06,
+   "lon": -7.92,
+   "d": [
+    "High Atlas trekking country around North Africa's highest peak.",
+    "环绕北非最高峰的高阿特拉斯徒步胜地。"
+   ]
+  },
+  {
+   "n": [
+    "Souss-Massa National Park",
+    "苏斯-马萨国家公园"
+   ],
+   "wiki": "Souss-Massa National Park",
+   "lat": 30.07,
+   "lon": -9.67,
+   "d": [
+    "Coastal steppe, estuary and cliffs protecting bald ibises.",
+    "海岸草原、河口与悬崖，是隐鹮的保护地。"
+   ]
+  },
+  {
+   "n": [
+    "Ifrane National Park",
+    "伊夫兰国家公园"
+   ],
+   "wiki": "Ifrane National Park",
+   "lat": 33.43,
+   "lon": -5.17,
+   "d": [
+    "Cedar forests, lakes and Barbary macaques in the Middle Atlas.",
+    "中阿特拉斯的雪松林、湖泊和巴巴里猕猴。"
+   ]
+  },
+  {
+   "n": [
+    "Talassemtane National Park",
+    "塔拉塞姆塔内国家公园"
+   ],
+   "wiki": "Talassemtane National Park",
+   "lat": 35.13,
+   "lon": -5.13,
+   "d": [
+    "Rif mountain gorges and rare Moroccan fir forest.",
+    "里夫山峡谷与珍稀的摩洛哥冷杉林。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Mediterranean scrub, cedar and fir forests, argan woodland, Atlantic wetlands, alpine peaks and desert oases create great diversity.",
+   "地中海灌丛、雪松与冷杉林、阿甘树林、大西洋湿地、高山和沙漠绿洲构成极高的多样性。"
+  ],
+  "challenges": [
+   "Long droughts, shrinking reservoirs, overused groundwater, forest loss, erosion and coastal pollution are serious challenges. Morocco is investing in solar and wind power and desalination.",
+   "长期干旱、水库缩减、地下水超采、森林减少、侵蚀和沿海污染是严峻挑战。摩洛哥正投资太阳能、风能和海水淡化。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Fatima al-Fihriya",
+    "法蒂玛·菲赫利"
+   ],
+   "wiki": "Fatima al-Fihriya",
+   "cat": "other",
+   "life": "c. 800-880",
+   "d": [
+    "Traditionally credited with founding the Al-Qarawiyyin mosque in Fez in 859.",
+    "相传于859年创建非斯卡鲁因清真寺。"
+   ]
+  },
+  {
+   "n": [
+    "Ibn Battuta",
+    "伊本·白图泰"
+   ],
+   "wiki": "Ibn Battuta",
+   "cat": "thought",
+   "life": "1304-c. 1369",
+   "d": [
+    "Traveller from Tangier whose journeys reached as far as India and, by his account, China.",
+    "来自丹吉尔的旅行家，足迹远至印度，并自述到过中国。"
+   ]
+  },
+  {
+   "n": [
+    "Ahmad al-Mansur",
+    "艾哈迈德·曼苏尔"
+   ],
+   "wiki": "Ahmad al-Mansur",
+   "cat": "leader",
+   "life": "1549-1603",
+   "d": [
+    "Saadian sultan who built El Badi Palace and expanded across the Sahara.",
+    "萨阿德王朝苏丹，兴建巴迪宫并向撒哈拉以南扩张。"
+   ]
+  },
+  {
+   "n": [
+    "Mohammed V of Morocco",
+    "穆罕默德五世"
+   ],
+   "wiki": "Mohammed V of Morocco",
+   "cat": "leader",
+   "life": "1909-1961",
+   "d": [
+    "Sultan and later king who became a symbol of independence.",
+    "苏丹，后为国王，成为独立的象征。"
+   ]
+  },
+  {
+   "n": [
+    "Fatema Mernissi",
+    "法蒂玛·梅尔尼西"
+   ],
+   "wiki": "Fatema Mernissi",
+   "cat": "thought",
+   "life": "1940-2015",
+   "d": [
+    "Sociologist known for influential work on women and Islam.",
+    "社会学家，以研究女性与伊斯兰教著称。"
+   ]
+  },
+  {
+   "n": [
+    "Tahar Ben Jelloun",
+    "塔哈尔·本·杰伦"
+   ],
+   "wiki": "Tahar Ben Jelloun",
+   "cat": "arts",
+   "life": "b. 1947",
+   "d": [
+    "Author of The Sacred Night, which won the Prix Goncourt in 1987.",
+    "《神圣的夜晚》作者，1987年获龚古尔奖。"
+   ]
+  },
+  {
+   "n": [
+    "Rachid Yazami",
+    "拉希德·雅扎米"
+   ],
+   "wiki": "Rachid Yazami",
+   "cat": "science",
+   "life": "b. 1953",
+   "d": [
+    "Scientist whose work on graphite anodes helped make lithium-ion batteries possible.",
+    "科学家，其石墨负极研究为锂离子电池奠定基础。"
+   ]
+  },
+  {
+   "n": [
+    "Nawal El Moutawakel",
+    "纳瓦勒·穆塔瓦基勒"
+   ],
+   "wiki": "Nawal El Moutawakel",
+   "cat": "sport",
+   "life": "b. 1962",
+   "d": [
+    "400 m hurdles champion in 1984, the first woman from a Muslim-majority country to win Olympic gold.",
+    "1984年400米栏冠军，首位来自穆斯林人口占多数国家的奥运女子金牌得主。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "北部为地中海气候，向内陆趋于极端；南部为炎热干燥的沙漠；降雨稀少；离岸冷气流带来雾和浓露",
+  "terrain": "北部海岸（里夫山脉）和内陆（阿特拉斯山脉）多山，周边为大高原和山间谷地，以及肥沃的沿海平原；南部大多为低平沙漠，有大片岩石或沙质地表",
+  "highest": "图卜卡勒山 4,165米",
+  "lowest": "塔赫盐沼 -59米",
+  "resources": "磷酸盐、铁矿石、锰、铅、锌、鱼类、盐",
+  "hazards": "北部山区地质不稳定，易发地震；周期性干旱；风暴；山洪暴发；滑坡；南部冬春季可能出现炎热干燥、携带沙尘的西洛可风；60%的时间存在大范围哈马丹霾，常严重影响能见度",
+  "ethnic": "阿拉伯-阿马齐格人99%，其他1%",
+  "languages": "阿拉伯语（官方语言），塔马齐格特诸语（塔马齐格特语（官方语言）、塔谢尔希特语、塔里菲特语），法语（常用于商业、政府和外交）",
+  "religions": "穆斯林99%（官方宗教；几乎全为逊尼派，什叶派<0.1%），其他1%（包括基督徒、犹太教徒和巴哈伊教徒）；注：犹太教徒约3,000-3,500人（2020年估计）",
+  "govType": "议会制君主立宪制",
+  "independence": "1956年3月2日（脱离法国）",
+  "holiday": "登基日（国王穆罕默德六世登基），7月30日（1999年）",
+  "symbols": "五角星图案、狮子",
+  "colors": "红、绿",
+  "industries": "汽车零部件、磷酸盐开采与加工、航空航天、食品加工、皮革制品、纺织、建筑、能源、旅游",
+  "agri": "小麦、牛奶、马铃薯、甜菜、番茄、大麦、橄榄、苹果、柑橘、洋葱（2023年）",
+  "expGoods": "化肥、汽车、服装、绝缘电线、番茄（2023年）",
+  "impGoods": "成品油、汽车、车辆零部件、天然气、煤（2023年）",
+  "expPartners": "西班牙20%，法国17%，德国6%，英国5%，意大利4%（2023年）",
+  "impPartners": "西班牙16%，中国11%，法国10%，美国9%，土耳其5%（2023年）",
+  "envIssues": "北部：土地退化和荒漠化，耕作、过度放牧和植被清除造成水土流失；工业废物倾倒造成水土污染；南部：荒漠化；过度放牧；水源稀少",
+  "overview": "北非中低收入经济体；正从近期的干旱和地震中恢复；借助旅游、制造业和原材料加工反弹；与欧盟贸易投资往来密切；改革计划包括财政再平衡、国有企业治理和私营部门投资"
+ },
+ "unescoZh": {
+  "170": "非斯的阿拉伯人聚居区（非斯老城）",
+  "331": "马拉喀什的阿拉伯人聚居区（马拉喀什老城）",
+  "444": "阿伊特·本·哈杜筑垒村",
+  "793": "梅克内斯古城",
+  "836": "瓦卢比利斯考古遗址",
+  "837": "缔头万城（原名提塔万）",
+  "753": "索维拉城（原摩加多尔）",
+  "1058": "马扎甘葡萄牙城（杰迪代）",
+  "1401": "拉巴特：现代首都与历史城市共享的遗产"
+ },
+ "video": {
+  "id": "NGYzufVa4To",
+  "title": "Morocco: Life Between the Atlas Mountains and the Desert"
+ },
+ "intro": [
+  "Morocco stands where Africa, Europe, the Atlantic and the Mediterranean meet. Its landscapes run from snowy Atlas peaks to Saharan dunes, and its old cities glow with tiles, carved plaster and busy souks. Amazigh, Arab, Andalusian, Jewish, sub-Saharan and European influences blend in its language, crafts, music and celebrated food.",
+  "摩洛哥位于非洲、欧洲、大西洋与地中海的交汇处。从阿特拉斯雪峰到撒哈拉沙丘，景观多变；古城中瓷砖、石膏雕饰与繁忙集市交相辉映。阿马齐格、阿拉伯、安达卢西亚、犹太、撒哈拉以南非洲和欧洲的影响，融汇于其语言、工艺、音乐和著名美食之中。"
+ ],
+ "ingredients": [
+  "Semolina, bread, lamb, chicken, chickpeas, preserved lemon, olives, almonds, dates, argan oil, saffron, cumin, ginger and cinnamon.",
+  "粗麦粉、面包、羊肉、鸡肉、鹰嘴豆、腌柠檬、橄榄、杏仁、椰枣、摩洛哥坚果油、藏红花、孜然、姜和肉桂。"
+ ],
+ "cuisines": [
+  "Fez is known for refined pastilla, Marrakesh for clay-pot tangia, the Atlantic coast for sardines and seafood, the north for Andalusian flavours, and the south for dates, argan oil and stuffed desert bread.",
+  "非斯以精致的巴斯蒂亚闻名，马拉喀什有陶罐焖肉“坦吉亚”，大西洋沿岸多沙丁鱼和海鲜，北部带安达卢西亚风味，南部则有椰枣、坚果油和沙漠馅饼。"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "iso3": "SGP",
+ "intro": ["Singapore is an island city-state at the southern tip of the Malay Peninsula. From a Malay trading port and British settlement it grew into a global hub for shipping, finance and technology. Its Chinese, Malay, Indian and Eurasian communities share four official languages, a famous hawker food culture and a city threaded with parks, gardens and nature reserves.", "新加坡是位于马来半岛最南端的岛屿城市国家，从马来贸易港口和英国殖民地发展为全球航运、金融和科技枢纽。华人、马来人、印度人和欧亚裔共享四种官方语言和著名的小贩美食文化，城市中遍布公园、花园和自然保护区。"],
+ "history": [
+  ["14th century", "Temasek", "淡马锡", "Chinese, Javanese and Malay sources mention a trading settlement called Temasek or Singapura. Finds at Fort Canning support this.", "中国、爪哇和马来文献都提到名为淡马锡或“新加坡拉”的贸易聚落，福康宁山的考古发现予以印证。"],
+  ["1819", "British trading post", "英国贸易站", "Stamford Raffles of the East India Company signed a treaty with Sultan Hussein Shah and the Temenggong to set up a trading post.", "东印度公司的莱佛士与苏丹胡先沙和天猛公签订条约，设立贸易站。"],
+  ["1826-1867", "Straits Settlements", "海峡殖民地", "Singapore joined Penang and Melaka as the Straits Settlements, becoming a Crown Colony in 1867. Migrants arrived from China, India and the Malay Archipelago.", "新加坡与槟城、马六甲合组海峡殖民地，1867年成为直辖殖民地。移民从中国、印度和马来群岛陆续到来。"],
+  ["15 February 1942", "Fall of Singapore", "新加坡沦陷", "British-led forces surrendered to Japan. The occupation until 1945, when the city was called Syonan-to, brought hunger and mass killings, including the Sook Ching massacre.", "英军率领的部队向日本投降。1942至1945年占领期间，这里被称为“昭南岛”，民众遭受饥饿和大屠杀，包括“肃清”事件。"],
+  ["1959", "Self-government", "自治", "Singapore gained internal self-government, with Lee Kuan Yew as its first prime minister.", "新加坡取得内部自治，李光耀出任首任总理。"],
+  ["1963", "Joins Malaysia", "加入马来西亚", "Singapore merged with Malaya, Sabah and Sarawak, but political and economic differences soon grew.", "新加坡与马来亚、沙巴、砂拉越合并，但政治和经济分歧很快加深。"],
+  ["9 August 1965", "Independence", "独立", "Singapore separated from Malaysia and became an independent republic.", "新加坡脱离马来西亚，成为独立共和国。"],
+  ["1960s-1980s", "Industry and public housing", "工业化与公共住房", "Export factories, a container port, Changi Airport and large-scale public housing transformed living conditions.", "出口工业、集装箱港口、樟宜机场和大规模公共住房彻底改变了生活条件。"],
+  ["2003", "SARS outbreak", "非典疫情", "An outbreak of SARS tested the health system and led to stronger preparation for epidemics.", "非典疫情考验了医疗体系，促使政府加强流行病防备。"],
+  ["2020-2024", "Pandemic and new leadership", "疫情与领导层交接", "After managing COVID-19, Singapore handed over to its fourth prime minister in May 2024.", "应对新冠疫情之后，新加坡于2024年5月完成向第四任总理的交接。"]
+ ],
+ "politics": {
+  "system": ["Singapore is a parliamentary republic with a single-chamber Parliament. The prime minister heads the government, and a directly elected president has a mostly ceremonial role with powers over reserves and key appointments. The People's Action Party has governed since 1959.", "新加坡是一院制议会共和国。总理领导政府；总统由直接选举产生，多为礼仪性职务，但在国家储备和关键任命上拥有权力。人民行动党自1959年起执政。"],
+  "relations": ["A founding member of ASEAN and a member of the Commonwealth, APEC and the WTO. It keeps close ties with both the United States and China, and works closely with Malaysia and Indonesia, its nearest neighbours.", "东盟创始成员国，也是英联邦、亚太经合组织和世贸组织成员。与美国和中国都保持密切关系，并与近邻马来西亚、印度尼西亚紧密合作。"],
+  "challenges": ["An ageing population, living costs, reliance on trade and limited land and water shape policy. Rights groups criticise limits on assembly and speech, while the government stresses social harmony and stability.", "人口老龄化、生活成本、对贸易的依赖以及土地和水资源有限影响着政策。人权组织批评对集会和言论的限制，政府则强调社会和谐与稳定。"]
+ },
+ "society": {
+  "customs": ["Reserving a hawker table with a packet of tissues, known as chope, is a local habit. Remove shoes in homes, eat with the right hand at Malay and Indian meals, and note strict rules on litter, smoking and vaping.", "用一包纸巾占座（“chope”）是当地习惯。进屋脱鞋，马来和印度餐以右手进食；并须留意对乱扔垃圾、吸烟和电子烟的严格规定。"],
+  "education": ["Schools teach in English with a second mother-tongue language and score highly in international tests. The National University of Singapore and Nanyang Technological University are leading universities.", "学校以英语授课，并学习一门母语，在国际测评中成绩突出。新加坡国立大学和南洋理工大学是顶尖学府。"],
+  "health": ["Care mixes public hospitals and private clinics, financed by compulsory savings (MediSave), national insurance (MediShield Life) and government subsidies.", "公立医院与私人诊所并存，由强制储蓄“保健储蓄”、全民保险“终身健保”和政府补贴共同支撑。"]
+ },
+ "culture": {
+  "dress": ["Everyday dress is light and modern. The Peranakan kebaya with beaded slippers, Malay baju kurung, cheongsam and sari appear at festivals; the kebaya is on UNESCO's heritage list through a shared nomination.", "日常穿着轻便现代。节庆时可见娘惹卡巴雅配珠绣鞋、马来巴朱古隆、旗袍和纱丽；卡巴雅由多国联合申报列入联合国教科文组织名录。"],
+  "architecture": ["Restored shophouses in Chinatown, Katong and Kampong Gelam contrast with HDB housing towers, Marina Bay's skyline and buildings wrapped in greenery.", "牛车水、加东和甘榜格南修复的店屋，与组屋、滨海湾天际线和绿植包裹的建筑相映成趣。"],
+  "music": ["Chinese orchestra, Malay ensembles, Indian classical dance and the Singapore Symphony Orchestra share the stage, while the composer Zubir Said's Majulah Singapura is the national anthem.", "华乐团、马来乐队、印度古典舞和新加坡交响乐团同台争辉；朱比赛创作的《前进吧，新加坡》是国歌。"],
+  "arts": ["The National Gallery holds a major collection of Southeast Asian art. Literature is written in four languages, and Singlish adds local flavour to plays and films.", "国家美术馆收藏大量东南亚艺术品。文学以四种语言创作，新加坡式英语为戏剧和电影增添本土韵味。"],
+  "lifestyle": ["Most residents live in public housing estates with shops, parks and a hawker centre nearby. Hawker culture has been on UNESCO's intangible heritage list since 2020.", "多数居民住在公共组屋区，商店、公园和小贩中心近在咫尺。小贩文化2020年列入联合国教科文组织非遗名录。"]
+ },
+ "festivals": [
+  ["Chinese New Year and Chingay", "农历新年与妆艺大游行", 2, "Family reunions and lights in Chinatown are followed by the colourful Chingay street parade.", "家人团聚、牛车水张灯结彩，随后有缤纷的妆艺大游行。", "Chingay parade, Singapore"],
+  ["Hari Raya Puasa", "开斋节", 0, "Muslims mark the end of Ramadan with prayers, visits and night bazaars in Geylang Serai. The date moves each year.", "穆斯林以祈祷、拜访和芽笼士乃夜市庆祝斋月结束，日期每年变动。", "Eid al-Fitr"],
+  ["National Day", "国庆日", 8, "A parade, air displays and fireworks on 9 August celebrate independence in 1965.", "8月9日以检阅、飞行表演和烟花庆祝1965年独立。", "National Day Parade"],
+  ["Deepavali", "屠妖节", 11, "Little India glows with lights as Hindus celebrate the victory of light over darkness, in October or November.", "10月或11月，小印度灯火辉煌，印度教徒庆祝光明战胜黑暗。", "Diwali"]
+ ],
+ "food": [
+  {"n": ["Hainanese chicken rice", "海南鸡饭"], "wiki": "Hainanese chicken rice", "type": "dish", "d": ["Poached chicken with rice cooked in chicken stock, served with chilli and ginger sauces.", "白切鸡配鸡汤煮成的油饭，佐辣椒酱和姜蓉。"]},
+  {"n": ["Chilli crab", "辣椒螃蟹"], "wiki": "Chilli crab", "type": "dish", "d": ["Mud crab in a sweet, tangy tomato and chilli sauce, mopped up with fried buns.", "青蟹裹酸甜番茄辣酱，配炸馒头蘸汁。"]},
+  {"n": ["Katong laksa", "加东叻沙"], "wiki": "Laksa", "type": "street", "d": ["Rice noodles in spicy coconut gravy with prawns and cockles, cut short so they can be eaten with a spoon.", "米粉配香辣椰浆汤、虾和血蛤，米粉剪短，用汤匙即可食用。"]},
+  {"n": ["Kaya toast", "咖椰吐司"], "wiki": "Kaya toast", "type": "street", "d": ["Toasted bread with coconut-egg jam and butter, eaten with soft-boiled eggs and kopi.", "烤面包夹椰子蛋酱和牛油，配半熟蛋和咖啡。"]},
+  {"n": ["Bak kut teh", "肉骨茶"], "wiki": "Bak kut teh", "type": "dish", "d": ["Pork rib soup; the Teochew-style version popular in Singapore is clear and peppery.", "猪排骨汤，新加坡流行的潮州式汤清而胡椒味浓。"]},
+  {"n": ["Singapore Sling", "新加坡司令"], "wiki": "Singapore sling", "type": "drink", "d": ["A pink gin cocktail associated with the Raffles Hotel in the early 20th century.", "粉红色杜松子酒鸡尾酒，与20世纪初的莱佛士酒店渊源深厚。"]}
+ ],
+ "ingredients": ["Rice, noodles, coconut milk, pandan, chilli, belacan, soy sauce, ginger, lemongrass, seafood and curry spices.", "米饭、面条、椰浆、香兰叶、辣椒、峇拉煎、酱油、姜、香茅、海鲜和咖喱香料。"],
+ "cuisines": ["Hawker centres bring together Hokkien, Teochew, Cantonese and Hainanese dishes, Malay nasi padang and satay, South Indian prata and banana-leaf meals, and Peranakan food that blends Chinese and Malay cooking.", "小贩中心汇聚福建、潮州、广东和海南菜，马来巴东饭与沙爹，南印度煎饼与香蕉叶饭，以及融合华人与马来烹饪的娘惹菜。"],
+ "landmarks": [
+  {"n": ["Marina Bay Sands", "滨海湾金沙"], "wiki": "Marina Bay Sands", "lat": 1.284, "lon": 103.861, "d": ["Three hotel towers joined by a rooftop park, opened in 2010 and now the best-known part of the skyline.", "三座酒店塔楼由空中花园相连，2010年开业，是天际线最知名的地标。"]},
+  {"n": ["Gardens by the Bay", "滨海湾花园"], "wiki": "Gardens by the Bay", "lat": 1.282, "lon": 103.864, "d": ["Giant Supertrees, a flower dome and a cloud forest with an indoor waterfall.", "有巨型“擎天树”、花穹和带室内瀑布的云雾林。"]},
+  {"n": ["Merlion", "鱼尾狮"], "wiki": "Merlion", "lat": 1.287, "lon": 103.8545, "d": ["The half-lion, half-fish fountain recalls the 'Lion City' name and the island's seafaring past.", "狮头鱼身的喷泉，寓意“狮城”之名和海洋渊源。"]},
+  {"n": ["Singapore Botanic Gardens", "新加坡植物园"], "wiki": "Singapore Botanic Gardens", "lat": 1.314, "lon": 103.816, "d": ["A tropical garden founded in 1859, the country's only World Heritage site and home of the National Orchid Garden.", "创建于1859年的热带花园，全国唯一的世界遗产，内有国家胡姬花园。"]},
+  {"n": ["Chinatown and Buddha Tooth Relic Temple", "牛车水与佛牙寺"], "wiki": "Buddha Tooth Relic Temple and Museum", "lat": 1.2815, "lon": 103.844, "d": ["Heritage streets with temples, shophouses and food stalls.", "历史街区，寺庙、店屋和美食摊林立。"]},
+  {"n": ["Sultan Mosque, Kampong Gelam", "苏丹回教堂与甘榜格南"], "wiki": "Sultan Mosque", "lat": 1.302, "lon": 103.859, "d": ["A golden-domed mosque at the heart of the historic Malay quarter.", "金色圆顶清真寺，坐落于历史悠久的马来街区中心。"]}
+ ],
+ "gems": [
+  {"n": ["Pulau Ubin", "乌敏岛"], "wiki": "Pulau Ubin", "lat": 1.41, "lon": 103.96, "d": ["A rustic island reached by bumboat, with cycling paths, village houses and the Chek Jawa wetlands.", "乘小船可达的质朴小岛，有自行车道、乡村小屋和仄爪哇湿地。"]},
+  {"n": ["Haw Par Villa", "虎豹别墅"], "wiki": "Haw Par Villa", "lat": 1.284, "lon": 103.782, "d": ["A free outdoor park of over a thousand statues and dioramas from Chinese folklore, begun in 1937.", "1937年始建的免费户外园区，有上千座中国民间故事塑像与场景。"]},
+  {"n": ["Kampong Lorong Buangkok", "罗弄万国村"], "wiki": "Kampong Lorong Buangkok", "lat": 1.383, "lon": 103.877, "d": ["The last village of its kind on the main island. It is a private home to residents, so visit quietly.", "本岛仅存的此类甘榜村落，仍有居民居住，参观请保持安静。"]}
+ ],
+ "travel": {
+  "season": ["Warm and humid all year. February to April is often drier, while December and January bring more rain; showers are usually short.", "全年温暖潮湿。2月至4月通常较干，12月和1月雨水较多；阵雨多较短暂。"],
+  "transport": ["Changi Airport is a major world hub. The MRT and buses reach almost everywhere with contactless cards, and causeways link the island to Malaysia.", "樟宜机场是世界主要枢纽。地铁和巴士几乎无处不达，可用非接触式卡付费；两座桥堤连接马来西亚。"],
+  "itinerary": [["1", "Marina Bay, Merlion and Gardens by the Bay", "滨海湾、鱼尾狮和滨海湾花园"], ["2", "Chinatown, Little India and Kampong Gelam", "牛车水、小印度和甘榜格南"], ["3", "Botanic Gardens and Orchard Road", "植物园和乌节路"], ["4", "Mandai wildlife parks or Sentosa", "万礼野生动物园区或圣淘沙"], ["5", "Pulau Ubin or Southern Ridges walk", "乌敏岛或南部山脊步行"]],
+  "budget": [65, 180, 420]
+ },
+ "wildlife": [
+  {"n": ["Smooth-coated otter", "江獭"], "wiki": "Smooth-coated otter", "d": ["Families of otters have returned to the city's cleaned-up rivers and reservoirs.", "水獭家族重返治理后的城市河道和蓄水池。"]},
+  {"n": ["Raffles' banded langur", "莱佛士带状叶猴"], "wiki": "Raffles' banded langur", "d": ["A rare leaf-eating monkey with a small population in the Central Catchment forest.", "稀有的食叶猴，仅有小种群生活在中央集水区森林。"]},
+  {"n": ["Oriental pied hornbill", "冠斑犀鸟"], "wiki": "Oriental pied hornbill", "d": ["Once gone from Singapore, it has bred again on Pulau Ubin and in the city since the 1990s.", "曾在新加坡绝迹，1990年代起在乌敏岛和市区重新繁殖。"]},
+  {"n": ["Sunda pangolin", "马来穿山甲"], "wiki": "Sunda pangolin", "d": ["A critically endangered, scaly, ant-eating mammal still found in the nature reserves.", "极度濒危、披鳞食蚁的哺乳动物，仍见于自然保护区。"]}
+ ],
+ "parks": [
+  {"n": ["Bukit Timah Nature Reserve", "武吉知马自然保护区"], "wiki": "Bukit Timah Nature Reserve", "lat": 1.354, "lon": 103.777, "d": ["Primary rainforest around Singapore's highest hill.", "新加坡最高山丘周围的原始雨林。"]},
+  {"n": ["Sungei Buloh Wetland Reserve", "双溪布洛湿地保护区"], "wiki": "Sungei Buloh Wetland Reserve", "lat": 1.446, "lon": 103.73, "d": ["Mangroves and mudflats where migratory shorebirds rest and saltwater crocodiles are seen.", "红树林和泥滩，是候鸟歇脚地，也能见到湾鳄。"]},
+  {"n": ["MacRitchie Reservoir and Central Catchment", "麦里芝蓄水池与中央集水区"], "wiki": "Central Catchment Nature Reserve", "lat": 1.35, "lon": 103.82, "d": ["The largest nature reserve, with forest trails and a treetop walk.", "面积最大的自然保护区，有林间步道和树顶吊桥。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Small areas of primary rainforest, mangrove, freshwater swamp and coral reef survive beside dense city districts, linked by park connectors.", "小片原始雨林、红树林、淡水沼泽和珊瑚礁与密集城区并存，由公园连道相连。"],
+  "challenges": ["Limited land for nature, rising seas, heat, dependence on imported food and part of its water, and regional haze. Recycling water as NEWater and desalination reduce the risk.", "自然用地有限、海平面上升、炎热、食物及部分用水依赖进口，以及区域烟霾。以“新生水”和海水淡化降低风险。"]
+ },
+ "people": [
+  {"n": ["Stamford Raffles", "莱佛士"], "wiki": "Stamford Raffles", "cat": "leader", "life": "1781-1826", "d": ["British official who set up the 1819 trading post; his legacy is debated today.", "1819年设立贸易站的英国官员，其历史评价如今仍有争论。"]},
+  {"n": ["Tan Tock Seng", "陈笃生"], "wiki": "Tan Tock Seng", "cat": "other", "life": "1798-1850", "d": ["Merchant and philanthropist who funded a hospital for the poor that still bears his name.", "商人、慈善家，出资兴建贫民医院，至今以他命名。"]},
+  {"n": ["Lim Bo Seng", "林谋盛"], "wiki": "Lim Bo Seng", "cat": "other", "life": "1909-1944", "d": ["Second World War resistance hero of Force 136 who died in captivity.", "二战136部队抗日英雄，在狱中殉难。"]},
+  {"n": ["Lee Kuan Yew", "李光耀"], "wiki": "Lee Kuan Yew", "cat": "leader", "life": "1923-2015", "d": ["First prime minister, in office from 1959 to 1990, closely associated with the country's rapid development.", "首任总理，1959至1990年在任，与国家的快速发展密切相关。"]},
+  {"n": ["Goh Keng Swee", "吴庆瑞"], "wiki": "Goh Keng Swee", "cat": "leader", "life": "1918-2010", "d": ["Economist and minister who planned industrialisation, including the Jurong estate.", "经济学家、部长，规划了包括裕廊工业区在内的工业化进程。"]},
+  {"n": ["Zubir Said", "朱比赛"], "wiki": "Zubir Said", "cat": "arts", "life": "1907-1987", "d": ["Composer of the national anthem, born in Sumatra.", "国歌作曲家，出生于苏门答腊。"]},
+  {"n": ["Georgette Chen", "张荔英"], "wiki": "Georgette Chen", "cat": "arts", "life": "1906-1993", "d": ["Painter and teacher who was a key figure of the Nanyang art style.", "画家、教师，南洋画派的重要人物。"]},
+  {"n": ["Joseph Schooling", "约瑟夫·斯库林"], "wiki": "Joseph Schooling", "cat": "sport", "life": "b. 1995", "d": ["Swimmer who won Singapore's first Olympic gold in the 100 m butterfly at Rio 2016.", "游泳运动员，2016年里约奥运会男子100米蝶泳夺得新加坡首枚奥运金牌。"]}
+ ],
+ "zh": {
+  "climate": "热带气候；炎热、潮湿、多雨；有两个明显季风期：东北季风（12月至3月）和西南季风（6月至9月）；季风间期午后和傍晚常有雷暴",
+  "terrain": "地势低平，中部为缓和起伏的高地",
+  "resources": "鱼类、深水港",
+  "hazards": "骤发洪水",
+  "ethnic": "华人74.2%，马来人13.7%，印度人8.9%，其他3.2%（2021年估计）",
+  "languages": "英语（官方）48.3%，华语（官方）29.9%，其他汉语方言（包括闽南语、粤语、潮州话、客家话）8.7%，马来语（官方）9.2%，泰米尔语（官方）2.5%，其他1.4%（2020年估计）",
+  "religions": "佛教31.1%，基督教18.9%，伊斯兰教15.6%，道教8.8%，印度教5%，其他0.6%，无宗教20%（2020年估计）",
+  "govType": "议会制共和国",
+  "independence": "1965年8月9日（脱离马来西亚联邦）",
+  "holiday": "国庆日，8月9日（1965年）",
+  "symbols": "狮子、鱼尾狮（神话中的半狮半鱼）、胡姬花",
+  "colors": "红、白",
+  "industries": "电子、化工、金融服务、石油钻探设备、炼油、生物医药产品、科学仪器、电信设备、加工食品和饮料、船舶修理、海上平台建造、转口贸易",
+  "agri": "鸡肉、鸡蛋、蔬菜、猪肉、鸭肉、菠菜、生菜、猪内脏、卷心菜、猪脂肪（2023年）",
+  "expGoods": "集成电路、成品油、机械、疫苗、黄金（2023年）",
+  "impGoods": "集成电路、成品油、原油、黄金、燃气轮机（2023年）",
+  "expPartners": "香港13%，中国11%，美国10%，马来西亚9%，韩国6%（2023年）",
+  "impPartners": "中国15%，马来西亚11%，台湾11%，美国10%，韩国6%（2023年）",
+  "envIssues": "水污染；工业污染；淡水资源有限；土地有限导致废物处理困难；空气污染；森林减少；印度尼西亚森林火灾带来的季节性烟霾",
+  "overview": "高收入、以服务业为主的经济体；全球金融中心；营商友好，对投资和贸易开放；通胀缓解但服务业通胀持续；在教育、医疗和基础设施方面有公共投资；人力资本发展强劲，但面临人口老龄化挑战",
+  "highest": "武吉知马山166米",
+  "lowest": "新加坡海峡0米"
+ },
+ "unescoZh": {"1483": "新加坡植物园"},
+ "video": {"id": "PE2AJId0SUk", "title": "Wonders of Singapore"}
+}

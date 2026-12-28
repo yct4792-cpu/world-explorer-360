@@ -1,0 +1,724 @@
+{
+ "iso3": "CHN",
+ "intro": [
+  "China is one of the world's most populous countries and has one of its longest continuous written traditions. Its landscapes stretch from the Himalaya and western deserts to fertile river plains and a long Pacific coast. Imperial dynasties left the Great Wall, palaces and grottoes, while recent decades of rapid growth have produced huge cities, high-speed railways and a leading manufacturing economy.",
+  "中国是世界人口最多的国家之一，拥有世界上延续最久的文字传统之一。地貌从喜马拉雅山和西部沙漠延展至肥沃的河流平原和漫长的太平洋海岸。历代王朝留下长城、宫殿和石窟，近几十年的高速发展则造就了超大城市、高速铁路和领先的制造业经济。"
+ ],
+ "history": [
+  [
+   "c. 3300-2300 BC",
+   "Liangzhu culture",
+   "良渚文化",
+   "A walled city, water-control works and fine jades near today's Hangzhou show an early complex society.",
+   "今杭州附近的古城、水利工程和精美玉器显示出早期复杂社会。"
+  ],
+  [
+   "c. 1600-1046 BC",
+   "Shang dynasty",
+   "商朝",
+   "Bronze casting flourished, and oracle bones at Yinxu preserve the earliest known mature Chinese writing.",
+   "青铜铸造兴盛，殷墟甲骨保存了已知最早的成熟汉字。"
+  ],
+  [
+   "c. 1046-256 BC",
+   "Zhou dynasty",
+   "周朝",
+   "Confucius, Laozi and other thinkers worked in the later, politically divided Zhou centuries.",
+   "周朝后期诸侯分立，孔子、老子等思想家涌现。"
+  ],
+  [
+   "221 BC",
+   "Qin unification",
+   "秦统一",
+   "Qin Shi Huang unified the warring states and standardised script, weights and measures.",
+   "秦始皇统一六国，统一文字和度量衡。"
+  ],
+  [
+   "206 BC-AD 220",
+   "Han dynasty",
+   "汉朝",
+   "The Han expanded the empire, opened Silk Road contacts and saw advances in papermaking.",
+   "汉朝拓展疆域，开通丝绸之路，造纸术得到改进。"
+  ],
+  [
+   "618-1279",
+   "Tang and Song",
+   "唐宋时期",
+   "Tang Chang'an was a cosmopolitan capital. Song China advanced printing, gunpowder, the compass and commerce.",
+   "唐代长安是国际化都城；宋代在印刷、火药、指南针和商业上成就突出。"
+  ],
+  [
+   "1271-1368",
+   "Yuan dynasty",
+   "元朝",
+   "Kublai Khan's Mongol-led dynasty ruled all China from Dadu, now Beijing.",
+   "忽必烈建立的蒙古族主导王朝以大都（今北京）为都，统一全国。"
+  ],
+  [
+   "1368-1912",
+   "Ming and Qing",
+   "明清时期",
+   "The Ming built the Forbidden City and sent out Zheng He's fleets. The Manchu-led Qing greatly expanded the territory, then faced the Opium Wars, internal revolts and foreign pressure.",
+   "明朝兴建紫禁城，派郑和远航。满族建立的清朝大幅拓展疆域，后来遭遇鸦片战争、内乱和列强压力。"
+  ],
+  [
+   "1911-1949",
+   "Republic, war and revolution",
+   "民国、战争与革命",
+   "The 1911 Revolution ended the empire. War with Japan and civil war between Nationalists and Communists followed.",
+   "辛亥革命终结帝制，此后经历抗日战争和国共内战。"
+  ],
+  [
+   "1949-1976",
+   "People's Republic under Mao",
+   "中华人民共和国与毛泽东时代",
+   "Mao Zedong proclaimed the PRC on 1 October 1949. The Great Leap Forward was followed by a deadly famine, and the Cultural Revolution brought a decade of upheaval.",
+   "1949年10月1日毛泽东宣告中华人民共和国成立。“大跃进”之后发生严重饥荒，“文化大革命”带来十年动荡。"
+  ],
+  [
+   "1978-2001",
+   "Reform and opening",
+   "改革开放",
+   "Deng Xiaoping's market reforms transformed the economy. Pro-democracy protests in Beijing were suppressed by force in June 1989. Hong Kong returned in 1997, Macau in 1999, and China joined the WTO in 2001.",
+   "邓小平推动的市场化改革改变了经济面貌。1989年6月，北京的民主抗议活动遭武力镇压。香港和澳门分别于1997年、1999年回归，中国2001年加入世贸组织。"
+  ],
+  [
+   "2008-2020s",
+   "Global role",
+   "全球角色",
+   "Beijing hosted the 2008 and 2022 Olympics. China launched the Belt and Road Initiative, landed probes on the Moon's far side and lifted strict COVID-19 controls in late 2022.",
+   "北京举办2008年夏季和2022年冬季奥运会。中国提出“一带一路”倡议，探测器登陆月球背面，并于2022年底解除严格的防疫管控。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "China is a one-party state led by the Communist Party of China, whose top leaders set policy. The National People's Congress is the highest state body and elects the president. Hong Kong and Macau are special administrative regions with separate legal and economic systems.",
+   "中国是由中国共产党领导的一党制国家，重大方针由党的最高领导层决定。全国人民代表大会是最高国家权力机关，选举国家主席。香港和澳门为特别行政区，实行不同的法律和经济制度。"
+  ],
+  "relations": [
+   "China is a permanent member of the UN Security Council and belongs to the WTO, G20, BRICS, APEC and Shanghai Cooperation Organisation. Trade ties are global, while relations with the United States mix deep commerce and strategic rivalry.",
+   "中国是联合国安理会常任理事国，也是世贸组织、二十国集团、金砖国家、亚太经合组织和上海合作组织成员。贸易遍及全球，对美关系则兼有深度经贸往来与战略竞争。"
+  ],
+  "challenges": [
+   "Ageing, property debt and regional inequality are domestic tests. The PRC claims Taiwan, which has its own government that rejects the claim; it also has overlapping claims in the South and East China Seas and with India. UN bodies and some states have raised human-rights concerns, notably over Xinjiang, which Beijing rejects.",
+   "人口老龄化、房地产债务和地区差距是国内考验。中华人民共和国主张台湾是其领土，而台湾有自己的政府并不接受此主张；中国在南海、东海以及与印度之间也存在重叠主张。联合国机构和部分国家对人权状况（尤其新疆）表示关注，北京予以否认。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Offer and receive cards or gifts with both hands, let elders be seated first and do not stand chopsticks upright in rice. Sharing dishes and toasting are part of hospitality.",
+   "递接名片或礼物用双手，长者先入座，勿将筷子竖插在饭中。合餐与敬酒是待客之道。"
+  ],
+  "education": [
+   "Nine years of education are compulsory. The national gaokao examination strongly shapes entry to university, and China now has one of the largest higher-education systems.",
+   "实行九年义务教育。全国高考在很大程度上决定大学录取，中国已拥有世界规模最大的高等教育体系之一。"
+  ],
+  "health": [
+   "Basic medical insurance covers most residents. Large city hospitals are advanced but crowded, rural access is improving, and traditional Chinese medicine is offered beside modern care.",
+   "基本医疗保险覆盖大多数居民。大城市医院先进但拥挤，农村就医条件不断改善，中医与现代医学并行。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Historic styles include flowing hanfu, now revived by young people, and the qipao, which took modern shape in 1920s Shanghai. Miao silver, Tibetan robes and other minority dress show regional variety.",
+   "历史服饰有飘逸的汉服（近年受年轻人推崇）和20世纪20年代在上海定型的旗袍。苗族银饰、藏袍等民族服饰展现地域多样性。"
+  ],
+  "architecture": [
+   "Timber halls, curved tiled roofs and courtyard plans define the classical style. Regional forms include Fujian tulou, cave homes and Huizhou houses, beside modern skyscrapers.",
+   "木构殿堂、曲面瓦顶和院落布局是古典风格特征。地方形式有福建土楼、窑洞和徽派民居，与现代摩天楼并存。"
+  ],
+  "music": [
+   "Guqin, pipa, erhu and dizi are leading instruments. Peking opera and Kunqu combine song, speech and movement, and lion and dragon dances mark festivals.",
+   "古琴、琵琶、二胡和笛子是代表乐器。京剧和昆曲融唱、念、做、打于一体，舞狮舞龙为节庆增色。"
+  ],
+  "arts": [
+   "Calligraphy, landscape painting, porcelain, silk and jade have long histories. Tang poetry and novels such as Dream of the Red Chamber are cornerstones of literature.",
+   "书法、山水画、瓷器、丝绸和玉器历史悠久。唐诗和《红楼梦》等小说是文学基石。"
+  ],
+  "lifestyle": [
+   "Morning exercise in parks, square dancing, tea and shared meals remain common. Mobile payment, delivery apps and high-speed trains shape modern routines.",
+   "公园晨练、广场舞、喝茶和聚餐仍很普遍。移动支付、外卖和高铁塑造现代生活节奏。"
+  ]
+ },
+ "festivals": [
+  [
+   "Spring Festival",
+   "春节",
+   0,
+   "The lunar new year brings family reunions, red envelopes and fireworks in January or February.",
+   "农历新年在公历1月或2月，家人团圆、发红包、放烟花。",
+   "Chinese New Year"
+  ],
+  [
+   "Qingming Festival",
+   "清明节",
+   4,
+   "Around 4-5 April families tend ancestral graves and enjoy spring outings.",
+   "4月4日或5日前后，人们扫墓祭祖、踏青。",
+   "Qingming Festival"
+  ],
+  [
+   "Dragon Boat Festival",
+   "端午节",
+   0,
+   "Boat races and zongzi rice dumplings recall the poet Qu Yuan.",
+   "赛龙舟、吃粽子，纪念诗人屈原。",
+   "Dragon Boat Festival"
+  ],
+  [
+   "Mid-Autumn Festival",
+   "中秋节",
+   0,
+   "Families admire the full moon and share mooncakes in September or early October.",
+   "9月或10月初，家人赏月、分享月饼。",
+   "Mid-Autumn Festival"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Peking duck",
+    "北京烤鸭"
+   ],
+   "wiki": "Peking duck",
+   "type": "dish",
+   "d": [
+    "Crisp roast duck sliced and wrapped in thin pancakes with scallion and sweet sauce.",
+    "皮脆肉嫩的烤鸭片，配葱和甜面酱用薄饼卷食。"
+   ]
+  },
+  {
+   "n": [
+    "Mapo tofu",
+    "麻婆豆腐"
+   ],
+   "wiki": "Mapo tofu",
+   "type": "dish",
+   "d": [
+    "Tofu in a chilli and Sichuan pepper sauce with minced meat.",
+    "豆腐配辣椒、花椒和肉末的川菜。"
+   ]
+  },
+  {
+   "n": [
+    "Xiaolongbao",
+    "小笼包"
+   ],
+   "wiki": "Xiaolongbao",
+   "type": "dish",
+   "d": [
+    "Delicate steamed dumplings with soup inside, linked with the Shanghai area.",
+    "皮薄含汤的蒸包，以上海及周边闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Jianbing",
+    "煎饼"
+   ],
+   "wiki": "Jianbing",
+   "type": "street",
+   "d": [
+    "Savoury breakfast crêpe with egg, sauces and a crisp cracker.",
+    "早餐摊上的咸味薄饼，加鸡蛋、酱料和薄脆。"
+   ]
+  },
+  {
+   "n": [
+    "Roujiamo",
+    "肉夹馍"
+   ],
+   "wiki": "Roujiamo",
+   "type": "street",
+   "d": [
+    "Shaanxi flatbread filled with chopped stewed pork.",
+    "陕西面馍夹剁碎的腊汁肉。"
+   ]
+  },
+  {
+   "n": [
+    "Longjing tea",
+    "龙井茶"
+   ],
+   "wiki": "Longjing tea",
+   "type": "drink",
+   "d": [
+    "Pan-roasted green tea from the Hangzhou area.",
+    "杭州一带的炒制绿茶。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, wheat noodles, soy sauce, tofu, ginger, garlic, spring onion, vinegar, chilli, Sichuan pepper, pork, poultry, freshwater fish and leafy greens.",
+  "大米、小麦面条、酱油、豆腐、姜、蒜、葱、醋、辣椒、花椒、猪肉、禽肉、淡水鱼和叶菜。"
+ ],
+ "cuisines": [
+  "Eight great cuisines are often named: Shandong, Sichuan, Guangdong, Jiangsu, Zhejiang, Fujian, Hunan and Anhui. The north favours wheat, the south rice; Sichuan is numbing-hot, Cantonese light and fresh, and the northwest rich in lamb and noodles.",
+  "常说的八大菜系为鲁、川、粤、苏、浙、闽、湘、徽。北方多面食，南方多米饭；川菜麻辣，粤菜清鲜，西北则以羊肉和面食见长。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Great Wall of China",
+    "长城"
+   ],
+   "wiki": "Great Wall of China",
+   "lat": 40.4319,
+   "lon": 116.5704,
+   "d": [
+    "Fortifications built over many dynasties; Mutianyu near Beijing is a well-restored section.",
+    "历代修筑的防御工程；北京附近的慕田峪是修复良好的一段。"
+   ]
+  },
+  {
+   "n": [
+    "Forbidden City",
+    "故宫（紫禁城）"
+   ],
+   "wiki": "Forbidden City",
+   "lat": 39.9163,
+   "lon": 116.3972,
+   "d": [
+    "Palace of 24 Ming and Qing emperors in central Beijing, now a museum.",
+    "北京中心的明清24帝宫殿，现为博物院。"
+   ]
+  },
+  {
+   "n": [
+    "Terracotta Army",
+    "兵马俑"
+   ],
+   "wiki": "Terracotta Army",
+   "lat": 34.3841,
+   "lon": 109.2785,
+   "d": [
+    "Thousands of life-size clay soldiers buried near the First Emperor's tomb.",
+    "秦始皇陵旁埋藏的数千尊真人大小陶俑。"
+   ]
+  },
+  {
+   "n": [
+    "West Lake",
+    "西湖"
+   ],
+   "wiki": "West Lake",
+   "lat": 30.243,
+   "lon": 120.146,
+   "d": [
+    "Hangzhou's lake of causeways, pagodas and gardens, celebrated in poetry.",
+    "杭州名湖，有长堤、宝塔和园林，历来为诗人所咏。"
+   ]
+  },
+  {
+   "n": [
+    "Potala Palace",
+    "布达拉宫"
+   ],
+   "wiki": "Potala Palace",
+   "lat": 29.6578,
+   "lon": 91.1172,
+   "d": [
+    "Hilltop palace in Lhasa, former winter residence of the Dalai Lamas.",
+    "拉萨山上的宫殿，昔为达赖喇嘛冬宫。"
+   ]
+  },
+  {
+   "n": [
+    "Mogao Caves",
+    "莫高窟"
+   ],
+   "wiki": "Mogao Caves",
+   "lat": 40.0417,
+   "lon": 94.8047,
+   "d": [
+    "Hundreds of painted Buddhist grottoes near Dunhuang on the Silk Road.",
+    "丝路敦煌附近数百座佛教彩绘石窟。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Fujian tulou",
+    "福建土楼"
+   ],
+   "wiki": "Fujian tulou",
+   "lat": 24.66,
+   "lon": 117.05,
+   "d": [
+    "Huge earthen communal houses built by Hakka and Minnan clans.",
+    "客家和闽南宗族兴建的大型夯土聚居楼。"
+   ]
+  },
+  {
+   "n": [
+    "Zhangye National Geopark",
+    "张掖国家地质公园"
+   ],
+   "wiki": "Zhangye National Geopark",
+   "lat": 38.97,
+   "lon": 100.07,
+   "d": [
+    "Rainbow-striped hills in Gansu.",
+    "甘肃境内色彩斑斓的丹霞丘陵。"
+   ]
+  },
+  {
+   "n": [
+    "Pingyao",
+    "平遥古城"
+   ],
+   "wiki": "Pingyao County",
+   "lat": 37.202,
+   "lon": 112.176,
+   "d": [
+    "A walled Ming-Qing city once famous for its banks.",
+    "保存完好的明清古城，昔以票号闻名。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "April-May and September-October are pleasant in most regions. Avoid the crowded first week of October and the Spring Festival travel rush.",
+   "4至5月和9至10月多数地区宜人。避开十月黄金周和春运高峰。"
+  ],
+  "transport": [
+   "Major gateways include Beijing, Shanghai and Guangzhou. High-speed rail links most big cities; mobile payment is widely used, so set it up in advance. Tibet requires extra permits for foreign visitors.",
+   "主要门户为北京、上海和广州。高铁连接多数大城市；移动支付普及，宜提前设置。外国游客前往西藏需另办许可。"
+  ],
+  "itinerary": [
+   [
+    "1-4",
+    "Beijing and the Great Wall",
+    "北京与长城"
+   ],
+   [
+    "5-6",
+    "Xi'an and the Terracotta Army",
+    "西安与兵马俑"
+   ],
+   [
+    "7-9",
+    "Chengdu: pandas and Leshan, or Guilin's karst",
+    "成都：熊猫与乐山，或桂林山水"
+   ],
+   [
+    "10-13",
+    "Shanghai, Suzhou and Hangzhou",
+    "上海、苏州与杭州"
+   ]
+  ],
+  "budget": [
+   40,
+   110,
+   280
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Giant panda",
+    "大熊猫"
+   ],
+   "wiki": "Giant panda",
+   "d": [
+    "Bamboo-eating bear of the mountains of Sichuan, Shaanxi and Gansu.",
+    "以竹为食，栖息于四川、陕西和甘肃山区。"
+   ]
+  },
+  {
+   "n": [
+    "Golden snub-nosed monkey",
+    "川金丝猴"
+   ],
+   "wiki": "Golden snub-nosed monkey",
+   "d": [
+    "Orange-furred monkey of cold mountain forests.",
+    "生活于寒冷山地森林的金毛猴类。"
+   ]
+  },
+  {
+   "n": [
+    "Tibetan antelope",
+    "藏羚羊"
+   ],
+   "wiki": "Tibetan antelope",
+   "d": [
+    "The chiru migrates across the high plateau of Hoh Xil.",
+    "在可可西里高原迁徙。"
+   ]
+  },
+  {
+   "n": [
+    "Crested ibis",
+    "朱鹮"
+   ],
+   "wiki": "Crested ibis",
+   "d": [
+    "Rescued from a handful of birds found in Shaanxi in 1981.",
+    "1981年在陕西仅发现数只，后得以拯救。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Giant Panda National Park",
+    "大熊猫国家公园"
+   ],
+   "wiki": "Giant Panda National Park",
+   "lat": 31.0,
+   "lon": 103.1,
+   "d": [
+    "Links panda habitat across three provinces.",
+    "连接三省的大熊猫栖息地。"
+   ]
+  },
+  {
+   "n": [
+    "Sanjiangyuan",
+    "三江源国家公园"
+   ],
+   "wiki": "Sanjiangyuan",
+   "lat": 34.0,
+   "lon": 97.0,
+   "d": [
+    "Protects the headwaters of the Yangtze, Yellow and Mekong rivers.",
+    "保护长江、黄河和澜沧江源头。"
+   ]
+  },
+  {
+   "n": [
+    "Jiuzhaigou",
+    "九寨沟"
+   ],
+   "wiki": "Jiuzhaigou",
+   "lat": 33.2,
+   "lon": 103.9,
+   "d": [
+    "Sichuan valley of coloured lakes and tiered waterfalls.",
+    "四川境内以彩色湖泊和叠瀑闻名的山谷。"
+   ]
+  },
+  {
+   "n": [
+    "Zhangjiajie National Forest Park",
+    "张家界国家森林公园"
+   ],
+   "wiki": "Zhangjiajie National Forest Park",
+   "lat": 29.32,
+   "lon": 110.43,
+   "d": [
+    "Forest of sandstone pillars in Hunan.",
+    "湖南的石英砂岩峰林。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Few countries hold such variety: tropical forest in Yunnan and Hainan, temperate woods, loess hills, grassland, desert, and the vast alpine Qinghai-Tibet Plateau.",
+   "少有国家如此多样：云南和海南的热带森林、温带林、黄土丘陵、草原、荒漠，以及辽阔高寒的青藏高原。"
+  ],
+  "challenges": [
+   "Coal use, water scarcity in the north, soil pollution and habitat loss remain serious. Urban air has improved in many cities, and China leads the world in solar and wind installation.",
+   "燃煤、北方缺水、土壤污染和栖息地丧失仍较严重。许多城市空气质量已有改善，中国的太阳能和风电装机居世界首位。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Confucius",
+    "孔子"
+   ],
+   "wiki": "Confucius",
+   "cat": "thought",
+   "life": "551-479 BC",
+   "d": [
+    "Teacher whose ideas on ethics and family shaped East Asia.",
+    "教育家、思想家，其伦理与家庭观念深刻影响东亚。"
+   ]
+  },
+  {
+   "n": [
+    "Qin Shi Huang",
+    "秦始皇"
+   ],
+   "wiki": "Qin Shi Huang",
+   "cat": "leader",
+   "life": "259-210 BC",
+   "d": [
+    "First emperor of a unified China.",
+    "统一中国的首位皇帝。"
+   ]
+  },
+  {
+   "n": [
+    "Li Bai",
+    "李白"
+   ],
+   "wiki": "Li Bai",
+   "cat": "arts",
+   "life": "701-762",
+   "d": [
+    "One of the greatest Tang poets.",
+    "唐代最伟大的诗人之一。"
+   ]
+  },
+  {
+   "n": [
+    "Shen Kuo",
+    "沈括"
+   ],
+   "wiki": "Shen Kuo",
+   "cat": "science",
+   "life": "1031-1095",
+   "d": [
+    "Polymath who described the magnetic compass needle.",
+    "博学家，记述了磁针指南的现象。"
+   ]
+  },
+  {
+   "n": [
+    "Zheng He",
+    "郑和"
+   ],
+   "wiki": "Zheng He",
+   "cat": "leader",
+   "life": "1371-c. 1433",
+   "d": [
+    "Admiral who led Ming voyages as far as East Africa.",
+    "率明朝船队远航至东非的航海家。"
+   ]
+  },
+  {
+   "n": [
+    "Sun Yat-sen",
+    "孙中山"
+   ],
+   "wiki": "Sun Yat-sen",
+   "cat": "leader",
+   "life": "1866-1925",
+   "d": [
+    "Revolutionary leader and first provisional president of the Republic of China.",
+    "革命领袖，中华民国首任临时大总统。"
+   ]
+  },
+  {
+   "n": [
+    "Tu Youyou",
+    "屠呦呦"
+   ],
+   "wiki": "Tu Youyou",
+   "cat": "science",
+   "life": "b. 1930",
+   "d": [
+    "Pharmacologist whose work on artemisinin won a 2015 Nobel Prize.",
+    "药学家，因青蒿素研究获2015年诺贝尔奖。"
+   ]
+  },
+  {
+   "n": [
+    "Yao Ming",
+    "姚明"
+   ],
+   "wiki": "Yao Ming",
+   "cat": "sport",
+   "life": "b. 1980",
+   "d": [
+    "Basketball star of the Houston Rockets and Hall of Fame member.",
+    "前休斯敦火箭队篮球明星，入选名人堂。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "气候极为多样；南部为热带，北部为亚北极气候",
+  "terrain": "西部大部分为山地、高原和沙漠；东部为平原、三角洲和丘陵",
+  "resources": "煤炭、铁矿石、氦、石油、天然气、砷、铋、钴、镉、硅铁、镓、锗、铪、铟、锂、汞、钽、碲、锡、钛、钨、锑、锰、镁、钼、硒、锶、钒、磁铁矿、铝、铅、锌、稀土元素、铀、水力潜力（世界最大）、可耕地",
+  "hazards": "台风频繁（南部和东部沿海每年约五次）；破坏性洪水；海啸；地震；干旱；地面沉降；火山活动：中国境内有一些历史上活跃的火山，包括长白山（又称白头山）、海南岛和昆仑，但近几个世纪大多相对平静",
+  "ethnic": "汉族91.1%，少数民族8.9%（包括壮族、回族、满族、维吾尔族、苗族、彝族、土家族、藏族、蒙古族、侗族、布依族、瑶族、白族、朝鲜族、哈尼族、黎族、哈萨克族、傣族及其他民族）（2021年估计）",
+  "languages": "标准汉语（官方语言；普通话，以北京话为基础）、粤语（广东话）、吴语（上海话）、闽北话（福州）、闽南话（福建-台湾）、湘语、赣语、客家话、少数民族语言；注：壮语在广西壮族自治区、粤语在广东、蒙古语在内蒙古、维吾尔语在新疆维吾尔自治区、柯尔克孜语在新疆、藏语在西藏具有官方地位",
+  "religions": "民间信仰21.9%，佛教徒18.2%，基督徒5.1%，穆斯林1.8%，印度教徒<0.1%，犹太教徒<0.1%，其他0.7%（包括道教徒），无宗教归属52.1%（2021年估计）",
+  "govType": "共产党领导的国家",
+  "independence": "1949年10月1日（中华人民共和国成立）；较早的重要日期：公元前221年（秦朝统一）；1912年1月1日（中华民国取代清朝）",
+  "holiday": "国庆节（中华人民共和国成立纪念日），10月1日（1949年）",
+  "symbols": "龙、大熊猫",
+  "colors": "红色、黄色",
+  "industries": "工业总产值居世界首位；采矿和矿石加工，钢铁、铝及其他金属，煤炭；机械制造；军备；纺织和服装；石油；水泥；化工；化肥；消费品（包括鞋类、玩具和电子产品）；食品加工；运输设备，包括汽车、铁路车辆和机车、船舶、飞机；电信设备、商业航天运载火箭",
+  "agri": "玉米、大米、蔬菜、小麦、甘蔗、土豆、黄瓜、番茄、西瓜、猪肉（2023年）",
+  "expGoods": "广播设备、计算机、集成电路、服装、机械零件（2023年）",
+  "impGoods": "原油、集成电路、铁矿石、黄金、天然气（2023年）",
+  "expPartners": "美国13%、香港8%、日本5%、德国5%、韩国4%（2023年）",
+  "impPartners": "韩国7%、美国7%、日本6%、澳大利亚6%、俄罗斯6%（2023年）",
+  "envIssues": "依赖煤炭造成空气污染和酸雨；化石燃料燃烧排放二氧化碳；水资源短缺，北方尤甚；未处理废物造成水污染；填海、工业开发和水产养殖破坏海岸；森林砍伐和栖息地破坏；土地管理不善导致水土流失、滑坡、洪水、干旱、沙尘暴和荒漠化；濒危物种贸易",
+  "overview": "按名义国内生产总值计为世界第二大经济体；出口和制造业全球领先；历史上强劲的增长正在放缓；面临劳动力老龄化、生产率疲弱、青年失业率上升、房地产业困境和公共债务等挑战；国家主导经济管控和基础设施投资",
+  "highest": "珠穆朗玛峰（亚洲最高峰，也是地球海拔最高点）8,849米",
+  "lowest": "吐鲁番盆地 -154米"
+ },
+ "unescoZh": {
+  "439": "北京及沈阳的明清皇家宫殿",
+  "441": "秦始皇陵及兵马俑坑",
+  "440": "莫高窟",
+  "437": "泰山",
+  "449": "周口店北京人遗址",
+  "438": "长城",
+  "547": "黄山",
+  "638": "黄龙风景名胜区",
+  "637": "九寨沟风景名胜区",
+  "640": "武陵源风景名胜区",
+  "705": "武当山古建筑群",
+  "707": "拉萨布达拉宫历史建筑群",
+  "703": "承德避暑山庄及其周围寺庙",
+  "704": "曲阜孔庙、孔林和孔府",
+  "778": "庐山国家公园",
+  "779": "峨眉山—乐山大佛",
+  "812": "平遥古城",
+  "813": "苏州古典园林",
+  "811": "丽江古城",
+  "880": "北京皇家园林——颐和园",
+  "881": "北京皇家祭坛——天坛",
+  "912": "大足石刻",
+  "911": "武夷山",
+  "1002": "皖南古村落——西递、宏村",
+  "1004": "明清皇家陵寝",
+  "1003": "龙门石窟",
+  "1001": "青城山—都江堰",
+  "1039": "云冈石窟",
+  "1083": "云南三江并流保护区",
+  "1135": "高句丽王城、王陵及贵族墓葬",
+  "1110": "澳门历史城区",
+  "1213": "四川大熊猫栖息地——卧龙、四姑娘山和夹金山脉",
+  "1114": "殷墟",
+  "1112": "开平碉楼与村落",
+  "1248": "中国南方喀斯特",
+  "1113": "福建土楼",
+  "1292": "三清山国家公园",
+  "1279": "五台山",
+  "1335": "中国丹霞",
+  "1305": "登封“天地之中”历史建筑群",
+  "1334": "杭州西湖文化景观",
+  "1388": "澄江化石遗址",
+  "1389": "元上都遗址",
+  "1111": "红河哈尼梯田文化景观",
+  "1414": "新疆天山",
+  "1442": "丝绸之路：长安-天山廊道的路网",
+  "1443": "大运河",
+  "1474": "土司遗址",
+  "1509": "湖北神农架",
+  "1508": "左江花山岩画文化景观",
+  "1541": "鼓浪屿：历史国际社区",
+  "1540": "青海可可西里",
+  "1559": "梵净山",
+  "1592": "良渚古城遗址",
+  "1606": "中国黄（渤）海候鸟栖息地",
+  "1561": "泉州：宋元中国的世界海洋商贸中心",
+  "1665": "普洱景迈山古茶林文化景观",
+  "1638": "巴丹吉林沙漠——沙山湖泊群",
+  "1714": "北京中轴线——中国理想都城秩序的杰作",
+  "1736": "西夏陵",
+  "1765": "景德镇手工瓷业遗存"
+ },
+ "video": {
+  "id": "p8cWJnivyms",
+  "title": "UNSEEN CHINA: Impossible Wonders & Unreal Landscapes"
+ }
+}

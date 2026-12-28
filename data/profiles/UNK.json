@@ -1,0 +1,621 @@
+{
+ "iso3": "UNK",
+ "intro": [
+  "Kosovo is a landlocked area of basins and high mountains in the central Balkans. It declared independence in 2008 and is recognised by many UN members, while Serbia and a number of other states do not recognise it. Visitors find Ottoman bazaars, medieval Serbian Orthodox monasteries, stone tower houses and a very young, café-loving population.",
+  "科索沃位于巴尔干半岛中部，是盆地与高山相间的内陆地区。它于2008年宣布独立，获许多联合国会员国承认，而塞尔维亚和一些国家不予承认。这里有奥斯曼集市、中世纪塞尔维亚东正教修道院、石砌塔楼民居，以及热爱咖啡馆的年轻人口。"
+ ],
+ "history": [
+  [
+   "4th century BC–1st century AD",
+   "Dardania and Rome",
+   "达尔达尼亚与罗马",
+   "The Dardani lived in the region before Rome conquered it. The Roman town of Ulpiana later grew near present-day Gračanica.",
+   "罗马征服之前，达尔达尼人居住于此。后来，罗马城镇乌尔皮亚纳在今格拉查尼察附近兴起。"
+  ],
+  [
+   "12th–14th century",
+   "Medieval Serbian state",
+   "中世纪塞尔维亚国家",
+   "The area became part of the Serbian realm and a centre of its Orthodox Church. The Patriarchate of Peć, Dečani and Gračanica monasteries date from this era.",
+   "该地区成为塞尔维亚国家的一部分及其东正教会的中心，佩奇牧首区、代查尼和格拉查尼察修道院均建于这一时期。"
+  ],
+  [
+   "1389",
+   "Battle of Kosovo",
+   "科索沃战役",
+   "An army led by the Serbian prince Lazar met Ottoman forces near present-day Pristina, and both Lazar and Sultan Murad I died. The battle later took on great symbolic importance for Serbs.",
+   "塞尔维亚大公拉扎尔率军在今普里什蒂纳附近与奥斯曼军队交战，拉扎尔和苏丹穆拉德一世均丧生。此役后来对塞尔维亚人具有重大象征意义。"
+  ],
+  [
+   "1455–1912",
+   "Ottoman rule",
+   "奥斯曼统治",
+   "The region was under Ottoman government for more than four centuries. Prizren prospered, and Islam became the majority religion over time.",
+   "该地区受奥斯曼统治四个多世纪，普里兹伦繁荣发展，伊斯兰教逐渐成为多数人的信仰。"
+  ],
+  [
+   "1878",
+   "League of Prizren",
+   "普里兹伦联盟",
+   "Albanian leaders met in Prizren to defend Albanian-inhabited lands and seek autonomy. It is seen as a landmark of the Albanian national movement.",
+   "阿尔巴尼亚领袖在普里兹伦集会，保卫阿族聚居地并争取自治，被视为阿尔巴尼亚民族运动的里程碑。"
+  ],
+  [
+   "1912–1945",
+   "Serbia, Yugoslavia and war",
+   "塞尔维亚、南斯拉夫与战争",
+   "Serbia took most of the area in the First Balkan War, and it later became part of Yugoslavia. In the Second World War most of it was attached to Italian-controlled Albania.",
+   "第一次巴尔干战争中，塞尔维亚取得大部分地区，后来该地并入南斯拉夫。二战期间，大部分地区划归意大利控制的阿尔巴尼亚。"
+  ],
+  [
+   "1974–1989",
+   "Autonomy and its reduction",
+   "自治及其削减",
+   "The 1974 Yugoslav constitution gave Kosovo broad autonomy within Serbia. This was greatly reduced in 1989, and tension grew.",
+   "1974年南斯拉夫宪法赋予科索沃在塞尔维亚境内的广泛自治权；1989年自治权大幅削减，紧张局势加剧。"
+  ],
+  [
+   "1998–1999",
+   "War and UN administration",
+   "战争与联合国管理",
+   "Fighting between Yugoslav and Serbian forces and the Kosovo Liberation Army killed more than 13,000 people and displaced most Kosovo Albanians. After NATO air strikes, UN Security Council Resolution 1244 set up a UN mission; many Serbs and Roma then fled.",
+   "南斯拉夫和塞尔维亚部队与科索沃解放军交战，造成1.3万多人死亡，大部分科索沃阿族人流离失所。北约空袭后，联合国安理会第1244号决议设立联合国特派团；此后许多塞族人和罗姆人逃离。"
+  ],
+  [
+   "2008",
+   "Declaration of independence",
+   "宣布独立",
+   "Kosovo declared independence on 17 February. Serbia regards it as its province; the International Court of Justice advised in 2010 that the declaration itself did not violate international law.",
+   "科索沃于2月17日宣布独立，塞尔维亚则视其为本国省份。国际法院2010年的咨询意见认为，宣布独立本身不违反国际法。"
+  ],
+  [
+   "2023–2024",
+   "Dialogue and visa-free travel",
+   "对话与免签旅行",
+   "An EU-backed agreement on normalising ties with Serbia was accepted in 2023 but has been only partly carried out. Visa-free travel to the Schengen area began in January 2024.",
+   "2023年，双方接受欧盟支持的关系正常化协议，但仅部分落实。2024年1月起，当地居民可免签前往申根区。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Kosovo's institutions follow a parliamentary republic model. The Assembly has 120 seats, 20 of them reserved for minority communities; it elects the president and approves the prime minister and government.",
+   "科索沃机构采用议会共和制。议会有120席，其中20席保留给少数族群；议会选举总统，并批准总理和政府。"
+  ],
+  "relations": [
+   "Kosovo is a member of the IMF and World Bank but not of the UN. Many states, including the United States and most EU members, recognise it; Serbia, Russia, China, and EU members Spain, Greece, Romania, Slovakia and Cyprus do not. A NATO-led force, KFOR, is present.",
+   "科索沃是国际货币基金组织和世界银行成员，但不是联合国会员。美国和多数欧盟国家等予以承认；塞尔维亚、俄罗斯、中国，以及欧盟成员西班牙、希腊、罗马尼亚、斯洛伐克和塞浦路斯则不承认。北约领导的科索沃部队驻扎当地。"
+  ],
+  "challenges": [
+   "The unsettled dispute over status, tensions in the Serb-majority north and slow talks with Serbia are central issues. Unemployment, emigration, long delays in forming institutions and the rule of law are also widely discussed.",
+   "悬而未决的地位争议、塞族占多数的北部的紧张局势以及与塞尔维亚对话进展缓慢是核心问题。失业、人口外流、机构组建长期拖延和法治也备受讨论。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Hospitality is a point of honour, and the Albanian concept of besa means keeping one's word. Guests are offered coffee, and shoes come off at the door. Dress modestly at mosques and monasteries, and take care when discussing politics.",
+   "热情待客关乎荣誉，阿尔巴尼亚语“贝萨”意为信守诺言。客人会受到咖啡款待，进门应脱鞋。参观清真寺和修道院衣着宜端庄，谈论政治要谨慎。"
+  ],
+  "education": [
+   "Nine years of schooling are compulsory. Albanian-language and Serbian-language schools largely follow separate systems, and the University of Prishtina is the main public university.",
+   "九年教育为义务教育。阿尔巴尼亚语学校与塞尔维亚语学校大体分属不同体系，普里什蒂纳大学是主要公立大学。"
+  ],
+  "health": [
+   "Public care runs from family medicine centres to the University Clinical Centre in Pristina. Many people also pay for private care, and some travel abroad for specialist treatment.",
+   "公共医疗从家庭医疗中心到普里什蒂纳大学临床中心分级提供。许多人也自费使用私立医疗，部分患者赴国外接受专科治疗。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Albanian men's dress includes a white felt cap called the plis and white wool trousers. Women's costumes feature embroidered waistcoats and aprons, with distinct Serbian, Gorani, Turkish and Bosniak traditions as well.",
+   "阿族男子传统服饰包括称为“普利斯”的白毡帽和白色羊毛裤；女子穿绣花马甲和围裙。塞尔维亚族、戈拉尼族、土耳其族和波什尼亚克族也各有传统服饰。"
+  ],
+  "architecture": [
+   "Medieval Orthodox monasteries, Ottoman mosques and hammams, and fortified stone houses called kulla are the main historic forms. Pristina's National Library is a striking modern landmark from 1982.",
+   "主要历史建筑包括中世纪东正教修道院、奥斯曼清真寺和浴场，以及称为“库拉”的石砌防御民居。1982年落成的普里什蒂纳国家图书馆是醒目的现代地标。"
+  ],
+  "music": [
+   "The two-stringed çifteli and the lahuta accompany Albanian epic songs. Wedding dances, Serbian church singing and pop are all heard, and several global pop stars have Kosovo Albanian roots.",
+   "双弦的“奇夫泰利”和“拉胡塔”为阿尔巴尼亚史诗歌曲伴奏。婚礼舞蹈、塞尔维亚教会圣咏和流行音乐并存，多位国际流行歌手祖籍科索沃阿族。"
+  ],
+  "arts": [
+   "Prizren is known for silver filigree, and Peja and Gjakova for their craft bazaars. Fresco painting survives in the medieval churches, while film and contemporary art are lively today.",
+   "普里兹伦以银丝工艺闻名，佩奇和贾科维察以手工艺集市著称。中世纪教堂保存着湿壁画，如今电影和当代艺术也很活跃。"
+  ],
+  "lifestyle": [
+   "Much social life takes place in cafés, where the macchiato is a local favourite. Summer brings many relatives back from abroad for weddings and family visits.",
+   "许多社交活动在咖啡馆进行，玛奇朵深受当地人喜爱。夏季，大批旅居国外的亲属返乡参加婚礼、探望家人。"
+  ]
+ },
+ "festivals": [
+  [
+   "Independence Day",
+   "独立日",
+   2,
+   "Institutions in Kosovo mark the 2008 declaration on 17 February with ceremonies and concerts.",
+   "2月17日，科索沃各机构以仪式和音乐会纪念2008年宣布独立。",
+   "2008 Kosovo declaration of independence"
+  ],
+  [
+   "DokuFest",
+   "普里兹伦国际纪录片节",
+   8,
+   "Prizren shows documentaries and short films in open-air cinemas, including one by the river.",
+   "普里兹伦在包括河畔影院在内的露天场地放映纪录片和短片。",
+   "Dokufest"
+  ],
+  [
+   "Eid al-Fitr",
+   "开斋节",
+   0,
+   "Families attend prayers, visit relatives and share baklava at the end of Ramadan.",
+   "斋月结束时，家人参加礼拜、走亲访友并分享果仁蜜饼。",
+   "Eid al-Fitr"
+  ],
+  [
+   "Vidovdan at Gazimestan",
+   "加齐梅斯坦维多夫丹节",
+   6,
+   "On 28 June Serbs gather at the Gazimestan monument to remember the Battle of Kosovo.",
+   "6月28日，塞尔维亚人聚集在加齐梅斯坦纪念碑，纪念科索沃战役。",
+   "Vidovdan"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Flija",
+    "弗利亚千层饼"
+   ],
+   "wiki": "Flia",
+   "type": "dish",
+   "d": [
+    "Many thin layers of batter cooked slowly under a hot metal lid and served with cream or yoghurt.",
+    "将面糊一层层在热金属盖下慢烤而成，配奶油或酸奶。"
+   ]
+  },
+  {
+   "n": [
+    "Tavë Prizreni",
+    "普里兹伦砂锅"
+   ],
+   "wiki": "Kosovan cuisine",
+   "type": "dish",
+   "d": [
+    "An oven-baked casserole of meat, aubergine, okra and peppers associated with Prizren.",
+    "普里兹伦特色烤砂锅，以肉、茄子、秋葵和辣椒制成。"
+   ]
+  },
+  {
+   "n": [
+    "Burek",
+    "布雷克馅饼"
+   ],
+   "wiki": "Börek",
+   "type": "street",
+   "d": [
+    "Flaky pastry with meat, cheese or spinach, often eaten with drinking yoghurt.",
+    "肉、奶酪或菠菜馅的酥皮饼，常配酸奶饮料。"
+   ]
+  },
+  {
+   "n": [
+    "Qebapa",
+    "科索沃烤肉肠"
+   ],
+   "wiki": "Ćevapi",
+   "type": "street",
+   "d": [
+    "Small grilled minced-meat rolls served with bread, onions and peppers.",
+    "小条烤肉糜，配面包、洋葱和辣椒。"
+   ]
+  },
+  {
+   "n": [
+    "Pasul",
+    "帕苏尔豆汤"
+   ],
+   "wiki": "Pasulj",
+   "type": "dish",
+   "d": [
+    "A hearty white bean soup seasoned with paprika, sometimes with dried meat.",
+    "浓郁的白豆汤，以红椒粉调味，有时加入肉干。"
+   ]
+  },
+  {
+   "n": [
+    "Trileçe",
+    "三奶蛋糕"
+   ],
+   "wiki": "Tres leches cake",
+   "type": "sweet",
+   "d": [
+    "Sponge soaked in milk and topped with caramel, a favourite across the region.",
+    "浸透牛奶、覆以焦糖的海绵蛋糕，在整个地区广受欢迎。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Peppers, beans, beef, lamb, flour, yoghurt, Sharr mountain cheese, cream, cabbage, onions and walnuts.",
+  "辣椒、豆类、牛肉、羊肉、面粉、酸奶、沙尔山奶酪、奶油、卷心菜、洋葱和核桃。"
+ ],
+ "cuisines": [
+  "Western areas are known for flija and mountain dairy foods, and Prizren for casseroles, grills and Ottoman-style sweets. The Sharr Mountains produce a well-known salty sheep's cheese, while Rahovec makes wine.",
+  "西部以弗利亚和山地乳制品闻名，普里兹伦以砂锅、烧烤和奥斯曼风格甜点著称。沙尔山出产知名的咸味羊奶酪，拉霍韦茨酿造葡萄酒。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Prizren old town",
+    "普里兹伦老城"
+   ],
+   "wiki": "Prizren",
+   "lat": 42.209,
+   "lon": 20.741,
+   "d": [
+    "A stone bridge, the Sinan Pasha Mosque and churches stand beneath a hilltop fortress.",
+    "石桥、锡南帕夏清真寺和教堂坐落于山顶堡垒之下。"
+   ]
+  },
+  {
+   "n": [
+    "Visoki Dečani Monastery",
+    "维索基·代查尼修道院"
+   ],
+   "wiki": "Visoki Dečani",
+   "lat": 42.547,
+   "lon": 20.266,
+   "d": [
+    "A 14th-century Serbian Orthodox monastery with marble façades and a vast set of frescoes.",
+    "14世纪塞尔维亚东正教修道院，有大理石外墙和大量壁画。"
+   ]
+  },
+  {
+   "n": [
+    "Gračanica Monastery",
+    "格拉查尼察修道院"
+   ],
+   "wiki": "Gračanica Monastery",
+   "lat": 42.598,
+   "lon": 21.193,
+   "d": [
+    "A five-domed Serbian Orthodox church built by King Milutin in the early 14th century.",
+    "14世纪初由米卢廷国王修建的五圆顶塞尔维亚东正教教堂。"
+   ]
+  },
+  {
+   "n": [
+    "Patriarchate of Peć",
+    "佩奇牧首修道院"
+   ],
+   "wiki": "Patriarchate of Peć (monastery)",
+   "lat": 42.661,
+   "lon": 20.266,
+   "d": [
+    "A group of medieval churches at the mouth of Rugova Canyon, a historic seat of Serbian church leaders.",
+    "位于鲁戈瓦峡谷口的中世纪教堂群，历史上是塞尔维亚教会领袖的驻地。"
+   ]
+  },
+  {
+   "n": [
+    "National Library, Pristina",
+    "普里什蒂纳国家图书馆"
+   ],
+   "wiki": "National Library of Kosovo",
+   "lat": 42.657,
+   "lon": 21.162,
+   "d": [
+    "A 1982 building covered in domes and metal lattice, much debated for its unusual look.",
+    "1982年建成，覆盖圆顶和金属网格，外形独特而引发热议。"
+   ]
+  },
+  {
+   "n": [
+    "Newborn monument",
+    "NEWBORN纪念碑"
+   ],
+   "wiki": "Newborn monument",
+   "lat": 42.66,
+   "lon": 21.158,
+   "d": [
+    "Large letters unveiled on 17 February 2008 and often repainted.",
+    "2008年2月17日揭幕的大型字母雕塑，经常重新彩绘。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Rugova Canyon",
+    "鲁戈瓦峡谷"
+   ],
+   "wiki": "Rugova Canyon",
+   "lat": 42.68,
+   "lon": 20.2,
+   "d": [
+    "A deep gorge near Peja with hiking, climbing and via ferrata routes.",
+    "佩奇附近的深谷，可徒步、攀岩和体验铁索攀登。"
+   ]
+  },
+  {
+   "n": [
+    "Mirusha Waterfalls",
+    "米鲁沙瀑布群"
+   ],
+   "wiki": "Mirusha Park",
+   "lat": 42.52,
+   "lon": 20.58,
+   "d": [
+    "A chain of pools and falls in a limestone canyon.",
+    "石灰岩峡谷中的一连串水潭和瀑布。"
+   ]
+  },
+  {
+   "n": [
+    "Gadime Cave",
+    "加迪梅大理石洞"
+   ],
+   "wiki": "Gadime Cave",
+   "lat": 42.48,
+   "lon": 21.21,
+   "d": [
+    "A marble cave south of Pristina with unusual crystal formations.",
+    "普里什蒂纳以南的大理石洞穴，晶体形态奇特。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "May to October is best for cities and mountain hikes. December to March brings snow to Brezovica and the Rugova area. Check current advice before visiting the northern municipalities.",
+   "5月至10月最适合城市游览和山地徒步；12月至次年3月，布雷佐维察和鲁戈瓦有雪。前往北部市镇前请查阅最新旅行提示。"
+  ],
+  "transport": [
+   "Pristina has an international airport, and buses link it with Skopje, Tirana and local towns. Serbia may refuse entry to travellers who entered Kosovo from another country, so check border rules first.",
+   "普里什蒂纳有国际机场，大巴连接斯科普里、地拉那和当地城镇。塞尔维亚可能拒绝从第三国进入科索沃的旅客入境，请事先查明边境规定。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Pristina, Gračanica Monastery and Gadime Cave",
+    "普里什蒂纳、格拉查尼察修道院和加迪梅洞"
+   ],
+   [
+    "3-4",
+    "Prizren old town and the Sharr Mountains",
+    "普里兹伦老城和沙尔山"
+   ],
+   [
+    "5-6",
+    "Gjakova, Dečani Monastery and Peja",
+    "贾科维察、代查尼修道院和佩奇"
+   ],
+   [
+    "7",
+    "Rugova Canyon hike",
+    "鲁戈瓦峡谷徒步"
+   ]
+  ],
+  "budget": [
+   30,
+   65,
+   140
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Brown bear",
+    "棕熊"
+   ],
+   "wiki": "Brown bear",
+   "d": [
+    "Lives in the border mountains; rescued bears are cared for at a sanctuary near Pristina.",
+    "栖息于边境山区；普里什蒂纳附近的保护区收容获救棕熊。"
+   ]
+  },
+  {
+   "n": [
+    "Balkan lynx",
+    "巴尔干猞猁"
+   ],
+   "wiki": "Balkan lynx",
+   "d": [
+    "A critically endangered lynx recorded in the western and southern mountains.",
+    "极度濒危的猞猁亚种，在西部和南部山区有记录。"
+   ]
+  },
+  {
+   "n": [
+    "Golden eagle",
+    "金雕"
+   ],
+   "wiki": "Golden eagle",
+   "d": [
+    "A large raptor of high mountain cliffs.",
+    "栖息于高山峭壁的大型猛禽。"
+   ]
+  },
+  {
+   "n": [
+    "Šarplaninac",
+    "沙普兰尼纳克牧羊犬"
+   ],
+   "wiki": "Šarplaninac",
+   "d": [
+    "A livestock guardian dog breed named after the Sharr Mountains.",
+    "以沙尔山命名的护畜犬品种。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Sharr Mountains National Park",
+    "沙尔山国家公园"
+   ],
+   "wiki": "Šar Mountains National Park (Kosovo)",
+   "lat": 42.18,
+   "lon": 20.97,
+   "d": [
+    "High pastures, glacial lakes and forests rich in endemic plants.",
+    "高山牧场、冰川湖和富含特有植物的森林。"
+   ]
+  },
+  {
+   "n": [
+    "Bjeshkët e Nemuna National Park",
+    "被诅咒山脉国家公园"
+   ],
+   "wiki": "Bjeshkët e Nemuna National Park",
+   "lat": 42.62,
+   "lon": 20.15,
+   "d": [
+    "Rugged peaks and valleys in the west, including Gjeravica.",
+    "西部崎岖的山峰和谷地，包括杰拉维察峰。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Oak and beech woods ring the central basins, with pine forest and alpine meadow above. The Sharr Mountains hold many Balkan endemic plants.",
+   "橡树和山毛榉林环绕中部盆地，更高处为松林和高山草甸。沙尔山拥有许多巴尔干特有植物。"
+  ],
+  "challenges": [
+   "Old lignite power plants near Pristina pollute the air. River damage, untreated wastewater, waste dumping and illegal logging are further problems.",
+   "普里什蒂纳附近的老旧褐煤电厂污染空气。河流受损、污水未经处理、垃圾倾倒和非法伐木也是问题。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Pjetër Bogdani",
+    "彼得·博格达尼"
+   ],
+   "wiki": "Pjetër Bogdani",
+   "cat": "arts",
+   "life": "c. 1630-1689",
+   "d": [
+    "Catholic archbishop and author of an early original prose work in Albanian.",
+    "天主教大主教，著有早期阿尔巴尼亚语原创散文作品。"
+   ]
+  },
+  {
+   "n": [
+    "Isa Boletini",
+    "伊萨·博莱蒂尼"
+   ],
+   "wiki": "Isa Boletini",
+   "cat": "leader",
+   "life": "1864-1916",
+   "d": [
+    "Albanian leader active in uprisings before the Balkan Wars.",
+    "巴尔干战争前活跃于多次起义的阿尔巴尼亚领袖。"
+   ]
+  },
+  {
+   "n": [
+    "Ibrahim Rugova",
+    "易卜拉欣·鲁戈瓦"
+   ],
+   "wiki": "Ibrahim Rugova",
+   "cat": "leader",
+   "life": "1944-2006",
+   "d": [
+    "Writer and politician who led Kosovo Albanians' non-violent campaign in the 1990s.",
+    "作家、政治家，20世纪90年代领导科索沃阿族人的非暴力运动。"
+   ]
+  },
+  {
+   "n": [
+    "Bekim Fehmiu",
+    "贝基姆·费赫米乌"
+   ],
+   "wiki": "Bekim Fehmiu",
+   "cat": "arts",
+   "life": "1936-2010",
+   "d": [
+    "Actor raised partly in Prizren who starred in European and Hollywood films.",
+    "曾在普里兹伦成长的演员，主演欧洲和好莱坞影片。"
+   ]
+  },
+  {
+   "n": [
+    "Anton Çetta",
+    "安东·切塔"
+   ],
+   "wiki": "Anton Çetta",
+   "cat": "thought",
+   "life": "1920-1995",
+   "d": [
+    "Folklorist who led a mass movement to reconcile families in blood feuds.",
+    "民俗学家，领导大规模运动，促使结有血仇的家族和解。"
+   ]
+  },
+  {
+   "n": [
+    "Mother Teresa",
+    "特蕾莎修女"
+   ],
+   "wiki": "Mother Teresa",
+   "cat": "other",
+   "life": "1910-1997",
+   "d": [
+    "Nobel Peace laureate born in Skopje to an Albanian family whose roots are often traced to Kosovo; Pristina's cathedral is named for her.",
+    "诺贝尔和平奖得主，出生于斯科普里的阿尔巴尼亚家庭，其家族常被认为源自科索沃；普里什蒂纳主教座堂以她命名。"
+   ]
+  },
+  {
+   "n": [
+    "Rita Ora",
+    "丽塔·奥拉"
+   ],
+   "wiki": "Rita Ora",
+   "cat": "arts",
+   "life": "b. 1990",
+   "d": [
+    "Pristina-born British singer and actor.",
+    "出生于普里什蒂纳的英国歌手、演员。"
+   ]
+  },
+  {
+   "n": [
+    "Majlinda Kelmendi",
+    "迈林达·凯尔门迪"
+   ],
+   "wiki": "Majlinda Kelmendi",
+   "cat": "sport",
+   "life": "b. 1991",
+   "d": [
+    "Judoka from Peja who won Kosovo's first Olympic medal, a gold, in 2016.",
+    "来自佩奇的柔道运动员，2016年为科索沃赢得首枚奥运奖牌，且为金牌。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "受大陆气团影响，冬季较寒冷、降雪多，夏秋炎热干燥；地中海和高山气候影响造成地区差异；10月至12月降雨最多",
+  "terrain": "平坦的河流盆地，海拔400-700米，四周环绕海拔2,000至2,500米的高大山脉",
+  "resources": "镍、铅、锌、镁、褐煤、高岭土、铬、铝土矿",
+  "ethnic": "阿尔巴尼亚族92.9%，波什尼亚克族1.6%，塞尔维亚族1.5%，土耳其族1.1%，阿什卡利人0.9%，埃及人0.7%，戈拉尼人0.6%，罗姆人0.5%，其他/未说明0.2%（2011年估计）",
+  "languages": "阿尔巴尼亚语（官方）94.5%，波斯尼亚语1.7%，塞尔维亚语（官方）1.6%，土耳其语1.1%，其他0.9%（包括罗姆语），未说明0.1%（2011年估计）",
+  "religions": "穆斯林95.6%，罗马天主教2.2%，东正教1.5%，其他0.1%，无宗教0.1%，未说明0.6%（2011年估计）",
+  "govType": "议会共和制",
+  "independence": "2008年2月17日（脱离塞尔维亚）",
+  "holiday": "独立日，2月17日（2008年）",
+  "symbols": "六颗白色五角星",
+  "colors": "蓝、金、白",
+  "industries": "矿业、建材、贱金属、皮革、机械、家电、食品饮料、纺织",
+  "agri": "小麦、玉米、浆果、土豆、辣椒、水果；乳制品、牲畜；鱼类",
+  "expGoods": "床垫材料、铁合金、金属管、废铁、建筑塑料（2021年）",
+  "impGoods": "成品油、汽车、铁条、电力、雪茄、包装药品（2021年）",
+  "expPartners": "美国16%，阿尔巴尼亚15%，北马其顿12%，德国8%，意大利8%（2021年）",
+  "impPartners": "德国13%，土耳其13%，中国10%，塞尔维亚7%，意大利6%（2021年）",
+  "envIssues": "发电厂和褐煤矿造成的空气污染；水资源短缺和污染；土地退化",
+  "overview": "规模小但不断增长的欧洲经济体；非欧盟成员但单方面使用欧元；失业率很高，青年尤甚；脆弱地依赖侨民旅游服务，受新冠疫情冲击而缩减；公共贷款组合状况不明",
+  "highest": "杰拉维察峰 2,656米",
+  "lowest": "白德林河（位于与阿尔巴尼亚边界）297米"
+ },
+ "unescoZh": {},
+ "video": {
+  "id": "paymsgYoi7Y",
+  "title": "Kosovo - The Last Untouched Land of the Balkans"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "iso3": "MMR",
+ "intro": ["Myanmar, also known as Burma, stretches from Himalayan foothills to the Andaman Sea along the Irrawaddy River. It is home to many ethnic groups and a deep Theravada Buddhist tradition, seen in the thousands of temples of Bagan and the golden Shwedagon Pagoda. The country has faced decades of military rule and internal conflict, which intensified after 2021.", "缅甸沿伊洛瓦底江从喜马拉雅山麓延伸到安达曼海。这里民族众多，上座部佛教传统深厚，蒲甘数以千计的佛塔寺庙和金色的仰光大金塔便是见证。该国经历了数十年的军人统治和内部冲突，2021年后局势进一步加剧。"],
+ "history": [
+  ["2nd century BC-9th century AD", "Pyu city-states", "骠国城邦", "The Pyu built walled, irrigated cities such as Sri Ksetra, Halin and Beikthano and adopted Buddhism from India.", "骠人建立了有城墙和灌溉系统的室利差呾罗、汉林、毗湿奴等城市，并从印度接受佛教。"],
+  ["1044-1287", "Bagan Kingdom", "蒲甘王朝", "King Anawrahta founded the first kingdom to unite much of the Irrawaddy valley. Thousands of temples were built at Bagan.", "阿奴律陀王建立了首个统一伊洛瓦底江流域大部分地区的王国，蒲甘兴建了数千座佛塔寺庙。"],
+  ["16th century", "Taungoo Empire", "东吁王朝", "Under Tabinshwehti and Bayinnaung, Taungoo became one of the largest empires in mainland Southeast Asian history.", "在莽瑞体和莽应龙统治下，东吁成为中南半岛历史上最大的帝国之一。"],
+  ["1752", "Konbaung dynasty", "贡榜王朝", "Alaungpaya founded the last Burmese dynasty, which reunited the country and fought Siam and Qing China.", "雍籍牙建立缅甸最后一个王朝，重新统一全国，并与暹罗和清朝交战。"],
+  ["1824-1885", "Three Anglo-Burmese wars", "三次英缅战争", "Britain annexed the country in stages. King Thibaw was exiled in 1885 and Burma was governed as part of British India until 1937.", "英国分阶段吞并缅甸。1885年锡袍王被流放，缅甸作为英属印度的一部分管治至1937年。"],
+  ["4 January 1948", "Independence", "独立", "Burma became independent after talks led by Aung San, who was assassinated in 1947. Armed conflicts with several groups soon began.", "缅甸在昂山主导的谈判后独立，他本人于1947年遇刺。此后不久与多个武装团体的冲突爆发。"],
+  ["1962", "Military takeover", "军人接管政权", "General Ne Win seized power and introduced the isolationist 'Burmese Way to Socialism'.", "奈温将军夺权，推行封闭的“缅甸式社会主义”。"],
+  ["1988-1990", "Uprising and election", "民主运动与选举", "Mass protests were put down in 1988. The National League for Democracy won the 1990 election, but the military did not hand over power.", "1988年大规模抗议遭镇压。1990年全国民主联盟赢得选举，但军方未移交权力。"],
+  ["2011-2020", "Opening and elected government", "开放与民选政府", "Reforms led to a National League for Democracy government after the 2015 election. In 2017 more than 700,000 Rohingya fled to Bangladesh during military operations in Rakhine State.", "改革后，全国民主联盟在2015年选举中胜出并组阁。2017年若开邦军事行动期间，逾70万罗兴亚人逃往孟加拉国。"],
+  ["1 February 2021", "Coup and civil conflict", "政变与内战", "The military detained elected leaders and took power, leading to mass protests and widespread armed resistance.", "军方扣押民选领导人并接管政权，引发大规模抗议和广泛的武装抵抗。"],
+  ["2025-2026", "Earthquake and new parliament", "地震与新议会", "A magnitude 7.7 earthquake struck near Mandalay on 28 March 2025. Phased elections, criticised by the UN and many observers, were followed by a new parliament in 2026.", "2025年3月28日曼德勒附近发生7.7级地震。随后举行分阶段选举，联合国和许多观察者提出批评；2026年新议会开幕。"]
+ ],
+ "politics": {
+  "system": ["The 2008 constitution reserves a quarter of parliamentary seats and key ministries for the military. After the 2021 coup the military governed directly; phased elections in 2025-2026, held without several major parties and not in all areas, led to a new parliament and president.", "2008年宪法为军方保留四分之一议席和关键部委。2021年政变后军方直接执政；2025至2026年分阶段选举在多个主要政党缺席、部分地区未投票的情况下举行，产生了新议会和总统。"],
+  "relations": ["Myanmar is a member of the UN, ASEAN and BIMSTEC. ASEAN adopted a Five-Point Consensus on the crisis in 2021, several Western states apply sanctions, and China, Thailand, India and Russia maintain contacts and trade.", "缅甸是联合国、东盟和环孟加拉湾合作倡议成员。东盟2021年就危机达成五点共识，多个西方国家实施制裁，中国、泰国、印度和俄罗斯则保持往来与贸易。"],
+  "challenges": ["Armed conflict between the military, resistance forces and ethnic armed organisations has displaced millions. A case brought by The Gambia at the International Court of Justice alleges genocide against the Rohingya, which Myanmar denies.", "军方、抵抗力量与民族武装组织之间的冲突使数百万人流离失所。冈比亚在国际法院提起诉讼，指控对罗兴亚人的种族灭绝，缅甸予以否认。"]
+ },
+ "society": {
+  "customs": ["Shoes and socks come off at all pagodas. Elders and monks are treated with special respect, items are offered with the right hand or both hands, and Buddha images should not be used as decoration.", "进入所有佛塔都要脱鞋袜。对长者和僧侣特别敬重，递物用右手或双手，不可将佛像当作装饰品。"],
+  "education": ["Monastery schools have long taught reading alongside state schools. Conflict since 2021 has closed or divided many schools, with some areas running their own systems.", "寺院学校历来与公立学校一起承担启蒙教育。2021年以来的冲突使许多学校关闭或分化，一些地区自行办学。"],
+  "health": ["The public system was limited even before 2021 and has since lost many staff. Charities, ethnic health organisations and private clinics fill part of the gap.", "公共医疗在2021年之前就较为有限，此后又流失大量人员。慈善机构、民族卫生组织和私人诊所填补部分缺口。"]
+ },
+ "culture": {
+  "dress": ["Men and women wear the longyi, a wrapped sarong-like garment. Many people apply thanaka, a pale paste ground from tree bark, to the face as sun protection and decoration.", "男女皆穿笼基（纱笼）。许多人把树皮磨成的淡黄色“特纳卡”涂在脸上，既防晒又作装饰。"],
+  "architecture": ["Gilded bell-shaped stupas and brick temples define the landscape. Mandalay preserves carved teak monasteries, and Yangon has a large stock of colonial-era buildings.", "镀金钟形佛塔和砖砌寺庙是标志性景观。曼德勒保存有雕花柚木寺院，仰光留有大量殖民时期建筑。"],
+  "music": ["The hsaing waing ensemble, led by a circle of tuned drums, accompanies theatre and ceremonies. The arched harp, saung gauk, is a national instrument.", "以环形定音鼓为主的“赛瓦”乐队为戏剧和仪式伴奏。弯琴“桑高”是国家代表乐器。"],
+  "arts": ["Lacquerware from Bagan, puppet theatre, gold leaf beating, lotus-fibre weaving at Inle and kalaga tapestries are notable crafts.", "蒲甘漆器、木偶戏、打金箔、茵莱湖藕丝织物和卡拉加刺绣挂毯是著名工艺。"],
+  "lifestyle": ["Tea shops are places to meet, eat and talk. Many boys spend time as novice monks, a family celebration called shinbyu.", "茶馆是会友、用餐和聊天的地方。许多男孩会短期出家为沙弥，家人为此举行“欣标”仪式。"]
+ },
+ "festivals": [
+  ["Thingyan", "泼水节（丁尖）", 4, "The new year water festival washes away the old year. It joined UNESCO's intangible heritage list in 2024.", "新年泼水节寓意洗去旧岁，2024年列入联合国教科文组织非遗名录。", "Thingyan"],
+  ["Thadingyut", "点灯节", 10, "Homes and pagodas glow with candles and lanterns at the end of the Buddhist rains retreat.", "雨安居结束时，家家户户和佛塔点亮烛光与灯笼。", "Thadingyut Festival"],
+  ["Tazaungdaing", "光明节（德桑岱）", 11, "Robe-weaving contests are held for monks, and Taunggyi in Shan State is known for fire balloons.", "举行为僧侣织袈裟比赛，掸邦东枝以放飞火气球闻名。", "Tazaungdaing festival"],
+  ["Hpaung Daw U Pagoda Festival", "帕昂道坞佛塔节", 10, "Revered Buddha images tour Inle Lake on a gilded barge pulled by leg-rowers.", "受崇敬的佛像乘金色彩船巡游茵莱湖，由单脚划桨的船队牵引。", "Hpaung Daw U Pagoda"]
+ ],
+ "food": [
+  {"n": ["Mohinga", "鱼汤米线"], "wiki": "Mohinga", "type": "street", "d": ["Rice noodles in a fish and lemongrass broth thickened with chickpea flour, eaten for breakfast.", "米线配香茅鱼汤，以鹰嘴豆粉增稠，是常见早餐。"]},
+  {"n": ["Lahpet thoke", "茶叶沙拉"], "wiki": "Lahpet", "type": "dish", "d": ["Fermented tea leaves mixed with fried beans, nuts, sesame, garlic and tomato.", "腌制茶叶拌炸豆、坚果、芝麻、大蒜和番茄。"]},
+  {"n": ["Shan noodles", "掸邦米线"], "wiki": "Shan khauk swe", "type": "street", "d": ["Flat or thin rice noodles with chicken or pork in a light tomato sauce, served with pickled greens.", "米线配淡番茄汁鸡肉或猪肉，佐以腌菜。"]},
+  {"n": ["Ohn no khauk swe", "椰奶鸡面"], "wiki": "Ohn no khao swè", "type": "dish", "d": ["Wheat noodles in a curried chicken and coconut milk broth.", "小麦面条配咖喱鸡椰奶汤。"]},
+  {"n": ["Burmese curry with rice", "缅式咖喱饭"], "wiki": "Burmese curry", "type": "dish", "d": ["Mild, onion-rich curries served with rice, soup and many small side dishes.", "以洋葱为底、口味温和的咖喱，配米饭、汤和多样小菜。"]},
+  {"n": ["Mont lone yay baw", "椰糖汤圆"], "wiki": "Mont lone yay baw", "type": "sweet", "d": ["Glutinous rice balls filled with jaggery, made together during Thingyan.", "包入棕榈糖的糯米团，泼水节时众人一起制作。"]}
+ ],
+ "ingredients": ["Rice, ngapi (fermented fish or shrimp paste), fish sauce, turmeric, onions, garlic, ginger, chickpea flour, tea leaves, peanuts and tamarind.", "大米、鱼虾酱“雅比”、鱼露、姜黄、洋葱、大蒜、姜、鹰嘴豆粉、茶叶、花生和罗望子。"],
+ "cuisines": ["Bamar cooking is oil-rich and savoury, Shan food uses noodles, tofu made from chickpeas and pickles, Rakhine dishes are hot and seafood-based, and Kachin and Chin food relies on herbs and steaming.", "缅族菜油润咸香；掸族多用米线、鹰嘴豆“豆腐”和腌菜；若开菜辛辣多海鲜；克钦和钦族菜重香草与蒸煮。"],
+ "landmarks": [
+  {"n": ["Shwedagon Pagoda", "仰光大金塔"], "wiki": "Shwedagon Pagoda", "lat": 16.798, "lon": 96.149, "d": ["A golden stupa rising about 99 m above Yangon, the country's most sacred Buddhist site.", "高约99米的金色佛塔俯瞰仰光，是全国最神圣的佛教圣地。"]},
+  {"n": ["Bagan", "蒲甘"], "wiki": "Bagan", "lat": 21.172, "lon": 94.86, "d": ["More than 3,000 temples, stupas and monasteries spread over a dry plain by the Irrawaddy.", "伊洛瓦底江畔干燥平原上散布着3000多座佛塔、寺庙和僧院。"]},
+  {"n": ["Inle Lake", "茵莱湖"], "wiki": "Inle Lake", "lat": 20.55, "lon": 96.92, "d": ["A highland lake with stilt villages, floating gardens and Intha fishers who row with one leg.", "高原湖泊，有水上高脚村落、浮动菜园和单脚划船的茵达渔民。"]},
+  {"n": ["Mandalay Palace", "曼德勒皇宫"], "wiki": "Mandalay Palace", "lat": 21.993, "lon": 96.096, "d": ["The moated seat of the last Burmese kings, largely rebuilt in the 1990s and damaged in the 2025 earthquake.", "缅甸末代王朝的护城河宫殿，主体于1990年代重建，2025年地震中受损。"]},
+  {"n": ["U Bein Bridge", "乌本桥"], "wiki": "U Bein Bridge", "lat": 21.892, "lon": 96.053, "d": ["A teak footbridge of about 1.2 km built around 1850 near Amarapura.", "阿马拉布拉附近约1.2公里长的柚木人行桥，建于1850年前后。"]},
+  {"n": ["Kyaiktiyo (Golden Rock)", "吉谛瑜（大金石）"], "wiki": "Kyaiktiyo Pagoda", "lat": 17.481, "lon": 97.098, "d": ["A gilded boulder topped by a small stupa that seems to balance on a cliff edge.", "贴满金箔的巨石顶着小佛塔，仿佛悬停在崖边。"]}
+ ],
+ "gems": [
+  {"n": ["Mrauk U", "妙乌"], "wiki": "Mrauk U", "lat": 20.597, "lon": 93.193, "d": ["Stone temples of the former Arakan kingdom among green hills in Rakhine State; access depends on security.", "若开邦青山间昔日阿拉干王国的石砌寺庙，能否前往取决于安全局势。"]},
+  {"n": ["Hpa-An", "帕安"], "wiki": "Hpa-an", "lat": 16.89, "lon": 97.63, "d": ["The riverside capital of Kayin State, surrounded by limestone peaks and Buddhist caves.", "克伦邦首府，临江而建，四周是石灰岩山峰和佛教洞窟。"]}
+ ],
+ "travel": {
+  "season": ["November to February is dry and cooler. Many governments currently advise against travel because of armed conflict, so check official advice first; conditions vary greatly by region.", "11月至2月干燥凉爽。因武装冲突，目前许多国家建议不要前往，请先查询官方旅行提示；各地情况差异很大。"],
+  "transport": ["Yangon has the main international airport. Domestic flights, buses and trains link major towns, but roads can be closed by fighting, checkpoints or earthquake damage.", "仰光有主要国际机场。国内航班、巴士和火车连接主要城镇，但道路可能因战事、检查站或地震损毁而中断。"],
+  "itinerary": [["1-2", "Yangon: Shwedagon Pagoda and the colonial centre (if travel is advisable)", "仰光：大金塔和殖民时期老城（在适宜旅行的前提下）"], ["3-5", "Bagan temples by e-bike", "骑电动车游蒲甘寺庙"], ["6-7", "Mandalay, U Bein Bridge and Sagaing", "曼德勒、乌本桥和实皆"], ["8-10", "Inle Lake villages and markets", "茵莱湖村落与集市"]],
+  "budget": [35, 80, 180]
+ },
+ "wildlife": [
+  {"n": ["Asian elephant", "亚洲象"], "wiki": "Asian elephant", "d": ["Myanmar has wild herds and a long tradition of elephants working in timber forests.", "缅甸有野生象群，也有大象在林场劳作的悠久传统。"]},
+  {"n": ["Irrawaddy dolphin", "伊洛瓦底江豚"], "wiki": "Irrawaddy dolphin", "d": ["A small river population is known for cooperating with cast-net fishers near Mandalay.", "曼德勒附近的小种群以与撒网渔民合作捕鱼而闻名。"]},
+  {"n": ["Myanmar snub-nosed monkey", "缅甸金丝猴"], "wiki": "Myanmar snub-nosed monkey", "d": ["Described by scientists in 2010 from Kachin State and critically endangered.", "2010年由科学家在克钦邦描述命名，极度濒危。"]},
+  {"n": ["Burmese star tortoise", "缅甸星龟"], "wiki": "Burmese star tortoise", "d": ["Found only in the central dry zone, it was nearly lost in the wild and is recovering through captive breeding.", "仅产于中部干旱区，野外几近绝迹，靠人工繁育逐步恢复。"]}
+ ],
+ "parks": [
+  {"n": ["Hkakaborazi National Park", "开加博山国家公园"], "wiki": "Hkakabo Razi National Park", "lat": 28.1, "lon": 97.5, "d": ["Remote snow peaks and rich Himalayan forest in the far north.", "最北端偏远的雪峰和物种丰富的喜马拉雅森林。"]},
+  {"n": ["Hukaung Valley Wildlife Sanctuary", "胡康河谷野生动物保护区"], "wiki": "Hukaung Valley Wildlife Sanctuary", "lat": 26.6, "lon": 96.7, "d": ["A huge protected area in Kachin State set up largely for tigers.", "克钦邦的大型保护区，主要为保护老虎而设。"]},
+  {"n": ["Popa Mountain Park", "波巴山公园"], "wiki": "Mount Popa", "lat": 20.92, "lon": 95.25, "d": ["Forest around an extinct volcano near Bagan, linked with the worship of nat spirits.", "蒲甘附近死火山周围的森林，与神灵“纳特”崇拜相关。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Himalayan forest in the north, a central dry zone, teak forests, the Irrawaddy delta's mangroves and the reefs of the Myeik Archipelago.", "北部喜马拉雅森林、中部干旱区、柚木林、伊洛瓦底三角洲红树林和丹老群岛珊瑚礁。"],
+  "challenges": ["Illegal logging, jade and rare-earth mining, wildlife trade and mangrove loss are serious, and conflict makes protection harder. Cyclones regularly hit the coast.", "非法采伐、玉石与稀土开采、野生动物贸易和红树林减少问题严重，冲突使保护更为困难；沿海常遭气旋袭击。"]
+ },
+ "people": [
+  {"n": ["Anawrahta", "阿奴律陀"], "wiki": "Anawrahta", "cat": "leader", "life": "1014-1077", "d": ["Founder of the Bagan Empire, who promoted Theravada Buddhism.", "蒲甘帝国缔造者，推广上座部佛教。"]},
+  {"n": ["Bayinnaung", "莽应龙"], "wiki": "Bayinnaung", "cat": "leader", "life": "1516-1581", "d": ["Taungoo king who assembled one of the largest empires in Southeast Asia.", "东吁国王，建立了东南亚最大的帝国之一。"]},
+  {"n": ["Mindon Min", "敏东王"], "wiki": "Mindon Min", "cat": "leader", "life": "1808-1878", "d": ["Konbaung king who founded Mandalay and sponsored the marble-inscribed Buddhist canon at Kuthodaw.", "贡榜国王，建立曼德勒，并主持在固都陶塔以大理石刻写佛经。"]},
+  {"n": ["Aung San", "昂山"], "wiki": "Aung San", "cat": "leader", "life": "1915-1947", "d": ["Independence leader who negotiated with Britain and was assassinated months before independence.", "独立运动领袖，与英国谈判，独立前数月遇刺。"]},
+  {"n": ["U Thant", "吴丹"], "wiki": "U Thant", "cat": "leader", "life": "1909-1974", "d": ["Third Secretary-General of the United Nations, from 1961 to 1971.", "第三任联合国秘书长，任期1961至1971年。"]},
+  {"n": ["Aung San Suu Kyi", "昂山素季"], "wiki": "Aung San Suu Kyi", "cat": "leader", "life": "b. 1945", "d": ["Leader of the National League for Democracy, winner of the 1991 Nobel Peace Prize and State Counsellor from 2016 to 2021.", "全国民主联盟领导人，1991年诺贝尔和平奖得主，2016至2021年任国务资政。"]},
+  {"n": ["Ledi Sayadaw", "雷迪大师"], "wiki": "Ledi Sayadaw", "cat": "thought", "life": "1846-1923", "d": ["Buddhist monk and scholar who helped spread insight meditation among lay people.", "佛教高僧学者，推动内观禅修在在家信众中普及。"]},
+  {"n": ["Thakin Kodaw Hmaing", "德钦哥都迈"], "wiki": "Thakin Kodaw Hmaing", "cat": "arts", "life": "1876-1964", "d": ["Poet and nationalist writer regarded as one of the greatest Burmese literary figures of the 20th century.", "诗人、民族主义作家，被视为20世纪缅甸最伟大的文学人物之一。"]}
+ ],
+ "zh": {
+  "climate": "热带季风气候；夏季多云、多雨、湿热（西南季风，6月至9月）；冬季少云、少雨、气温温和、湿度较低（东北季风，12月至4月）",
+  "terrain": "中部低地，四周为陡峭崎岖的高地",
+  "resources": "石油、木材、锡、锑、锌、铜、钨、铅、煤、大理石、石灰岩、宝石、天然气、水力、耕地",
+  "hazards": "破坏性地震和气旋；雨季（6月至9月）常见洪水和山体滑坡；周期性干旱",
+  "ethnic": "缅族68%，掸族9%，克伦族7%，若开族4%，华人3%，印度人2%，孟族2%，其他5%",
+  "languages": "缅甸语（官方）",
+  "religions": "佛教87.9%，基督教6.2%，伊斯兰教4.3%，万物有灵信仰0.8%，印度教0.5%，其他0.2%，无宗教0.1%（2014年估计）",
+  "govType": "军政府",
+  "independence": "1948年1月4日（脱离英国）",
+  "holiday": "独立日，1月4日（1948年）；联邦日，2月12日（1947年）",
+  "symbols": "辛特（神话中的狮子）",
+  "colors": "黄、绿、红、白",
+  "industries": "农产品加工；木材和木制品；铜、锡、钨、铁；水泥、建筑材料；制药；化肥；石油和天然气；服装；玉石和宝石",
+  "agri": "稻米、甘蔗、蔬菜、豆类、玉米、花生、大蕉、水果、椰子、洋葱（2023年）",
+  "expGoods": "服装、天然气、干豆类、稀土金属化合物、宝石（2023年）",
+  "impGoods": "成品油、合成织物、化肥、原油、织物（2023年）",
+  "expPartners": "中国32%，泰国16%，日本7%，德国6%，印度5%（2023年）",
+  "impPartners": "中国40%，泰国18%，新加坡15%，印度尼西亚4%，马来西亚4%（2023年）",
+  "envIssues": "森林砍伐；空气、土壤和水的工业污染；卫生设施和水处理不足；国家自然资源迅速枯竭",
+  "overview": "缓慢复苏的东南亚经济体；家庭收入减弱国内消费；贸易逆差扩大；就业下降；高通胀和货币购买力下降；农业仍是最稳定的部门",
+  "highest": "甘朗拉齐峰5,870米",
+  "lowest": "安达曼海/孟加拉湾0米"
+ },
+ "unescoZh": {"1444": "骠国古城", "1588": "蒲甘"},
+ "video": {"id": "KUvVUrX-XDk", "title": "Myanmar (Burma): a travel documentary"}
+}

@@ -1,0 +1,620 @@
+{
+ "iso3": "COG",
+ "history": [
+  [
+   "c. 14th–17th century",
+   "Loango and Teke kingdoms",
+   "卢安果与泰凯王国",
+   "Loango controlled coastal trade, while the Teke kingdom held power on the inland plateaus. Both had links with the Kongo kingdom.",
+   "卢安果掌控沿海贸易，泰凯王国则称雄内陆高原，两者都与刚果王国有往来。"
+  ],
+  [
+   "16th–19th century",
+   "Atlantic slave trade",
+   "大西洋奴隶贸易",
+   "Loango Bay became a major departure point for enslaved people taken to the Americas.",
+   "卢安果湾成为被奴役者运往美洲的重要出发地。"
+  ],
+  [
+   "1880",
+   "Treaty with the Makoko",
+   "与马科科签约",
+   "Pierre Savorgnan de Brazza signed a treaty with the Teke king, Makoko Iloo, opening the way to French control.",
+   "皮埃尔·萨沃尼昂·德·布拉柴与泰凯国王马科科·伊洛签订条约，为法国控制铺平道路。"
+  ],
+  [
+   "1910",
+   "Capital of French Equatorial Africa",
+   "法属赤道非洲首府",
+   "Brazzaville became the seat of a federation that included Gabon, Ubangi-Shari and Chad.",
+   "布拉柴维尔成为包括加蓬、乌班吉沙里和乍得在内的联邦首府。"
+  ],
+  [
+   "1921–1934",
+   "Congo–Ocean Railway",
+   "刚果-大洋铁路",
+   "The line to Pointe-Noire was built with forced labour, and many thousands of workers died.",
+   "通往黑角的铁路以强迫劳动修建，成千上万名工人因此丧生。"
+  ],
+  [
+   "1940–1944",
+   "Free France",
+   "自由法国",
+   "Brazzaville served as the African capital of Free France and hosted the 1944 conference on the future of French colonies.",
+   "布拉柴维尔曾是“自由法国”在非洲的首都，1944年在此召开关于法国殖民地未来的会议。"
+  ],
+  [
+   "1960",
+   "Independence",
+   "独立",
+   "Congo became independent on 15 August with Fulbert Youlou as president.",
+   "刚果于8月15日独立，菲尔贝·尤卢任总统。"
+  ],
+  [
+   "1969–1991",
+   "People's Republic",
+   "人民共和国",
+   "A Marxist-Leninist one-party state was declared under Marien Ngouabi. A national conference in 1991 restored multiparty politics.",
+   "马里安·恩古瓦比宣布建立马列主义一党制国家。1991年全国会议恢复多党政治。"
+  ],
+  [
+   "1997–1999",
+   "Civil war",
+   "内战",
+   "Fighting between rival political militias devastated Brazzaville and the south; peace accords followed at the end of 1999.",
+   "对立政治派别的民兵交战，重创布拉柴维尔和南部地区；1999年底达成和平协议。"
+  ],
+  [
+   "2015",
+   "Constitutional referendum",
+   "宪法公投",
+   "Voters approved a constitution that changed presidential term and age limits; the opposition disputed the vote.",
+   "公投通过新宪法，修改总统任期和年龄限制，反对派对投票提出异议。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "The country is a presidential republic. The president is elected for five years, appoints a prime minister and works with a parliament made up of a National Assembly and a Senate.",
+   "该国为总统制共和国。总统任期五年，任命总理；议会由国民议会和参议院组成。"
+  ],
+  "relations": [
+   "It is a member of the UN, African Union, CEMAC, OPEC and La Francophonie. France and China are major partners, and Brazzaville hosts the World Health Organization's Africa regional office.",
+   "该国是联合国、非洲联盟、中非经货共同体、欧佩克和法语国家组织成员。法国和中国是重要伙伴，世界卫生组织非洲区域办事处设在布拉柴维尔。"
+  ],
+  "challenges": [
+   "Debt, dependence on oil, youth unemployment and unreliable water and power are pressing concerns. Critics question the openness of elections, while the authorities stress stability after the civil wars.",
+   "债务、对石油的依赖、青年失业以及不稳定的水电供应是紧迫问题。批评者质疑选举的开放程度，当局则强调内战后的稳定。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Handshakes and careful greetings are expected, and respect for older people is important. Smart dress is admired. Always ask before taking photos and avoid official sites.",
+   "见面要握手并认真问候，尊重长者十分重要。穿着讲究会受到赞赏。拍照务必先询问，并避开官方场所。"
+  ],
+  "education": [
+   "French is the main school language. Literacy is relatively high, but state schools face crowded classrooms and teacher shortages.",
+   "学校主要以法语授课。识字率相对较高，但公立学校面临班级拥挤和师资不足。"
+  ],
+  "health": [
+   "Larger hospitals are in Brazzaville and Pointe-Noire. Malaria, limited rural services and payments by patients are continuing problems.",
+   "较大医院位于布拉柴维尔和黑角。疟疾、农村服务有限和患者自付费用仍是长期问题。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Colourful pagne outfits are popular, and the sapeurs of Brazzaville's Bacongo district are famous for tailored suits. Raffia cloth was traditionally worn by Teke and Kongo nobles.",
+   "鲜艳的“帕涅”服装广受欢迎，布拉柴维尔巴刚果区的“萨普”绅士以剪裁考究的西装闻名。拉菲草织物传统上为泰凯和刚果贵族所穿。"
+  ],
+  "architecture": [
+   "Brazzaville has colonial-era landmarks and Roger Erell's St Anne's Basilica with its green-tiled roof. Rural homes use earth, wood and thatch or metal roofs.",
+   "布拉柴维尔有殖民时期地标，以及罗歇·埃雷尔设计、覆绿色瓦顶的圣安娜大教堂。乡村民居以泥土、木材建造，屋顶为茅草或铁皮。"
+  ],
+  "music": [
+   "Congolese rumba, shared with the DR Congo, is on UNESCO's intangible heritage list. Bands such as Les Bantous de la Capitale became classics.",
+   "与刚果（金）共享的刚果伦巴已列入联合国教科文组织非遗名录。“首都班图人”等乐队成为经典。"
+  ],
+  "arts": [
+   "The Poto-Poto School of Painting, founded in 1951, developed a lively modern style. Teke masks and Kongo carving are renowned, and the country has an outstanding literary tradition in French.",
+   "1951年创立的波托波托画派发展出生动的现代风格。泰凯面具和刚果雕刻闻名于世，该国的法语文学传统也十分出色。"
+  ],
+  "lifestyle": [
+   "Most people live in the south, in or near Brazzaville and Pointe-Noire. Music bars called ngandas, football, church and family gatherings shape social life.",
+   "多数人口居住在南部，即布拉柴维尔和黑角一带。名为“恩甘达”的音乐酒吧、足球、教堂和家庭聚会构成社交生活。"
+  ]
+ },
+ "festivals": [
+  [
+   "Independence Day",
+   "独立日",
+   8,
+   "15 August brings a parade, concerts and family parties.",
+   "8月15日举行游行、音乐会和家庭聚会。",
+   "Public holidays in the Republic of the Congo"
+  ],
+  [
+   "FESPAM",
+   "泛非音乐节",
+   7,
+   "The Pan-African Music Festival was launched in Brazzaville in 1996 and is held every few years.",
+   "泛非音乐节1996年创办于布拉柴维尔，每隔数年举办一次。",
+   "Pan-African Music Festival"
+  ],
+  [
+   "Republic Day",
+   "共和国日",
+   11,
+   "28 November recalls the proclamation of the republic in 1958.",
+   "11月28日，纪念1958年宣布成立共和国。",
+   "Public holidays in the Republic of the Congo"
+  ],
+  [
+   "Reconciliation Day",
+   "和解日",
+   6,
+   "10 June remembers the National Conference of 1991 and national unity.",
+   "6月10日，纪念1991年全国会议与民族和解。",
+   "Public holidays in the Republic of the Congo"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Poulet moambe",
+    "棕榈酱鸡"
+   ],
+   "wiki": "Chicken moamba",
+   "type": "dish",
+   "d": [
+    "Chicken cooked in palm-nut sauce and served with rice, cassava or plantain.",
+    "鸡肉以棕榈果酱烹制，配米饭、木薯或大蕉。"
+   ]
+  },
+  {
+   "n": [
+    "Saka-saka",
+    "木薯叶炖菜"
+   ],
+   "wiki": "Saka saka",
+   "type": "dish",
+   "d": [
+    "Pounded cassava leaves stewed with palm oil and often smoked fish.",
+    "捣碎的木薯叶与棕榈油同炖，常加熏鱼。"
+   ]
+  },
+  {
+   "n": [
+    "Maboké",
+    "马博凯叶包鱼"
+   ],
+   "wiki": "Liboke",
+   "type": "dish",
+   "d": [
+    "Freshwater fish with tomato, onion and chilli, wrapped in leaves and cooked over embers.",
+    "淡水鱼配番茄、洋葱和辣椒，包叶后在炭火上焖熟。"
+   ]
+  },
+  {
+   "n": [
+    "Trois pièces",
+    "“三件套”"
+   ],
+   "wiki": "Republic of the Congo cuisine",
+   "type": "dish",
+   "d": [
+    "A mix of leafy greens cooked together, often koko leaves with other vegetables and peanut paste.",
+    "多种绿叶菜合煮而成，常用“科科”叶搭配其他蔬菜和花生酱。"
+   ]
+  },
+  {
+   "n": [
+    "Chikwangue",
+    "木薯棒"
+   ],
+   "wiki": "Kwanga (food)",
+   "type": "street",
+   "d": [
+    "Leaf-wrapped steamed cassava bread carried on journeys and sold everywhere.",
+    "叶包蒸木薯，随处有售，也是旅途干粮。"
+   ]
+  },
+  {
+   "n": [
+    "Grilled fish and brochettes",
+    "烤鱼与肉串"
+   ],
+   "wiki": "Brochette",
+   "type": "street",
+   "d": [
+    "Evening stalls grill river fish and skewered meat with chilli and lime.",
+    "夜晚摊位烤制河鱼和肉串，佐以辣椒和青柠。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Basilica of Saint Anne",
+    "圣安娜大教堂"
+   ],
+   "wiki": "Basilique Sainte-Anne-du-Congo",
+   "lat": -4.255,
+   "lon": 15.283,
+   "d": [
+    "A soaring Brazzaville church by Roger Erell with a green-tiled roof.",
+    "罗歇·埃雷尔设计的布拉柴维尔大教堂，屋顶铺绿色瓦片。"
+   ]
+  },
+  {
+   "n": [
+    "Nabemba Tower",
+    "纳本巴塔楼"
+   ],
+   "wiki": "Nabemba Tower",
+   "lat": -4.272,
+   "lon": 15.292,
+   "d": [
+    "The 106-metre tower beside the river is Brazzaville's best-known skyline landmark.",
+    "河畔高106米的塔楼，是布拉柴维尔最著名的天际线地标。"
+   ]
+  },
+  {
+   "n": [
+    "Congo River rapids at Les Rapides",
+    "刚果河急流"
+   ],
+   "wiki": "Livingstone Falls",
+   "lat": -4.31,
+   "lon": 15.23,
+   "d": [
+    "Powerful rapids begin just downstream of Brazzaville.",
+    "布拉柴维尔下游不远处，刚果河开始进入汹涌急流。"
+   ]
+  },
+  {
+   "n": [
+    "Pointe-Noire",
+    "黑角"
+   ],
+   "wiki": "Pointe-Noire",
+   "lat": -4.79,
+   "lon": 11.86,
+   "d": [
+    "The country's main port has beaches, seafood restaurants and the historic railway station.",
+    "全国主要港口，有海滩、海鲜餐馆和历史悠久的火车站。"
+   ]
+  },
+  {
+   "n": [
+    "Diosso Gorge",
+    "迪奥索峡谷"
+   ],
+   "wiki": "Diosso",
+   "lat": -4.57,
+   "lon": 11.89,
+   "d": [
+    "Pink and red eroded cliffs above the coast north of Pointe-Noire.",
+    "黑角以北海岸上方被侵蚀的粉红色与红色崖壁。"
+   ]
+  },
+  {
+   "n": [
+    "Pierre Savorgnan de Brazza Memorial",
+    "布拉柴纪念馆"
+   ],
+   "wiki": "Pierre Savorgnan de Brazza",
+   "lat": -4.273,
+   "lon": 15.286,
+   "d": [
+    "A marble memorial opened in 2006 that holds the explorer's remains.",
+    "2006年落成的大理石纪念馆，安放着这位探险家的遗骸。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Loufoulakari Falls",
+    "卢富拉卡里瀑布"
+   ],
+   "wiki": "Loufoulakari",
+   "lat": -4.58,
+   "lon": 14.98,
+   "d": [
+    "A river waterfall south-west of Brazzaville close to the Congo River.",
+    "布拉柴维尔西南、临近刚果河的瀑布。"
+   ]
+  },
+  {
+   "n": [
+    "Tchimpounga Sanctuary",
+    "钦蓬加黑猩猩保护区"
+   ],
+   "wiki": "Tchimpounga Chimpanzee Rehabilitation Center",
+   "lat": -4.53,
+   "lon": 11.78,
+   "d": [
+    "A large Jane Goodall Institute sanctuary for rescued chimpanzees.",
+    "由珍·古道尔研究会建立的大型黑猩猩救助中心。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-2",
+    "Brazzaville: basilica, Poto-Poto painters and the river",
+    "布拉柴维尔：大教堂、波托波托画家与河景"
+   ],
+   [
+    "3-7",
+    "Odzala-Kokoua for gorillas, forest walks and clearings",
+    "奥扎拉-科库阿：大猩猩、林中漫步与林间空地"
+   ],
+   [
+    "8-10",
+    "Pointe-Noire, Diosso Gorge and Tchimpounga",
+    "黑角、迪奥索峡谷与钦蓬加"
+   ]
+  ],
+  "season": [
+   "June to September is dry in the south and comfortable for travel. In the northern parks, conditions vary, so ask the lodge about the best months for gorillas and clearings.",
+   "南部6月至9月为旱季，出行舒适。北部国家公园情况各异，可向营地咨询观看大猩猩和林间空地的最佳月份。"
+  ],
+  "transport": [
+   "Fly into Brazzaville or Pointe-Noire. A paved road and domestic flights link the two cities, and ferries cross to Kinshasa. Northern parks are reached by charter, long drives and boats.",
+   "可飞抵布拉柴维尔或黑角。两市间有铺装公路和国内航班，渡轮通往金沙萨。前往北部公园需包机、长途驾车和乘船。"
+  ],
+  "budget": [
+   55,
+   160,
+   500
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Western lowland gorilla",
+    "西部低地大猩猩"
+   ],
+   "wiki": "Western lowland gorilla",
+   "d": [
+    "The northern forests are one of the species' great strongholds.",
+    "北部森林是该物种的重要大本营。"
+   ]
+  },
+  {
+   "n": [
+    "African forest elephant",
+    "非洲森林象"
+   ],
+   "wiki": "African forest elephant",
+   "d": [
+    "Elephants visit mineral-rich clearings called bais.",
+    "森林象常到富含矿物质的林间空地（bai）活动。"
+   ]
+  },
+  {
+   "n": [
+    "Chimpanzee",
+    "黑猩猩"
+   ],
+   "wiki": "Chimpanzee",
+   "d": [
+    "Groups in the Goualougo Triangle are known for sophisticated use of tools.",
+    "古阿卢戈三角地的黑猩猩以娴熟使用工具闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Grey parrot",
+    "非洲灰鹦鹉"
+   ],
+   "wiki": "Grey parrot",
+   "d": [
+    "This intelligent parrot gathers at forest clearings; international trade is now tightly restricted.",
+    "这种聪明的鹦鹉在林间空地聚集，国际贸易现已受到严格限制。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Odzala-Kokoua National Park",
+    "奥扎拉-科库阿国家公园"
+   ],
+   "wiki": "Odzala-Kokoua National Park",
+   "lat": 0.8,
+   "lon": 14.9,
+   "d": [
+    "One of Africa's oldest parks, with bais, gorillas and savanna-forest landscapes.",
+    "非洲最古老的国家公园之一，有林间空地、大猩猩和林草交错景观。"
+   ]
+  },
+  {
+   "n": [
+    "Nouabalé-Ndoki National Park",
+    "努瓦巴莱-恩多基国家公园"
+   ],
+   "wiki": "Nouabalé-Ndoki National Park",
+   "lat": 2.5,
+   "lon": 16.5,
+   "d": [
+    "Remote intact forest, part of the Sangha Trinational World Heritage site.",
+    "偏远完整的原始森林，属桑加河三国保护区世界遗产。"
+   ]
+  },
+  {
+   "n": [
+    "Conkouati-Douli National Park",
+    "孔夸蒂-杜利国家公园"
+   ],
+   "wiki": "Conkouati-Douli National Park",
+   "lat": -3.9,
+   "lon": 11.4,
+   "d": [
+    "A coastal park with lagoons, forest and turtle beaches.",
+    "滨海公园，有潟湖、森林和海龟产卵海滩。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Northern swamp forest and rainforest include vast peatlands that store carbon. Savanna covers much of the centre and south, with mangroves and lagoons on the coast.",
+   "北部沼泽林和雨林包含储存大量碳的广阔泥炭地；中部和南部多稀树草原，沿海有红树林和潟湖。"
+  ],
+  "challenges": [
+   "Logging, poaching, bushmeat trade, oil pollution and possible drilling near peatlands create difficult choices between income and conservation.",
+   "伐木、偷猎、野味贸易、石油污染以及泥炭地附近可能的钻探，使收入与保护之间面临艰难抉择。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "André Matsoua",
+    "安德烈·马茨瓦"
+   ],
+   "wiki": "André Matsoua",
+   "cat": "thought",
+   "life": "1899-1942",
+   "d": [
+    "Anti-colonial organiser whose followers later formed a religious movement.",
+    "反殖民组织者，其追随者后来形成宗教运动。"
+   ]
+  },
+  {
+   "n": [
+    "Fulbert Youlou",
+    "菲尔贝·尤卢"
+   ],
+   "wiki": "Fulbert Youlou",
+   "cat": "leader",
+   "life": "1917-1972",
+   "d": [
+    "Former priest who became the first president after independence.",
+    "曾任神父，独立后成为首任总统。"
+   ]
+  },
+  {
+   "n": [
+    "Henri Lopes",
+    "亨利·洛佩斯"
+   ],
+   "wiki": "Henri Lopes",
+   "cat": "arts",
+   "life": "1937-2023",
+   "d": [
+    "Prime minister from 1973 to 1975 and prize-winning author of Tribaliques.",
+    "1973年至1975年任总理，也是获奖作家，著有《部落集》。"
+   ]
+  },
+  {
+   "n": [
+    "Sony Labou Tansi",
+    "索尼·拉布·坦西"
+   ],
+   "wiki": "Sony Labou Tansi",
+   "cat": "arts",
+   "life": "1947-1995",
+   "d": [
+    "Novelist and playwright known for the satire La Vie et demie (Life and a Half).",
+    "小说家、剧作家，以讽刺小说《一条半命》闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Emmanuel Dongala",
+    "埃马纽埃尔·东加拉"
+   ],
+   "wiki": "Emmanuel Dongala",
+   "cat": "arts",
+   "life": "b. 1941",
+   "d": [
+    "Chemist and novelist whose books include Johnny Mad Dog.",
+    "化学家兼小说家，著有《疯狗强尼》。"
+   ]
+  },
+  {
+   "n": [
+    "Alain Mabanckou",
+    "阿兰·马邦库"
+   ],
+   "wiki": "Alain Mabanckou",
+   "cat": "arts",
+   "life": "b. 1966",
+   "d": [
+    "Acclaimed novelist from Pointe-Noire, author of Broken Glass and Memoirs of a Porcupine.",
+    "来自黑角的著名小说家，著有《打碎的杯子》和《豪猪回忆录》。"
+   ]
+  },
+  {
+   "n": [
+    "Francine Ntoumi",
+    "弗朗辛·恩图米"
+   ],
+   "wiki": "Francine Ntoumi",
+   "cat": "science",
+   "life": "b. 1961",
+   "d": [
+    "Molecular parasitologist who leads research on malaria and infectious diseases.",
+    "分子寄生虫学家，主持疟疾和传染病研究。"
+   ]
+  },
+  {
+   "n": [
+    "Serge Ibaka",
+    "塞尔日·伊巴卡"
+   ],
+   "wiki": "Serge Ibaka",
+   "cat": "sport",
+   "life": "b. 1989",
+   "d": [
+    "Basketball player born in Brazzaville who won the 2019 NBA title with Toronto.",
+    "出生于布拉柴维尔的篮球运动员，2019年随多伦多猛龙夺得NBA总冠军。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带气候；雨季（3月至6月）；旱季（6月至10月）；持续高温高湿；赤道一带气候尤其令人困乏",
+  "terrain": "沿海平原、南部盆地、中央高原、北部盆地",
+  "highest": "纳贝巴山 1,020米",
+  "lowest": "大西洋 0米",
+  "resources": "石油、木材、钾盐、铅、锌、铀、铜、磷酸盐、黄金、镁、天然气、水力",
+  "hazards": "季节性洪水",
+  "ethnic": "刚果族（巴刚果人）40.5%，泰凯族16.9%，姆博希族13.1%，外国人8.2%，桑加族5.6%，姆贝雷/姆贝蒂/凯莱族4.4%，普努族4.3%，俾格米人1.6%，乌班吉人1.6%，杜马族1.5%，马卡族1.3%，其他和未说明1%（2014-15年估计）",
+  "languages": "法语（官方语言），林加拉语和莫诺库图巴语（贸易通用语），众多地方语言和方言（其中刚果语使用最广）",
+  "religions": "罗马天主教33.1%，觉醒教会/基督教复兴派22.3%，新教19.9%，救世军2.2%，穆斯林1.6%，金班古教1.5%，其他8.1%，无宗教11.3%（2007年估计）",
+  "govType": "总统制共和国",
+  "independence": "1960年8月15日（脱离法国）",
+  "holiday": "独立日，8月15日（1960年）",
+  "symbols": "狮子、大象",
+  "colors": "绿、黄、红",
+  "industries": "石油开采、水泥、木材、酿酒、制糖、棕榈油、肥皂、面粉、香烟",
+  "agri": "木薯、甘蔗、油棕果、香蕉、大蕉、块根类蔬菜、野味、蔬菜、芒果/番石榴、水果（2023年）",
+  "expGoods": "原油、精炼铜、黄金、木材、成品油（2023年）",
+  "impGoods": "船舶、禽肉、服装、铁管、成品油（2023年）",
+  "expPartners": "中国46%，阿联酋23%，印度6%，沙特阿拉伯5%，葡萄牙3%（2023年）",
+  "impPartners": "中国24%，安哥拉20%，加蓬9%，法国6%，阿联酋5%（2023年）",
+  "envIssues": "机动车排放造成的空气污染；未处理污水造成的水污染；自来水不可饮用；森林砍伐；野生动物保护",
+  "overview": "以石油和自然资源为主的经济体；自2010年代中期油价下跌后的复苏缓慢，并因新冠疫情受阻；极端贫困增加，南部农村尤甚；正努力落实中非经货共同体建议的改革；债务违约可能性上升"
+ },
+ "unescoZh": {
+  "1380": "桑加河三国保护区",
+  "692": "奥扎拉-科库阿森林地块"
+ },
+ "video": {
+  "id": "7qeknADQa-c",
+  "title": "Congo Safari: Brazzaville - YouTube"
+ },
+ "intro": [
+  "The Republic of the Congo, often called Congo-Brazzaville, faces the capital of the DR Congo across the wide Congo River. Rainforest in the north shelters gorillas and forest elephants, while the Atlantic city of Pointe-Noire drives the oil economy. Rumba, elegant sapeurs, celebrated novelists and the old Loango and Teke kingdoms enrich its story.",
+  "刚果共和国常称刚果（布），其首都与刚果（金）首都隔着宽阔的刚果河相望。北部雨林庇护着大猩猩和森林象，大西洋沿岸的黑角则是石油经济的引擎。伦巴音乐、优雅的“萨普”绅士、知名小说家以及古老的卢安果与泰凯王国，丰富了这片土地的故事。"
+ ],
+ "ingredients": [
+  "Cassava, plantain, taro, koko leaves, peanuts, palm oil, river and sea fish, chicken, mushrooms and chilli.",
+  "木薯、大蕉、芋头、“科科”叶、花生、棕榈油、河鱼与海鱼、鸡肉、蘑菇和辣椒。"
+ ],
+ "cuisines": [
+  "Pointe-Noire is known for Atlantic seafood, while Brazzaville is known for river fish and rumba-bar grills. In the northern forests, people use more wild leaves, mushrooms, caterpillars and smoked food.",
+  "黑角以大西洋海鲜著称，布拉柴维尔以河鱼和伦巴酒吧烧烤闻名；北部森林地区更多使用野菜、蘑菇、毛虫和熏制食品。"
+ ]
+}

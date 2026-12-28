@@ -1,0 +1,124 @@
+{
+ "iso3": "IRN",
+ "intro": ["Iran, long known abroad as Persia, sits on a high plateau between the Caspian Sea and the Persian Gulf. Its record of cities and empires reaches back thousands of years, from Elam and Persepolis to Safavid Isfahan. Persian poetry, gardens, carpets, tilework and refined cooking are admired worldwide, while deserts, snowy peaks and Caspian forests make its landscape unusually varied.", "伊朗长期以“波斯”之名闻名于外，位于里海与波斯湾之间的高原。它的城市与帝国史绵延数千年，从埃兰、波斯波利斯到萨法维时代的伊斯法罕。波斯诗歌、园林、地毯、瓷砖和精致饮食享誉世界，沙漠、雪峰和里海森林更使景观格外多样。"],
+ "history": [
+  ["c. 3200-539 BC", "Elam", "埃兰", "The Elamites of Susa and Anshan developed early writing and built the ziggurat of Chogha Zanbil.", "苏萨和安善的埃兰人发展出早期文字，并建造恰高·占比尔塔庙。"],
+  ["c. 550-330 BC", "Achaemenid Empire", "阿契美尼德帝国", "Cyrus the Great founded an empire that under Darius I stretched from the Indus to the Aegean, with ceremonial Persepolis.", "居鲁士大帝建立帝国，大流士一世时疆域从印度河至爱琴海，并营建礼仪之都波斯波利斯。"],
+  ["247 BC-AD 224", "Parthian Empire", "帕提亚（安息）帝国", "After Alexander's conquest and Seleucid rule, the Parthians controlled Silk Road trade and rivalled Rome.", "继亚历山大征服和塞琉古统治之后，帕提亚人控制丝绸之路贸易，与罗马抗衡。"],
+  ["224-651", "Sasanian Empire", "萨珊帝国", "Zoroastrianism was the state religion of this powerful dynasty, known for silver, textiles and rock reliefs.", "这一强盛王朝以琐罗亚斯德教为国教，以银器、织物和岩刻浮雕著称。"],
+  ["7th-11th centuries", "Islamic era and Persian revival", "伊斯兰时代与波斯复兴", "After the Arab conquest Islam gradually became the main religion. Persian language and learning revived, crowned by Ferdowsi's Shahnameh around 1010.", "阿拉伯征服后，伊斯兰教逐渐成为主要宗教。波斯语言和学术复兴，1010年前后菲尔多西完成《列王纪》。"],
+  ["1219-1335", "Mongols and Ilkhanate", "蒙古与伊儿汗国", "Mongol invasions caused great destruction; later Ilkhanid rulers adopted Islam and supported art and science.", "蒙古入侵造成巨大破坏，后来的伊儿汗皈依伊斯兰教并扶持艺术与科学。"],
+  ["1501", "Safavid dynasty", "萨法维王朝", "Shah Ismail I reunited Iran and made Twelver Shia Islam the state religion. Abbas I later made Isfahan a splendid capital.", "伊斯玛仪一世重新统一伊朗，以十二伊玛目什叶派为国教。阿巴斯一世后来将伊斯法罕建成辉煌都城。"],
+  ["1906", "Constitutional Revolution", "立宪革命", "A popular movement under the Qajars won a parliament, the Majles, and a constitution.", "恺加王朝时期的民众运动争得议会“马吉利斯”和宪法。"],
+  ["1925-1953", "Pahlavi rule and oil", "巴列维王朝与石油", "Reza Shah began state-led modernisation. Prime Minister Mosaddegh nationalised oil and was removed in a 1953 coup backed by the US and UK.", "礼萨·沙推行国家主导的现代化。首相摩萨台将石油国有化，1953年在美英支持的政变中被推翻。"],
+  ["1979", "Islamic Revolution", "伊斯兰革命", "Mass protests ended the monarchy, and Ayatollah Khomeini led the founding of the Islamic Republic.", "大规模抗议结束君主制，霍梅尼领导建立伊斯兰共和国。"],
+  ["1980-1988", "Iran-Iraq War", "两伊战争", "A long war begun by an Iraqi invasion cost hundreds of thousands of lives on both sides.", "伊拉克入侵引发长期战争，双方死亡数十万人。"],
+  ["2015-2022", "Nuclear deal and protests", "核协议与抗议", "A nuclear agreement was reached in 2015; the US left it in 2018. The death of Mahsa Amini in custody in 2022 led to nationwide protests.", "2015年达成核协议，美国于2018年退出。2022年玛莎·阿米尼在羁押期间死亡，引发全国抗议。"],
+  ["2025-2026", "War with Israel and the United States", "与以色列和美国的战争", "Israel and Iran fought for 12 days in June 2025, with US strikes on nuclear sites. In a new US-Israeli attack beginning on 28 February 2026, Supreme Leader Ali Khamenei was killed; Mojtaba Khamenei was named his successor in March.", "2025年6月以色列与伊朗交战12天，美国打击核设施。2026年2月28日美以发动新一轮攻击，最高领袖阿里·哈梅内伊身亡，3月穆杰塔巴·哈梅内伊被推为继任者。"]
+ ],
+ "politics": {
+  "system": ["Iran is an Islamic republic that combines clerical authority with elected bodies. The supreme leader, chosen by the Assembly of Experts, holds the highest power. Voters elect the president and the Majles, but candidates are vetted by the Guardian Council.", "伊朗是将宗教权威与民选机构结合的伊斯兰共和国。最高领袖由专家会议选出，拥有最高权力。选民选举总统和议会，但候选人须经宪法监护委员会审核。"],
+  "relations": ["A member of the UN, OPEC, the Organisation of Islamic Cooperation, the SCO (since 2023) and BRICS (since 2024). It has close ties with Russia and China. The United States has had no diplomatic relations with Iran since 1980, and UN sanctions were restored in 2025, a step Iran rejects.", "联合国、欧佩克、伊斯兰合作组织、上海合作组织（2023年起）和金砖国家（2024年起）成员，与俄罗斯和中国关系密切。美国自1980年起与伊朗无外交关系；2025年联合国制裁恢复，伊朗不予承认。"],
+  "challenges": ["The conflict with the US and Israel, the nuclear dispute, sanctions, inflation and water shortage weigh heavily. Rights bodies criticise the treatment of protesters, women and minorities; Iran says its nuclear programme is peaceful.", "与美以的冲突、核问题争端、制裁、通货膨胀和缺水形成沉重压力。人权机构批评其对待抗议者、女性和少数群体的方式；伊朗称其核计划用于和平目的。"]
+ },
+ "society": {
+  "customs": ["Taarof is an elaborate courtesy in which offers and refusals are repeated politely. Guests are greeted with tea and fruit. The law requires modest dress and women to cover their hair, although practice varies.", "“塔罗夫”是一套礼让客套，反复推让以示礼貌。待客以茶和水果。法律要求衣着端庄、女性遮盖头发，但实际执行情况不一。"],
+  "education": ["Literacy among the young is very high and women make up a large share of university students. Entry to top public universities is by the competitive Konkur exam.", "青年识字率很高，女性在大学生中占很大比例。顶尖公立大学须通过竞争激烈的“孔库尔”考试录取。"],
+  "health": ["Rural health houses staffed by trained local workers greatly improved basic care from the 1980s. Cities have advanced hospitals, though sanctions and war have affected some supplies.", "自1980年代起，由受训本地人员值守的乡村“卫生屋”大幅改善基本医疗。城市有先进医院，但制裁和战争影响部分药品物资供应。"]
+ },
+ "culture": {
+  "dress": ["City clothing is modern within legal rules, with coats, scarves or the chador. Nomads and regions keep vivid dress, such as Qashqai layered skirts, Bandari trousers and Kurdish wide trousers.", "城市服装在法律规定内较为现代，常见外套、头巾或罩袍。游牧民和各地区保留鲜艳服饰，如卡什加人层叠裙、班达里长裤和库尔德宽裤。"],
+  "architecture": ["Domes, iwans, turquoise tiles and muqarnas vaulting reached a peak in Isfahan. Windcatchers and qanat channels cool desert cities such as Yazd.", "穹顶、伊万拱廊、青绿瓷砖和蜂窝拱在伊斯法罕臻于顶峰。风塔和坎儿井为亚兹德等沙漠城市降温。"],
+  "music": ["Classical Persian music follows the radif repertoire and is played on tar, setar, santur and ney. Its rich regional styles include Khorasan's bakhshi singers.", "波斯古典音乐遵循“拉迪夫”曲目体系，用塔尔、塞塔尔、桑图尔和奈伊演奏。地方风格丰富，如呼罗珊的“巴赫希”歌者。"],
+  "arts": ["Poetry by Hafez, Saadi and Rumi is quoted in daily life. Carpets, miniature painting, calligraphy and khatam inlay are major arts, and Iranian cinema has won leading international prizes.", "哈菲兹、萨迪和鲁米的诗句常被日常引用。地毯、细密画、书法和细木镶嵌是主要艺术，伊朗电影屡获国际大奖。"],
+  "lifestyle": ["Family gatherings, picnics in parks and tea from the samovar are central pleasures. The weekend includes Friday, the day of congregational prayer.", "家庭聚会、公园野餐和茶炊热茶是生活乐事。周末包括举行聚礼的星期五。"]
+ },
+ "festivals": [
+  ["Nowruz", "诺鲁孜节", 3, "The Persian New Year at the spring equinox, with the haft-sin table of seven symbolic items and family visits.", "春分时节的波斯新年，摆设七种象征物的“哈夫特辛”桌，走亲访友。", "Nowruz"],
+  ["Chaharshanbe Suri", "跳火节", 3, "On the eve of the last Wednesday of the year people jump over small bonfires.", "年末最后一个星期三前夜，人们跳过小火堆。", "Chaharshanbe Suri"],
+  ["Yalda Night", "雅尔达之夜", 12, "Families share pomegranates, watermelon and Hafez's poems on the longest night of the year.", "一年中最长的夜晚，家人分享石榴、西瓜并诵读哈菲兹诗篇。", "Yaldā Night"],
+  ["Ashura", "阿舒拉节", 0, "Shia Muslims mourn Imam Husayn with processions and ta'zieh passion plays; the date follows the Islamic calendar.", "什叶派穆斯林以游行和“塔兹耶”受难剧悼念伊玛目侯赛因，日期依伊斯兰历。", "Ashura"]
+ ],
+ "food": [
+  {"n": ["Chelo kabab", "烤肉配米饭"], "wiki": "Chelo kabab", "type": "dish", "d": ["Saffron rice with grilled koobideh or barg kebab, tomato and sumac.", "藏红花米饭配烤肉末串或肉片串、烤番茄和漆树粉。"]},
+  {"n": ["Ghormeh sabzi", "香草炖肉"], "wiki": "Ghormeh sabzi", "type": "dish", "d": ["Stew of herbs, kidney beans, lamb and dried lime, a much-loved national dish.", "香草、芸豆、羊肉和干青柠炖成，是深受喜爱的国菜。"]},
+  {"n": ["Fesenjan", "石榴核桃炖菜"], "wiki": "Fesenjān", "type": "dish", "d": ["Poultry in a dark sauce of ground walnut and pomegranate.", "禽肉配核桃碎和石榴熬成的深色酱汁。"]},
+  {"n": ["Falafel, Abadan style", "阿巴丹炸豆丸"], "wiki": "Falafel", "type": "street", "d": ["Spicy chickpea fritters in bread with pickles, typical of the south-west.", "西南部特色，辣味鹰嘴豆丸夹面包配腌菜。"]},
+  {"n": ["Ash reshteh", "香草豆子面汤"], "wiki": "Ash reshteh", "type": "street", "d": ["Thick soup of noodles, beans and herbs topped with kashk whey and fried mint.", "面条、豆类和香草熬成的浓汤，浇乳清“卡什克”和炸薄荷。"]},
+  {"n": ["Faloodeh", "玫瑰冰粉丝"], "wiki": "Faloodeh", "type": "sweet", "d": ["Frozen thin noodles in rosewater syrup with lime, a speciality of Shiraz.", "冰冻细粉丝浸玫瑰糖浆，淋青柠汁，是设拉子特产。"]}
+ ],
+ "ingredients": ["Rice, saffron, dried lime, pomegranate, walnuts, pistachios, barberries, fresh herbs, yoghurt, kashk, lamb, flatbread and rosewater.", "大米、藏红花、干青柠、石榴、核桃、开心果、小檗果、新鲜香草、酸奶、卡什克、羊肉、面饼和玫瑰水。"],
+ "cuisines": ["Caspian provinces use garlic, fish and sour herbs; Azeri areas make kofta and rich soups; the Gulf coast favours spicy fish stew called ghalieh mahi; Isfahan is known for beryani and gaz nougat; Khorasan for saffron and shandiz kebab.", "里海沿岸多用大蒜、鱼和酸香草；阿塞拜疆人地区有肉丸和浓汤；波斯湾沿岸爱吃辣鱼炖“加利耶马希”；伊斯法罕以贝里亚尼和牛轧糖“加兹”闻名；呼罗珊有藏红花和尚迪兹烤肉。"],
+ "landmarks": [
+  {"n": ["Persepolis", "波斯波利斯"], "wiki": "Persepolis", "lat": 29.935, "lon": 52.891, "d": ["Ceremonial capital of the Achaemenids, begun by Darius I around 518 BC.", "阿契美尼德帝国礼仪之都，约公元前518年由大流士一世始建。"]},
+  {"n": ["Naqsh-e Jahan Square, Isfahan", "伊斯法罕伊玛目广场"], "wiki": "Naqsh-e Jahan Square", "lat": 32.657, "lon": 51.678, "d": ["Vast Safavid square framed by the Shah Mosque, Sheikh Lotfollah Mosque, Ali Qapu palace and bazaar.", "萨法维时代的宏伟广场，四周有伊玛目清真寺、谢赫·罗特福拉清真寺、阿里卡普宫和巴扎。"]},
+  {"n": ["Nasir al-Mulk Mosque, Shiraz", "设拉子粉红清真寺"], "wiki": "Nasir al-Mulk Mosque", "lat": 29.608, "lon": 52.548, "d": ["Morning sun through stained glass colours its prayer hall.", "清晨阳光透过彩色玻璃，染亮祈祷厅。"]},
+  {"n": ["Historic City of Yazd", "亚兹德古城"], "wiki": "Yazd", "lat": 31.897, "lon": 54.368, "d": ["Mud-brick desert city of windcatchers, qanats and a Zoroastrian fire temple.", "土坯沙漠古城，有风塔、坎儿井和琐罗亚斯德教火神庙。"]},
+  {"n": ["Golestan Palace, Tehran", "德黑兰古列斯坦宫"], "wiki": "Golestan Palace", "lat": 35.68, "lon": 51.42, "d": ["Qajar royal palace with mirrored halls and painted tiles; it was damaged during strikes on Tehran in March 2026.", "恺加王朝宫殿，有镜厅和彩绘瓷砖；2026年3月德黑兰遭空袭期间受损。"]},
+  {"n": ["Imam Reza Shrine, Mashhad", "马什哈德伊玛目礼萨圣陵"], "wiki": "Imam Reza shrine", "lat": 36.288, "lon": 59.616, "d": ["A huge complex that draws millions of Shia pilgrims every year.", "规模宏大的建筑群，每年吸引数百万什叶派朝圣者。"]}
+ ],
+ "gems": [
+  {"n": ["Masuleh", "马苏莱"], "wiki": "Masuleh", "lat": 37.155, "lon": 48.989, "d": ["Stepped mountain village in Gilan where one roof is the street of the next house.", "吉兰省的阶梯式山村，下家的屋顶便是上家的街道。"]},
+  {"n": ["Hormuz Island", "霍尔木兹岛"], "wiki": "Hormuz Island", "lat": 27.06, "lon": 56.46, "d": ["Island of red soil and coloured rock in the Strait of Hormuz; heed security advice for the area.", "霍尔木兹海峡中的红土彩岩之岛，请留意当地安全提示。"]},
+  {"n": ["Kandovan", "坎多万"], "wiki": "Kandovan, Osku", "lat": 37.795, "lon": 46.248, "d": ["Homes carved into cone-shaped volcanic rock near Tabriz.", "大不里士附近，民居开凿于锥形火山岩中。"]}
+ ],
+ "travel": {
+  "season": ["March to May and September to November are mildest. Because of armed conflict since 2025-2026 and the risk of detention, many governments advise against all travel; check official advice. Budget figures are rough.", "3月至5月和9月至11月最为温和。由于2025至2026年以来的武装冲突和拘押风险，许多国家建议不要前往，请查询官方提示。预算仅供粗略参考。"],
+  "transport": ["Tehran's Imam Khomeini Airport is the main gateway when flights operate. Comfortable coaches and trains link the cities. Foreign bank cards do not work, so visitors need cash.", "航班正常时，德黑兰霍梅尼国际机场是主要门户。舒适的长途巴士和火车连接各城。外国银行卡不可用，须携带现金。"],
+  "itinerary": [["1-2", "Tehran: museums and Golestan Palace (only if official advice allows)", "德黑兰：博物馆和古列斯坦宫（仅在官方建议允许时）"], ["3-4", "Kashan houses and Fin Garden", "卡尚古宅和费恩花园"], ["5-7", "Isfahan", "伊斯法罕"], ["8-9", "Yazd", "亚兹德"], ["10-12", "Shiraz and Persepolis", "设拉子和波斯波利斯"]],
+  "budget": [30, 70, 160]
+ },
+ "wildlife": [
+  {"n": ["Asiatic cheetah", "亚洲猎豹"], "wiki": "Asiatic cheetah", "d": ["Critically endangered, with only a few dozen or fewer left, all in Iran's central deserts.", "极度濒危，仅存数十只甚至更少，全部生活在伊朗中部沙漠。"]},
+  {"n": ["Persian leopard", "波斯豹"], "wiki": "Panthera pardus tulliana", "d": ["A large leopard of the Alborz and Zagros mountains.", "生活在厄尔布尔士和扎格罗斯山脉的大型豹。"]},
+  {"n": ["Persian fallow deer", "波斯黇鹿"], "wiki": "Persian fallow deer", "d": ["Thought extinct until found again in south-west Iran in 1956.", "曾被认为灭绝，1956年在伊朗西南部重新发现。"]},
+  {"n": ["Persian onager", "波斯野驴"], "wiki": "Persian onager", "d": ["A fast wild ass living in a few protected desert areas such as Touran.", "奔跑迅速的野驴，仅存于图兰等少数沙漠保护区。"]}
+ ],
+ "parks": [
+  {"n": ["Golestan National Park", "古列斯坦国家公园"], "wiki": "Golestan National Park", "lat": 37.38, "lon": 55.95, "d": ["The country's oldest national park, where Caspian forest meets steppe.", "全国最古老的国家公园，里海森林与草原在此交汇。"]},
+  {"n": ["Lut Desert (Dasht-e Lut)", "卢特沙漠"], "wiki": "Dasht-e Lut", "lat": 30.6, "lon": 59.0, "d": ["Wind-carved kaluts and some of the highest land surface temperatures ever measured by satellite.", "风蚀雅丹“卡鲁特”，卫星测得的地表温度居全球最高之列。"]},
+  {"n": ["Touran Biosphere Reserve", "图兰生物圈保护区"], "wiki": "Khar Turan National Park", "lat": 35.6, "lon": 56.8, "d": ["Desert refuge for cheetahs, onagers and gazelles.", "猎豹、野驴和瞪羚的沙漠避难所。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Salt and sand deserts, Zagros oak woodland, humid Hyrcanian forest by the Caspian, high mountains, and mangroves and coral in the Gulf.", "盐漠与沙漠、扎格罗斯栎树林、里海沿岸湿润的希尔卡尼亚森林、高山，以及波斯湾的红树林和珊瑚。"],
+  "challenges": ["Water overuse and drought have shrunk Lake Urmia and many wetlands and caused land to sink. Dust storms, urban smog and damage from conflict add to the pressure.", "过度用水和干旱使乌尔米耶湖及许多湿地萎缩，并引发地面沉降。沙尘暴、城市雾霾和冲突破坏加重压力。"]
+ },
+ "people": [
+  {"n": ["Cyrus the Great", "居鲁士大帝"], "wiki": "Cyrus the Great", "cat": "leader", "life": "c. 600-530 BC", "d": ["Founder of the Achaemenid Empire, whose clay cylinder describes his rule in Babylon.", "阿契美尼德帝国缔造者，居鲁士圆柱记述其在巴比伦的统治。"]},
+  {"n": ["Al-Khwarizmi", "花拉子米"], "wiki": "Al-Khwarizmi", "cat": "science", "life": "c. 780-850", "d": ["Persian-speaking scholar from Khwarazm whose works gave us the words algebra and algorithm.", "来自花剌子模的波斯裔学者，“代数”和“算法”之名源自其著作与名字。"]},
+  {"n": ["Ferdowsi", "菲尔多西"], "wiki": "Ferdowsi", "cat": "arts", "life": "c. 940-1020", "d": ["Poet of the Shahnameh, the national epic.", "民族史诗《列王纪》的作者。"]},
+  {"n": ["Avicenna (Ibn Sina)", "阿维森纳（伊本·西那）"], "wiki": "Avicenna", "cat": "science", "life": "c. 980-1037", "d": ["Physician and philosopher whose Canon of Medicine was used for centuries.", "医生和哲学家，其《医典》沿用数百年。"]},
+  {"n": ["Omar Khayyam", "欧玛尔·海亚姆"], "wiki": "Omar Khayyam", "cat": "science", "life": "1048-1131", "d": ["Mathematician and astronomer also famous for the Rubaiyat quatrains.", "数学家、天文学家，亦以《鲁拜集》四行诗闻名。"]},
+  {"n": ["Hafez", "哈菲兹"], "wiki": "Hafez", "cat": "arts", "life": "c. 1325-1390", "d": ["Lyric poet of Shiraz whose Divan is found in most Iranian homes.", "设拉子抒情诗人，其诗集几乎家家必备。"]},
+  {"n": ["Maryam Mirzakhani", "玛丽亚姆·米尔扎哈尼"], "wiki": "Maryam Mirzakhani", "cat": "science", "life": "1977-2017", "d": ["Mathematician, in 2014 the first woman to win the Fields Medal.", "数学家，2014年成为首位获菲尔兹奖的女性。"]},
+  {"n": ["Abbas Kiarostami", "阿巴斯·基亚罗斯塔米"], "wiki": "Abbas Kiarostami", "cat": "arts", "life": "1940-2016", "d": ["Film director who won the Palme d'Or for Taste of Cherry.", "电影导演，凭《樱桃的滋味》获金棕榈奖。"]},
+  {"n": ["Shirin Ebadi", "希林·伊巴迪"], "wiki": "Shirin Ebadi", "cat": "other", "life": "b. 1947", "d": ["Lawyer and human rights advocate, winner of the 2003 Nobel Peace Prize.", "律师和人权倡导者，2003年诺贝尔和平奖得主。"]},
+  {"n": ["Gholamreza Takhti", "古拉姆礼萨·塔赫提"], "wiki": "Gholamreza Takhti", "cat": "sport", "life": "1930-1968", "d": ["Olympic champion wrestler of 1956, remembered for chivalry and charity.", "1956年奥运摔跤冠军，以侠义和善举为人铭记。"]}
+ ],
+ "zh": {
+  "climate": "大部分为干旱或半干旱气候，里海沿岸为亚热带气候",
+  "terrain": "边缘为崎岖山地；中部为高盆地，有沙漠和山脉；两侧海岸有零散小平原",
+  "resources": "石油、天然气、煤、铬、铜、铁矿石、铅、锰、锌、硫",
+  "hazards": "周期性干旱、洪水；尘暴、沙暴；地震",
+  "ethnic": "波斯人、阿塞拜疆人、库尔德人、卢尔人、俾路支人、阿拉伯人、土库曼人和突厥部落",
+  "languages": "波斯语（官方）、阿塞拜疆语及其他突厥语方言、库尔德语、吉兰语和马赞德兰语、卢里语、俾路支语、阿拉伯语",
+  "religions": "伊斯兰教（官方）98.5%，基督教0.7%，巴哈伊教0.3%，不可知论0.3%，其他（包括琐罗亚斯德教、犹太教、印度教）0.2%（2020年估计）",
+  "govType": "神权共和国",
+  "independence": "1979年4月1日（宣布成立伊朗伊斯兰共和国）；更早的重要日期：约公元前550年（阿契美尼德即波斯帝国建立）；1501年（萨法维王朝重新统一伊朗）；1794年（恺加王朝开始）；1925年12月12日（巴列维王朝建立现代伊朗）",
+  "holiday": "共和国日，4月1日（1979年）",
+  "symbols": "狮子",
+  "colors": "绿、白、红",
+  "industries": "石油、石化、天然气、化肥、烧碱、纺织、水泥及其他建材、食品加工（尤其是制糖和植物油生产）、黑色和有色金属加工、军备",
+  "agri": "小麦、甘蔗、牛奶、甜菜、稻米、番茄、大麦、土豆、橙子、苹果（2023年）",
+  "expGoods": "塑料、铁矿石、醇类、天然气、精炼铜（2023年）",
+  "impGoods": "广播设备、车辆零件/配件、玉米、大豆、车身（2023年）",
+  "expPartners": "中国35%，土耳其16%，印度8%，巴基斯坦7%，亚美尼亚5%（2023年）",
+  "impPartners": "中国34%，阿联酋20%，土耳其11%，巴西8%，德国4%（2023年）",
+  "envIssues": "车辆排放、炼油作业和工业废水造成空气污染，尤其在城市地区；森林砍伐；过度放牧；荒漠化；波斯湾石油污染；干旱导致湿地丧失；土壤退化（盐碱化）；饮用水不足；未处理污水和工业废物造成水污染",
+  "overview": "传统上由国家控制的经济体，但正在改革国有金融机构；石油/天然气、农业和服务业强劲；汇率贬值、国际制裁和投资者不确定性导致近期严重通胀；贫困加剧",
+  "highest": "达马万德山5,625米",
+  "lowest": "里海-28米"
+ },
+ "unescoZh": {"115": "伊斯法罕王侯广场", "114": "波斯波利斯", "113": "恰高·占比尔", "1077": "塔赫特苏莱曼", "1208": "巴姆城及其文化景观", "1106": "帕萨尔加德", "1188": "苏丹尼叶城", "1222": "比索通古迹", "1262": "伊朗的亚美尼亚教会建筑群", "1315": "舒希达历史水利系统", "1345": "阿尔达比勒市的谢赫萨菲·丁圣殿与哈内加建筑群", "1346": "大不里士的集市区", "1372": "波斯园林", "1398": "卡布斯拱北塔", "1397": "伊斯法罕聚礼清真寺", "1422": "古列斯坦宫", "1456": "被焚之城", "1423": "梅满德文化景观", "1455": "苏萨", "1505": "卢特沙漠", "1506": "波斯坎儿井", "1544": "亚兹德历史城区", "1568": "法尔斯地区的萨珊王朝考古景观", "1584": "希尔卡尼亚森林", "1647": "哈瓦拉曼/乌拉玛纳特文化景观", "1585": "伊朗纵贯铁路", "1668": "波斯商队驿站", "1716": "赫格马塔内", "1744": "霍拉马巴德谷地史前遗址", "1770": "阿拉穆特城堡及相关防御工事"},
+ "video": {"id": "hqityuk0vM4", "title": "Iran Travel Documentary 4K 🇮🇷"}
+}

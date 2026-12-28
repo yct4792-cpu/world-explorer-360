@@ -1,0 +1,122 @@
+{
+ "iso3": "VNM",
+ "intro": ["Vietnam curves along the eastern edge of mainland Southeast Asia, from the Red River Delta in the north to the Mekong Delta in the south. Its history combines ancient Viet culture, the Cham kingdoms, Chinese and French influence and a hard-won independence. Today it is known for limestone bays, imperial Hue, lantern-lit Hoi An, vibrant cities, coffee and refined, herb-filled food.", "越南沿中南半岛东缘蜿蜒，从北部红河三角洲延伸到南部湄公河三角洲。它的历史融合古老的越族文化、占婆王国、中国和法国的影响，以及来之不易的独立。如今，它以石灰岩海湾、皇城顺化、灯笼小城会安、活力都市、咖啡和香草丰富的精致美食闻名。"],
+ "history": [
+  ["c. 1st millennium BC", "Dong Son culture", "东山文化", "Rice-farming communities of the Red River cast elaborate bronze drums that spread across Southeast Asia.", "红河流域的稻作居民铸造精美铜鼓，流传至整个东南亚。"],
+  ["111 BC-AD 938", "Under Chinese dynasties", "中国王朝统治时期", "Northern Vietnam was ruled by Chinese dynasties for about a thousand years, with revolts such as that of the Trung sisters in AD 40.", "越南北部受中国历代王朝统治约千年，期间有公元40年二征夫人等起义。"],
+  ["938", "Battle of Bach Dang", "白藤江之战", "Ngo Quyen defeated a Southern Han fleet, which opened the way to lasting independence.", "吴权击败南汉水军，为长期独立开辟道路。"],
+  ["1010", "Capital at Thang Long", "定都升龙", "Emperor Ly Thai To moved the capital to Thang Long, today's Hanoi.", "李太祖迁都升龙，即今河内。"],
+  ["1258-1288", "Mongol invasions repelled", "抵抗蒙古入侵", "The Tran dynasty resisted three invasions; Tran Hung Dao won a famous river battle in 1288.", "陈朝三次抗击入侵，陈兴道于1288年取得著名的江上大捷。"],
+  ["1428", "Le dynasty", "后黎朝", "Le Loi ended Ming rule after a ten-year uprising. The kingdom later expanded south into Cham and Khmer lands.", "黎利历经十年起义结束明朝统治。王国后来向南扩张，进入占婆和高棉地区。"],
+  ["1802", "Nguyen dynasty", "阮朝", "Gia Long united the country and made Hue the capital.", "嘉隆帝统一全国，定都顺化。"],
+  ["1858-1887", "French conquest", "法国征服", "France took control in stages and joined Vietnam to French Indochina.", "法国逐步取得控制，将越南并入法属印度支那。"],
+  ["2 September 1945", "Declaration of independence", "宣布独立", "Ho Chi Minh declared the Democratic Republic of Vietnam. War with France ended after the battle of Dien Bien Phu in 1954, and the country was divided at the 17th parallel.", "胡志明宣布越南民主共和国成立。1954年奠边府战役后对法战争结束，国家以北纬17度线划分南北。"],
+  ["1955-1975", "Vietnam War", "越南战争", "Fighting between North and South, with major American involvement, killed millions of people. It ended on 30 April 1975 and the country was reunified in 1976.", "南北交战，美国大规模介入，造成数百万人死亡。战争于1975年4月30日结束，1976年国家统一。"],
+  ["1986", "Doi Moi reforms", "革新开放", "Market-oriented reforms opened the economy and led to rapid growth.", "市场化改革开放经济，带来快速增长。"],
+  ["2007-2025", "Global integration", "融入全球", "Vietnam joined the WTO in 2007 and many trade agreements after it. In July 2025 its provinces and cities were merged from 63 to 34.", "2007年加入世贸组织，此后签署多项贸易协定。2025年7月，省市由63个合并为34个。"]
+ ],
+ "politics": {
+  "system": ["Vietnam is a one-party socialist republic led by the Communist Party of Vietnam, whose general secretary is usually the most influential leader. The National Assembly elects the president and prime minister.", "越南是由越南共产党领导的一党制社会主义共和国，党的总书记通常是最具影响力的领导人。国会选举国家主席和政府总理。"],
+  "relations": ["It is a member of the UN, ASEAN, APEC and the CPTPP trade pact. Its 'bamboo diplomacy' seeks balanced ties, with top-level partnerships with China, Russia, India, Japan, South Korea and the United States among others.", "联合国、东盟、亚太经合组织和全面与进步跨太平洋伙伴关系协定成员。其“竹子外交”追求平衡，与中国、俄罗斯、印度、日本、韩国和美国等建立最高级别伙伴关系。"],
+  "challenges": ["Corruption, regional inequality, climate risk in the deltas and reliance on exports are key concerns. Vietnam, China and others hold competing claims in the South China Sea, called the East Sea in Vietnam. Rights groups criticise limits on dissent.", "腐败、地区不平等、三角洲气候风险和对出口的依赖是主要问题。越南、中国等在南海（越南称东海）主张重叠。人权组织批评对异见的限制。"]
+ },
+ "society": {
+  "customs": ["Forms of address change with age and relationship. Offer and receive items with both hands, invite elders to eat first, and never stand chopsticks upright in rice.", "称谓随年龄和关系而变。递接物品用双手，先请长辈动筷，筷子不可直插饭中。"],
+  "education": ["Learning is highly valued and students do well in international tests for the country's income level. The Temple of Literature in Hanoi recalls a scholarly tradition of nearly a thousand years.", "社会高度重视学习，学生在国际测评中的表现优于同等收入国家。河内文庙见证近千年的崇文传统。"],
+  "health": ["Social health insurance covers most people through a network from commune stations to central hospitals. Large city hospitals are often crowded.", "社会医疗保险覆盖大多数人，网络从乡镇卫生站延伸至中央医院，大城市医院常常拥挤。"]
+ },
+ "culture": {
+  "dress": ["The ao dai, a long split tunic over trousers, is the best-known national dress, often worn with the conical non la hat. Hmong, Dao and other groups wear indigo and embroidered clothes.", "奥黛是开衩长衫配长裤的代表性民族服装，常配斗笠。苗族、瑶族等民族穿靛蓝和刺绣服饰。"],
+  "architecture": ["Village communal houses, tiered pagodas, Cham brick towers, the Hue citadel, French boulevards and narrow 'tube houses' all stand side by side.", "村社亭、多层佛塔、占婆砖塔、顺化皇城、法式大道和狭长“筒子屋”并存。"],
+  "music": ["Hue court music, quan ho folk songs, ca tru and southern don ca tai tu are UNESCO-listed traditions. The single-string dan bau has a distinctive voice.", "顺化宫廷雅乐、官贺民歌、歌筹和南部才子弹唱均列入联合国教科文组织名录。独弦琴音色独特。"],
+  "arts": ["Water puppetry grew from village ponds in the Red River Delta. Dong Ho woodblock prints, lacquer painting, silk and Nguyen Du's verse epic The Tale of Kieu are treasured.", "水上木偶戏源于红河三角洲的村塘。东湖年画、漆画、丝绸和阮攸的诗体长篇《金云翘传》备受珍视。"],
+  "lifestyle": ["Motorbikes, pavement cafés and early morning exercise by the lake set the rhythm of cities. Honouring ancestors at a home altar is common across faiths.", "摩托车、路边咖啡馆和清晨湖边锻炼构成城市节奏。不论信仰，许多家庭都在家中设坛祭祖。"]
+ },
+ "festivals": [
+  ["Tet (Lunar New Year)", "越南春节", 2, "The biggest holiday of the year, with family reunions, banh chung rice cakes, peach or apricot blossom and lucky money. It falls in late January or February.", "一年中最重要的节日，家人团圆，吃粽子，摆桃花或黄梅，派压岁钱，在1月下旬或2月。", "Tết"],
+  ["Hung Kings' Festival", "雄王节", 4, "On the 10th day of the third lunar month people honour the legendary founders of the nation at a temple in Phu Tho.", "农历三月初十，人们在富寿省的雄王庙祭祀传说中的建国始祖。", "Hùng Kings' Festival"],
+  ["Mid-Autumn Festival", "中秋节", 9, "Children parade with lanterns and families share mooncakes under the full moon.", "儿童提灯游行，家人在满月下分享月饼。", "Mid-Autumn Festival"],
+  ["Hoi An Lantern Nights", "会安灯笼夜", 0, "On the 14th day of each lunar month the old town dims electric lights and glows with silk lanterns.", "每逢农历十四，古城熄灭电灯，丝绸灯笼照亮街巷。", "Hội An"]
+ ],
+ "food": [
+  {"n": ["Pho", "越南河粉"], "wiki": "Pho", "type": "street", "d": ["Rice noodles in slow-simmered beef or chicken broth with herbs, lime and chilli.", "米粉配慢熬牛肉或鸡肉汤，加香草、青柠和辣椒。"]},
+  {"n": ["Banh mi", "越式法包"], "wiki": "Bánh mì", "type": "street", "d": ["A crisp baguette filled with meats, pâté, pickled vegetables, coriander and chilli.", "酥脆法棍夹肉类、肝酱、腌菜、香菜和辣椒。"]},
+  {"n": ["Bun cha", "烤肉米线"], "wiki": "Bún chả", "type": "dish", "d": ["Hanoi's grilled pork patties in a light dipping sauce with noodles and herbs.", "河内名吃，烤猪肉饼泡在清爽蘸汁中，配米线和香草。"]},
+  {"n": ["Goi cuon (fresh spring rolls)", "鲜虾春卷"], "wiki": "Gỏi cuốn", "type": "dish", "d": ["Prawns, pork, noodles and herbs wrapped in soft rice paper, served with peanut sauce.", "柔软米纸包裹虾、猪肉、米线和香草，蘸花生酱食用。"]},
+  {"n": ["Bun bo Hue", "顺化牛肉粉"], "wiki": "Bún bò Huế", "type": "dish", "d": ["A spicy lemongrass beef noodle soup from the old imperial capital.", "源自旧都顺化的香茅辣牛肉粉。"]},
+  {"n": ["Ca phe sua da", "冰炼乳咖啡"], "wiki": "Vietnamese iced coffee", "type": "drink", "d": ["Strong dark-roast coffee dripped through a small metal filter over condensed milk and ice.", "深焙咖啡用小金属滴滤壶滴入炼乳和冰块。"]}
+ ],
+ "ingredients": ["Rice, rice noodles and rice paper, fish sauce, lime, mint, coriander, Thai basil, lemongrass, star anise, chilli, pork, seafood and tropical fruit.", "大米、米粉和米纸、鱼露、青柠、薄荷、香菜、罗勒、香茅、八角、辣椒、猪肉、海鲜和热带水果。"],
+ "cuisines": ["Northern food is subtle and lightly seasoned. Central food, shaped by Hue's court, is spicier with many small dishes. The south is sweeter, using coconut milk, fresh herbs and Mekong fish and fruit.", "北部菜清淡含蓄；中部受顺化宫廷影响，更辣且小碟繁多；南部偏甜，多用椰奶、鲜香草和湄公河的鱼与水果。"],
+ "landmarks": [
+  {"n": ["Ha Long Bay", "下龙湾"], "wiki": "Hạ Long Bay", "lat": 20.91, "lon": 107.18, "d": ["Nearly 2,000 limestone islands rise from green water, best explored by boat with caves and floating villages.", "近2000座石灰岩岛屿耸立于碧波之上，宜乘船游览洞穴和水上渔村。"]},
+  {"n": ["Hoi An Ancient Town", "会安古镇"], "wiki": "Hội An", "lat": 15.877, "lon": 108.328, "d": ["A well-kept trading port with wooden shophouses, assembly halls and a Japanese covered bridge.", "保存完好的贸易港，有木造店屋、会馆和日本廊桥。"]},
+  {"n": ["Imperial City, Hue", "顺化皇城"], "wiki": "Imperial City of Huế", "lat": 16.469, "lon": 107.578, "d": ["The walled palace of the Nguyen emperors, with royal tombs along the Perfume River.", "阮朝皇帝的城墙宫殿，香江沿岸有皇陵。"]},
+  {"n": ["Temple of Literature, Hanoi", "河内文庙"], "wiki": "Temple of Literature, Hanoi", "lat": 21.028, "lon": 105.836, "d": ["Founded in 1070 and dedicated to Confucius, with stone tablets naming royal scholars.", "建于1070年，祭祀孔子，院内石碑刻有进士姓名。"]},
+  {"n": ["My Son Sanctuary", "美山圣地"], "wiki": "Mỹ Sơn", "lat": 15.764, "lon": 108.124, "d": ["Hindu temple ruins of the Cham kingdoms in a jungle valley.", "丛林谷地中占婆王国的印度教神庙遗址。"]},
+  {"n": ["Cu Chi Tunnels", "古芝地道"], "wiki": "Củ Chi tunnels", "lat": 11.14, "lon": 106.46, "d": ["Part of a huge wartime underground network near Ho Chi Minh City.", "胡志明市附近庞大战时地下网络的一部分。"]}
+ ],
+ "gems": [
+  {"n": ["Ha Giang and Ma Pi Leng Pass", "河江与马丕楞山口"], "wiki": "Mã Pí Lèng Pass", "lat": 23.24, "lon": 105.41, "d": ["A dramatic mountain road through the Dong Van Karst Plateau, a UNESCO Global Geopark.", "穿越同文喀斯特高原（联合国教科文组织世界地质公园）的壮丽山路。"]},
+  {"n": ["Con Dao", "昆岛"], "wiki": "Côn Đảo", "lat": 8.69, "lon": 106.61, "d": ["Islands with beaches, nesting turtles and a sobering former prison.", "拥有海滩、产卵海龟和令人沉思的旧监狱的群岛。"]},
+  {"n": ["Pu Luong", "普龙自然保护区"], "wiki": "Pù Luông Nature Reserve", "lat": 20.45, "lon": 105.2, "d": ["Terraced rice valleys and Thai and Muong villages, quieter than Sapa.", "梯田山谷与泰族、芒族村寨，比沙巴更清静。"]}
+ ],
+ "travel": {
+  "season": ["Climate varies by region. The north is pleasant in March-April and October-November, the centre is best from February to August, and the south is dry from December to April. Typhoons and floods can hit the centre in autumn.", "各地气候不同：北部3至4月和10至11月宜人，中部2月至8月最佳，南部12月至4月为旱季。中部秋季可能遭遇台风和洪水。"],
+  "transport": ["Main airports are Hanoi, Ho Chi Minh City and Da Nang. The Reunification railway runs the length of the country, with sleeper buses and cheap flights as alternatives.", "主要机场在河内、胡志明市和岘港。统一铁路纵贯全国，也可选择卧铺巴士和廉价航班。"],
+  "itinerary": [["1-3", "Hanoi: Old Quarter, Temple of Literature and street food", "河内：老城区、文庙和街头美食"], ["4-5", "Ha Long or Lan Ha Bay cruise", "下龙湾或兰哈湾游船"], ["6-7", "Hue: citadel and royal tombs", "顺化：皇城和皇陵"], ["8-10", "Hoi An and My Son", "会安和美山"], ["11-14", "Ho Chi Minh City and the Mekong Delta", "胡志明市和湄公河三角洲"]],
+  "budget": [30, 80, 210]
+ },
+ "wildlife": [
+  {"n": ["Saola", "中南大羚（剑角牛）"], "wiki": "Saola", "d": ["Discovered by scientists in 1992, this forest bovine is among the rarest mammals in the world.", "1992年由科学家发现的林栖牛科动物，是世界最稀有的哺乳动物之一。"]},
+  {"n": ["Cat Ba langur", "金头叶猴（吉婆叶猴）"], "wiki": "Cat Ba langur", "d": ["Fewer than a hundred of these golden-headed monkeys survive, only on Cat Ba Island.", "这种金头猴仅存不足百只，只生活在吉婆岛。"]},
+  {"n": ["Red-shanked douc", "红腿白臀叶猴"], "wiki": "Red-shanked douc", "d": ["A strikingly coloured monkey seen on the Son Tra peninsula near Da Nang.", "色彩醒目的猴类，可在岘港附近的山茶半岛见到。"]},
+  {"n": ["Edwards's pheasant", "爱氏鹇"], "wiki": "Edwards's pheasant", "d": ["A blue-black pheasant native to central Vietnam, not confirmed in the wild since 2000.", "越南中部特有的蓝黑色雉鸡，自2000年以来野外未再获证实。"]}
+ ],
+ "parks": [
+  {"n": ["Phong Nha-Ke Bang National Park", "丰芽-格邦国家公园"], "wiki": "Phong Nha-Kẻ Bàng National Park", "lat": 17.54, "lon": 106.15, "d": ["Ancient karst with hundreds of caves, including Son Doong, the largest known cave passage by volume.", "古老喀斯特地貌，拥有数百个洞穴，包括已知体积最大的洞道韩松洞。"]},
+  {"n": ["Cuc Phuong National Park", "菊芳国家公园"], "wiki": "Cúc Phương National Park", "lat": 20.32, "lon": 105.61, "d": ["The country's first national park, with primate, turtle and pangolin rescue centres.", "全国首个国家公园，设有灵长类、龟类和穿山甲救护中心。"]},
+  {"n": ["Cat Tien National Park", "吉仙国家公园"], "wiki": "Cát Tiên National Park", "lat": 11.42, "lon": 107.43, "d": ["Lowland tropical forest in the south with gibbons, gaur and crocodile lake.", "南部低地热带森林，有长臂猿、印度野牛和鳄鱼湖。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Limestone mountains, tropical and montane forest, two great river deltas, mangroves and coral islands along more than 3,000 km of coast.", "石灰岩山地、热带与山地森林、两大河流三角洲、红树林以及3000多公里海岸线上的珊瑚岛屿。"],
+  "challenges": ["The Mekong Delta faces rising seas, sinking land and saltwater intrusion. Air pollution in cities, wildlife trade and stronger storms are also concerns.", "湄公河三角洲面临海平面上升、地面沉降和咸水入侵；城市空气污染、野生动物贸易和风暴增强同样令人担忧。"]
+ },
+ "people": [
+  {"n": ["Trung sisters", "二征夫人"], "wiki": "Trưng sisters", "cat": "leader", "life": "died AD 43", "d": ["Led a revolt against Han rule in AD 40 and are honoured as national heroines.", "公元40年领导反抗汉朝统治的起义，被尊为民族女英雄。"]},
+  {"n": ["Tran Hung Dao", "陈兴道"], "wiki": "Trần Hưng Đạo", "cat": "leader", "life": "c. 1228-1300", "d": ["Prince and general who defeated Mongol-Yuan invasions.", "击败蒙元入侵的王族将领。"]},
+  {"n": ["Nguyen Du", "阮攸"], "wiki": "Nguyễn Du", "cat": "arts", "life": "1765-1820", "d": ["Author of The Tale of Kieu, the most celebrated work of Vietnamese literature.", "《金云翘传》作者，该书是越南文学最负盛名的作品。"]},
+  {"n": ["Ho Chi Minh", "胡志明"], "wiki": "Ho Chi Minh", "cat": "leader", "life": "1890-1969", "d": ["Revolutionary who declared independence in 1945 and was president of North Vietnam.", "革命家，1945年宣布独立，曾任北越国家主席。"]},
+  {"n": ["Vo Nguyen Giap", "武元甲"], "wiki": "Võ Nguyên Giáp", "cat": "leader", "life": "1911-2013", "d": ["General who commanded at Dien Bien Phu in 1954.", "1954年指挥奠边府战役的将军。"]},
+  {"n": ["Thich Nhat Hanh", "一行禅师"], "wiki": "Thích Nhất Hạnh", "cat": "thought", "life": "1926-2022", "d": ["Zen monk, peace activist and writer who brought mindfulness to a world audience.", "禅僧、和平活动家和作家，向世界推广正念。"]},
+  {"n": ["Trinh Cong Son", "郑公山"], "wiki": "Trịnh Công Sơn", "cat": "arts", "life": "1939-2001", "d": ["Songwriter famous for love songs and anti-war ballads.", "以情歌和反战歌曲闻名的词曲作家。"]},
+  {"n": ["Ngo Bao Chau", "吴宝珠"], "wiki": "Ngô Bảo Châu", "cat": "science", "life": "b. 1972", "d": ["Mathematician awarded the Fields Medal in 2010 for proving the fundamental lemma.", "数学家，因证明“基本引理”于2010年获菲尔兹奖。"]},
+  {"n": ["Hoang Xuan Vinh", "黄春荣"], "wiki": "Hoàng Xuân Vinh", "cat": "sport", "life": "b. 1974", "d": ["Shooter who won Vietnam's first Olympic gold medal at Rio 2016.", "射击运动员，2016年里约奥运会为越南夺得首枚奥运金牌。"]}
+ ],
+ "zh": {
+  "climate": "南部为热带气候；北部为季风气候，有炎热多雨的雨季（5月至9月）和温暖干燥的旱季（10月至3月）",
+  "terrain": "南北部为低平三角洲；中部为高原；最北部和西北部为丘陵和山地",
+  "resources": "锑、磷酸盐、煤、锰、稀土元素、铝土矿、铬酸盐、海上油气、木材、水力、耕地",
+  "hazards": "偶有台风（5月至次年1月）并伴有大范围洪水，尤其在湄公河三角洲",
+  "ethnic": "京族（越族）85.3%，岱依族1.9%，泰族1.9%，芒族1.5%，高棉族1.4%，苗族1.4%，侬族1.1%，其他5.5%（2019年估计）",
+  "languages": "越南语（官方）；英语（常作为第二语言）；部分法语、汉语和高棉语；山区语言（包括孟-高棉语和马来-波利尼西亚语）",
+  "religions": "天主教6.1%，佛教5.8%，新教1%，其他0.8%，无宗教86.3%（2019年估计）",
+  "govType": "共产党领导的国家",
+  "independence": "1945年9月2日（脱离法国）",
+  "holiday": "独立日（国庆日），9月2日（1945年）",
+  "symbols": "红底五角黄星、莲花",
+  "colors": "红、黄",
+  "industries": "食品加工、服装、鞋类、机械制造；采矿、煤炭、钢铁；水泥、化肥、玻璃、轮胎、石油、手机",
+  "agri": "稻米、蔬菜、甘蔗、木薯、玉米、猪肉、水果、香蕉、椰子、咖啡（2023年）",
+  "expGoods": "广播设备、服装、集成电路、机械零件、鞋类（2023年）",
+  "impGoods": "集成电路、广播设备、织物、塑料、电话（2023年）",
+  "expPartners": "美国28%，中国20%，日本6%，香港4%，德国3%（2023年）",
+  "impPartners": "中国49%，新加坡6%，日本6%，香港5%，台湾4%（2023年）",
+  "envIssues": "伐木和刀耕火种造成的森林砍伐和土壤退化；水污染；过度捕捞；地下水污染限制饮用水供应；空气污染",
+  "overview": "中等偏下收入的社会主义东亚经济体；革新开放以来经济快速增长；投资和生产率增长强劲；旅游和制造业中心；TPP签署国；除少数民族外贫困率下降；存在系统性腐败",
+  "highest": "番西邦峰3,144米",
+  "lowest": "南中国海0米"
+ },
+ "unescoZh": {"678": "顺化历史建筑群", "672": "下龙湾－吉婆岛", "948": "会安古镇", "949": "美山圣地", "951": "丰芽-格邦国家公园与欣南诺国家公园", "1328": "河内升龙皇城", "1358": "胡朝时期的城堡", "1438": "长安名胜群", "1732": "安子－永严－昆山、劫泊古迹与景观群"},
+ "video": {"id": "A_85RFGg-PU", "title": "Vietnam: The Incredible Voyage from Saigon to Hanoi"}
+}

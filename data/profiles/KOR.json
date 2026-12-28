@@ -1,0 +1,667 @@
+{
+ "iso3": "KOR",
+ "intro": [
+  "South Korea covers the southern half of the Korean Peninsula, where forested mountains meet dense, high-tech cities. Palaces and Buddhist temples stand beside glass towers in Seoul and Busan. After the devastation of the Korean War, the country became an industrial leader and, later, a lively democracy whose films, food and pop music are followed around the world.",
+  "韩国位于朝鲜半岛南部，林木葱郁的群山与人口稠密的高科技都市相映。首尔和釜山的宫殿、佛寺与玻璃高楼并立。历经朝鲜战争的浩劫后，韩国跻身工业强国，并发展为充满活力的民主国家，其电影、美食和流行音乐风靡全球。"
+ ],
+ "history": [
+  [
+   "1st millennium BC",
+   "Dolmen builders",
+   "支石墓文化",
+   "Bronze Age communities built thousands of stone dolmens, many of which survive at Gochang, Hwasun and Ganghwa.",
+   "青铜时代先民修建了数千座支石墓，高敞、和顺和江华至今保存众多。"
+  ],
+  [
+   "1st century BC-668",
+   "Three Kingdoms",
+   "三国时代",
+   "Goguryeo, Baekje and Silla competed for the peninsula while Buddhism and Chinese writing spread.",
+   "高句丽、百济和新罗争夺半岛，佛教和汉字随之传播。"
+  ],
+  [
+   "668-935",
+   "Unified Silla",
+   "统一新罗",
+   "Silla, allied for a time with Tang China, united much of the peninsula and flourished at Gyeongju.",
+   "新罗曾与唐朝结盟，统一半岛大部，以庆州为中心走向繁荣。"
+  ],
+  [
+   "918-1392",
+   "Goryeo",
+   "高丽",
+   "Goryeo produced celadon, the Tripitaka Koreana and early movable metal type.",
+   "高丽创造了青瓷、《高丽大藏经》和早期金属活字。"
+  ],
+  [
+   "1392",
+   "Joseon dynasty",
+   "朝鲜王朝",
+   "Yi Seong-gye founded Joseon, a Confucian kingdom that lasted five centuries.",
+   "李成桂建立朝鲜王朝，这一儒教王国延续五个世纪。"
+  ],
+  [
+   "1443-1446",
+   "Hangul",
+   "创制韩文",
+   "King Sejong created and promulgated the Korean alphabet.",
+   "世宗大王创制并颁布韩文字母“训民正音”。"
+  ],
+  [
+   "1592-1598",
+   "Imjin War",
+   "壬辰倭乱",
+   "Japanese invasions were repelled with the help of Ming China and Admiral Yi Sun-sin's navy.",
+   "在明朝援助和李舜臣水军作战下，击退日本入侵。"
+  ],
+  [
+   "1910-1945",
+   "Japanese colonial rule",
+   "日本殖民统治",
+   "Japan annexed Korea; the March First Movement of 1919 demanded independence.",
+   "日本吞并朝鲜半岛，1919年爆发要求独立的三一运动。"
+  ],
+  [
+   "1948-1953",
+   "Republic and Korean War",
+   "建国与朝鲜战争",
+   "The Republic of Korea was founded on 15 August 1948. War from 1950 to 1953 left the peninsula divided.",
+   "大韩民国于1948年8月15日成立。1950年至1953年的战争使半岛保持分裂。"
+  ],
+  [
+   "1960s-1980s",
+   "Industrial growth and democracy",
+   "工业化与民主化",
+   "Export-led growth took place largely under military-backed rule. The 1980 Gwangju uprising and mass protests in 1987 led to direct presidential elections.",
+   "在主要由军人主导的政权下实现出口带动的增长。1980年光州事件和1987年大规模示威推动总统直选。"
+  ],
+  [
+   "1988-2002",
+   "Global stage",
+   "走向世界舞台",
+   "Seoul hosted the 1988 Olympics, and South Korea co-hosted the 2002 World Cup with Japan.",
+   "首尔举办1988年奥运会，韩国与日本共同主办2002年世界杯。"
+  ],
+  [
+   "2024-2025",
+   "Martial law crisis and new election",
+   "戒严危机与重新选举",
+   "A short-lived declaration of martial law in December 2024 was overturned by parliament. The president was impeached and removed, and an election was held in June 2025.",
+   "2024年12月短暂的戒严令被国会否决，总统遭弹劾并被罢免，2025年6月举行选举。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "South Korea is a presidential republic. The president is elected for a single five-year term, the National Assembly is a one-chamber legislature, and a Constitutional Court can rule on impeachments and laws.",
+   "韩国为总统制共和国。总统任期五年，不得连任；国会为一院制；宪法法院可裁决弹劾案和法律合宪性。"
+  ],
+  "relations": [
+   "It is a treaty ally of the United States and belongs to the UN, OECD, G20 and WTO. China is its largest trading partner, and ties with Japan combine cooperation with historical disagreements.",
+   "韩国是美国的条约盟友，也是联合国、经合组织、二十国集团和世贸组织成员。中国是其最大贸易伙伴，对日关系则兼有合作与历史分歧。"
+  ],
+  "challenges": [
+   "A very low birth rate, housing costs, polarised politics and dependence on exports are key domestic issues. Security concerns centre on North Korea; the Liancourt Rocks (Dokdo), administered by South Korea, are also claimed by Japan as Takeshima.",
+   "极低的生育率、住房成本、政治对立和出口依赖是主要国内议题。安全关切集中于朝鲜；韩国管辖的独岛（日本称竹岛）也由日本主张主权。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Use both hands when giving or receiving, take shoes off in homes and wait for elders to begin eating. Bowing is the normal greeting, and age affects the level of speech used.",
+   "递接物品用双手，进屋脱鞋，用餐待长辈先动筷。鞠躬为常见问候，说话敬语程度因年龄而异。"
+  ],
+  "education": [
+   "Education is highly valued, with six years of primary, three of middle and three of high school. Private academies (hagwon) are common and the university entrance exam is a national event.",
+   "教育极受重视，实行小学六年、初中三年、高中三年。私人补习班盛行，大学入学考试堪称全国大事。"
+  ],
+  "health": [
+   "National health insurance covers virtually the whole population and hospitals are advanced. Ageing and shortages of doctors in some fields and regions are current pressures.",
+   "国民健康保险几乎覆盖全民，医院水平先进。人口老龄化以及部分科室和地区医生不足是当前压力。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Hanbok pairs a short jeogori jacket with a full chima skirt or baji trousers; it is worn at weddings and holidays and by palace visitors.",
+   "韩服由短上衣搭配宽裙或裤子，多在婚礼、节日穿着，也常见于参观宫殿的游客。"
+  ],
+  "architecture": [
+   "Hanok houses use timber, tiled roofs and ondol underfloor heating. Palaces and mountain temples contrast with modern landmarks such as Dongdaemun Design Plaza.",
+   "韩屋采用木构、瓦顶和温突地暖。宫殿与山寺同东大门设计广场等现代地标形成对比。"
+  ],
+  "music": [
+   "Pansori storytelling, court music and farmers' percussion are major traditions, while K-pop has a worldwide audience.",
+   "盘索里说唱、宫廷雅乐和农乐是重要传统，K-pop则拥有全球听众。"
+  ],
+  "arts": [
+   "Celadon and white porcelain, hanji paper, calligraphy and lacquer inlay are prized. Modern literature and cinema have won leading international awards.",
+   "青瓷与白瓷、韩纸、书法和螺钿漆器备受推崇。现代文学和电影屡获国际大奖。"
+  ],
+  "lifestyle": [
+   "City life is fast and well connected, with cafés, convenience stores and late-night dining. Hiking is a national pastime, and jjimjilbang bathhouses are places to unwind.",
+   "城市生活节奏快、网络便利，咖啡馆、便利店和夜宵随处可见。登山是全民爱好，汗蒸房是放松之所。"
+  ]
+ },
+ "festivals": [
+  [
+   "Seollal",
+   "春节（旧正）",
+   0,
+   "Lunar new year: ancestral rites, rice-cake soup, deep bows and folk games.",
+   "农历新年，祭祖、喝年糕汤、行大礼、玩民俗游戏。",
+   "Korean New Year"
+  ],
+  [
+   "Chuseok",
+   "中秋（秋夕）",
+   0,
+   "The autumn harvest full moon sends families home to share songpyeon rice cakes.",
+   "秋收满月之时，家人返乡团聚，分享松饼。",
+   "Chuseok"
+  ],
+  [
+   "Yeondeunghoe",
+   "燃灯会",
+   0,
+   "Lotus lanterns fill Seoul in spring for the Buddha's Birthday.",
+   "春季佛诞期间，莲花灯点亮首尔。",
+   "Lotus Lantern Festival"
+  ],
+  [
+   "Boryeong Mud Festival",
+   "保宁美容泥浆节",
+   7,
+   "Mud slides, wrestling and concerts on Daecheon Beach in summer.",
+   "夏季在大川海滩举行，有泥浆滑梯、摔跤和音乐会。",
+   "Boryeong Mud Festival"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Kimchi",
+    "泡菜"
+   ],
+   "wiki": "Kimchi",
+   "type": "dish",
+   "d": [
+    "Fermented vegetables, usually cabbage with chilli, served with nearly every meal.",
+    "发酵蔬菜，通常以白菜和辣椒制作，几乎每餐必备。"
+   ]
+  },
+  {
+   "n": [
+    "Bibimbap",
+    "韩式拌饭"
+   ],
+   "wiki": "Bibimbap",
+   "type": "dish",
+   "d": [
+    "Rice mixed with vegetables, egg, meat and gochujang; Jeonju is famous for it.",
+    "米饭拌以蔬菜、鸡蛋、肉和辣椒酱，以全州最为著名。"
+   ]
+  },
+  {
+   "n": [
+    "Korean barbecue",
+    "韩式烤肉"
+   ],
+   "wiki": "Korean barbecue",
+   "type": "dish",
+   "d": [
+    "Beef or pork grilled at the table and wrapped in leaves with ssamjang.",
+    "在桌上烤制牛肉或猪肉，配包饭酱用生菜包食。"
+   ]
+  },
+  {
+   "n": [
+    "Tteokbokki",
+    "辣炒年糕"
+   ],
+   "wiki": "Tteokbokki",
+   "type": "street",
+   "d": [
+    "Chewy rice cakes in sweet, spicy red sauce from street stalls.",
+    "街头小摊上甜辣红酱煮的软糯年糕。"
+   ]
+  },
+  {
+   "n": [
+    "Hotteok",
+    "糖饼"
+   ],
+   "wiki": "Hotteok",
+   "type": "street",
+   "d": [
+    "Griddled pancake with melted brown sugar, cinnamon and nuts.",
+    "煎制的甜饼，内有融化的红糖、肉桂和坚果。"
+   ]
+  },
+  {
+   "n": [
+    "Makgeolli",
+    "马格利米酒"
+   ],
+   "wiki": "Makgeolli",
+   "type": "drink",
+   "d": [
+    "A cloudy, lightly sparkling rice brew, often paired with savoury pancakes.",
+    "浑浊微带气泡的米酒，常配葱煎饼。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Short-grain rice, soybean paste, gochujang, sesame oil, garlic, spring onion, cabbage, radish, seaweed, tofu, seafood, pork and beef.",
+  "短粒米、大酱、辣椒酱、芝麻油、大蒜、葱、白菜、萝卜、海苔、豆腐、海鲜、猪肉和牛肉。"
+ ],
+ "cuisines": [
+  "Jeolla is known for abundant side dishes, Gyeongsang for salty, seafood-rich food, Gangwon for potatoes and buckwheat, and Jeju for black pork, abalone and tangerines.",
+  "全罗道以丰盛小菜著称，庆尚道口味偏咸、海鲜丰富，江原道多用土豆和荞麦，济州岛则有黑猪肉、鲍鱼和柑橘。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Gyeongbokgung",
+    "景福宫"
+   ],
+   "wiki": "Gyeongbokgung",
+   "lat": 37.5796,
+   "lon": 126.977,
+   "d": [
+    "The main Joseon palace, first built in 1395 and since restored.",
+    "朝鲜王朝正宫，始建于1395年，后经修复。"
+   ]
+  },
+  {
+   "n": [
+    "Bulguksa",
+    "佛国寺"
+   ],
+   "wiki": "Bulguksa",
+   "lat": 35.79,
+   "lon": 129.332,
+   "d": [
+    "A Silla temple at Gyeongju with elegant stone pagodas and stairways.",
+    "庆州新罗古刹，有优雅的石塔和石阶。"
+   ]
+  },
+  {
+   "n": [
+    "Seongsan Ilchulbong",
+    "城山日出峰"
+   ],
+   "wiki": "Seongsan Ilchulbong",
+   "lat": 33.458,
+   "lon": 126.942,
+   "d": [
+    "A tuff cone rising from the sea on Jeju, popular at sunrise.",
+    "济州岛海边的凝灰岩火山锥，是观日出胜地。"
+   ]
+  },
+  {
+   "n": [
+    "Hwaseong Fortress",
+    "水原华城"
+   ],
+   "wiki": "Hwaseong Fortress",
+   "lat": 37.287,
+   "lon": 127.012,
+   "d": [
+    "An 18th-century city wall in Suwon with gates and command posts.",
+    "水原的18世纪城墙，设有城门和将台。"
+   ]
+  },
+  {
+   "n": [
+    "Gamcheon Culture Village",
+    "甘川文化村"
+   ],
+   "wiki": "Gamcheon Culture Village",
+   "lat": 35.0975,
+   "lon": 129.0106,
+   "d": [
+    "A colourful hillside neighbourhood in Busan full of murals.",
+    "釜山色彩缤纷的山坡社区，遍布壁画。"
+   ]
+  },
+  {
+   "n": [
+    "N Seoul Tower",
+    "N首尔塔"
+   ],
+   "wiki": "N Seoul Tower",
+   "lat": 37.5512,
+   "lon": 126.9882,
+   "d": [
+    "A tower on Namsan with wide views over the capital.",
+    "位于南山，可俯瞰首都全景。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Hahoe Folk Village",
+    "安东河回村"
+   ],
+   "wiki": "Hahoe Folk Village",
+   "lat": 36.539,
+   "lon": 128.518,
+   "d": [
+    "A living clan village in a river bend, known for mask dance.",
+    "坐落于河湾的宗族村落，以假面舞闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Suncheon Bay",
+    "顺天湾"
+   ],
+   "wiki": "Suncheon Bay",
+   "lat": 34.885,
+   "lon": 127.51,
+   "d": [
+    "Reed beds and tidal flats where cranes winter.",
+    "芦苇荡与滩涂，鹤类在此越冬。"
+   ]
+  },
+  {
+   "n": [
+    "Ulleungdo",
+    "郁陵岛"
+   ],
+   "wiki": "Ulleungdo",
+   "lat": 37.5,
+   "lon": 130.86,
+   "d": [
+    "A steep volcanic island with clear water and hiking paths.",
+    "陡峭的火山岛，海水清澈，有徒步路线。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "April-May for blossom and September-November for dry air and autumn leaves; July is humid and rainy.",
+   "4至5月赏花，9至11月干爽且红叶绚丽；7月潮湿多雨。"
+  ],
+  "transport": [
+   "Fly to Incheon, Gimpo, Busan or Jeju. KTX trains cross the country in under three hours, and cities have excellent metros and buses.",
+   "可飞抵仁川、金浦、釜山或济州。KTX高铁不到三小时贯通全国，城市地铁和公交十分便利。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Seoul: palaces, markets and a DMZ trip",
+    "首尔：宫殿、市场与非军事区之行"
+   ],
+   [
+    "4-5",
+    "Gyeongju temples and tombs",
+    "庆州寺庙与古坟"
+   ],
+   [
+    "6-7",
+    "Busan beaches and markets",
+    "釜山海滩与市场"
+   ],
+   [
+    "8-10",
+    "Jeju Island: volcano, coast and lava tubes",
+    "济州岛：火山、海岸与熔岩洞"
+   ]
+  ],
+  "budget": [
+   55,
+   140,
+   320
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Asiatic black bear",
+    "亚洲黑熊"
+   ],
+   "wiki": "Asian black bear",
+   "d": [
+    "Reintroduced to Jirisan, where the population is recovering.",
+    "已重引入智异山，种群正在恢复。"
+   ]
+  },
+  {
+   "n": [
+    "Red-crowned crane",
+    "丹顶鹤"
+   ],
+   "wiki": "Red-crowned crane",
+   "d": [
+    "Winters on the Cheorwon plain near the DMZ.",
+    "在非军事区附近的铁原平原越冬。"
+   ]
+  },
+  {
+   "n": [
+    "Korean water deer",
+    "獐"
+   ],
+   "wiki": "Water deer",
+   "d": [
+    "A small deer whose males have tusks instead of antlers.",
+    "小型鹿类，雄性无角而有獠牙。"
+   ]
+  },
+  {
+   "n": [
+    "Long-tailed goral",
+    "长尾斑羚"
+   ],
+   "wiki": "Long-tailed goral",
+   "d": [
+    "A protected cliff-dweller of Seoraksan and the DMZ area.",
+    "生活在雪岳山和非军事区一带的受保护崖栖动物。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Seoraksan National Park",
+    "雪岳山国家公园"
+   ],
+   "wiki": "Seoraksan",
+   "lat": 38.12,
+   "lon": 128.465,
+   "d": [
+    "Jagged granite peaks known for autumn colour.",
+    "嶙峋的花岗岩山峰，以秋色闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Jirisan National Park",
+    "智异山国家公园"
+   ],
+   "wiki": "Jirisan",
+   "lat": 35.337,
+   "lon": 127.73,
+   "d": [
+    "The first national park, with the mainland's highest peak.",
+    "韩国首座国家公园，拥有本土最高峰。"
+   ]
+  },
+  {
+   "n": [
+    "Hallasan National Park",
+    "汉拿山国家公园"
+   ],
+   "wiki": "Hallasan",
+   "lat": 33.362,
+   "lon": 126.533,
+   "d": [
+    "Jeju's central volcano, with zones of vegetation from forest to alpine scrub.",
+    "济州岛中央火山，植被从森林过渡到高山灌丛。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Temperate mixed forest covers most mountains. Western tidal flats are vital to migratory birds, and Jeju has subtropical and volcanic habitats.",
+   "温带混交林覆盖大部分山地。西部滩涂对候鸟至关重要，济州岛则有亚热带和火山生境。"
+  ],
+  "challenges": [
+   "Fine-dust pollution, wildfires, warming seas, coastal reclamation and heavy fossil-fuel use are leading challenges. Food-waste recycling is highly developed.",
+   "细颗粒物污染、山火、海水变暖、海岸填海和大量使用化石燃料是主要挑战。厨余回收体系十分完善。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Sejong the Great",
+    "世宗大王"
+   ],
+   "wiki": "Sejong the Great",
+   "cat": "leader",
+   "life": "1397-1450",
+   "d": [
+    "Joseon king who created Hangul and supported science.",
+    "创制韩文、扶持科学的朝鲜国王。"
+   ]
+  },
+  {
+   "n": [
+    "Yi Sun-sin",
+    "李舜臣"
+   ],
+   "wiki": "Yi Sun-sin",
+   "cat": "leader",
+   "life": "1545-1598",
+   "d": [
+    "Admiral celebrated for naval victories in the Imjin War.",
+    "以壬辰倭乱中的海战胜利著称的将领。"
+   ]
+  },
+  {
+   "n": [
+    "Jang Yeong-sil",
+    "蒋英实"
+   ],
+   "wiki": "Jang Yeong-sil",
+   "cat": "science",
+   "life": "15th century",
+   "d": [
+    "Inventor of water clocks, sundials and other instruments.",
+    "发明自击漏水钟、日晷等仪器的科学家。"
+   ]
+  },
+  {
+   "n": [
+    "Shin Saimdang",
+    "申师任堂"
+   ],
+   "wiki": "Shin Saimdang",
+   "cat": "arts",
+   "life": "1504-1551",
+   "d": [
+    "Painter, calligrapher and poet shown on the 50,000-won note.",
+    "画家、书法家、诗人，肖像印于5万韩元纸币。"
+   ]
+  },
+  {
+   "n": [
+    "Ryu Gwan-sun",
+    "柳宽顺"
+   ],
+   "wiki": "Yu Gwan-sun",
+   "cat": "other",
+   "life": "1902-1920",
+   "d": [
+    "Student activist of the March First Movement who died in prison.",
+    "三一运动学生活动家，死于狱中。"
+   ]
+  },
+  {
+   "n": [
+    "Nam June Paik",
+    "白南准"
+   ],
+   "wiki": "Nam June Paik",
+   "cat": "arts",
+   "life": "1932-2006",
+   "d": [
+    "Pioneer of video art.",
+    "影像艺术先驱。"
+   ]
+  },
+  {
+   "n": [
+    "Han Kang",
+    "韩江"
+   ],
+   "wiki": "Han Kang",
+   "cat": "arts",
+   "life": "b. 1970",
+   "d": [
+    "Novelist awarded the 2024 Nobel Prize in Literature.",
+    "小说家，2024年诺贝尔文学奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Kim Yuna",
+    "金妍儿"
+   ],
+   "wiki": "Kim Yuna",
+   "cat": "sport",
+   "life": "b. 1990",
+   "d": [
+    "Figure skater and 2010 Olympic champion.",
+    "花样滑冰运动员，2010年奥运冠军。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "温带气候，夏季降雨多于冬季；冬季寒冷",
+  "terrain": "大部分为丘陵和山地；西部和南部有宽阔的沿海平原",
+  "resources": "煤炭、钨、石墨、钼、铅、水力潜力",
+  "hazards": "偶有台风带来强风和洪水；西南部常有低强度地震活动；火山活动：汉拿山（1,950米）被认为是历史上的活火山，已有数百年未喷发",
+  "ethnic": "韩民族（朝鲜民族）",
+  "languages": "韩语、英语",
+  "religions": "新教徒17%，佛教徒16%，天主教徒6%，无宗教信仰60%（2021年估计）",
+  "govType": "总统制共和国",
+  "independence": "1945年8月15日（脱离日本）",
+  "holiday": "光复节，8月15日（1945年）",
+  "symbols": "太极（阴阳符号）、木槿花、西伯利亚虎",
+  "colors": "红色、白色、蓝色、黑色",
+  "industries": "电子、电信、汽车制造、化工、造船、钢铁",
+  "agri": "大米、蔬菜、卷心菜、牛奶、洋葱、猪肉、鸡肉、鸡蛋、柑橘、土豆（2023年）",
+  "expGoods": "集成电路、汽车、成品油、塑料、机械零件（2023年）",
+  "impGoods": "集成电路、天然气、原油、机械、汽车（2023年）",
+  "expPartners": "中国25%、美国18%、香港4%、日本4%、台湾4%（2023年）",
+  "impPartners": "中国31%、美国13%、日本9%、德国5%、澳大利亚4%（2023年）",
+  "envIssues": "大城市空气污染；酸雨；污水和工业废水造成的水污染；流网捕鱼；固体废物处理；来自中国的跨境空气污染",
+  "overview": "东亚高收入、出口和科技导向型经济体；制造业以半导体和汽车产业为主；在建筑投资下滑、出口风险和近期政治不稳定中增长缓慢；劳动力老龄化；财政政策趋于克制，同时保持产业扶持举措",
+  "highest": "汉拿山 1,950米",
+  "lowest": "日本海 0米"
+ },
+ "unescoZh": {
+  "737": "海印寺及八万大藏经藏经处",
+  "738": "宗庙",
+  "736": "石窟庵和佛国寺",
+  "816": "昌德宫建筑群",
+  "817": "华松古堡（水原华城）",
+  "977": "高敞、和顺和江华的支石墓遗址",
+  "976": "庆州历史区",
+  "1264": "济州火山岛和熔岩洞",
+  "1319": "朝鲜王朝皇家陵墓",
+  "1324": "韩国历史村落：河回村和良洞村",
+  "1439": "南汉山城",
+  "1477": "百济历史区",
+  "1562": "山寺，韩国佛教名山寺庙",
+  "1498": "韩国新儒学书院",
+  "1591": "韩国滩涂",
+  "1666": "伽倻古坟群",
+  "1740": "盘龟川岩刻画"
+ },
+ "video": {
+  "id": "WvB8s0hSM9Q",
+  "title": "Wonders of South Korea"
+ }
+}

@@ -1,0 +1,653 @@
+{
+ "iso3": "ECU",
+ "video": {
+  "id": "WTWySmfP8VQ",
+  "title": "Ecuador: From the Andes to the Amazon Rainforest"
+ },
+ "history": [
+  [
+   "c. 3500 BC",
+   "Valdivia culture",
+   "瓦尔迪维亚文化",
+   "Coastal villagers made some of the earliest pottery in the Americas.",
+   "沿海村民制作出美洲最早的一批陶器。"
+  ],
+  [
+   "15th century",
+   "Inca conquest",
+   "印加征服",
+   "Highland peoples such as the Cañari were brought into the Inca Empire, and Quito became a key northern city.",
+   "卡尼亚里人等高原民族被纳入印加帝国，基多成为北方重镇。"
+  ],
+  [
+   "1534",
+   "Spanish Quito",
+   "西班牙人的基多",
+   "Sebastián de Belalcázar founded San Francisco de Quito on the ruins of the Inca city.",
+   "塞瓦斯蒂安·德·贝拉尔卡萨尔在印加城市废墟上建立圣弗朗西斯科-德基多。"
+  ],
+  [
+   "1736-1744",
+   "Measuring the Earth",
+   "测量地球",
+   "A French-Spanish scientific mission measured a degree of the meridian near the equator, helping to show the Earth's shape.",
+   "法国和西班牙联合科学考察队在赤道附近测量子午线弧长，帮助证明地球的形状。"
+  ],
+  [
+   "1809-1822",
+   "Independence",
+   "独立",
+   "Quito's early revolt of 10 August 1809 was crushed. Antonio José de Sucre's victory at Pichincha on 24 May 1822 ended Spanish rule.",
+   "1809年8月10日基多的早期起义遭镇压。1822年5月24日，安东尼奥·何塞·德·苏克雷在皮钦查获胜，结束西班牙统治。"
+  ],
+  [
+   "1830",
+   "Republic of Ecuador",
+   "厄瓜多尔共和国",
+   "The country left Gran Colombia and became a separate republic.",
+   "该国脱离大哥伦比亚，成为独立共和国。"
+  ],
+  [
+   "1895-1911",
+   "Liberal reforms",
+   "自由主义改革",
+   "Under Eloy Alfaro, church and state were separated, divorce was allowed and the Quito-Guayaquil railway was finished.",
+   "埃洛伊·阿尔法罗执政时期实行政教分离、允许离婚，并建成基多至瓜亚基尔铁路。"
+  ],
+  [
+   "1941-1998",
+   "Border conflicts with Peru",
+   "与秘鲁的边界冲突",
+   "A long dispute flared into war in 1941 and 1995. A peace agreement in 1998 settled the frontier.",
+   "长期争端在1941年和1995年升级为战争，1998年和平协议确定了边界。"
+  ],
+  [
+   "2000",
+   "US dollar adopted",
+   "采用美元",
+   "After a banking crisis, Ecuador replaced the sucre with the US dollar.",
+   "银行危机后，厄瓜多尔以美元取代苏克雷。"
+  ],
+  [
+   "2008",
+   "Rights of nature",
+   "自然权利",
+   "A new constitution was the first in the world to grant legal rights to nature.",
+   "新宪法成为世界上首部赋予自然法律权利的宪法。"
+  ],
+  [
+   "2023-2024",
+   "Security crisis",
+   "安全危机",
+   "A presidential candidate was assassinated in 2023, and in January 2024 the government declared an internal armed conflict against criminal gangs.",
+   "2023年一名总统候选人遇刺身亡；2024年1月，政府宣布与犯罪团伙处于“内部武装冲突”状态。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Inti Raymi",
+   "太阳节",
+   6,
+   "Kichwa communities around Otavalo and Cayambe give thanks for the harvest at the June solstice.",
+   "奥塔瓦洛和卡扬贝一带的基奇瓦社区在6月至日感谢丰收。",
+   "Inti Raymi"
+  ],
+  [
+   "Mama Negra",
+   "黑妈妈节",
+   9,
+   "A costumed parade in Latacunga mixes Indigenous, African and Spanish traditions; there is a second one in November.",
+   "拉塔昆加的盛装游行，融合原住民、非洲和西班牙传统，11月还有一次。",
+   "Mama Negra"
+  ],
+  [
+   "Fruit and Flower Festival",
+   "花果节",
+   2,
+   "Ambato replaces carnival water fights with parades of fruit, bread and flowers.",
+   "安巴托以水果、面包和鲜花游行代替狂欢节的泼水活动。",
+   "Ambato, Ecuador"
+  ],
+  [
+   "Day of the Dead",
+   "亡灵节",
+   11,
+   "On 2 November families visit graves and share colada morada and bread figures called guaguas de pan.",
+   "11月2日，家人扫墓并分享紫玉米饮和娃娃形面包。",
+   "Day of the Dead"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Ceviche",
+    "酸橘汁腌海鲜"
+   ],
+   "wiki": "Ceviche",
+   "type": "dish",
+   "d": [
+    "Shrimp or shellfish in lime, tomato and onion juice, served with popcorn or toasted maize.",
+    "虾或贝类浸在青柠、番茄和洋葱汁中，配爆米花或烤玉米粒。"
+   ]
+  },
+  {
+   "n": [
+    "Encebollado",
+    "洋葱金枪鱼汤"
+   ],
+   "wiki": "Encebollado",
+   "type": "street",
+   "d": [
+    "A coastal soup of tuna, cassava and pickled onion, popular for breakfast.",
+    "沿海地区的金枪鱼木薯汤，加腌洋葱，常作早餐。"
+   ]
+  },
+  {
+   "n": [
+    "Locro de papa",
+    "土豆奶酪汤"
+   ],
+   "wiki": "Locro",
+   "type": "dish",
+   "d": [
+    "A creamy highland soup of potato and cheese topped with avocado.",
+    "高原浓汤，以土豆和奶酪煮成，上放牛油果。"
+   ]
+  },
+  {
+   "n": [
+    "Llapingacho",
+    "土豆奶酪饼"
+   ],
+   "wiki": "Llapingacho",
+   "type": "street",
+   "d": [
+    "Fried potato cakes filled with cheese, served with peanut sauce, egg and sausage.",
+    "煎土豆饼夹奶酪，配花生酱、鸡蛋和香肠。"
+   ]
+  },
+  {
+   "n": [
+    "Hornado",
+    "烤全猪"
+   ],
+   "wiki": "Hornado",
+   "type": "dish",
+   "d": [
+    "Whole roast pork from the highland markets, eaten with hominy and llapingachos.",
+    "高原市场的烤全猪，配玉米粒和土豆饼。"
+   ]
+  },
+  {
+   "n": [
+    "Colada morada",
+    "紫玉米果饮"
+   ],
+   "wiki": "Colada morada",
+   "type": "drink",
+   "d": [
+    "A warm purple drink of black maize flour, berries and spices for the Day of the Dead.",
+    "亡灵节的紫色热饮，以黑玉米粉、浆果和香料煮成。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Historic Centre of Quito",
+    "基多历史中心"
+   ],
+   "wiki": "Historic Center of Quito",
+   "lat": -0.22,
+   "lon": -78.512,
+   "d": [
+    "Plazas, monasteries and gilded churches at about 2,850 m, listed by UNESCO in 1978.",
+    "海拔约2850米，广场、修道院和金饰教堂林立，1978年列入世界遗产。"
+   ]
+  },
+  {
+   "n": [
+    "Galápagos Islands",
+    "加拉帕戈斯群岛"
+   ],
+   "wiki": "Galápagos Islands",
+   "lat": -0.74,
+   "lon": -90.31,
+   "d": [
+    "Volcanic islands whose tame wildlife helped inspire Darwin's theory of evolution.",
+    "火山群岛，不怕人的野生动物启发了达尔文的进化论。"
+   ]
+  },
+  {
+   "n": [
+    "Cotopaxi",
+    "科多帕希火山"
+   ],
+   "wiki": "Cotopaxi",
+   "lat": -0.684,
+   "lon": -78.438,
+   "d": [
+    "An almost perfect snow-topped cone, 5,897 m high and still active.",
+    "近乎完美的雪顶锥形火山，海拔5897米，仍然活跃。"
+   ]
+  },
+  {
+   "n": [
+    "Ciudad Mitad del Mundo",
+    "世界中心纪念碑"
+   ],
+   "wiki": "Ciudad Mitad del Mundo",
+   "lat": -0.002,
+   "lon": -78.456,
+   "d": [
+    "A monument park near the equator north of Quito.",
+    "基多以北赤道附近的纪念公园。"
+   ]
+  },
+  {
+   "n": [
+    "New Cathedral of Cuenca",
+    "昆卡新大教堂"
+   ],
+   "wiki": "New Cathedral of Cuenca",
+   "lat": -2.897,
+   "lon": -79.005,
+   "d": [
+    "Sky-blue domes crown the skyline of this colonial city.",
+    "天蓝色穹顶是这座殖民古城的标志。"
+   ]
+  },
+  {
+   "n": [
+    "Otavalo Market",
+    "奥塔瓦洛市场"
+   ],
+   "wiki": "Otavalo (city)",
+   "lat": 0.231,
+   "lon": -78.262,
+   "d": [
+    "A famous Indigenous textile market, biggest on Saturdays.",
+    "著名的原住民织物市场，周六最热闹。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Quilotoa",
+    "基洛托阿火山湖"
+   ],
+   "wiki": "Quilotoa",
+   "lat": -0.86,
+   "lon": -78.9,
+   "d": [
+    "An emerald lake inside a volcanic crater, on a hiking route between villages.",
+    "火山口内的翡翠色湖泊，位于村落间的徒步路线上。"
+   ]
+  },
+  {
+   "n": [
+    "Ingapirca",
+    "因加皮尔卡"
+   ],
+   "wiki": "Ingapirca",
+   "lat": -2.545,
+   "lon": -78.874,
+   "d": [
+    "The country's largest known Inca ruins, with an elliptical sun temple.",
+    "该国已知最大的印加遗址，有椭圆形太阳神庙。"
+   ]
+  },
+  {
+   "n": [
+    "Mindo",
+    "明多"
+   ],
+   "wiki": "Mindo, Ecuador",
+   "lat": -0.049,
+   "lon": -78.775,
+   "d": [
+    "A cloud-forest village loved by birdwatchers and chocolate makers.",
+    "云雾林中的村庄，深受观鸟者和巧克力匠人喜爱。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Galápagos National Park",
+    "加拉帕戈斯国家公园"
+   ],
+   "wiki": "Galápagos National Park",
+   "lat": -0.67,
+   "lon": -90.55,
+   "d": [
+    "Covers almost all the land of the islands and limits visitors to guided routes.",
+    "覆盖群岛绝大部分陆地，游客须在向导带领下按路线参观。"
+   ]
+  },
+  {
+   "n": [
+    "Yasuní National Park",
+    "亚苏尼国家公园"
+   ],
+   "wiki": "Yasuní National Park",
+   "lat": -1.0,
+   "lon": -75.8,
+   "d": [
+    "Amazon forest of record diversity. In 2023 voters chose to stop oil drilling in one block.",
+    "生物多样性极高的亚马孙森林。2023年选民投票决定停止其中一个区块的石油开采。"
+   ]
+  },
+  {
+   "n": [
+    "Cotopaxi National Park",
+    "科多帕希国家公园"
+   ],
+   "wiki": "Cotopaxi National Park",
+   "lat": -0.68,
+   "lon": -78.45,
+   "d": [
+    "Páramo grassland with wild horses around the volcano.",
+    "火山周围的高山草原，有野马出没。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Galápagos giant tortoise",
+    "加拉帕戈斯象龟"
+   ],
+   "wiki": "Galápagos tortoise",
+   "d": [
+    "The largest living tortoise, able to live for more than 100 years.",
+    "现存最大的陆龟，寿命可超过百年。"
+   ]
+  },
+  {
+   "n": [
+    "Marine iguana",
+    "海鬣蜥"
+   ],
+   "wiki": "Marine iguana",
+   "d": [
+    "The only lizard that feeds in the sea, unique to the Galápagos.",
+    "唯一在海中觅食的蜥蜴，为加拉帕戈斯特有。"
+   ]
+  },
+  {
+   "n": [
+    "Blue-footed booby",
+    "蓝脚鲣鸟"
+   ],
+   "wiki": "Blue-footed booby",
+   "d": [
+    "A seabird known for its bright feet and dancing courtship.",
+    "以鲜艳的蓝脚和求偶舞蹈闻名的海鸟。"
+   ]
+  },
+  {
+   "n": [
+    "Andean condor",
+    "安第斯神鹫"
+   ],
+   "wiki": "Andean condor",
+   "d": [
+    "The national bird, now rare in Ecuador.",
+    "国鸟，在厄瓜多尔已十分稀少。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Atahualpa",
+    "阿塔瓦尔帕"
+   ],
+   "wiki": "Atahualpa",
+   "cat": "leader",
+   "life": "c. 1502-1533",
+   "d": [
+    "The last effective Inca emperor, whose power base was in Quito.",
+    "印加帝国最后一位实际掌权的皇帝，其势力根基在基多。"
+   ]
+  },
+  {
+   "n": [
+    "Eugenio Espejo",
+    "欧亨尼奥·埃斯佩霍"
+   ],
+   "wiki": "Eugenio Espejo",
+   "cat": "thought",
+   "life": "1747-1795",
+   "d": [
+    "Doctor, writer and thinker who founded Quito's first newspaper.",
+    "医生、作家和思想家，创办基多第一份报纸。"
+   ]
+  },
+  {
+   "n": [
+    "Manuela Sáenz",
+    "曼努埃拉·萨恩斯"
+   ],
+   "wiki": "Manuela Sáenz",
+   "cat": "leader",
+   "life": "1797-1856",
+   "d": [
+    "Revolutionary and partner of Bolívar, honoured for saving his life.",
+    "革命者、玻利瓦尔的伴侣，因救其性命而受尊敬。"
+   ]
+  },
+  {
+   "n": [
+    "Eloy Alfaro",
+    "埃洛伊·阿尔法罗"
+   ],
+   "wiki": "Eloy Alfaro",
+   "cat": "leader",
+   "life": "1842-1912",
+   "d": [
+    "President who led the Liberal Revolution.",
+    "领导自由主义革命的总统。"
+   ]
+  },
+  {
+   "n": [
+    "Matilde Hidalgo",
+    "玛蒂尔德·伊达尔戈"
+   ],
+   "wiki": "Matilde Hidalgo",
+   "cat": "science",
+   "life": "1889-1974",
+   "d": [
+    "Physician who in 1924 became the first woman to vote in a national election in Latin America.",
+    "医生，1924年成为拉丁美洲首位在全国选举中投票的女性。"
+   ]
+  },
+  {
+   "n": [
+    "Oswaldo Guayasamín",
+    "奥斯瓦尔多·瓜亚萨明"
+   ],
+   "wiki": "Oswaldo Guayasamín",
+   "cat": "arts",
+   "life": "1919-1999",
+   "d": [
+    "Painter of powerful works on human suffering and tenderness.",
+    "画家，作品有力表现人类的苦难与温情。"
+   ]
+  },
+  {
+   "n": [
+    "Jefferson Pérez",
+    "杰斐逊·佩雷斯"
+   ],
+   "wiki": "Jefferson Pérez",
+   "cat": "sport",
+   "life": "b. 1974",
+   "d": [
+    "Race walker who won Ecuador's first Olympic medal, gold in 1996.",
+    "竞走选手，1996年夺得厄瓜多尔首枚奥运奖牌（金牌）。"
+   ]
+  },
+  {
+   "n": [
+    "Richard Carapaz",
+    "理查德·卡拉帕斯"
+   ],
+   "wiki": "Richard Carapaz",
+   "cat": "sport",
+   "life": "b. 1993",
+   "d": [
+    "Cyclist who won the 2019 Giro d'Italia and Olympic gold in Tokyo.",
+    "自行车手，2019年环意赛冠军、东京奥运会金牌得主。"
+   ]
+  }
+ ],
+ "intro": [
+  "Ecuador, named after the equator that crosses it, packs four worlds into a small space: Pacific coast, Andean highlands, Amazon forest and the Galápagos Islands. Snow-topped volcanoes line the central valley, and Quito's old town is among the best preserved in Latin America. Kichwa traditions, fine woven hats, cocoa, roses and bananas are part of its identity.",
+  "厄瓜多尔因赤道穿过而得名，在不大的国土上汇集四种天地：太平洋沿岸、安第斯高原、亚马孙森林和加拉帕戈斯群岛。积雪火山沿中央谷地排列，基多老城是拉丁美洲保存最完好的古城之一。基奇瓦传统、精编草帽、可可、玫瑰和香蕉都是其特色。"
+ ],
+ "politics": {
+  "system": [
+   "A presidential republic with a single-chamber National Assembly. The president is elected for four years and may serve two terms, and can dissolve the Assembly once per term, which triggers new elections. Voting is compulsory for most adults.",
+   "总统制共和国，实行一院制国民议会。总统任期四年，最多两任，每届任期内可解散议会一次并重新举行选举。多数成年人必须投票。"
+  ],
+  "relations": [
+   "A member of the UN, OAS and Andean Community, having left OPEC in 2020. The US and China are its largest trade partners, and it works with Colombia and Peru on border security.",
+   "联合国、美洲国家组织和安第斯共同体成员，2020年退出石油输出国组织。美国和中国是其最大贸易伙伴，并与哥伦比亚和秘鲁开展边境安全合作。"
+  ],
+  "challenges": [
+   "Violence linked to drug trafficking, tight public finances and electricity shortages during droughts have been pressing. Oil and mining projects are often contested by Indigenous and environmental groups.",
+   "与贩毒有关的暴力、紧张的公共财政以及干旱期间的电力短缺是迫切问题。石油和采矿项目常遭原住民和环保团体反对。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "People greet with a handshake or one cheek kiss and say buen provecho to others eating. Meals are often built around a big set lunch, the almuerzo.",
+   "人们以握手或一次贴面吻问候，并对用餐者说“buen provecho”（请慢用）。分量足的午间套餐“almuerzo”往往是一天的主餐。"
+  ],
+  "education": [
+   "Public education is free up to first-degree level. A bilingual system teaches in Kichwa, Shuar and other languages as well as Spanish.",
+   "公立教育至大学本科免费。双语体系除西班牙语外，还使用基奇瓦语、舒阿尔语等授课。"
+  ],
+  "health": [
+   "The state offers free public care, together with social security hospitals and private clinics. Rural areas have fewer doctors, and traditional healing is still respected.",
+   "国家提供免费公共医疗，另有社保医院和私人诊所。农村医生较少，传统疗法仍受尊重。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Otavalo women wear embroidered blouses, dark wrap skirts and gold-coloured beads; men wear a blue poncho and long braid. The so-called Panama hat is in fact woven in Ecuador from toquilla straw.",
+   "奥塔瓦洛妇女穿绣花上衣、深色围裙，佩戴金色珠链；男子披蓝色斗篷、留长辫。所谓“巴拿马草帽”其实是厄瓜多尔用托奎拉草编织的。"
+  ],
+  "architecture": [
+   "Quito's baroque churches, above all the gilded La Compañía, were made by Indigenous and mestizo artists of the Quito School. Cuenca is known for blue domes, and Ingapirca for Inca stonework.",
+   "基多的巴洛克教堂，尤其是金碧辉煌的耶稣会教堂，由基多画派的原住民和混血艺术家完成。昆卡以蓝色圆顶闻名，因加皮尔卡则保存着印加石工。"
+  ],
+  "music": [
+   "The melancholy pasillo is the national song form and is recognised by UNESCO. Sanjuanito dance suits highland festivals, and marimba music belongs to Afro-Ecuadorian Esmeraldas.",
+   "忧郁的帕西略是国民歌曲形式，已列入联合国教科文组织名录。圣胡安尼托舞常见于高原节庆，马林巴音乐则属于埃斯梅拉达斯的非裔社区。"
+  ],
+  "arts": [
+   "Oswaldo Guayasamín painted the suffering and dignity of Latin America's people. Crafts include Otavalo textiles, Tigua paintings, tagua-nut carving and Cuenca ceramics.",
+   "奥斯瓦尔多·瓜亚萨明描绘了拉丁美洲人民的苦难与尊严。手工艺包括奥塔瓦洛织物、蒂瓜绘画、象牙果雕刻和昆卡陶瓷。"
+  ],
+  "lifestyle": [
+   "Life moves at a different pace in each region: busy ports on the coast, market towns in the highlands, river communities in the Amazon. Family ties and the weekly market are central.",
+   "各地生活节奏不同：沿海港口繁忙，高原多集市小镇，亚马孙则有河畔社区。家庭纽带和每周集市十分重要。"
+  ]
+ },
+ "ingredients": [
+  "Potatoes, maize, plantain, cassava, shrimp, fish, cheese, peanuts, lupin beans, ají chilli, cocoa, naranjilla and passion fruit.",
+  "土豆、玉米、大蕉、木薯、虾、鱼、奶酪、花生、羽扇豆、辣椒、可可、奎东茄和百香果。"
+ ],
+ "cuisines": [
+  "The highlands rely on potatoes, maize and pork; the coast on seafood, plantain and peanut; the Amazon on fish steamed in leaves and cassava chicha. Guinea pig is a festive dish in the Andes.",
+  "高原以土豆、玉米和猪肉为主；沿海多海鲜、大蕉和花生；亚马孙有叶包蒸鱼和木薯奇恰酒。豚鼠是安第斯地区的节庆菜肴。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Mangroves, dry forest, cloud forest, páramo moorland, Amazon rainforest and unique island habitats give Ecuador extremely high biodiversity for its size.",
+   "红树林、旱林、云雾林、帕拉莫高山草原、亚马孙雨林和独特的岛屿生境，使厄瓜多尔单位面积的生物多样性极高。"
+  ],
+  "challenges": [
+   "Oil spills, mining, deforestation, mangrove loss to shrimp farms and invasive species in the Galápagos are major problems.",
+   "主要问题包括石油泄漏、采矿、毁林、养虾导致的红树林消失以及加拉帕戈斯的外来入侵物种。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "June to September is drier in the highlands; December to May is warm on the coast. The Galápagos can be visited all year, with calmer, warmer seas from about December to May.",
+   "6月至9月高原较干燥；12月至次年5月沿海温暖。加拉帕戈斯全年可游，约12月至5月海面更平静温暖。"
+  ],
+  "transport": [
+   "Quito and Guayaquil have the main airports. Buses are cheap and frequent, and flights link the mainland with the Galápagos. Check official security advice, especially for coastal provinces.",
+   "主要机场在基多和瓜亚基尔。巴士便宜且班次多，有航班连接大陆与加拉帕戈斯。请查阅官方安全提示，尤其是沿海省份。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Quito, the equator monument and Mindo",
+    "基多、赤道纪念碑与明多"
+   ],
+   [
+    "4",
+    "Otavalo market",
+    "奥塔瓦洛市场"
+   ],
+   [
+    "5-6",
+    "Cotopaxi and Quilotoa",
+    "科多帕希火山与基洛托阿湖"
+   ],
+   [
+    "7-8",
+    "Baños and Cuenca",
+    "巴尼奥斯与昆卡"
+   ],
+   [
+    "9-13",
+    "Galápagos Islands",
+    "加拉帕戈斯群岛"
+   ]
+  ],
+  "budget": [
+   40,
+   110,
+   280
+  ]
+ },
+ "zh": {
+  "climate": "沿海为热带气候，内陆随海拔升高而渐凉；亚马孙丛林低地为热带气候",
+  "terrain": "沿海平原（科斯塔）、安第斯山间中央高原（谢拉）以及平坦至起伏的东部丛林（奥连特）",
+  "highest": "钦博拉索山 6,267米",
+  "lowest": "太平洋 0米",
+  "resources": "石油、鱼类、木材、水电",
+  "hazards": "频繁地震；山体滑坡；火山活动；洪水；周期性干旱。火山活动：集中在安第斯山脉沿线；桑盖火山（5,230米）是厄瓜多尔大陆最活跃的火山；安第斯山区其他历史上活跃的火山包括安蒂萨纳、卡扬贝、查卡纳、科多帕希、瓜瓜皮钦查、雷文塔多、苏马科和通古拉瓦；盾状火山费尔南迪纳（1,476米）是加拉帕戈斯众多火山中最活跃的",
+  "ethnic": "梅斯蒂索人（原住民与白人混血）77.5%，蒙图比奥人7.7%，原住民7.7%，白人2.2%，非裔厄瓜多尔人2%，穆拉托人1.4%，黑人1.3%，其他0.1%（2022年估计）",
+  "languages": "西班牙语（卡斯蒂利亚语；官方）98.6%，原住民语言3.9%（克丘亚语3.2%，其他原住民语言0.7%），外语2.8%，其他0.6%（包括厄瓜多尔手语）（2022年估计）",
+  "religions": "罗马天主教68.2%，新教19%（福音派18.3%，复临派0.6%，其他新教0.2%），耶和华见证人1.4%，其他2.3%，无宗教8.2%，不知道或未回答1%（2023年估计）",
+  "govType": "总统制共和国",
+  "independence": "1822年5月24日（脱离西班牙）",
+  "holiday": "独立日（基多独立纪念日），8月10日（1809年）",
+  "symbols": "安第斯神鹫",
+  "colors": "黄、蓝、红",
+  "industries": "石油、食品加工、纺织、木制品、化工",
+  "agri": "香蕉、甘蔗、牛奶、油棕果、玉米、水稻、大蕉、鸡肉、菠萝、可可豆（2023年）",
+  "expGoods": "原油、贝类和甲壳类、香蕉、鱼类、黄金（2023年）",
+  "impGoods": "成品油、煤焦油、汽车、包装药品、塑料（2023年）",
+  "expPartners": "美国22%，中国21%，巴拿马12%，日本3%，秘鲁3%（2023年）",
+  "impPartners": "美国27%，中国20%，哥伦比亚7%，巴西4%，秘鲁4%（2023年）",
+  "envIssues": "森林砍伐；水土流失；荒漠化；水污染；亚马孙盆地和加拉帕戈斯群岛部分地区石油生产废弃物污染",
+  "overview": "非正规经济比重很高的南美经济体；使用美元；主要香蕉出口国；受新冠疫情重创；依赖石油导致宏观经济脆弱；债务重组成功；中国为其预算赤字提供融资；社会动荡妨碍经济活动"
+ },
+ "unescoZh": {
+  "2": "基多旧城",
+  "1": "加拉帕戈斯群岛",
+  "260": "桑盖国家公园",
+  "863": "昆卡的洛斯-里奥斯的圣安娜历史中心",
+  "1459": "印加路网"
+ }
+}

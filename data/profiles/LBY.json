@@ -1,0 +1,635 @@
+{
+ "iso3": "LBY",
+ "history": [
+  [
+   "c. 10,000 BCE onward",
+   "Rock art of the Acacus",
+   "阿卡库斯岩画",
+   "People painted animals, herding and daily scenes in what was once a greener Sahara.",
+   "在曾经更为湿润的撒哈拉，人们描绘动物、放牧和日常生活场景。"
+  ],
+  [
+   "631 BCE",
+   "Greek Cyrene",
+   "希腊人的昔兰尼",
+   "Settlers from Thera founded Cyrene, which became a centre of learning in the east.",
+   "来自锡拉岛的移民建立昔兰尼，后来成为东部的学术中心。"
+  ],
+  [
+   "1st millennium BCE–2nd century CE",
+   "Tripolitania and Rome",
+   "的黎波里塔尼亚与罗马",
+   "Phoenician ports at Oea, Sabratha and Leptis Magna later flourished under Rome. Septimius Severus of Leptis became emperor in 193.",
+   "奥亚、塞卜拉泰和大莱普提斯等腓尼基港口后来在罗马治下繁荣。193年，出身大莱普提斯的塞普蒂米乌斯·塞维鲁成为皇帝。"
+  ],
+  [
+   "642–7th century",
+   "Arab conquest",
+   "阿拉伯征服",
+   "Arab armies reached Cyrenaica and Tripolitania. Arabic and Islam spread, and later Arab migrations deepened the change.",
+   "阿拉伯军队抵达昔兰尼加和的黎波里塔尼亚。阿拉伯语和伊斯兰教传播开来，后来的阿拉伯人迁徙进一步加深了这一变化。"
+  ],
+  [
+   "1551–1911",
+   "Ottoman period",
+   "奥斯曼时期",
+   "Tripoli became an Ottoman province. The local Karamanli dynasty ruled with wide autonomy from 1711 to 1835.",
+   "的黎波里成为奥斯曼行省。1711年至1835年，本地的卡拉曼利王朝享有广泛自治。"
+  ],
+  [
+   "1911–1943",
+   "Italian colonial rule",
+   "意大利殖民统治",
+   "Italy invaded and met long resistance. Many civilians died in camps in Cyrenaica, and Omar al-Mukhtar was executed in 1931.",
+   "意大利入侵并遭到长期抵抗。许多平民死于昔兰尼加的集中营，奥马尔·穆赫塔尔于1931年被处决。"
+  ],
+  [
+   "1951",
+   "Independence",
+   "独立",
+   "The United Kingdom of Libya was declared on 24 December under King Idris.",
+   "12月24日，伊德里斯国王领导的利比亚联合王国宣告独立。"
+  ],
+  [
+   "1969",
+   "Gaddafi takes power",
+   "卡扎菲夺权",
+   "Muammar Gaddafi led a military coup and governed for 42 years, funded by oil income.",
+   "穆阿迈尔·卡扎菲发动军事政变，依靠石油收入执政42年。"
+  ],
+  [
+   "2011",
+   "Uprising and civil war",
+   "起义与内战",
+   "Protests turned into war. NATO-led air strikes took place under a UN mandate, and Gaddafi was killed in October.",
+   "抗议演变为战争。北约依据联合国授权实施空袭，卡扎菲于10月被打死。"
+  ],
+  [
+   "2014–2020",
+   "Rival administrations",
+   "对立政权",
+   "Competing governments and forces in west and east fought for control until a nationwide ceasefire in October 2020.",
+   "东西部对立的政府与武装争夺控制权，直至2020年10月达成全国停火。"
+  ],
+  [
+   "2023",
+   "Derna flood",
+   "德尔纳洪灾",
+   "Storm Daniel caused two dams to fail above Derna on the night of 10–11 September, killing thousands.",
+   "9月10日至11日夜间，风暴“丹尼尔”致德尔纳上游两座水坝溃决，数千人遇难。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Libya is in political transition. A UN-recognised government sits in Tripoli, while a rival administration backed by the House of Representatives operates in the east. A Presidential Council and other bodies were meant to serve until national elections, which have been postponed since 2021.",
+   "利比亚处于政治过渡期。联合国承认的政府设在的黎波里，东部则有国民代表大会支持的另一政府。总统委员会等机构原定运作至全国大选，但选举自2021年起一再推迟。"
+  ],
+  "relations": [
+   "Libya belongs to the UN, African Union, Arab League and OPEC. Foreign governments have backed different sides in its conflict, and the UN mission continues to promote talks. Migration across the Mediterranean is a key issue with Europe.",
+   "利比亚是联合国、非洲联盟、阿拉伯国家联盟和欧佩克成员。外国政府曾支持冲突各方，联合国特派团持续推动对话。跨地中海移民是与欧洲关系中的重要议题。"
+  ],
+  "challenges": [
+   "Reuniting institutions, sharing oil income, controlling armed groups and protecting migrants are major tasks. Reconstruction in Derna and other cities also remains important.",
+   "统一国家机构、分配石油收入、约束武装团体和保护移民是重大任务，德尔纳等城市的重建也依然重要。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Hospitality is generous and coffee or tea is often offered. Use the right hand, dress modestly and avoid public affection. Alcohol is prohibited. Do not photograph security or government sites.",
+   "当地人热情好客，常以咖啡或茶待客。应使用右手、着装得体，避免公开亲密举动。禁止饮酒，不得拍摄安全或政府设施。"
+  ],
+  "education": [
+   "Education is free through university and literacy is high, but fighting, damaged buildings and interrupted funding have disrupted learning.",
+   "从小学到大学均免费，识字率高，但战事、校舍受损和经费中断影响了教学。"
+  ],
+  "health": [
+   "The system is mostly public in principle. Shortages of staff and medicines push many patients to private clinics or treatment abroad.",
+   "医疗体系原则上以公立为主，但医护与药品短缺使许多患者转向私立诊所或出国就医。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Men may wear a long shirt, embroidered vest and red or black cap, with a white wool wrap called a jard. Women's wedding dress features striped silk and heavy gold or silver jewellery.",
+   "男性可穿长衫、绣花背心，戴红或黑色小帽，并披白色羊毛披风“贾尔德”。女性婚服以条纹丝绸和厚重金银首饰为特色。"
+  ],
+  "architecture": [
+   "Libya has superb Roman theatres and arches, Ottoman mosques, Italian arcades and Amazigh fortified granaries. Ghadames keeps cool with covered lanes and mud-brick houses.",
+   "利比亚拥有精美的罗马剧场与拱门、奥斯曼清真寺、意式拱廊和阿马齐格堡垒粮仓。古达米斯以有顶巷道和泥砖房保持凉爽。"
+  ],
+  "music": [
+   "Malouf, a classical style with Andalusian roots, is performed at weddings and festivals. Bedouin poetry, zukra pipes, drums and Tuareg songs are part of regional traditions.",
+   "源自安达卢西亚的古典乐“马卢夫”常在婚礼和节庆演出。贝都因诗歌、“祖克拉”管乐、鼓乐和图阿雷格歌曲构成各地传统。"
+  ],
+  "arts": [
+   "Craftspeople make carpets, leatherwork, pottery, palm baskets and silver. Libyan fiction includes the desert novels of Ibrahim al-Koni and the work of Hisham Matar.",
+   "工匠制作地毯、皮具、陶器、棕榈编篮和银器。利比亚文学包括易卜拉欣·库尼的沙漠小说和希沙姆·马塔尔的作品。"
+  ],
+  "lifestyle": [
+   "Extended family is the centre of social life, and most people live near the coast. Cafés, football, beach outings and Friday lunches are popular.",
+   "大家族是社交生活的核心，多数人居住在沿海。咖啡馆、足球、海滩出游和周五午餐都很受欢迎。"
+  ]
+ },
+ "festivals": [
+  [
+   "Liberation Day",
+   "解放日",
+   10,
+   "23 October marks the 2011 declaration of the country's liberation.",
+   "10月23日，纪念2011年宣布全国解放。",
+   "Public holidays in Libya"
+  ],
+  [
+   "Ghadames Festival",
+   "古达米斯节",
+   10,
+   "Families return to the old town for music, dance and traditional dress, usually in autumn; it may not run every year.",
+   "通常在秋季，各家族重返老城，以音乐、舞蹈和传统服饰欢庆；并非每年都举办。",
+   "Ghadames"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   12,
+   "24 December recalls independence in 1951.",
+   "12月24日，纪念1951年独立。",
+   "Public holidays in Libya"
+  ],
+  [
+   "Mawlid",
+   "圣纪节",
+   0,
+   "Children carry lanterns and families eat asida for the Prophet Muhammad's birthday.",
+   "先知穆罕默德诞辰，孩子们提着灯笼，家家吃“阿西达”。",
+   "Mawlid"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Bazeen",
+    "巴津面团"
+   ],
+   "wiki": "Bazeen",
+   "type": "dish",
+   "d": [
+    "A firm barley dough surrounded by lamb and tomato stew, eaten from a shared dish.",
+    "结实的大麦面团配羊肉番茄炖汁，众人围盘共食。"
+   ]
+  },
+  {
+   "n": [
+    "Libyan couscous",
+    "利比亚古斯古斯"
+   ],
+   "wiki": "Couscous",
+   "type": "dish",
+   "d": [
+    "Steamed semolina with spicy red sauce, lamb, pumpkin and chickpeas.",
+    "蒸粗麦粉配辣味红汁、羊肉、南瓜和鹰嘴豆。"
+   ]
+  },
+  {
+   "n": [
+    "Shorba",
+    "利比亚羊肉汤"
+   ],
+   "wiki": "Shorba",
+   "type": "dish",
+   "d": [
+    "A tomato, lamb, mint and orzo soup that often opens the Ramadan meal.",
+    "以番茄、羊肉、薄荷和米粒面煮成的汤，斋月开斋常先上此汤。"
+   ]
+  },
+  {
+   "n": [
+    "Sfinz",
+    "斯芬兹油炸面饼"
+   ],
+   "wiki": "Sfenj",
+   "type": "street",
+   "d": [
+    "Fried dough, plain or with an egg, eaten hot for breakfast.",
+    "现炸面饼，可加鸡蛋，趁热作早餐。"
+   ]
+  },
+  {
+   "n": [
+    "Mbakbaka",
+    "姆巴克巴卡辣汤面"
+   ],
+   "wiki": "Libyan cuisine",
+   "type": "dish",
+   "d": [
+    "Pasta cooked in one pot with spicy tomato and meat broth.",
+    "意面与辣番茄肉汤一锅煮成。"
+   ]
+  },
+  {
+   "n": [
+    "Asida",
+    "阿西达"
+   ],
+   "wiki": "Asida",
+   "type": "sweet",
+   "d": [
+    "Soft wheat dough served with date syrup or honey and butter.",
+    "软麦面团，配椰枣糖浆或蜂蜜与黄油。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Leptis Magna",
+    "大莱普提斯"
+   ],
+   "wiki": "Leptis Magna",
+   "lat": 32.638,
+   "lon": 14.291,
+   "d": [
+    "One of the Mediterranean's best-preserved Roman cities, with a grand forum, arch and theatre.",
+    "地中海保存最完好的罗马城市之一，有宏伟的广场、拱门和剧场。"
+   ]
+  },
+  {
+   "n": [
+    "Sabratha",
+    "塞卜拉泰"
+   ],
+   "wiki": "Sabratha",
+   "lat": 32.805,
+   "lon": 12.485,
+   "d": [
+    "Seaside ruins crowned by a three-storey Roman theatre stage.",
+    "海滨遗址，以三层高的罗马剧场舞台闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Old Town of Ghadames",
+    "古达米斯老城"
+   ],
+   "wiki": "Ghadames",
+   "lat": 30.133,
+   "lon": 9.5,
+   "d": [
+    "A caravan oasis of covered alleys and rooftop paths.",
+    "商队绿洲，有遮顶巷道与屋顶通道。"
+   ]
+  },
+  {
+   "n": [
+    "Cyrene",
+    "昔兰尼"
+   ],
+   "wiki": "Cyrene, Libya",
+   "lat": 32.825,
+   "lon": 21.858,
+   "d": [
+    "Greek temples and sanctuaries on the Green Mountain plateau.",
+    "绿山高原上的希腊神庙与圣所。"
+   ]
+  },
+  {
+   "n": [
+    "Red Castle of Tripoli",
+    "的黎波里红堡"
+   ],
+   "wiki": "Red Castle Museum",
+   "lat": 32.896,
+   "lon": 13.181,
+   "d": [
+    "A historic fortress with a museum beside the old medina.",
+    "老城旁的历史要塞，内设博物馆。"
+   ]
+  },
+  {
+   "n": [
+    "Arch of Marcus Aurelius",
+    "马可·奥勒留凯旋门"
+   ],
+   "wiki": "Arch of Marcus Aurelius (Tripoli)",
+   "lat": 32.899,
+   "lon": 13.175,
+   "d": [
+    "A 2nd-century Roman arch in Tripoli's old city.",
+    "的黎波里老城中的2世纪罗马拱门。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Ubari Lakes",
+    "乌巴里湖群"
+   ],
+   "wiki": "Gaberoun",
+   "lat": 26.8,
+   "lon": 13.53,
+   "d": [
+    "Salt lakes ringed by palms among high sand dunes in the Fezzan.",
+    "费赞地区高大沙丘间、棕榈环绕的盐湖。"
+   ]
+  },
+  {
+   "n": [
+    "Qasr al-Haj",
+    "哈吉堡"
+   ],
+   "wiki": "Qasr al-Haj",
+   "lat": 32.06,
+   "lon": 12.16,
+   "d": [
+    "A circular fortified granary built by an Amazigh community at the foot of the Nafusa Mountains.",
+    "纳富萨山脚下的圆形堡垒粮仓，由当地社区建造。"
+   ]
+  },
+  {
+   "n": [
+    "Waw an Namus",
+    "瓦乌纳穆斯"
+   ],
+   "wiki": "Waw an Namus",
+   "lat": 26.92,
+   "lon": 17.76,
+   "d": [
+    "A remote dark volcanic field with small lakes in the Sahara.",
+    "撒哈拉深处的黑色火山地貌，内有小湖。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-2",
+    "Tripoli: medina, arch and Red Castle area",
+    "的黎波里：老城、拱门与红堡一带"
+   ],
+   [
+    "3",
+    "Leptis Magna",
+    "大莱普提斯"
+   ],
+   [
+    "4",
+    "Sabratha",
+    "塞卜拉泰"
+   ],
+   [
+    "5-7",
+    "Nafusa Mountains and Ghadames with an approved guide",
+    "由获准向导陪同前往纳富萨山与古达米斯"
+   ]
+  ],
+  "season": [
+   "October to April is most comfortable; desert summers are extremely hot. Many governments advise against all or most travel because of armed conflict, crime and landmines.",
+   "10月至次年4月最为舒适，夏季沙漠酷热。因武装冲突、犯罪和地雷，许多政府建议不要前往全国或大部分地区。"
+  ],
+  "transport": [
+   "International flights serve Tripoli Mitiga, Misrata and Benghazi. Tourists normally need an approved operator and escort. Long overland trips can be risky and rules differ between areas.",
+   "国际航班飞抵的黎波里米提加、米苏拉塔和班加西。游客通常须由获准的旅行社安排并有人陪同。长途陆路可能有风险，各地规定不一。"
+  ],
+  "budget": [
+   70,
+   170,
+   320
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Barbary sheep",
+    "蛮羊"
+   ],
+   "wiki": "Barbary sheep",
+   "d": [
+    "A curved-horned wild sheep-like animal of rocky desert mountains.",
+    "弯角的羊类动物，栖息于沙漠岩石山地。"
+   ]
+  },
+  {
+   "n": [
+    "Fennec fox",
+    "耳廓狐"
+   ],
+   "wiki": "Fennec fox",
+   "d": [
+    "A small desert fox that cools itself through its huge ears.",
+    "小型沙漠狐狸，借大耳朵散热。"
+   ]
+  },
+  {
+   "n": [
+    "Loggerhead sea turtle",
+    "蠵龟"
+   ],
+   "wiki": "Loggerhead sea turtle",
+   "d": [
+    "Libya's long sandy beaches are important Mediterranean nesting grounds.",
+    "利比亚漫长的沙滩是地中海重要的产卵地。"
+   ]
+  },
+  {
+   "n": [
+    "Dorcas gazelle",
+    "小鹿瞪羚"
+   ],
+   "wiki": "Dorcas gazelle",
+   "d": [
+    "A slender gazelle that can live with very little water; hunting has reduced its numbers.",
+    "体态纤细、耐旱的瞪羚，因狩猎而数量减少。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "El Kouf National Park",
+    "库夫国家公园"
+   ],
+   "wiki": "El Kouf National Park",
+   "lat": 32.7,
+   "lon": 21.5,
+   "d": [
+    "Mediterranean valleys, caves and juniper woodland in the Green Mountains.",
+    "绿山中的地中海河谷、洞穴与刺柏林。"
+   ]
+  },
+  {
+   "n": [
+    "Acacus Mountains",
+    "阿卡库斯山"
+   ],
+   "wiki": "Acacus Mountains",
+   "lat": 24.83,
+   "lon": 10.33,
+   "d": [
+    "A protected desert landscape of arches, dunes and World Heritage rock art.",
+    "受保护的沙漠景观，有拱岩、沙丘和世界遗产岩画。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Coastal scrub and wetlands and the wooded Green Mountains quickly give way to steppe, gravel plains, sand seas and isolated oases.",
+   "沿海灌丛、湿地和林木覆盖的绿山，很快过渡到草原、砾石平原、沙海和零星绿洲。"
+  ],
+  "challenges": [
+   "Groundwater is being used far faster than it is replaced, including through the Great Man-Made River. Desertification, oil pollution, hunting and coastal waste add pressure.",
+   "包括“大人工河”在内的取水使地下水消耗远快于补给。荒漠化、石油污染、狩猎和沿海垃圾进一步加剧压力。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Eratosthenes",
+    "埃拉托斯特尼"
+   ],
+   "wiki": "Eratosthenes",
+   "cat": "science",
+   "life": "c. 276-194 BCE",
+   "d": [
+    "Scholar from Cyrene who made a remarkable estimate of the Earth's circumference.",
+    "来自昔兰尼的学者，对地球周长作出惊人的估算。"
+   ]
+  },
+  {
+   "n": [
+    "Septimius Severus",
+    "塞普蒂米乌斯·塞维鲁"
+   ],
+   "wiki": "Septimius Severus",
+   "cat": "leader",
+   "life": "145-211",
+   "d": [
+    "Roman emperor born at Leptis Magna who enriched his home city.",
+    "生于大莱普提斯的罗马皇帝，曾大力兴建故乡。"
+   ]
+  },
+  {
+   "n": [
+    "Omar al-Mukhtar",
+    "奥马尔·穆赫塔尔"
+   ],
+   "wiki": "Omar al-Mukhtar",
+   "cat": "leader",
+   "life": "c. 1858-1931",
+   "d": [
+    "Teacher and resistance leader against Italian rule, honoured across the Arab world.",
+    "教师、抗意领袖，受到整个阿拉伯世界敬仰。"
+   ]
+  },
+  {
+   "n": [
+    "Idris of Libya",
+    "伊德里斯一世"
+   ],
+   "wiki": "Idris of Libya",
+   "cat": "leader",
+   "life": "1889-1983",
+   "d": [
+    "Leader of the Senussi order and Libya's only king, from 1951 to 1969.",
+    "赛努西教团领袖，利比亚唯一的国王（1951年至1969年）。"
+   ]
+  },
+  {
+   "n": [
+    "Muammar Gaddafi",
+    "穆阿迈尔·卡扎菲"
+   ],
+   "wiki": "Muammar Gaddafi",
+   "cat": "leader",
+   "life": "c. 1942-2011",
+   "d": [
+    "Ruler from 1969 until he was overthrown and killed in 2011.",
+    "1969年起统治利比亚，2011年被推翻并打死。"
+   ]
+  },
+  {
+   "n": [
+    "Ibrahim al-Koni",
+    "易卜拉欣·库尼"
+   ],
+   "wiki": "Ibrahim al-Koni",
+   "cat": "arts",
+   "life": "b. 1948",
+   "d": [
+    "Tuareg novelist whose books draw on desert myth and memory.",
+    "图阿雷格小说家，作品取材于沙漠神话与记忆。"
+   ]
+  },
+  {
+   "n": [
+    "Hisham Matar",
+    "希沙姆·马塔尔"
+   ],
+   "wiki": "Hisham Matar",
+   "cat": "arts",
+   "life": "b. 1970",
+   "d": [
+    "Writer whose memoir The Return won a Pulitzer Prize in 2017.",
+    "作家，回忆录《回归》获2017年普利策奖。"
+   ]
+  },
+  {
+   "n": [
+    "Tarik El Taib",
+    "塔里克·塔伊布"
+   ],
+   "wiki": "Tarik El Taib",
+   "cat": "sport",
+   "life": "b. 1977",
+   "d": [
+    "Midfielder widely regarded as one of Libya's finest footballers.",
+    "中场球员，被普遍视为利比亚最优秀的足球运动员之一。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "沿海为地中海气候；内陆为干燥的极端沙漠气候",
+  "terrain": "大部分为贫瘠、平坦至起伏的平原、高原和洼地",
+  "highest": "比库比提峰 2,267米",
+  "lowest": "古宰伊勒盐沼 -47米",
+  "resources": "石油、天然气、石膏",
+  "hazards": "春秋两季有持续一至四天的炎热干燥、携带沙尘的南风“吉卜利风”；尘暴、沙暴",
+  "ethnic": "阿马齐格人和阿拉伯人97%，其他3%（包括埃及人、希腊人、印度人、意大利人、马耳他人、巴基斯坦人、突尼斯人和土耳其人）",
+  "languages": "阿拉伯语（官方语言），意大利语、英语（主要城市均广泛通晓）；塔马齐格特语（纳富萨、古达米斯、苏克纳、奥吉拉、塔马舍克方言）",
+  "religions": "穆斯林（官方宗教，几乎全为逊尼派）96.6%，基督徒2.7%，佛教<1%，印度教<1%，犹太教<1%，民间宗教<1%，其他<1%，无宗教归属<1%（2020年估计）",
+  "govType": "过渡时期",
+  "independence": "1951年12月24日（结束联合国托管）",
+  "holiday": "解放日，10月23日（2011年）",
+  "symbols": "星月、鹰",
+  "colors": "红、黑、绿",
+  "industries": "石油、石化、铝、钢铁、食品加工、纺织、手工艺品、水泥",
+  "agri": "马铃薯、洋葱、西瓜、番茄、椰枣、橄榄、牛奶、鸡肉、小麦、蔬菜（2023年）",
+  "expGoods": "原油、天然气、成品油、黄金、废铁（2023年）",
+  "impGoods": "成品油、广播设备、烟草、服装、汽车（2023年）",
+  "expPartners": "意大利23%，德国15%，西班牙9%，法国7%，中国6%（2023年）",
+  "impPartners": "中国17%，土耳其15%，意大利8%，阿联酋8%，埃及8%（2023年）",
+  "envIssues": "荒漠化；天然淡水资源有限；水污染；污水、石油副产品和工业废物威胁沿海生态系统",
+  "overview": "以化石燃料为基础的北非中高收入经济体；新冠疫情和2020年石油封锁导致经济萎缩31%；政府支出减少；央行被迫使货币贬值；公共部门工资占支出60%以上"
+ },
+ "unescoZh": {
+  "190": "昔兰尼考古遗址",
+  "183": "莱波蒂斯考古遗址（大莱普提斯）",
+  "184": "萨布拉塔考古遗址",
+  "287": "塔德拉尔特·阿卡库斯石窟岩画遗址",
+  "362": "加达梅斯古镇"
+ },
+ "video": {
+  "id": "dWpgJ_c6oLg",
+  "title": "Libya Uncovered: Culture, Traditions & Secret Hospitality (2025 Travel Guide) - YouTube"
+ },
+ "intro": [
+  "Libya combines a long Mediterranean shore with some of the driest parts of the Sahara. Phoenician, Greek and Roman cities, Amazigh mountain villages, desert rock art and the whitewashed lanes of Ghadames tell a story of trade and exchange. Oil brought wealth in the 20th century, while political division since 2011 continues to shape daily life.",
+  "利比亚既有漫长的地中海海岸，也有撒哈拉最干旱的地带。腓尼基、希腊与罗马古城，阿马齐格山村，沙漠岩画，以及古达米斯的白墙巷道，诉说着贸易与交流的故事。20世纪石油带来财富，2011年以来的政治分裂则持续影响日常生活。"
+ ],
+ "ingredients": [
+  "Barley, wheat, semolina, pasta, lamb, camel, tuna, olive oil, tomatoes, chilli, pumpkin, dates and mint.",
+  "大麦、小麦、粗麦粉、意面、羊肉、骆驼肉、金枪鱼、橄榄油、番茄、辣椒、南瓜、椰枣和薄荷。"
+ ],
+ "cuisines": [
+  "The west is known for bazeen, couscous and Italian-influenced pasta, the east for rice dishes and lamb. The southern desert uses dates, millet, camel milk and bread baked in sand.",
+  "西部以巴津、古斯古斯和受意大利影响的意面著称，东部多米饭与羊肉；南部沙漠食用椰枣、小米、骆驼奶和沙烤面包。"
+ ]
+}

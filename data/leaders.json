@@ -1,0 +1,307 @@
+{
+ "AND": {
+  "headState": "Co-prince Emmanuel MACRON (since 14 May 2017); represented by Frédéric ROSE (since 6 June 2026); and Co-prince Bishop Josep-Lluís SERRANO Pentinat (since 31 May 2025)",
+  "headStateZh": "法国大公埃马纽埃尔·马克龙（2017年5月14日起），由弗雷德里克·罗斯代表（2026年6月6日起）；主教大公何塞普-路易斯·塞拉诺·彭蒂纳特（2025年5月31日起）",
+  "source": "https://aleteia.org/2025/06/03/youngest-bishop-in-spain-now-co-prince-of-andorra/",
+  "note": "The episcopal co-prince changed in May 2025, before the final Factbook; the French co-prince's representative changed in June 2026."
+ },
+ "BEN": {
+  "headState": "President Romuald WADAGNI (since 24 May 2026)",
+  "headStateZh": "总统罗穆亚尔德·瓦达尼（2026年5月24日起）",
+  "headGov": "President Romuald WADAGNI (since 24 May 2026)",
+  "headGovZh": "总统罗穆亚尔德·瓦达尼（2026年5月24日起）",
+  "source": "https://rulers.org/2026-05.html"
+ },
+ "BGD": {
+  "headState": "President Mirza Fakhrul Islam ALAMGIR (since 21 August 2026)",
+  "headStateZh": "总统米尔扎·法赫鲁尔·伊斯兰·阿拉姆吉尔（2026年8月21日起）",
+  "headGov": "Prime Minister Tarique RAHMAN (since 17 February 2026)",
+  "headGovZh": "总理塔里克·拉赫曼（2026年2月17日起）",
+  "source": "https://rulers.org/2026-08.html"
+ },
+ "BGR": {
+  "headState": "President Iliana IOTOVA (since 23 January 2026)",
+  "headStateZh": "总统伊利亚娜·约托娃（2026年1月23日起）",
+  "headGov": "Prime Minister Rumen RADEV (since 8 May 2026)",
+  "headGovZh": "总理鲁门·拉德夫（2026年5月8日起）",
+  "source": "https://rulers.org/2026-05.html",
+  "note": "Iotova succeeded when Radev resigned, and won the presidential run-off on 1 November 2026."
+ },
+ "BIH": {
+  "headState": "Chairperson of the Presidency Željka CVIJANOVIĆ (chairperson since 16 November 2026 - Serb seat); Denis BEĆIROVIĆ (Bosniak seat); Darijana FILIPOVIĆ (Croat seat, since 16 November 2026)",
+  "headStateZh": "主席团轮值主席热莉卡·茨维亚诺维奇（2026年11月16日起任轮值主席，塞尔维亚族成员）；德尼斯·贝契罗维奇（波什尼亚克族成员）；达里亚娜·菲利波维奇（克罗地亚族成员，2026年11月16日起）",
+  "source": "https://europeanwesternbalkans.com/2026/11/16/newly-elected-members-of-bih-presidency-assume-office/",
+  "note": "The chair rotates among the three members."
+ },
+ "CAN": {
+  "headState": "King CHARLES III (since 8 September 2022); represented by Governor General Louise ARBOUR (since 8 June 2026)",
+  "headStateZh": "国王查尔斯三世（2022年9月8日起）；由总督路易丝·阿尔布尔（2026年6月8日起）代表",
+  "source": "https://rulers.org/2026-06.html"
+ },
+ "CHL": {
+  "headState": "President José Antonio KAST (since 11 March 2026)",
+  "headStateZh": "总统何塞·安东尼奥·卡斯特（2026年3月11日起）",
+  "headGov": "President José Antonio KAST (since 11 March 2026)",
+  "headGovZh": "总统何塞·安东尼奥·卡斯特（2026年3月11日起）",
+  "source": "https://rulers.org/2026-03.html"
+ },
+ "COL": {
+  "headState": "President Abelardo DE LA ESPRIELLA (since 7 August 2026)",
+  "headStateZh": "总统阿韦拉多·德拉埃斯普列利亚（2026年8月7日起）",
+  "headGov": "President Abelardo DE LA ESPRIELLA (since 7 August 2026)",
+  "headGovZh": "总统阿韦拉多·德拉埃斯普列利亚（2026年8月7日起）",
+  "source": "https://rulers.org/2026-08.html"
+ },
+ "CPV": {
+  "headGov": "Prime Minister Francisco CARVALHO (since 19 June 2026)",
+  "headGovZh": "总理弗朗西斯科·卡瓦略（2026年6月19日起）",
+  "source": "https://rulers.org/2026-06.html"
+ },
+ "CRI": {
+  "headState": "President Laura FERNÁNDEZ Delgado (since 8 May 2026)",
+  "headStateZh": "总统劳拉·费尔南德斯（2026年5月8日起）",
+  "headGov": "President Laura FERNÁNDEZ Delgado (since 8 May 2026)",
+  "headGovZh": "总统劳拉·费尔南德斯（2026年5月8日起）",
+  "source": "https://rulers.org/2026-05.html"
+ },
+ "EST": {
+  "headState": "President Ülle MADISE (since 12 October 2026)",
+  "headStateZh": "总统于勒·马迪塞（2026年10月12日起）",
+  "source": "http://rulers.org/2026-10.html"
+ },
+ "GBR": {
+  "headGov": "Prime Minister Andy BURNHAM (since 20 July 2026)",
+  "headGovZh": "首相安迪·伯纳姆（2026年7月20日起）",
+  "source": "https://rulers.org/2026-07.html"
+ },
+ "HND": {
+  "headState": "President Nasry ASFURA (since 27 January 2026)",
+  "headStateZh": "总统纳斯里·阿斯富拉（2026年1月27日起）",
+  "headGov": "President Nasry ASFURA (since 27 January 2026)",
+  "headGovZh": "总统纳斯里·阿斯富拉（2026年1月27日起）",
+  "source": "https://rulers.org/2026-01.html"
+ },
+ "HUN": {
+  "headState": "President András BAKA (since 19 August 2026)",
+  "headStateZh": "总统鲍考·安德拉什（2026年8月19日起）",
+  "headGov": "Prime Minister Péter MAGYAR (since 9 May 2026)",
+  "headGovZh": "总理毛焦尔·彼得（2026年5月9日起）",
+  "source": "https://rulers.org/2026-08.html"
+ },
+ "IRN": {
+  "headState": "Supreme Leader Mojtaba KHAMENEI (since 8 March 2026)",
+  "headStateZh": "最高领袖穆杰塔巴·哈梅内伊（2026年3月8日起）",
+  "source": "https://rulers.org/2026-03.html",
+  "note": "Ali Khamenei was killed on 28 February 2026."
+ },
+ "IRQ": {
+  "headState": "President Nizar AMIDI (since 12 April 2026)",
+  "headStateZh": "总统尼扎尔·阿米迪（2026年4月12日起）",
+  "headGov": "Prime Minister Ali al-ZAIDI (since 14 May 2026)",
+  "headGovZh": "总理阿里·扎伊迪（2026年5月14日起）",
+  "source": "https://rulers.org/2026-05.html"
+ },
+ "ISR": {
+  "headGov": "Prime Minister Gadi EISENKOT (since 10 December 2026)",
+  "headGovZh": "总理加迪·艾森科特（2026年12月10日起）",
+  "source": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+ },
+ "KOR": {
+  "headGov": "Prime Minister HAN Seong-sook (since 1 July 2026)",
+  "headGovZh": "总理韩圣淑（2026年7月1日起）",
+  "source": "https://rulers.org/2026-07.html",
+  "note": "The president is both head of state and head of government; the prime minister assists."
+ },
+ "LAO": {
+  "headGov": "Prime Minister Saleumxay KOMMASITH (since 5 October 2026)",
+  "headGovZh": "总理沙伦赛·贡玛西（2026年10月5日起）",
+  "source": "http://rulers.org/2026-10.html"
+ },
+ "LCA": {
+  "headState": "King CHARLES III (since 8 September 2022); represented by Acting Governor General Felix FINISTERRE (since 1 August 2026)",
+  "headStateZh": "国王查尔斯三世（2022年9月8日起）；由代理总督费利克斯·菲尼斯特雷（2026年8月1日起）代表",
+  "source": "https://stluciatimes.com/182551/2026/08/sir-errol-steps-down-finisterre-named-acting-governor-general/"
+ },
+ "LTU": {
+  "headGov": "Prime Minister Mindaugas SINKEVIČIUS (since 14 July 2026)",
+  "headGovZh": "总理明道加斯·辛克维丘斯（2026年7月14日起）",
+  "source": "https://rulers.org/2026-07.html"
+ },
+ "LVA": {
+  "headGov": "Prime Minister Andris KULBERGS (since 28 May 2026)",
+  "headGovZh": "总理安德里斯·库尔贝格斯（2026年5月28日起）",
+  "source": "https://rulers.org/2026-05.html"
+ },
+ "MAR": {
+  "headGov": "Prime Minister Fatima Ezzahra EL MANSOURI (since 29 September 2026)",
+  "headGovZh": "首相法蒂玛·扎赫拉·曼苏里（2026年9月29日起）",
+  "source": "https://ledesk.ma/2026/10/16/le-roi-mohammed-vi-nomme-le-gouvernement-el-mansouri-liste/",
+  "note": "Named by the king on 29 September 2026; her government was appointed on 16 October 2026."
+ },
+ "MDA": {
+  "headGov": "Prime Minister Vasile TOFAN (since 22 July 2026)",
+  "headGovZh": "总理瓦西里·托凡（2026年7月22日起）",
+  "source": "https://rulers.org/2026-07.html"
+ },
+ "MDG": {
+  "headGov": "Prime Minister Mamitiana RAJAONARISON (since 15 March 2026)",
+  "headGovZh": "总理马米蒂亚纳·拉乔纳里森（2026年3月15日起）",
+  "source": "https://rulers.org/2026-03.html"
+ },
+ "MMR": {
+  "headState": "President MIN AUNG HLAING (since 10 April 2026)",
+  "headStateZh": "总统敏昂莱（2026年4月10日起）",
+  "headGov": "President MIN AUNG HLAING (since 10 April 2026)",
+  "headGovZh": "总统敏昂莱（2026年4月10日起）",
+  "source": "https://rulers.org/2026-04.html",
+  "note": "Previously acting president. The post of prime minister was abolished on 10 April 2026, so the president also heads the government."
+ },
+ "MNG": {
+  "headState": "Acting President Sandag BYAMBATSOGT (since 19 November 2026)",
+  "headStateZh": "代总统桑达格·宾巴朝格特（2026年11月19日起）",
+  "headGov": "Prime Minister Nyam-Osor UCHRAL (since 30 March 2026)",
+  "headGovZh": "总理尼亚姆奥索尔·乌奇拉尔（2026年3月30日起）",
+  "source": "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/",
+  "note": "President Khurelsukh's resignation was accepted by parliament on 19 November 2026."
+ },
+ "NIC": {
+  "headState": "Co-Presidents Daniel ORTEGA Saavedra (president since 10 January 2007) and Rosario MURILLO (co-president since 18 February 2025)",
+  "headStateZh": "联合总统丹尼尔·奥尔特加（2007年1月10日起任总统）与罗萨里奥·穆里略（2025年2月18日起任联合总统）",
+  "headGov": "Co-Presidents Daniel ORTEGA Saavedra (president since 10 January 2007) and Rosario MURILLO (co-president since 18 February 2025)",
+  "headGovZh": "联合总统丹尼尔·奥尔特加（2007年1月10日起任总统）与罗萨里奥·穆里略（2025年2月18日起任联合总统）",
+  "source": "https://en.wikipedia.org/wiki/Rosario_Murillo",
+  "note": "Took place before the final Factbook; its entry was already out of date."
+ },
+ "NLD": {
+  "headGov": "Prime Minister Rob JETTEN (since 23 February 2026)",
+  "headGovZh": "首相罗布·耶滕（2026年2月23日起）",
+  "source": "https://rulers.org/2026-02.html"
+ },
+ "NOR": {
+  "headState": "King HAAKON VIII (since 28 August 2026)",
+  "headStateZh": "国王哈康八世（2026年8月28日起）",
+  "source": "https://www.aljazeera.com/news/2026/8/28/norways-king-harald-v-dies-succeeded-by-son",
+  "note": "Succeeded on the death of King Harald V."
+ },
+ "NPL": {
+  "headGov": "Prime Minister Balendra (Balen) SHAH (since 27 March 2026)",
+  "headGovZh": "总理巴伦德拉·沙阿（2026年3月27日起）",
+  "source": "https://rulers.org/2026-03.html"
+ },
+ "PER": {
+  "headState": "President Keiko FUJIMORI (since 28 July 2026)",
+  "headStateZh": "总统藤森庆子（2026年7月28日起）",
+  "headGov": "President Keiko FUJIMORI (since 28 July 2026)",
+  "headGovZh": "总统藤森庆子（2026年7月28日起）",
+  "source": "https://rulers.org/2026-07.html",
+  "note": "José Jerí was removed on 17 February 2026; José Balcázar served from 18 February to 28 July 2026."
+ },
+ "PRK": {
+  "headGov": "Premier PAK Thae Song (since 29 December 2024)",
+  "headGovZh": "内阁总理朴泰成（2024年12月29日起）",
+  "source": "https://www.38north.org/2026/03/expert-takes-on-opening-session-of-the-15th-supreme-peoples-assembly/",
+  "note": "The Factbook listed Choe Ryong Hae, chairman of the assembly's Standing Committee, who was replaced by Jo Yong Won on 22 March 2026. The cabinet is headed by the premier."
+ },
+ "PRT": {
+  "headState": "President António José SEGURO (since 9 March 2026)",
+  "headStateZh": "总统安东尼奥·若泽·塞古罗（2026年3月9日起）",
+  "source": "https://rulers.org/2026-03.html"
+ },
+ "PRY": {
+  "headState": "President Pedro ALLIANA (since 6 November 2026)",
+  "headStateZh": "总统佩德罗·阿利亚纳（2026年11月6日起）",
+  "headGov": "President Pedro ALLIANA (since 6 November 2026)",
+  "headGovZh": "总统佩德罗·阿利亚纳（2026年11月6日起）",
+  "source": "https://www.bloomberglinea.com/latinoamerica/pedro-alliana-asume-la-presidencia-de-paraguay-perfil-y-trayectoria-politica/",
+  "note": "Succeeded from the vice presidency after the Senate removed Santiago Peña."
+ },
+ "ROU": {
+  "headGov": "Prime Minister Luca NICULESCU (since 20 October 2026)",
+  "headGovZh": "总理卢卡·尼库列斯库（2026年10月20日起）",
+  "source": "http://rulers.org/2026-10.html"
+ },
+ "SDN": {
+  "headGov": "Prime Minister Kamil IDRIS (since 19 May 2025)",
+  "headGovZh": "总理卡米勒·伊德里斯（2025年5月19日起）",
+  "source": "https://en.wikipedia.org/wiki/Kamil_Idris",
+  "note": "Took place before the final Factbook; its entry was already out of date. The date is that of the appointment."
+ },
+ "SEN": {
+  "headGov": "Prime Minister Ahmadou Al Aminou LO (since 25 May 2026)",
+  "headGovZh": "总理艾哈迈杜·阿米努·洛（2026年5月25日起）",
+  "source": "https://www.france24.com/fr/afrique/20260525-senegal-ahmadou-al-aminou-lo-nouveau-premier-ministre-apres-le-limogeage-de-sonko-president-faye"
+ },
+ "SLB": {
+  "headGov": "Prime Minister Matthew WALE (since 15 May 2026)",
+  "headGovZh": "总理马修·瓦莱（2026年5月15日起）",
+  "source": "https://rulers.org/2026-05.html"
+ },
+ "SMR": {
+  "headState": "co-chiefs of state Captains Regent Gerardo GIOVAGNOLI and William CASALI (for the period 1 October 2026 - 31 March 2027)",
+  "headStateZh": "联合国家元首执政官杰拉尔多·焦瓦尼奥利与威廉·卡萨利（任期2026年10月1日至2027年3月31日）",
+  "source": "http://rulers.org/2026-10.html"
+ },
+ "SRB": {
+  "headState": "Acting President Aleksandar ČUPIĆ (since 19 November 2026)",
+  "headStateZh": "代总统亚历山大·丘皮奇（2026年11月19日起）",
+  "source": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+  "note": "Vučić's resignation took effect on 27 September 2026. Preliminary results of the 27 December 2026 election give Radomir Saičić the win; he has not yet taken office. Dejan Šoškić is prime minister-designate, with Đuro Macut still in office."
+ },
+ "SVN": {
+  "headGov": "Prime Minister Janez JANŠA (since 4 June 2026)",
+  "headGovZh": "总理亚内兹·扬沙（2026年6月4日起）",
+  "source": "https://en.wikipedia.org/wiki/16th_Government_of_Slovenia",
+  "note": "Elected by parliament on 22 May 2026; his government took office on 4 June 2026."
+ },
+ "SYR": {
+  "headState": "President Ahmed al-SHARAA (transitional, since 29 January 2025)",
+  "headStateZh": "过渡期总统艾哈迈德·沙拉（2025年1月29日起）",
+  "headGov": "President Ahmed al-SHARAA (heads the government; there has been no prime minister since 29 March 2025)",
+  "headGovZh": "总统艾哈迈德·沙拉（兼政府首脑；2025年3月29日起不设总理）",
+  "source": "https://www.aljazeera.com/news/2025/3/30/syrian-president-unveils-transitional-government",
+  "note": "Took place before the final Factbook; its entry was already out of date."
+ },
+ "TUV": {
+  "headState": "King CHARLES III (since 8 September 2022); represented by Governor General Temukisa Auina Penehuro HAUMA (since 30 September 2026)",
+  "headStateZh": "国王查尔斯三世（2022年9月8日起）；由总督特穆基萨·奥伊纳·佩内胡罗·豪马（2026年9月30日起）代表",
+  "source": "https://islandsbusiness.com/news-break/tuvalu-inaugurates-first-woman-governor-general/"
+ },
+ "UKR": {
+  "headGov": "Prime Minister Serhii KORETSKYI (since 16 July 2026)",
+  "headGovZh": "总理谢尔盖·科列茨基（2026年7月16日起）",
+  "source": "https://rulers.org/2026-07.html"
+ },
+ "UNK": {
+  "headState": "President Justina SHIROKA PULA (since 7 October 2026)",
+  "headStateZh": "总统尤斯蒂娜·希罗卡·普拉（2026年10月7日起）",
+  "headGov": "Prime Minister Albin KURTI (since 11 February 2026)",
+  "headGovZh": "总理阿尔宾·库尔蒂（2026年2月11日起）",
+  "source": "http://rulers.org/2026-10.html",
+  "note": "Kurti was acting prime minister in the Factbook; parliament elected his government on 11 February 2026 and re-elected him on 12 September 2026 after a new election."
+ },
+ "VAT": {
+  "headGov": "President of the Pontifical Commission for the State of Vatican City and President of the Governorate of the Vatican City State Sister Raffaella PETRINI (since 1 March 2025)",
+  "headGovZh": "梵蒂冈城国宗座委员会主席兼城国政府主席拉法埃拉·彼得里尼修女（2025年3月1日起）",
+  "source": "https://www.vaticannews.va/en/pope/news/2025-02/pope-francis-appointment-governatorate-fundamental-law-vatican.print.html",
+  "note": "Took place before the final Factbook; its entry was already out of date."
+ },
+ "VNM": {
+  "headState": "President TO LAM (since 7 April 2026)",
+  "headStateZh": "国家主席苏林（2026年4月7日起）",
+  "headGov": "Prime Minister LE MINH HUNG (since 7 April 2026)",
+  "headGovZh": "总理黎明兴（2026年4月7日起）",
+  "source": "https://rulers.org/2026-04.html"
+ },
+ "YEM": {
+  "headGov": "Prime Minister Shaya Mohsin al-ZINDANI (since 15 January 2026)",
+  "headGovZh": "总理沙亚·穆赫辛·津达尼（2026年1月15日起）",
+  "source": "https://rulers.org/2026-01.html"
+ },
+ "_checked": "2026-12-28",
+ "KAZ": {
+  "note": "2026 constitution: a single-chamber Kurultai (145 seats) replaced the two-chamber parliament; elected 23 August 2026 (Adilet 110, Auyl 10, Respublica 9, Aq Zhol 8, NSDP 8). Erlan Karin appointed vice president on 31 August 2026; Olzhas Bektenov stays prime minister. This replaces the parliament description from the Factbook.",
+  "noteZh": "2026年新宪法以一院制“库鲁尔泰”（145席）取代两院制议会；2026年8月23日选举（Adilet党110席、Auyl党10席、Respublica党9席、Aq Zhol党8席、全国社会民主党8席）。8月31日叶尔兰·卡林出任副总统，别克捷诺夫续任总理。以上内容取代《世界概况》中的议会介绍。",
+  "source": "https://euronews.com/2026/09/01/kazakhstan-enters-a-new-political-era-after-historic-parliamentary-reform",
+  "legislatureReplaced": true
+ }
+}

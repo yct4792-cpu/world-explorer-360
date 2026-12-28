@@ -1,0 +1,706 @@
+{
+ "iso3": "KEN",
+ "intro": [
+  "Kenya spans the equator from the Indian Ocean coast to Lake Victoria, crossed by the Great Rift Valley. It is famous for savanna wildlife, the wildebeest migration, snow-touched Mount Kenya and champion distance runners. More than forty communities share the country, and Nairobi is a major East African hub for business, technology and diplomacy.",
+  "肯尼亚横跨赤道，从印度洋海岸延伸至维多利亚湖，东非大裂谷纵贯其间。这里以稀树草原野生动物、角马大迁徙、积雪点缀的肯尼亚山和长跑名将闻名。全国有四十多个族群，内罗毕是东非重要的商业、科技和外交中心。"
+ ],
+ "history": [
+  [
+   "c. 1.6 million years ago",
+   "Early humans at Lake Turkana",
+   "图尔卡纳湖的早期人类",
+   "The Turkana Boy skeleton, found in 1984, is one of the most complete early human fossils.",
+   "1984年发现的“图尔卡纳男孩”骨骼是最完整的早期人类化石之一。"
+  ],
+  [
+   "c. 8th–15th century",
+   "Swahili coast towns",
+   "斯瓦希里海岸城镇",
+   "Muslim trading towns such as Lamu, Mombasa and Gedi linked East Africa to Arabia, Persia, India and China.",
+   "拉穆、蒙巴萨和盖迪等穆斯林商埠将东非与阿拉伯、波斯、印度和中国相连。"
+  ],
+  [
+   "1593",
+   "Fort Jesus",
+   "耶稣堡",
+   "The Portuguese began building Fort Jesus at Mombasa. Omani forces captured it in 1698.",
+   "葡萄牙人开始在蒙巴萨修建耶稣堡，1698年被阿曼军队攻占。"
+  ],
+  [
+   "1895",
+   "East Africa Protectorate",
+   "东非保护地",
+   "Britain declared a protectorate and soon built the Uganda Railway from Mombasa inland.",
+   "英国宣布建立保护地，随后修建从蒙巴萨通往内陆的乌干达铁路。"
+  ],
+  [
+   "1920",
+   "Kenya Colony",
+   "肯尼亚殖民地",
+   "The interior became a crown colony. African communities lost much fertile land to European settlers.",
+   "内陆成为英国直辖殖民地，非洲族群的大片沃土落入欧洲移民之手。"
+  ],
+  [
+   "1952–1960",
+   "Mau Mau uprising",
+   "茅茅起义",
+   "An armed revolt over land and freedom led to a state of emergency, mass detention and many deaths.",
+   "争取土地和自由的武装起义引发紧急状态、大规模拘押和大量伤亡。"
+  ],
+  [
+   "1963",
+   "Independence",
+   "独立",
+   "Kenya became independent on 12 December, with Jomo Kenyatta as leader, and a republic a year later.",
+   "肯尼亚于12月12日独立，由乔莫·肯雅塔领导，一年后成为共和国。"
+  ],
+  [
+   "1991–2002",
+   "Return to multiparty politics",
+   "恢复多党政治",
+   "The ban on opposition parties ended in 1991, and power passed to an opposition coalition in the 2002 election.",
+   "1991年取消对反对党的禁令，2002年大选后反对党联盟上台。"
+  ],
+  [
+   "2007–2008",
+   "Post-election violence",
+   "选后暴力",
+   "A disputed election led to more than 1,000 deaths. A mediated power-sharing deal followed.",
+   "有争议的选举引发暴力，造成一千多人死亡，后经调解达成权力分享协议。"
+  ],
+  [
+   "2010",
+   "New constitution",
+   "新宪法",
+   "Voters approved a constitution that created 47 counties and a stronger bill of rights.",
+   "选民通过新宪法，设立47个郡并强化权利法案。"
+  ],
+  [
+   "2024",
+   "Youth-led tax protests",
+   "青年主导的抗税示威",
+   "Large demonstrations against a finance bill led to deaths and the withdrawal of the bill.",
+   "反对财政法案的大规模示威造成人员死亡，法案最终被撤回。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Kenya is a presidential republic with a directly elected president who may serve two five-year terms. Parliament has a National Assembly and a Senate, and 47 elected county governments handle many local services. The Supreme Court can rule on presidential election disputes.",
+   "肯尼亚是总统制共和国，总统直接选举产生，任期五年，最多两任。议会由国民议会和参议院组成，47个民选郡政府负责许多地方事务。最高法院可裁决总统选举争议。"
+  ],
+  "relations": [
+   "Kenya belongs to the African Union, East African Community, COMESA and the Commonwealth. Nairobi hosts the headquarters of the UN Environment Programme and UN-Habitat. Kenya has been active in regional mediation and led a police support mission in Haiti from 2024.",
+   "肯尼亚是非洲联盟、东非共同体、东南非共同市场和英联邦成员。内罗毕是联合国环境规划署和人居署总部所在地。该国积极参与区域调解，2024年起牵头海地警察支援行动。"
+  ],
+  "challenges": [
+   "Public debt, youth unemployment, corruption and the cost of living are leading issues. The country faces attacks by the armed group al-Shabaab, especially near the Somali border, and hosts large refugee camps at Dadaab and Kakuma.",
+   "公共债务、青年失业、腐败和生活成本是主要议题。该国还面临“青年党”武装袭击，尤其在索马里边境附近，并设有达达布和卡库马大型难民营。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Greetings matter, and a handshake with a few questions about family is polite. The idea of harambee, or pulling together, supports community fundraising. Ask before photographing people.",
+   "问候很重要，握手并问候家人是礼貌之举。“哈兰比”（齐心协力）精神支撑着社区互助筹款。拍摄他人前请先征得同意。"
+  ],
+  "education": [
+   "Public primary schooling has been free since 2003. A competency-based curriculum is replacing the older 8-4-4 system. The University of Nairobi is the largest public university.",
+   "公立小学自2003年起免费。以能力为本的新课程正在取代旧的“8-4-4”学制。内罗毕大学是规模最大的公立大学之一。"
+  ],
+  "health": [
+   "Counties run most public hospitals, alongside private and faith-based providers. The Social Health Authority replaced the former national insurance fund in 2024. Access is much better in cities than in the arid north.",
+   "多数公立医院由各郡管理，另有私立和教会机构。2024年社会健康管理局取代原国家医疗保险基金。城市的就医条件远好于干旱的北部。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Maasai and Samburu people wear bright shuka cloths and beaded jewellery. On the coast, women wear printed kanga or black buibui, and men wear the kanzu robe.",
+   "马赛人和桑布鲁人身披鲜艳的“舒卡”布，佩戴珠饰。沿海女性穿印花“坎加”或黑色“布依布依”，男性穿“坎祖”长袍。"
+  ],
+  "architecture": [
+   "Swahili towns have coral-stone houses with carved doors and inner courtyards. Inland, homes range from Maasai manyattas to modern towers in Nairobi such as the KICC.",
+   "斯瓦希里城镇有带雕花门和内院的珊瑚石房屋。内陆既有马赛人的“曼亚塔”村舍，也有内罗毕的肯雅塔国际会议中心等现代高楼。"
+  ],
+  "music": [
+   "Benga guitar pop grew from Luo music in the mid-20th century. Coastal taarab, Maasai chanting and today's gengetone and gospel are also widely heard.",
+   "“本加”吉他流行乐于20世纪中叶从卢奥族音乐发展而来。沿海塔拉布、马赛人吟唱以及当代“根格通”和福音音乐也广受欢迎。"
+  ],
+  "arts": [
+   "Crafts include Kisii soapstone carving, Kamba woodwork, sisal kiondo baskets and Maasai beadwork. Kenyan writers publish in English, Swahili and languages such as Gikuyu.",
+   "手工艺包括基西皂石雕、坎巴木雕、剑麻“基翁多”编篮和马赛珠饰。肯尼亚作家以英语、斯瓦希里语和基库尤语等写作。"
+  ],
+  "lifestyle": [
+   "City life runs on matatu minibuses, mobile money and milky tea, while many families keep close ties to a rural home. Football and athletics are widely followed.",
+   "城市生活离不开“马塔图”小巴、移动支付和奶茶，许多家庭仍与乡下老家保持紧密联系。足球和田径深受欢迎。"
+  ]
+ },
+ "festivals": [
+  [
+   "Jamhuri Day",
+   "共和国日",
+   12,
+   "Parades and concerts on 12 December mark independence and the republic.",
+   "12月12日以阅兵和音乐会纪念独立和共和国成立。",
+   "Jamhuri Day"
+  ],
+  [
+   "Lamu Cultural Festival",
+   "拉穆文化节",
+   11,
+   "Donkey races, dhow races and Swahili poetry fill the old town, usually in November.",
+   "通常在11月举行，古城有赛驴、独桅帆船赛和斯瓦希里诗歌。",
+   "Lamu Cultural Festival"
+  ],
+  [
+   "Maralal Camel Derby",
+   "马拉拉尔骆驼赛",
+   8,
+   "Camel races and Samburu culture in the north, usually around August.",
+   "通常在8月前后于北部举行，有骆驼赛和桑布鲁文化活动。",
+   "Maralal"
+  ],
+  [
+   "Mashujaa Day",
+   "英雄日",
+   10,
+   "On 20 October, the nation honours those who struggled for independence.",
+   "10月20日，全国缅怀为独立奋斗的英雄。",
+   "Mashujaa Day"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Ugali",
+    "乌加利"
+   ],
+   "wiki": "Ugali",
+   "type": "dish",
+   "d": [
+    "Firm maize-flour staple eaten by hand with greens or stew.",
+    "结实的玉米粉主食，用手抓食，配青菜或炖肉。"
+   ]
+  },
+  {
+   "n": [
+    "Nyama choma",
+    "烤肉（尼亚马乔马）"
+   ],
+   "wiki": "Nyama choma",
+   "type": "dish",
+   "d": [
+    "Charcoal-roasted goat or beef shared with friends, served with kachumbari salad.",
+    "炭烤羊肉或牛肉，与朋友分享，配番茄洋葱沙拉。"
+   ]
+  },
+  {
+   "n": [
+    "Sukuma wiki",
+    "炒羽衣甘蓝"
+   ],
+   "wiki": "Sukuma wiki",
+   "type": "dish",
+   "d": [
+    "Collard greens fried with onion and tomato; the name means stretch the week.",
+    "用洋葱和番茄炒的羽衣甘蓝，名字意为“撑过这一周”。"
+   ]
+  },
+  {
+   "n": [
+    "Githeri",
+    "玉米炖豆"
+   ],
+   "wiki": "Githeri",
+   "type": "dish",
+   "d": [
+    "Maize and beans boiled together, a filling dish from central Kenya.",
+    "玉米与豆子同煮，源自肯尼亚中部的饱腹菜。"
+   ]
+  },
+  {
+   "n": [
+    "Mutura",
+    "穆图拉香肠"
+   ],
+   "wiki": "Mutura (sausage)",
+   "type": "street",
+   "d": [
+    "Grilled sausage of meat and blood sold in the evenings.",
+    "傍晚街边出售的烤肉血肠。"
+   ]
+  },
+  {
+   "n": [
+    "Smokie pasua",
+    "斯莫基香肠"
+   ],
+   "wiki": "Kenyan cuisine",
+   "type": "street",
+   "d": [
+    "Smoked sausage slit open and filled with fresh tomato and onion salad.",
+    "剖开的熏香肠，夹入新鲜番茄洋葱沙拉。"
+   ]
+  },
+  {
+   "n": [
+    "Mandazi",
+    "曼达兹炸面包"
+   ],
+   "wiki": "Mandazi",
+   "type": "sweet",
+   "d": [
+    "Fluffy fried dough, sometimes flavoured with coconut and cardamom.",
+    "蓬松的油炸面点，有时加椰子和小豆蔻调味。"
+   ]
+  },
+  {
+   "n": [
+    "Chai",
+    "肯尼亚奶茶"
+   ],
+   "wiki": "Kenyan tea culture",
+   "type": "drink",
+   "d": [
+    "Strong local black tea boiled with milk and sugar.",
+    "用本地浓红茶加牛奶和糖煮成。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Maize flour, beans, collard greens, potatoes, goat, beef, tilapia, coconut, chapati flour, tomatoes and tea.",
+  "玉米粉、豆类、羽衣甘蓝、土豆、山羊肉、牛肉、罗非鱼、椰子、面粉、番茄和茶叶。"
+ ],
+ "cuisines": [
+  "The coast cooks biryani, coconut fish and spiced pilau. Western Kenya is known for tilapia and omena from Lake Victoria, central Kenya for irio and githeri, and the north for camel milk and meat.",
+  "沿海有印度香饭、椰香鱼和香料抓饭。西部以维多利亚湖罗非鱼和小鱼“奥梅纳”著称，中部有“伊里奥”和玉米炖豆，北部则以骆驼奶和肉类为主。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Maasai Mara",
+    "马赛马拉"
+   ],
+   "wiki": "Maasai Mara",
+   "lat": -1.49,
+   "lon": 35.14,
+   "d": [
+    "Grassland reserve with big cats, visited by vast wildebeest herds around July to October.",
+    "草原保护区，有大型猫科动物，约7月至10月迎来大批角马。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Kenya",
+    "肯尼亚山"
+   ],
+   "wiki": "Mount Kenya",
+   "lat": -0.152,
+   "lon": 37.308,
+   "d": [
+    "Africa's second-highest mountain, with shrinking glaciers and giant groundsels.",
+    "非洲第二高峰，有不断退缩的冰川和巨型千里光。"
+   ]
+  },
+  {
+   "n": [
+    "Fort Jesus",
+    "耶稣堡"
+   ],
+   "wiki": "Fort Jesus",
+   "lat": -4.063,
+   "lon": 39.68,
+   "d": [
+    "Portuguese fort of the 1590s guarding Mombasa's old harbour.",
+    "16世纪90年代葡萄牙人修建的堡垒，扼守蒙巴萨旧港。"
+   ]
+  },
+  {
+   "n": [
+    "Lamu Old Town",
+    "拉穆古城"
+   ],
+   "wiki": "Lamu",
+   "lat": -2.27,
+   "lon": 40.902,
+   "d": [
+    "Well-preserved Swahili town where donkeys carry goods through narrow lanes.",
+    "保存完好的斯瓦希里古镇，驴子在窄巷中运货。"
+   ]
+  },
+  {
+   "n": [
+    "Hell's Gate National Park",
+    "地狱门国家公园"
+   ],
+   "wiki": "Hell's Gate National Park",
+   "lat": -0.91,
+   "lon": 36.32,
+   "d": [
+    "Cliffs, gorges and steam vents that visitors can explore by bicycle.",
+    "有悬崖、峡谷和蒸汽口，游客可骑自行车游览。"
+   ]
+  },
+  {
+   "n": [
+    "Nairobi National Park",
+    "内罗毕国家公园"
+   ],
+   "wiki": "Nairobi National Park",
+   "lat": -1.373,
+   "lon": 36.859,
+   "d": [
+    "Lions, rhinos and giraffes roam within sight of the city skyline.",
+    "狮子、犀牛和长颈鹿就在城市天际线下漫步。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Ruins of Gedi",
+    "盖迪遗址"
+   ],
+   "wiki": "Ruins of Gedi",
+   "lat": -3.31,
+   "lon": 40.017,
+   "d": [
+    "Abandoned Swahili town hidden in coastal forest near Watamu.",
+    "隐藏在瓦塔穆附近海岸森林中的废弃斯瓦希里古城。"
+   ]
+  },
+  {
+   "n": [
+    "Kakamega Forest",
+    "卡卡梅加森林"
+   ],
+   "wiki": "Kakamega Forest",
+   "lat": 0.29,
+   "lon": 34.86,
+   "d": [
+    "Rainforest in the west with colourful turacos, monkeys and butterflies.",
+    "西部雨林，有羽色艳丽的蕉鹃、猴子和蝴蝶。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Turkana",
+    "图尔卡纳湖"
+   ],
+   "wiki": "Lake Turkana",
+   "lat": 3.6,
+   "lon": 36.05,
+   "d": [
+    "Huge jade-coloured desert lake with volcanic islands and fossil sites.",
+    "广阔的碧色沙漠湖，有火山岛和化石遗址。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "July to October is dry and best for the migration. January and February are also good, while April and May bring the heaviest rain.",
+   "7月至10月干燥，最适合观看大迁徙。1月和2月也不错，4月和5月雨水最多。"
+  ],
+  "transport": [
+   "Nairobi and Mombasa have international airports, and the SGR railway links them in about five hours. Safari vehicles and small planes reach the parks. Check official advice about areas near the Somali border.",
+   "内罗毕和蒙巴萨有国际机场，标轨铁路约五小时连接两地。可乘越野车或小型飞机前往公园。索马里边境附近地区请查看官方旅行建议。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Nairobi: national park, museum and giraffe centre",
+    "内罗毕：国家公园、博物馆和长颈鹿中心"
+   ],
+   [
+    "3-5",
+    "Maasai Mara safari",
+    "马赛马拉野生动物之旅"
+   ],
+   [
+    "6-7",
+    "Lakes Nakuru and Naivasha, Hell's Gate",
+    "纳库鲁湖、奈瓦沙湖与地狱门"
+   ],
+   [
+    "8-9",
+    "Amboseli elephants with views of Kilimanjaro",
+    "安博塞利象群与乞力马扎罗山景"
+   ],
+   [
+    "10-12",
+    "Mombasa, Diani or Lamu on the coast",
+    "沿海的蒙巴萨、迪亚尼或拉穆"
+   ]
+  ],
+  "budget": [
+   45,
+   150,
+   400
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Lion",
+    "狮子"
+   ],
+   "wiki": "Lion",
+   "d": [
+    "Prides are often seen in the Maasai Mara and Tsavo.",
+    "在马赛马拉和察沃常可见到狮群。"
+   ]
+  },
+  {
+   "n": [
+    "African bush elephant",
+    "非洲草原象"
+   ],
+   "wiki": "African bush elephant",
+   "d": [
+    "Large herds gather in Amboseli and red-dusted ones in Tsavo.",
+    "安博塞利象群众多，察沃的大象则披着红土。"
+   ]
+  },
+  {
+   "n": [
+    "Grévy's zebra",
+    "细纹斑马"
+   ],
+   "wiki": "Grévy's zebra",
+   "d": [
+    "Endangered narrow-striped zebra, with most of the world's population in northern Kenya.",
+    "濒危的细条纹斑马，世界上大部分生活在肯尼亚北部。"
+   ]
+  },
+  {
+   "n": [
+    "Black rhinoceros",
+    "黑犀"
+   ],
+   "wiki": "Black rhinoceros",
+   "d": [
+    "Protected in guarded sanctuaries such as Lake Nakuru, Ol Pejeta and Nairobi.",
+    "在纳库鲁湖、奥尔佩杰塔和内罗毕等地受到严密保护。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Amboseli National Park",
+    "安博塞利国家公园"
+   ],
+   "wiki": "Amboseli National Park",
+   "lat": -2.65,
+   "lon": 37.26,
+   "d": [
+    "Swamps and plains famous for elephants beneath Kilimanjaro.",
+    "沼泽与平原，以乞力马扎罗山下的象群闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Tsavo East National Park",
+    "东察沃国家公园"
+   ],
+   "wiki": "Tsavo East National Park",
+   "lat": -2.78,
+   "lon": 38.77,
+   "d": [
+    "Vast dry savanna crossed by the Galana River.",
+    "加拉纳河流经的广袤干旱草原。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Nakuru National Park",
+    "纳库鲁湖国家公园"
+   ],
+   "wiki": "Lake Nakuru National Park",
+   "lat": -0.37,
+   "lon": 36.08,
+   "d": [
+    "Soda lake park with rhinos, birds and at times flamingos.",
+    "碱湖公园，有犀牛、鸟类，有时可见火烈鸟。"
+   ]
+  },
+  {
+   "n": [
+    "Samburu National Reserve",
+    "桑布鲁国家保护区"
+   ],
+   "wiki": "Samburu National Reserve",
+   "lat": 0.6,
+   "lon": 37.53,
+   "d": [
+    "Dry northern reserve with reticulated giraffe, gerenuk and Grévy's zebra.",
+    "北部干旱保护区，有网纹长颈鹿、长颈羚和细纹斑马。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Coral reefs, mangroves, savanna, soda lakes, montane forest and desert all occur within the country.",
+   "境内有珊瑚礁、红树林、稀树草原、碱湖、山地森林和沙漠。"
+  ],
+  "challenges": [
+   "Droughts and floods are becoming harder on farmers and herders. Rising Rift Valley lakes, forest loss, poaching and blocked wildlife routes are further concerns. Kenya banned most plastic carrier bags in 2017.",
+   "旱涝对农牧民的冲击日益加重。裂谷湖水上涨、森林丧失、盗猎和野生动物通道受阻也令人担忧。肯尼亚于2017年禁止使用多数塑料袋。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Jomo Kenyatta",
+    "乔莫·肯雅塔"
+   ],
+   "wiki": "Jomo Kenyatta",
+   "cat": "leader",
+   "life": "c. 1897-1978",
+   "d": [
+    "Independence leader and first president, also author of Facing Mount Kenya.",
+    "独立运动领袖、首任总统，著有《面向肯尼亚山》。"
+   ]
+  },
+  {
+   "n": [
+    "Dedan Kimathi",
+    "德丹·基马蒂"
+   ],
+   "wiki": "Dedan Kimathi",
+   "cat": "leader",
+   "life": "1920-1957",
+   "d": [
+    "Mau Mau field commander executed by the colonial government.",
+    "茅茅起义战地指挥官，被殖民政府处决。"
+   ]
+  },
+  {
+   "n": [
+    "Wangari Maathai",
+    "旺加里·马塔伊"
+   ],
+   "wiki": "Wangari Maathai",
+   "cat": "science",
+   "life": "1940-2011",
+   "d": [
+    "Founder of the Green Belt Movement and the first African woman to win the Nobel Peace Prize, in 2004.",
+    "“绿带运动”创始人，2004年成为首位获诺贝尔和平奖的非洲女性。"
+   ]
+  },
+  {
+   "n": [
+    "Richard Leakey",
+    "理查德·利基"
+   ],
+   "wiki": "Richard Leakey",
+   "cat": "science",
+   "life": "1944-2022",
+   "d": [
+    "Palaeoanthropologist and conservationist whose teams made key fossil finds at Lake Turkana.",
+    "古人类学家、自然保护者，其团队在图尔卡纳湖发现重要化石。"
+   ]
+  },
+  {
+   "n": [
+    "Thomas Odhiambo",
+    "托马斯·奥迪安博"
+   ],
+   "wiki": "Thomas R. Odhiambo",
+   "cat": "science",
+   "life": "1931-2003",
+   "d": [
+    "Entomologist who founded the insect research centre icipe in Nairobi.",
+    "昆虫学家，在内罗毕创办国际昆虫生理生态研究中心。"
+   ]
+  },
+  {
+   "n": [
+    "Ngũgĩ wa Thiong'o",
+    "恩古吉·瓦·提安哥"
+   ],
+   "wiki": "Ngũgĩ wa Thiong'o",
+   "cat": "arts",
+   "life": "1938-2025",
+   "d": [
+    "Novelist and playwright who championed writing in African languages.",
+    "小说家、剧作家，倡导以非洲语言写作。"
+   ]
+  },
+  {
+   "n": [
+    "Lupita Nyong'o",
+    "露皮塔·尼永奥"
+   ],
+   "wiki": "Lupita Nyong'o",
+   "cat": "arts",
+   "life": "b. 1983",
+   "d": [
+    "Kenyan-Mexican actor who won an Academy Award for 12 Years a Slave.",
+    "肯尼亚与墨西哥双重国籍演员，凭《为奴十二年》获奥斯卡奖。"
+   ]
+  },
+  {
+   "n": [
+    "Kipchoge Keino",
+    "基普乔格·凯诺"
+   ],
+   "wiki": "Kip Keino",
+   "cat": "sport",
+   "life": "b. 1940",
+   "d": [
+    "Double Olympic champion who helped launch Kenya's running tradition.",
+    "两届奥运冠军，开启了肯尼亚的长跑传统。"
+   ]
+  },
+  {
+   "n": [
+    "Eliud Kipchoge",
+    "埃鲁德·基普乔格"
+   ],
+   "wiki": "Eliud Kipchoge",
+   "cat": "sport",
+   "life": "b. 1984",
+   "d": [
+    "Twice Olympic marathon champion who ran the distance in under two hours in a special 2019 event.",
+    "两届奥运马拉松冠军，2019年在特别挑战中跑进两小时。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "从沿海热带气候到内陆干旱气候不等",
+  "terrain": "低平原升至被东非大裂谷分割的中部高原；西部为肥沃高原",
+  "resources": "石灰石、纯碱、盐、宝石、萤石、锌、硅藻土、石膏、野生动物、水力",
+  "hazards": "反复干旱；雨季洪水。火山活动：火山活动有限；巴里尔火山（1,032米）最近一次喷发于1921年；南岛是另一座历史上活动过的火山",
+  "ethnic": "基库尤族17.1%，卢希亚族14.3%，卡伦金族13.4%，卢奥族10.7%，坎巴族9.8%，索马里族5.8%，基西族5.7%，米吉肯达族5.2%，梅鲁族4.2%，马赛族2.5%，图尔卡纳族2.1%，非肯尼亚人1%，其他8.2%（2019年估计）",
+  "languages": "英语（官方）、斯瓦希里语（官方），众多本土语言",
+  "religions": "基督教85.5%（新教33.4%，天主教20.6%，福音派20.4%，非洲独立教会7%，其他基督教4.1%），伊斯兰教10.9%，其他1.8%，无宗教1.6%，不知道/未回答0.2%（2019年估计）",
+  "govType": "总统制共和国",
+  "independence": "1963年12月12日（脱离英国）",
+  "holiday": "共和国日（独立日），12月12日（1963年）",
+  "symbols": "狮子",
+  "colors": "黑、红、绿、白",
+  "industries": "农业、运输、服务业、制造业、建筑业、电信、旅游、零售",
+  "agri": "甘蔗、牛奶、玉米、香蕉、茶叶、土豆、木薯、卷心菜、骆驼奶、芒果/番石榴（2023年）",
+  "expGoods": "茶叶、鲜切花、服装、黄金、热带水果（2023年）",
+  "impGoods": "成品油、棕榈油、小麦、塑料、服装（2023年）",
+  "expPartners": "乌干达10%、美国10%、阿联酋8%、荷兰8%、巴基斯坦6%（2023年）",
+  "impPartners": "中国22%、阿联酋14%、印度10%、沙特阿拉伯5%、马来西亚4%（2023年）",
+  "envIssues": "城市和工业废物以及农药化肥使用造成的水污染；洪水；维多利亚湖水葫芦泛滥；森林砍伐；水土流失；荒漠化；偷猎",
+  "overview": "快速增长，撒哈拉以南非洲第三大经济体；农业强劲，服务业和旅游业兴起；国际货币基金组织方案应对经常账户和偿债挑战；亲商政策促进基础设施投资、数字创新和公私合作；易受气候变化引发的干旱影响",
+  "highest": "肯尼亚山 5,199米",
+  "lowest": "印度洋 0米"
+ },
+ "unescoZh": {
+  "801": "图尔卡纳湖国家公园",
+  "800": "肯尼亚山国家公园及自然森林",
+  "1055": "拉穆古镇",
+  "1231": "米吉肯达圣林",
+  "1295": "蒙巴萨的耶稣堡",
+  "1060": "肯尼亚东非大裂谷的湖泊系统",
+  "1450": "西穆里奇定居点考古遗址",
+  "1720": "盖迪古镇和考古遗址"
+ },
+ "video": {
+  "id": "G27kzEBYOgo",
+  "title": "Kenya: A Breathtaking Journey Across Land, People & Wildlife"
+ }
+}

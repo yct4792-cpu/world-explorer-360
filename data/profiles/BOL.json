@@ -1,0 +1,648 @@
+{
+ "iso3": "BOL",
+ "video": {
+  "id": "HEnJDFHKCAI",
+  "title": "Bolivia by Train: Through the Heart of the Andes"
+ },
+ "history": [
+  [
+   "c. 500-1000",
+   "Tiwanaku at its height",
+   "蒂瓦纳科鼎盛",
+   "A city near Lake Titicaca became the centre of a wide Andean culture, known for precise stonework and raised-field farming.",
+   "的的喀喀湖附近的城市成为影响广泛的安第斯文化中心，以精密石工和高垄田农业闻名。"
+  ],
+  [
+   "15th century",
+   "Inca rule",
+   "印加统治",
+   "The Inca Empire took over the Aymara kingdoms of the Altiplano and made the region its Collasuyu quarter.",
+   "印加帝国征服高原上的艾马拉诸王国，将该地区划为其“科利亚苏尤”部分。"
+  ],
+  [
+   "1545",
+   "Silver at Potosí",
+   "波托西银矿",
+   "The Spanish began mining Cerro Rico, whose silver flowed worldwide. Indigenous forced labour under the mita system cost many lives.",
+   "西班牙人开始开采里科山，白银流向世界各地。“米塔”强制劳役制度使大量原住民丧生。"
+  ],
+  [
+   "1809",
+   "Cries for liberty",
+   "争取自由的呼声",
+   "Uprisings in Chuquisaca (now Sucre) and La Paz were among the first in Spanish South America.",
+   "丘基萨卡（今苏克雷）和拉巴斯爆发起义，是西属南美最早的起义之一。"
+  ],
+  [
+   "1825",
+   "Independence",
+   "独立",
+   "The new republic was declared on 6 August and named after Simón Bolívar.",
+   "新共和国于8月6日宣告成立，并以西蒙·玻利瓦尔的名字命名。"
+  ],
+  [
+   "1879-1884",
+   "War of the Pacific",
+   "太平洋战争",
+   "Allied with Peru, Bolivia fought Chile and lost its Pacific coast, a loss it still raises diplomatically.",
+   "玻利维亚与秘鲁结盟同智利作战，失去太平洋沿岸领土，至今仍在外交上提出此问题。"
+  ],
+  [
+   "1932-1935",
+   "Chaco War",
+   "查科战争",
+   "Bolivia and Paraguay fought over the Gran Chaco with heavy losses. Paraguay kept most of the disputed land.",
+   "玻利维亚与巴拉圭争夺大查科地区，双方伤亡惨重，争议土地大部分归巴拉圭。"
+  ],
+  [
+   "1952",
+   "National Revolution",
+   "民族革命",
+   "The revolution brought universal suffrage, land reform and nationalisation of the largest tin mines.",
+   "革命带来普选权、土地改革以及最大锡矿的国有化。"
+  ],
+  [
+   "2005-2009",
+   "Plurinational State",
+   "多民族国",
+   "Evo Morales won the 2005 election as the first Indigenous president, and a new constitution in 2009 renamed the country the Plurinational State of Bolivia.",
+   "埃沃·莫拉莱斯在2005年大选中获胜，成为首位原住民总统；2009年新宪法将国名改为“多民族玻利维亚国”。"
+  ],
+  [
+   "2019-2025",
+   "Crisis and change",
+   "危机与更替",
+   "A disputed election in 2019 led to unrest and Morales's resignation. In 2025 a presidential run-off, the first in the country's history, ended nearly two decades of dominance by his former party.",
+   "2019年有争议的选举引发动荡，莫拉莱斯辞职。2025年举行了该国首次总统决选，结束了其原所属政党近二十年的主导地位。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Carnival of Oruro",
+   "奥鲁罗狂欢节",
+   2,
+   "Tens of thousands of dancers and musicians honour the Virgin of Socavón and Andean beliefs; recognised by UNESCO.",
+   "数万名舞者和乐手向索卡翁圣母及安第斯信仰致敬，已列入联合国教科文组织非物质文化遗产。",
+   "Carnival of Oruro"
+  ],
+  [
+   "Alasitas",
+   "阿拉西塔节",
+   1,
+   "People in La Paz buy miniature versions of what they hope for and offer them to Ekeko, god of plenty.",
+   "拉巴斯人购买心愿之物的微缩模型，献给丰饶之神埃克科。",
+   "Alasitas"
+  ],
+  [
+   "Aymara New Year",
+   "艾马拉新年",
+   6,
+   "At the winter solstice on 21 June people greet the first sunrise at Tiwanaku.",
+   "6月21日冬至，人们在蒂瓦纳科迎接第一缕阳光。",
+   "Willkakuti"
+  ],
+  [
+   "Fiesta del Gran Poder",
+   "大能耶稣节",
+   6,
+   "A huge dance parade fills La Paz around late May or June.",
+   "约在5月底或6月，盛大的舞蹈游行遍布拉巴斯街头。",
+   "Fiesta del Gran Poder"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Salteña",
+    "萨尔特尼亚肉饼"
+   ],
+   "wiki": "Salteña",
+   "type": "street",
+   "d": [
+    "A baked pastry with a juicy, slightly sweet and spicy meat filling, eaten mid-morning.",
+    "烤制馅饼，内馅多汁、微甜带辣，多在上午食用。"
+   ]
+  },
+  {
+   "n": [
+    "Anticucho",
+    "烤牛心串"
+   ],
+   "wiki": "Anticucho",
+   "type": "street",
+   "d": [
+    "Skewers of beef heart grilled at night stalls with potatoes and peanut sauce.",
+    "夜市炭烤牛心串，配土豆和花生酱。"
+   ]
+  },
+  {
+   "n": [
+    "Silpancho",
+    "西尔潘乔"
+   ],
+   "wiki": "Silpancho",
+   "type": "dish",
+   "d": [
+    "A Cochabamba plate of rice, potatoes, thin breaded beef, fried egg and salsa.",
+    "科恰班巴名菜，米饭和土豆上铺薄炸牛排、煎蛋和莎莎酱。"
+   ]
+  },
+  {
+   "n": [
+    "Sopa de maní",
+    "花生汤"
+   ],
+   "wiki": "Peanut soup",
+   "type": "dish",
+   "d": [
+    "A creamy soup of ground peanuts with meat, vegetables and crisp potatoes.",
+    "用花生磨浆煮成的浓汤，加肉、蔬菜和脆薯条。"
+   ]
+  },
+  {
+   "n": [
+    "Chuño",
+    "冻干土豆"
+   ],
+   "wiki": "Chuño",
+   "type": "dish",
+   "d": [
+    "Potatoes freeze-dried by frost and sun, an Andean way of storing food for years.",
+    "借助霜冻和日晒制成的脱水土豆，是安第斯人长期保存食物的方法。"
+   ]
+  },
+  {
+   "n": [
+    "Api",
+    "紫玉米热饮"
+   ],
+   "wiki": "Api (drink)",
+   "type": "drink",
+   "d": [
+    "A hot spiced drink of purple maize, often served with fried pastries.",
+    "以紫玉米加香料煮成的热饮，常配油炸面饼。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Salar de Uyuni",
+    "乌尤尼盐沼"
+   ],
+   "wiki": "Salar de Uyuni",
+   "lat": -20.13,
+   "lon": -67.49,
+   "d": [
+    "The world's largest salt flat, a dazzling mirror when covered by thin rainwater.",
+    "世界最大的盐沼，覆上薄薄雨水时宛如一面巨镜。"
+   ]
+  },
+  {
+   "n": [
+    "Tiwanaku",
+    "蒂瓦纳科"
+   ],
+   "wiki": "Tiwanaku",
+   "lat": -16.555,
+   "lon": -68.673,
+   "d": [
+    "Monumental ruins with the famous Gate of the Sun.",
+    "宏伟遗址，以太阳门闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Cerro Rico and Potosí",
+    "里科山与波托西"
+   ],
+   "wiki": "Potosí",
+   "lat": -19.589,
+   "lon": -65.753,
+   "d": [
+    "A colonial silver city beneath the mountain that financed an empire.",
+    "殖民时期的银城，坐落在曾为帝国提供财富的矿山之下。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Titicaca and Copacabana",
+    "的的喀喀湖与科帕卡巴纳"
+   ],
+   "wiki": "Copacabana, Bolivia",
+   "lat": -16.166,
+   "lon": -69.086,
+   "d": [
+    "A pilgrimage town on the high lake, with boats to the Isla del Sol.",
+    "高原湖畔的朝圣小镇，可乘船前往太阳岛。"
+   ]
+  },
+  {
+   "n": [
+    "Sucre",
+    "苏克雷"
+   ],
+   "wiki": "Sucre",
+   "lat": -19.043,
+   "lon": -65.259,
+   "d": [
+    "The whitewashed constitutional capital, where independence was signed.",
+    "白色的宪法首都，独立文件在此签署。"
+   ]
+  },
+  {
+   "n": [
+    "Mi Teleférico, La Paz",
+    "拉巴斯空中缆车"
+   ],
+   "wiki": "Mi Teleférico",
+   "lat": -16.5,
+   "lon": -68.14,
+   "d": [
+    "An urban cable-car network with sweeping views of La Paz and El Alto.",
+    "城市缆车网络，可俯瞰拉巴斯和埃尔阿尔托全景。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Samaipata",
+    "萨迈帕塔"
+   ],
+   "wiki": "El Fuerte de Samaipata",
+   "lat": -18.178,
+   "lon": -63.819,
+   "d": [
+    "A huge carved rock with pre-Columbian ceremonial channels and figures.",
+    "巨大的雕刻岩体，刻有前哥伦布时期的祭祀水槽和图案。"
+   ]
+  },
+  {
+   "n": [
+    "Jesuit Missions of Chiquitos",
+    "奇基托斯耶稣会传教区"
+   ],
+   "wiki": "Jesuit Missions of Chiquitos",
+   "lat": -16.27,
+   "lon": -62.5,
+   "d": [
+    "Living mission towns with restored wooden churches and baroque music.",
+    "至今仍有人居住的传教村镇，有修复的木构教堂和巴洛克音乐。"
+   ]
+  },
+  {
+   "n": [
+    "Toro Toro",
+    "托罗托罗"
+   ],
+   "wiki": "Torotoro National Park",
+   "lat": -18.13,
+   "lon": -65.76,
+   "d": [
+    "Dinosaur footprints, canyons and caves in the Potosí highlands.",
+    "波托西高地上的恐龙足迹、峡谷和洞穴。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Madidi National Park",
+    "马迪迪国家公园"
+   ],
+   "wiki": "Madidi National Park",
+   "lat": -13.8,
+   "lon": -68.6,
+   "d": [
+    "Reaches from Andean peaks to Amazon jungle and is among the most biodiverse places on Earth.",
+    "从安第斯山峰延伸到亚马孙丛林，是地球上生物多样性最丰富的地区之一。"
+   ]
+  },
+  {
+   "n": [
+    "Noel Kempff Mercado National Park",
+    "诺尔·肯普夫·梅卡多国家公园"
+   ],
+   "wiki": "Noel Kempff Mercado National Park",
+   "lat": -14.27,
+   "lon": -60.87,
+   "d": [
+    "Remote plateau, waterfalls and forest on the Brazilian border.",
+    "位于巴西边境的偏远高原、瀑布和森林。"
+   ]
+  },
+  {
+   "n": [
+    "Eduardo Avaroa Reserve",
+    "爱德华多·阿瓦罗亚保护区"
+   ],
+   "wiki": "Eduardo Avaroa Andean Fauna National Reserve",
+   "lat": -22.4,
+   "lon": -67.6,
+   "d": [
+    "High desert with coloured lagoons, geysers and flamingos.",
+    "高海拔荒漠，有彩色湖泊、间歇泉和红鹳。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Llama",
+    "美洲驼"
+   ],
+   "wiki": "Llama",
+   "d": [
+    "Domesticated in the Andes thousands of years ago for wool, meat and transport.",
+    "数千年前在安第斯山区驯化，用于取毛、食肉和运输。"
+   ]
+  },
+  {
+   "n": [
+    "Andean condor",
+    "安第斯神鹫"
+   ],
+   "wiki": "Andean condor",
+   "d": [
+    "The national bird, seen soaring over high valleys.",
+    "国鸟，常翱翔于高山峡谷上空。"
+   ]
+  },
+  {
+   "n": [
+    "James's flamingo",
+    "秘鲁红鹳"
+   ],
+   "wiki": "James's flamingo",
+   "d": [
+    "Feeds in the salty lagoons of the south-western highlands.",
+    "在西南高原的咸水湖中觅食。"
+   ]
+  },
+  {
+   "n": [
+    "Jaguar",
+    "美洲豹"
+   ],
+   "wiki": "Jaguar",
+   "d": [
+    "Lives in the Amazon, Pantanal and Chaco lowlands.",
+    "栖息于亚马孙、潘塔纳尔和查科低地。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Túpac Katari",
+    "图帕克·卡塔里"
+   ],
+   "wiki": "Túpac Katari",
+   "cat": "leader",
+   "life": "c. 1750-1781",
+   "d": [
+    "Aymara leader of a rebellion that besieged La Paz in 1781.",
+    "艾马拉领袖，1781年领导起义围攻拉巴斯。"
+   ]
+  },
+  {
+   "n": [
+    "Bartolina Sisa",
+    "巴托丽娜·西萨"
+   ],
+   "wiki": "Bartolina Sisa",
+   "cat": "leader",
+   "life": "c. 1750-1782",
+   "d": [
+    "Aymara commander who fought beside Túpac Katari; her death is marked by the Day of Indigenous Women.",
+    "与图帕克·卡塔里并肩作战的艾马拉女指挥官，国际原住民妇女日即纪念其遇难之日。"
+   ]
+  },
+  {
+   "n": [
+    "Juana Azurduy",
+    "胡安娜·阿苏尔杜伊"
+   ],
+   "wiki": "Juana Azurduy de Padilla",
+   "cat": "leader",
+   "life": "1780-1862",
+   "d": [
+    "Guerrilla leader in the wars of independence.",
+    "独立战争中的游击队领袖。"
+   ]
+  },
+  {
+   "n": [
+    "Víctor Paz Estenssoro",
+    "维克托·帕斯·埃斯登索罗"
+   ],
+   "wiki": "Víctor Paz Estenssoro",
+   "cat": "leader",
+   "life": "1907-2001",
+   "d": [
+    "President who led the reforms after the 1952 revolution.",
+    "1952年革命后主持改革的总统。"
+   ]
+  },
+  {
+   "n": [
+    "Alcides Arguedas",
+    "阿尔西德斯·阿格达斯"
+   ],
+   "wiki": "Alcides Arguedas",
+   "cat": "arts",
+   "life": "1879-1946",
+   "d": [
+    "Writer whose novel Raza de bronce portrayed Indigenous life.",
+    "作家，小说《青铜种族》描写原住民生活。"
+   ]
+  },
+  {
+   "n": [
+    "Cecilio Guzmán de Rojas",
+    "塞西利奥·古斯曼·德罗哈斯"
+   ],
+   "wiki": "Cecilio Guzmán de Rojas",
+   "cat": "arts",
+   "life": "1899-1950",
+   "d": [
+    "Painter who led the Indigenist movement in Bolivian art.",
+    "画家，玻利维亚原住民主义艺术运动的代表。"
+   ]
+  },
+  {
+   "n": [
+    "Domitila Chúngara",
+    "多米蒂拉·琼加拉"
+   ],
+   "wiki": "Domitila Barrios de Chúngara",
+   "cat": "other",
+   "life": "1937-2012",
+   "d": [
+    "Miners' activist whose testimony Let Me Speak! was read worldwide.",
+    "矿工运动活动家，其口述著作《让我说话！》广受国际关注。"
+   ]
+  },
+  {
+   "n": [
+    "Marco Etcheverry",
+    "马尔科·埃切维里"
+   ],
+   "wiki": "Marco Etcheverry",
+   "cat": "sport",
+   "life": "b. 1970",
+   "d": [
+    "Midfielder who helped take Bolivia to the 1994 World Cup.",
+    "中场球员，协助玻利维亚打入1994年世界杯。"
+   ]
+  }
+ ],
+ "intro": [
+  "Landlocked Bolivia climbs from Amazon rainforest to the Altiplano, one of the highest inhabited plateaus on Earth. Officially a plurinational state, it recognises 36 Indigenous languages beside Spanish, and Quechua and Aymara traditions shape daily life. Salt flats, silver-mining cities, ancient Tiwanaku and vivid carnivals draw visitors, while large lithium deposits attract worldwide interest.",
+  "内陆国玻利维亚从亚马孙雨林一路攀升至高原，后者是地球上有人居住的最高高原之一。它的正式国名为“多民族国”，除西班牙语外承认36种原住民语言，克丘亚和艾马拉传统影响着日常生活。盐沼、银矿古城、古老的蒂瓦纳科和缤纷的狂欢节吸引着游客，丰富的锂矿也受到全球关注。"
+ ],
+ "politics": {
+  "system": [
+   "A presidential republic with a president elected for five years, with a second round if no one wins clearly. The Plurinational Legislative Assembly has a Chamber of Deputies and a Senate. Senior judges are chosen by popular vote, and some Indigenous areas govern themselves.",
+   "总统制共和国，总统任期五年，若无人明显胜出则举行第二轮投票。多民族立法大会由众议院和参议院组成。高级法官由民众投票选出，部分原住民地区实行自治。"
+  ],
+  "relations": [
+   "A member of the UN, OAS, Andean Community and Mercosur. Its long-standing wish for sovereign access to the sea affects ties with Chile; the International Court of Justice ruled in 2018 that Chile was not obliged to negotiate it.",
+   "联合国、美洲国家组织、安第斯共同体和南方共同市场成员。其长期争取主权出海口的愿望影响与智利的关系；2018年国际法院裁定智利没有就此谈判的义务。"
+  ],
+  "challenges": [
+   "Falling gas exports, shortages of dollars and fuel, and regional divides between the highlands and Santa Cruz are major concerns. How to develop lithium and protect Indigenous lands is debated.",
+   "天然气出口下降、美元和燃料短缺，以及高原地区与圣克鲁斯之间的地区分歧是主要问题。如何开发锂矿并保护原住民土地也存在争论。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Politeness matters: greet people before asking anything, and ask before taking photographs. Offerings to Pachamama, Mother Earth, are common, such as pouring a little drink on the ground.",
+   "重视礼貌：开口询问前先打招呼，拍照前先征得同意。向大地母亲帕查妈妈献祭十分常见，例如将少许酒水洒在地上。"
+  ],
+  "education": [
+   "Schooling is free and compulsory through secondary level, and lessons include Indigenous languages. Rural schools often have fewer resources.",
+   "基础教育至中学阶段免费且义务，课程包括原住民语言。农村学校的资源往往较少。"
+  ],
+  "health": [
+   "A universal public scheme set up in 2019 offers free basic care, beside social insurance and private clinics. Traditional medicine is recognised; remote areas remain short of services.",
+   "2019年建立的全民公共医疗计划提供免费基本医疗，另有社会保险和私立诊所。传统医学获得承认，偏远地区医疗仍显不足。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Many Aymara and Quechua women wear the pollera, a wide pleated skirt, with a shawl and often a bowler hat. Bright aguayo cloths are used to carry goods and babies.",
+   "许多艾马拉和克丘亚妇女穿百褶大摆裙“波列拉”，配披肩，常戴圆顶礼帽。色彩鲜艳的“阿瓜约”织布用来背物品和婴儿。"
+  ],
+  "architecture": [
+   "Highlights include the stone gates of Tiwanaku, baroque churches in Potosí and Sucre, wooden Jesuit mission churches in Chiquitos and the colourful modern cholets of El Alto.",
+   "代表建筑有蒂瓦纳科石门、波托西和苏克雷的巴洛克教堂、奇基托斯的木构耶稣会教堂，以及埃尔阿尔托色彩绚丽的现代“乔莱”楼房。"
+  ],
+  "music": [
+   "Panpipes, the quena flute and the small charango guitar define Andean music. Dances such as the diablada, morenada and caporales fill the streets at festivals.",
+   "排箫、盖那笛和小型吉他恰兰戈是安第斯音乐的标志。节日里，恶魔舞、莫雷纳达舞和卡波拉莱斯舞遍布街头。"
+  ],
+  "arts": [
+   "Handweaving is highly prized, especially the textiles of Jalq'a and Tarabuco. Mask-making, silverwork and painting are also strong.",
+   "手工织造备受推崇，哈尔卡和塔拉布科的纺织品尤为著名。面具制作、银器和绘画也很出色。"
+  ],
+  "lifestyle": [
+   "Open-air markets and small family businesses are at the centre of city life, and La Paz uses a cable-car network as public transport. In the countryside, farming and llama herding follow the seasons.",
+   "露天市场和小型家庭生意是城市生活的核心，拉巴斯以空中缆车网络作为公共交通。乡村则依季节耕作、放牧美洲驼。"
+  ]
+ },
+ "ingredients": [
+  "Potatoes in hundreds of varieties, quinoa, maize, chuño, peanuts, beef, llama meat, yuca, plantain, trout and locoto chillies.",
+  "数百种土豆、藜麦、玉米、冻干土豆、花生、牛肉、美洲驼肉、木薯、大蕉、鳟鱼和洛科托辣椒。"
+ ],
+ "cuisines": [
+  "Highland food is hearty, with potatoes, soups and llama. Cochabamba in the valleys is known for generous meat plates, and the eastern lowlands use rice, yuca, plantain, beef and river fish.",
+  "高原菜肴厚实，以土豆、汤和美洲驼肉为主。谷地的科恰班巴以分量十足的肉菜闻名，东部低地则多用米饭、木薯、大蕉、牛肉和河鱼。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Altitude creates great variety: puna grassland, cloud forest in the Yungas, Amazon rainforest, Chiquitano dry forest, Chaco scrub and part of the Pantanal wetland.",
+   "海拔差异造就多样生境：高寒草原、永加斯云雾林、亚马孙雨林、奇基塔诺旱生林、查科灌丛以及部分潘塔纳尔湿地。"
+  ],
+  "challenges": [
+   "Forest fires and clearing for farms and cattle are severe in the east. Glaciers are shrinking, Lake Poopó has largely dried up, and mining pollutes rivers.",
+   "东部为农牧业而毁林和森林火灾十分严重。冰川退缩，波波湖基本干涸，采矿污染河流。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "May to October is dry and best for travel, with cold nights in the highlands. January to March brings rain and the mirror effect at Uyuni, but roads can close.",
+   "5月至10月为旱季，最适合旅行，但高原夜间寒冷。1月至3月多雨，乌尤尼会出现镜面景观，但道路可能中断。"
+  ],
+  "transport": [
+   "Main airports are Santa Cruz (Viru Viru) and El Alto near La Paz. Buses are cheap and reach most towns; domestic flights save time, and road blockades sometimes disrupt travel.",
+   "主要机场为圣克鲁斯的维鲁维鲁机场和拉巴斯附近的埃尔阿尔托机场。巴士便宜且覆盖大多数城镇，国内航班更省时，道路封锁有时会影响行程。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "La Paz: acclimatise, cable cars, markets and Tiwanaku",
+    "拉巴斯：适应高原，乘缆车、逛市场、游蒂瓦纳科"
+   ],
+   [
+    "4-5",
+    "Copacabana and Isla del Sol",
+    "科帕卡巴纳与太阳岛"
+   ],
+   [
+    "6-8",
+    "Salar de Uyuni and coloured lagoons",
+    "乌尤尼盐沼与彩色湖泊"
+   ],
+   [
+    "9-10",
+    "Potosí",
+    "波托西"
+   ],
+   [
+    "11-12",
+    "Sucre and Tarabuco weaving villages",
+    "苏克雷与塔拉布科织造村落"
+   ]
+  ],
+  "budget": [
+   30,
+   75,
+   170
+  ]
+ },
+ "zh": {
+  "climate": "随海拔变化；从湿热的热带气候到寒冷半干旱气候",
+  "terrain": "崎岖的安第斯山脉及高原（阿尔蒂普拉诺高原）、丘陵、亚马孙盆地低地平原",
+  "highest": "萨哈马峰 6,542米",
+  "lowest": "巴拉圭河 90米",
+  "resources": "锂、锡、天然气、石油、锌、钨、锑、银、铁、铅、金、木材、水电",
+  "hazards": "东北部洪水（3月至4月）。火山活动：与智利交界的安第斯山脉有火山活动；该地区历史上活跃的火山有伊鲁普图恩库（5,163米，最近一次喷发为1995年）和奥尔卡-帕鲁马火山群（5,762米至5,167米）",
+  "ethnic": "梅斯蒂索人（白人与原住民混血）68%，原住民20%，白人5%，乔洛人2%，非洲裔1%，其他1%，未说明3%；44%属其他原住民群体，以克丘亚人或艾马拉人为主（2009年估计）",
+  "languages": "西班牙语（官方）68.1%，克丘亚语（官方）17.2%，艾马拉语（官方）10.5%，瓜拉尼语（官方）0.6%，其他1.5%，未说明2.1%；注：西班牙语和所有原住民语言均为官方语言（2012年估计）",
+  "religions": "罗马天主教65%，新教19.6%（福音派（未具体说明）11.9%，福音浸信会2.1%，福音五旬节派1.8%，福音循道会0.7%，复临派2.8%，新教（未具体说明）0.3%），信徒（不属于任何教会）0.9%，其他4.8%，无神论1.7%，不可知论0.6%，无宗教6.1%，未说明1.3%（2023年估计）",
+  "govType": "总统制共和国",
+  "independence": "1825年8月6日（脱离西班牙）",
+  "holiday": "独立日，8月6日（1825年）",
+  "symbols": "美洲驼、安第斯神鹫；两种国花：坎图塔花和帕图胡花",
+  "colors": "红、黄、绿",
+  "industries": "采矿、冶炼、电力、石油、食品和饮料、手工艺品、服装、珠宝",
+  "agri": "甘蔗、大豆、玉米、土豆、高粱、水稻、牛奶、鸡肉、大蕉、牛肉（2023年）",
+  "expGoods": "黄金、天然气、贵金属矿、锌矿、豆粕（2023年）",
+  "impGoods": "成品油、汽车、农药、卡车、塑料（2023年）",
+  "expPartners": "巴西15%，印度13%，中国11%，阿根廷11%，阿联酋8%（2023年）",
+  "impPartners": "中国22%，巴西18%，智利13%，美国7%，秘鲁5%（2023年）",
+  "envIssues": "农业开垦和国际木材需求造成的森林砍伐；过度放牧和不良耕作方式（包括刀耕火种）造成的水土流失；荒漠化；生物多样性丧失；饮用和灌溉水源受工业污染",
+  "overview": "资源丰富的经济体，在大宗商品繁荣期受益；赋予“大地母亲”法律权利，影响采掘业；与中国的锂矿贸易关系增加；受新冠疫情重创；贫困加剧之际财政支出增加；银行和金融腐败猖獗"
+ },
+ "unescoZh": {
+  "420": "波托西城",
+  "529": "奇基托斯耶稣会传教区",
+  "566": "苏克雷古城",
+  "883": "萨迈帕塔考古遗址",
+  "967": "诺尔·肯普夫·梅卡多国家公园",
+  "567": "蒂瓦纳科文化的精神和政治中心",
+  "1459": "印加路网"
+ }
+}

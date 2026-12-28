@@ -1,0 +1,623 @@
+{
+ "iso3": "BRN",
+ "intro": [
+  "Brunei is a small, forested sultanate on the north coast of Borneo, split into two parts by Malaysian territory. Oil and gas have brought high incomes and extensive public services. Its capital, Bandar Seri Begawan, pairs golden-domed mosques with Kampong Ayer, a centuries-old settlement built on stilts, while Temburong's rainforest remains remarkably intact.",
+  "文莱是婆罗洲北岸的小型苏丹国，森林茂密，国土被马来西亚领土分为两部分。石油和天然气带来高收入与完善的公共服务。首都斯里巴加湾市既有金顶清真寺，也有数百年历史的水上村落“甘榜亚逸”，淡布隆的雨林则保存得相当完好。"
+ ],
+ "history": [
+  [
+   "10th-14th centuries",
+   "Early trading port",
+   "早期贸易港",
+   "Chinese records mention a north Borneo state often identified as Boni (Puni) that traded camphor and other forest goods.",
+   "中国史籍记载婆罗洲北部有一国，多被认为是“渤泥”，出口樟脑等林产。"
+  ],
+  [
+   "1408",
+   "Ruler of Boni visits Ming China",
+   "渤泥王访明",
+   "A king of Boni died during a visit to Nanjing and was buried there; his tomb survives.",
+   "渤泥国王访问南京时病逝并葬于当地，其墓至今尚存。"
+  ],
+  [
+   "c. 15th century",
+   "Islamic sultanate",
+   "伊斯兰苏丹国",
+   "Brunei's rulers adopted Islam. Traditional accounts name Muhammad Shah as the first sultan, though dates are debated.",
+   "文莱统治者皈依伊斯兰教。传统记载称穆罕默德沙为首任苏丹，但年代仍有争议。"
+  ],
+  [
+   "c. 1485-1524",
+   "Golden age under Bolkiah",
+   "博尔基亚盛世",
+   "Under Sultan Bolkiah, Brunei's influence reached along Borneo's coasts and into the southern Philippines.",
+   "博尔基亚苏丹时期，文莱影响力遍及婆罗洲沿岸并达菲律宾南部。"
+  ],
+  [
+   "1578",
+   "Castilian War",
+   "卡斯蒂利亚战争",
+   "Spanish forces from Manila briefly took the capital before withdrawing.",
+   "来自马尼拉的西班牙军队短暂占领都城后撤离。"
+  ],
+  [
+   "1841-1890",
+   "Loss of territory",
+   "领土缩减",
+   "Sarawak passed to James Brooke in 1841 and grew over the decades. The transfer of Limbang in 1890 split Brunei in two.",
+   "1841年砂拉越归詹姆斯·布鲁克，此后不断扩张。1890年林梦被划走，使文莱一分为二。"
+  ],
+  [
+   "1888-1906",
+   "British protection",
+   "英国保护",
+   "Brunei became a British protectorate in 1888 and received a British Resident in 1906.",
+   "文莱于1888年成为英国保护国，1906年起设英国驻扎官。"
+  ],
+  [
+   "1929",
+   "Oil discovered",
+   "发现石油",
+   "The Seria field was found, transforming the economy.",
+   "诗里亚油田的发现改变了国家经济。"
+  ],
+  [
+   "1941-1945",
+   "Japanese occupation",
+   "日本占领",
+   "Japan occupied Brunei in the Second World War until Allied troops landed in 1945.",
+   "第二次世界大战期间日本占领文莱，直至1945年盟军登陆。"
+  ],
+  [
+   "1959-1962",
+   "Constitution and revolt",
+   "宪法与起义",
+   "A constitution gave internal self-government in 1959. A 1962 revolt was put down with British help, and emergency powers have remained since.",
+   "1959年宪法确立内部自治。1962年起义在英军协助下平息，紧急状态权力沿用至今。"
+  ],
+  [
+   "1984",
+   "Independence",
+   "独立",
+   "Brunei became fully independent on 1 January 1984 and joined ASEAN days later.",
+   "文莱于1984年1月1日完全独立，数日后加入东盟。"
+  ],
+  [
+   "2014-2020",
+   "Sharia code and new bridge",
+   "伊斯兰刑法与新大桥",
+   "A Sharia penal code was introduced in stages from 2014 and extended in 2019, drawing international criticism. The Temburong Bridge opened in 2020.",
+   "2014年起分阶段实施伊斯兰刑法，2019年扩大适用并引起国际批评。淡布隆大桥于2020年通车。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Brunei is an absolute monarchy guided by the national philosophy Melayu Islam Beraja (Malay Islamic Monarchy). The Sultan is head of state and government. A mainly appointed Legislative Council reviews budgets, and there are no national elections.",
+   "文莱为君主专制国家，以“马来伊斯兰君主制”（MIB）为国家理念。苏丹兼任国家元首和政府首脑。以委任为主的立法会审议预算，无全国性选举。"
+  ],
+  "relations": [
+   "It is a member of ASEAN, the UN, the Commonwealth, APEC, the Organisation of Islamic Cooperation and the CPTPP. A British Gurkha garrison is based at Seria, and Singapore's dollar is accepted at par.",
+   "文莱是东盟、联合国、英联邦、亚太经合组织、伊斯兰合作组织和CPTPP成员。英国廓尔喀部队驻诗里亚，新加坡元可等值流通。"
+  ],
+  "challenges": [
+   "Reducing reliance on oil and gas and finding jobs for young people are priorities. Brunei has a maritime claim in the South China Sea that overlaps with others. Rights groups criticise limits on expression and parts of the Sharia code; the government says these reflect national values.",
+   "降低对油气的依赖、为青年创造就业是优先事项。文莱在南海的海洋主张与他方重叠。人权组织批评言论限制和部分伊斯兰刑法条款，政府则表示其体现国家价值观。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Dress modestly, remove shoes at homes and mosques and use the right hand. Point with the thumb rather than a finger. Alcohol is not sold, and public eating in daytime during Ramadan is prohibited.",
+   "衣着宜端庄，进屋和进清真寺须脱鞋，用右手递物。指示方向用拇指而非食指。境内不售酒，斋月日间禁止在公共场所进食。"
+  ],
+  "education": [
+   "Education is free for citizens and bilingual in Malay and English. Universiti Brunei Darussalam is the leading university, and Islamic studies are part of schooling.",
+   "公民享受免费教育，实行马来语和英语双语教学。文莱达鲁萨兰大学为最高学府，伊斯兰课程纳入学校教育。"
+  ],
+  "health": [
+   "Citizens receive heavily subsidised public healthcare. RIPAS Hospital in the capital is the main referral centre; diabetes and heart disease are major concerns.",
+   "公民享有高额补贴的公共医疗。首都的RIPAS医院为主要转诊中心，糖尿病和心脏病是主要健康问题。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Men wear baju melayu with a woven sampin and songkok cap; women wear baju kurung with a tudong headscarf. Gold-threaded jong sarat cloth is kept for weddings and state events.",
+   "男子穿马来装，围织锦腰布、戴宋谷帽；妇女穿长衣长裙、戴头巾。金线织锦“宗萨拉”用于婚礼和国家典礼。"
+  ],
+  "architecture": [
+   "Grand mosques, a royal palace complex and government buildings contrast with the timber and concrete stilt houses of Kampong Ayer.",
+   "宏伟清真寺、王宫和政府建筑，与水村的木造和混凝土高脚屋形成对比。"
+  ],
+  "music": [
+   "Gulintangan gong ensembles play at weddings and ceremonies, and dances such as alus jua dindang and adai-adai reflect courtly and fishing life.",
+   "“古林当岸”锣乐队在婚礼和仪式上演奏，“阿鲁斯”和“阿代阿代”等舞蹈反映宫廷与渔民生活。"
+  ],
+  "arts": [
+   "Brass casting, silverwork, brocade weaving and keris making are traditional crafts. The epic poem Syair Awang Semaun tells of the realm's legendary founding.",
+   "铜器铸造、银器、织锦和制作格里斯短剑是传统工艺。史诗《阿旺·西茂恩》讲述王国的传奇起源。"
+  ],
+  "lifestyle": [
+   "Life centres on family, mosque and food. Car ownership is widespread, evenings are quiet, and night markets and weekend trips to Miri in Malaysia are popular.",
+   "生活以家庭、清真寺和美食为中心。私家车普及，夜晚宁静，逛夜市和周末前往马来西亚美里十分流行。"
+  ]
+ },
+ "festivals": [
+  [
+   "National Day",
+   "国庆日",
+   2,
+   "23 February brings parades and mass performances.",
+   "2月23日举行游行和大型表演。",
+   "National Day (Brunei)"
+  ],
+  [
+   "Hari Raya Aidilfitri",
+   "开斋节",
+   0,
+   "Families hold open houses, and the royal palace has traditionally opened to the public for several days.",
+   "家家开放迎客，王宫传统上也向公众开放数日。",
+   "Eid al-Fitr"
+  ],
+  [
+   "Sultan's Birthday",
+   "苏丹华诞",
+   7,
+   "15 July is marked by a parade, honours and festivities in every district.",
+   "7月15日举行阅兵、授勋，各县均有庆祝活动。",
+   "Public holidays in Brunei"
+  ],
+  [
+   "Mawlid",
+   "先知诞辰（圣纪节）",
+   0,
+   "Processions take place through the capital, with prayers and recitations.",
+   "首都举行游行，并有祈祷和诵经。",
+   "Mawlid"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Ambuyat",
+    "安布亚（西米糊）"
+   ],
+   "wiki": "Ambuyat",
+   "type": "dish",
+   "d": [
+    "Sticky sago starch twirled on bamboo sticks and dipped in a sour, spicy sauce; the national dish.",
+    "用竹签卷起黏稠的西谷米淀粉，蘸酸辣酱食用，被视为国菜。"
+   ]
+  },
+  {
+   "n": [
+    "Nasi katok",
+    "敲门饭"
+   ],
+   "wiki": "Nasi katok",
+   "type": "street",
+   "d": [
+    "Rice, fried chicken and sambal wrapped in paper, cheap and sold at all hours.",
+    "纸包米饭、炸鸡和参巴酱，价廉且全天有售。"
+   ]
+  },
+  {
+   "n": [
+    "Satay",
+    "沙爹"
+   ],
+   "wiki": "Satay",
+   "type": "street",
+   "d": [
+    "Grilled skewers with peanut sauce at the night markets.",
+    "夜市上的烤肉串，配花生酱。"
+   ]
+  },
+  {
+   "n": [
+    "Beef rendang",
+    "仁当牛肉"
+   ],
+   "wiki": "Rendang",
+   "type": "dish",
+   "d": [
+    "Beef slow-cooked in coconut and spices, a Hari Raya favourite.",
+    "椰浆香料慢炖牛肉，开斋节常见。"
+   ]
+  },
+  {
+   "n": [
+    "Kelupis",
+    "糯米卷（克鲁皮斯）"
+   ],
+   "wiki": "Kelupis",
+   "type": "sweet",
+   "d": [
+    "Glutinous rice cooked in coconut milk and rolled in leaves, linked with weddings.",
+    "用椰浆煮的糯米裹叶蒸制，常见于婚礼。"
+   ]
+  },
+  {
+   "n": [
+    "Teh tarik",
+    "拉茶"
+   ],
+   "wiki": "Teh tarik",
+   "type": "drink",
+   "d": [
+    "Frothy pulled milk tea common in cafés.",
+    "起泡的奶茶，咖啡馆常见饮品。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, sago, coconut milk, chilli, belacan shrimp paste, tamarind, river and sea fish, prawns, chicken, beef and jungle ferns.",
+  "大米、西谷米、椰浆、辣椒、虾酱（峇拉煎）、罗望子、河鱼海鱼、虾、鸡肉、牛肉和野蕨菜。"
+ ],
+ "cuisines": [
+  "Bruneian Malay food shares much with Malaysia and is halal. Sago and river fish are traditional in rural areas, Iban and Dusun communities cook in bamboo, and Chinese and Indian eateries are common in towns.",
+  "文莱马来菜与马来西亚相近，均为清真。乡村传统多食西谷米和河鱼，伊班族和杜顺族以竹筒烹饪，城镇则多华人和印度餐馆。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Omar Ali Saifuddien Mosque",
+    "奥玛尔·阿里·赛义夫丁清真寺"
+   ],
+   "wiki": "Omar Ali Saifuddien Mosque",
+   "lat": 4.8896,
+   "lon": 114.9393,
+   "d": [
+    "A golden-domed mosque beside a lagoon, completed in 1958.",
+    "建于潟湖旁的金顶清真寺，1958年落成。"
+   ]
+  },
+  {
+   "n": [
+    "Kampong Ayer",
+    "水上村落（甘榜亚逸）"
+   ],
+   "wiki": "Kampong Ayer",
+   "lat": 4.882,
+   "lon": 114.944,
+   "d": [
+    "A large stilt village on the Brunei River with schools, mosques and boardwalks.",
+    "文莱河上的大型高脚屋村落，设有学校、清真寺和木栈道。"
+   ]
+  },
+  {
+   "n": [
+    "Jame' Asr Hassanil Bolkiah Mosque",
+    "杰米清真寺"
+   ],
+   "wiki": "Jame' Asr Hassanil Bolkiah Mosque",
+   "lat": 4.904,
+   "lon": 114.918,
+   "d": [
+    "The largest mosque in Brunei, with 29 golden domes.",
+    "文莱最大的清真寺，拥有29座金顶。"
+   ]
+  },
+  {
+   "n": [
+    "Istana Nurul Iman",
+    "努洛伊曼王宫"
+   ],
+   "wiki": "Istana Nurul Iman",
+   "lat": 4.8722,
+   "lon": 114.9203,
+   "d": [
+    "The Sultan's residence, regarded as the world's largest residential palace.",
+    "苏丹官邸，被认为是世界最大的居住用宫殿。"
+   ]
+  },
+  {
+   "n": [
+    "Royal Regalia Museum",
+    "皇家礼仪陈列馆"
+   ],
+   "wiki": "Royal Regalia Museum",
+   "lat": 4.8925,
+   "lon": 114.942,
+   "d": [
+    "Displays coronation objects, a royal chariot and gifts to the Sultan.",
+    "陈列加冕器物、皇家礼车和赠予苏丹的礼品。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Tasek Merimbun",
+    "美林本湖"
+   ],
+   "wiki": "Tasek Merimbun",
+   "lat": 4.59,
+   "lon": 114.68,
+   "d": [
+    "The country's largest lake, an ASEAN Heritage Park in Tutong.",
+    "位于都东县的全国最大湖泊，是东盟遗产公园。"
+   ]
+  },
+  {
+   "n": [
+    "Selirong Island",
+    "实里弄岛"
+   ],
+   "wiki": "Selirong Island",
+   "lat": 4.88,
+   "lon": 115.12,
+   "d": [
+    "Mangrove island in Brunei Bay with a boardwalk and proboscis monkeys nearby.",
+    "文莱湾的红树林岛，设有栈道，附近有长鼻猴。"
+   ]
+  },
+  {
+   "n": [
+    "Seria",
+    "诗里亚"
+   ],
+   "wiki": "Seria",
+   "lat": 4.606,
+   "lon": 114.33,
+   "d": [
+    "The oil town with the Billionth Barrel Monument and nodding pumps.",
+    "石油城镇，有“十亿桶”纪念碑和抽油机。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "It is hot and humid all year; February to April is generally drier. Heavy rain is common from October to January.",
+   "全年炎热潮湿，2月至4月通常较干燥，10月至次年1月多大雨。"
+  ],
+  "transport": [
+   "Fly to Brunei International Airport or cross by road from Miri or Limbang. Buses are limited, so ride-hailing or a rental car helps; water taxis serve Kampong Ayer.",
+   "可飞抵文莱国际机场，或从美里、林梦陆路入境。公交有限，宜用网约车或租车；水上德士通往水村。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Mosques, museums and Kampong Ayer",
+    "清真寺、博物馆与水上村落"
+   ],
+   [
+    "3-4",
+    "Temburong and Ulu Temburong rainforest",
+    "淡布隆与乌鲁淡布隆雨林"
+   ],
+   [
+    "5",
+    "Tutong and Tasek Merimbun",
+    "都东与美林本湖"
+   ],
+   [
+    "6-7",
+    "Seria and Kuala Belait, or river safari for proboscis monkeys",
+    "诗里亚与马来奕，或乘船寻找长鼻猴"
+   ]
+  ],
+  "budget": [
+   45,
+   110,
+   260
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Proboscis monkey",
+    "长鼻猴"
+   ],
+   "wiki": "Proboscis monkey",
+   "d": [
+    "Borneo's long-nosed monkey, seen in mangroves near the capital.",
+    "婆罗洲特有的长鼻猴类，在首都附近红树林可见。"
+   ]
+  },
+  {
+   "n": [
+    "Rhinoceros hornbill",
+    "马来犀鸟"
+   ],
+   "wiki": "Rhinoceros hornbill",
+   "d": [
+    "A large forest bird with a bright casque.",
+    "头部有鲜艳盔突的大型森林鸟类。"
+   ]
+  },
+  {
+   "n": [
+    "Müller's gibbon",
+    "穆勒长臂猿"
+   ],
+   "wiki": "Müller's gibbon",
+   "d": [
+    "Its calls ring through the Temburong forest at dawn.",
+    "清晨鸣声回荡于淡布隆森林。"
+   ]
+  },
+  {
+   "n": [
+    "Sunda pangolin",
+    "马来穿山甲"
+   ],
+   "wiki": "Sunda pangolin",
+   "d": [
+    "A scaly, ant-eating mammal threatened by illegal trade.",
+    "受非法贸易威胁、以蚁为食的有鳞哺乳动物。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Ulu Temburong National Park",
+    "乌鲁淡布隆国家公园"
+   ],
+   "wiki": "Ulu Temburong National Park",
+   "lat": 4.5,
+   "lon": 115.2,
+   "d": [
+    "Pristine rainforest reached by longboat, with a high canopy walkway.",
+    "乘长舟抵达的原始雨林，有高空树冠步道。"
+   ]
+  },
+  {
+   "n": [
+    "Tasek Merimbun Heritage Park",
+    "美林本湖遗产公园"
+   ],
+   "wiki": "Tasek Merimbun",
+   "lat": 4.59,
+   "lon": 114.68,
+   "d": [
+    "Blackwater lake and peat swamp with rich bird life.",
+    "黑水湖与泥炭沼泽，鸟类丰富。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Lowland and hill dipterocarp forest, peat swamp, heath forest and mangroves cover most of the country and form part of the Heart of Borneo initiative.",
+   "低地与丘陵龙脑香林、泥炭沼泽、石楠林和红树林覆盖大部分国土，属“婆罗洲之心”保护计划。"
+  ],
+  "challenges": [
+   "Seasonal haze, peat fires, coastal erosion, invasive acacia and wildlife poaching are concerns. The economy also has high emissions per person.",
+   "季节性烟霾、泥炭火灾、海岸侵蚀、外来相思树和偷猎令人担忧，人均排放也较高。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Bolkiah",
+    "博尔基亚"
+   ],
+   "wiki": "Bolkiah",
+   "cat": "leader",
+   "life": "reigned c. 1485-1524",
+   "d": [
+    "Fifth sultan, remembered as the 'singing captain' of the golden age.",
+    "第五任苏丹，以“歌唱船长”之名见证文莱黄金时代。"
+   ]
+  },
+  {
+   "n": [
+    "Omar Ali Saifuddien III",
+    "奥玛尔·阿里·赛义夫丁三世"
+   ],
+   "wiki": "Omar Ali Saifuddien III",
+   "cat": "leader",
+   "life": "1914-1986",
+   "d": [
+    "Sultan who introduced the 1959 constitution and modern welfare; called the architect of modern Brunei.",
+    "颁布1959年宪法并推行现代福利的苏丹，被称为现代文莱的缔造者。"
+   ]
+  },
+  {
+   "n": [
+    "Pengiran Indera Mahkota",
+    "本基兰·因德拉·马科塔"
+   ],
+   "wiki": "Pengiran Indera Mahkota",
+   "cat": "leader",
+   "life": "19th century",
+   "d": [
+    "Bruneian noble and governor in Sarawak who opposed James Brooke.",
+    "曾任砂拉越总督、反对詹姆斯·布鲁克的文莱贵族。"
+   ]
+  },
+  {
+   "n": [
+    "A. M. Azahari",
+    "阿扎哈里"
+   ],
+   "wiki": "A. M. Azahari",
+   "cat": "leader",
+   "life": "1928-2002",
+   "d": [
+    "Founder of the Brunei People's Party, linked with the 1962 revolt.",
+    "文莱人民党创始人，与1962年起义有关。"
+   ]
+  },
+  {
+   "n": [
+    "Yura Halim",
+    "尤拉·哈林"
+   ],
+   "wiki": "Yura Halim",
+   "cat": "arts",
+   "life": "1923-2016",
+   "d": [
+    "Politician and writer of the national anthem's lyrics.",
+    "政治家，国歌歌词作者。"
+   ]
+  },
+  {
+   "n": [
+    "Besar Sagap",
+    "贝萨尔·沙加普"
+   ],
+   "wiki": "Awang Besar Sagap",
+   "cat": "arts",
+   "life": "1914-1988",
+   "d": [
+    "Composer of the national anthem's music.",
+    "国歌作曲者。"
+   ]
+  },
+  {
+   "n": [
+    "Muslim Burmat",
+    "穆斯林·布尔马特"
+   ],
+   "wiki": "Muslim Burmat",
+   "cat": "arts",
+   "life": "b. 1943",
+   "d": [
+    "Novelist and short-story writer, winner of the S.E.A. Write Award.",
+    "小说家，东南亚文学奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Wu Chun",
+    "吴尊"
+   ],
+   "wiki": "Wu Chun",
+   "cat": "arts",
+   "life": "b. 1979",
+   "d": [
+    "Actor and former member of the pop group Fahrenheit.",
+    "演员，前流行组合飞轮海成员。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带气候；炎热、潮湿、多雨",
+  "terrain": "平坦的沿海平原向东升为山地；西部为丘陵低地",
+  "resources": "石油、天然气、木材",
+  "hazards": "台风、地震和严重洪水罕见",
+  "ethnic": "马来族67.4%，华人9.6%，其他23%（2021年估计）",
+  "languages": "马来语（官方语言）、英语、华语方言",
+  "religions": "穆斯林（官方宗教）82.1%，基督徒6.7%，佛教徒6.3%，其他4.9%（2021年估计）",
+  "govType": "君主专制（苏丹国）",
+  "independence": "1984年1月1日（脱离英国）",
+  "holiday": "国庆日，2月23日（1984年）",
+  "symbols": "皇家御伞",
+  "colors": "黄色、白色、黑色",
+  "industries": "石油、炼油、液化天然气、建筑、农业、水产养殖、运输",
+  "agri": "鸡肉、鸡蛋、水果、蔬菜、大米、香蕉、豆类、黄瓜、菠萝、牛肉（2023年）",
+  "expGoods": "成品油、天然气、原油、烃类、化肥（2023年）",
+  "impGoods": "原油、黄金、成品油、煤炭、汽车（2023年）",
+  "expPartners": "澳大利亚21%、日本17%、中国17%、新加坡16%、马来西亚6%（2023年）",
+  "impPartners": "马来西亚23%、阿联酋10%、中国10%、英国10%、澳大利亚6%（2023年）",
+  "envIssues": "空气污染，包括印度尼西亚森林火灾造成的季节性烟霾",
+  "overview": "几乎完全依赖石油和天然气的经济体；高收入国家；福利体系广泛而稳健；多数人口为政府工作；推广国家清真品牌；正考虑建立债券市场和证券交易所",
+  "highest": "巴贡山 1,850米",
+  "lowest": "南海 0米"
+ },
+ "unescoZh": {},
+ "video": {
+  "id": "bVYFtzyrc0E",
+  "title": "Living in Brunei: Inside Asia’s Silent Oil Kingdom"
+ }
+}

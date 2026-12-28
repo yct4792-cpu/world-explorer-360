@@ -1,0 +1,126 @@
+{
+ "iso3": "IND",
+ "intro": ["India stretches from the Himalayas to the Indian Ocean and is the world's most populous country. One of the oldest centres of urban civilisation and the birthplace of Hinduism, Buddhism, Jainism and Sikhism, it is home to hundreds of languages and countless local traditions. Modern India is a vast democracy known for its cinema, cricket, space programme, software and richly varied food.", "印度从喜马拉雅山延伸到印度洋，是世界人口最多的国家。它是最古老的城市文明中心之一，也是印度教、佛教、耆那教和锡克教的发源地，拥有数百种语言和无数地方传统。现代印度是庞大的民主国家，以电影、板球、航天计划、软件业和丰富多样的美食闻名。"],
+ "history": [
+  ["c. 2600-1900 BC", "Indus Valley Civilisation", "印度河流域文明", "Planned cities with drainage and standard weights flourished, including Dholavira and Lothal in today's India.", "规划有序、设有排水系统和统一度量衡的城市兴盛，今印度境内有朵拉维拉和洛塔尔。"],
+  ["c. 1500-500 BC", "Vedic age", "吠陀时代", "The Vedas were composed in Sanskrit. Around the 5th century BC the Buddha and Mahavira taught in the Ganges plain.", "以梵语创作吠陀经典。公元前5世纪前后，佛陀和大雄在恒河平原传教。"],
+  ["c. 268-232 BC", "Ashoka's Maurya Empire", "阿育王与孔雀王朝", "Ashoka ruled most of the subcontinent and spread messages of non-violence on rocks and pillars.", "阿育王统治次大陆大部分地区，在岩石和石柱上刻文宣扬非暴力。"],
+  ["4th-6th centuries", "Gupta Empire", "笈多王朝", "Science, mathematics and Sanskrit literature flourished in the age of Aryabhata and Kalidasa.", "在阿耶波多和迦梨陀娑的时代，科学、数学和梵语文学繁荣。"],
+  ["9th-13th centuries", "Chola Empire", "朱罗王朝", "From Tamil country the Cholas built great temples and sent fleets as far as Southeast Asia.", "朱罗王朝以泰米尔地区为基地兴建宏伟神庙，舰队远达东南亚。"],
+  ["1206", "Delhi Sultanate", "德里苏丹国", "A series of Muslim dynasties ruled from Delhi, while kingdoms such as Vijayanagara grew in the south.", "一系列穆斯林王朝以德里为都，南方则有毗奢耶那伽罗等王国兴起。"],
+  ["1526", "Mughal Empire", "莫卧儿帝国", "Babur founded the empire that under Akbar and his successors produced lasting art and architecture, including the Taj Mahal. Maratha power rose in the 17th and 18th centuries.", "巴布尔建立帝国，在阿克巴及其后继者治下留下泰姬陵等不朽艺术与建筑。17至18世纪马拉塔势力兴起。"],
+  ["1757-1858", "Company rule to Crown rule", "从公司统治到英王统治", "The East India Company expanded after the Battle of Plassey. After the uprising of 1857 the British Crown took direct control.", "普拉西战役后东印度公司不断扩张。1857年起义后，英国王室直接统治印度。"],
+  ["1920-1947", "Freedom movement", "独立运动", "Mahatma Gandhi and others led mass campaigns of non-violent resistance.", "圣雄甘地等人领导大规模非暴力抵抗运动。"],
+  ["15 August 1947", "Independence and partition", "独立与分治", "British India became independent as India and Pakistan. Partition caused mass migration and violence in which hundreds of thousands or more died.", "英属印度分为印度和巴基斯坦两国独立。分治引发大规模迁徙和暴力，数十万乃至更多人丧生。"],
+  ["1950", "Republic", "共和国", "The constitution, drafted by a committee led by B. R. Ambedkar, came into force on 26 January.", "由安贝德卡尔主持起草的宪法于1月26日生效。"],
+  ["1991", "Economic reforms", "经济改革", "Liberalisation opened the economy to trade and investment.", "经济自由化使印度向贸易和投资开放。"],
+  ["2023", "Moon landing and G20", "登月与二十国集团", "Chandrayaan-3 landed near the Moon's south pole in August, and India hosted the G20 summit in September.", "8月“月船三号”在月球南极附近着陆，9月印度主办二十国集团峰会。"]
+ ],
+ "politics": {
+  "system": ["India is a federal parliamentary republic of 28 states and 8 union territories. The prime minister leads the government with the support of the directly elected Lok Sabha, and the president is a largely ceremonial head of state.", "印度是联邦议会制共和国，由28个邦和8个中央直辖区组成。总理凭直选的人民院多数领导政府，总统为以礼仪性职能为主的国家元首。"],
+  "relations": ["A founder of the Non-Aligned Movement and a member of the UN, the Commonwealth, the G20, BRICS, the SCO and the Quad. India follows a policy of strategic autonomy with ties to the United States, Russia, Europe and the Global South.", "不结盟运动创始国之一，联合国、英联邦、二十国集团、金砖国家、上海合作组织和四方安全对话成员。印度奉行战略自主，与美国、俄罗斯、欧洲和全球南方均保持关系。"],
+  "challenges": ["Jobs, inequality, caste discrimination and relations between religious communities are debated widely. India and Pakistan both claim Kashmir in full and exchanged strikes in May 2025; the border with China is also partly disputed.", "就业、不平等、种姓歧视和宗教社群关系备受讨论。印度和巴基斯坦均主张对整个克什米尔的主权，2025年5月曾相互打击；与中国的边界也有部分争议。"]
+ },
+ "society": {
+  "customs": ["The namaste, with palms together, is a respectful greeting. Remove shoes at temples, gurdwaras and homes, use the right hand for eating and giving, and ask about dress rules at sacred sites.", "双手合十说“纳马斯特”是礼貌问候。进入寺庙、锡克教谒师所和住家须脱鞋，用右手进食和递物，参观圣地前先了解着装要求。"],
+  "education": ["Free and compulsory schooling covers ages 6 to 14. Higher education ranges from large state universities to the highly selective Indian Institutes of Technology and Management.", "6至14岁实行免费义务教育。高等教育既有大型公立大学，也有竞争激烈的印度理工学院和印度管理学院。"],
+  "health": ["Public hospitals and primary centres exist beside a large private sector. The Ayushman Bharat scheme, begun in 2018, insures many poorer families. India is a leading maker of vaccines and generic medicines.", "公立医院和基层卫生中心与庞大的私营部门并存。2018年启动的“阿尤什曼·巴拉特”计划为众多贫困家庭提供保险。印度是疫苗和仿制药的主要生产国。"]
+ },
+ "culture": {
+  "dress": ["The sari is worn in dozens of regional styles, with salwar kameez, lehenga, dhoti, kurta and turbans also common. Silk from Varanasi and Kanchipuram is prized.", "纱丽有数十种地方穿法，长衫裤、莲花裙、多蒂、库尔塔和头巾也很常见。瓦拉纳西和坎奇普拉姆的丝绸尤受珍视。"],
+  "architecture": ["Forms range from rock-cut caves, towering temple gopurams and stepwells to Mughal domes, Rajput forts, Indo-Saracenic stations and Le Corbusier's Chandigarh.", "从石窟、高耸的神庙塔门和阶梯井，到莫卧儿穹顶、拉其普特城堡、印度-撒拉逊式车站和勒·柯布西耶的昌迪加尔，形式多样。"],
+  "music": ["Hindustani music in the north and Carnatic in the south are classical systems built on raga and tala. Bharatanatyam, Kathak, Kathakali and Odissi are among the classical dances.", "北方的印度斯坦音乐和南方的卡纳提克音乐是以拉格和塔拉为基础的古典体系。古典舞有婆罗多舞、卡塔克、卡塔卡利和奥迪西等。"],
+  "arts": ["The Ramayana and Mahabharata inspire theatre, painting and film. Block printing, Madhubani and Warli painting, metalwork and carpets thrive, and films are made in many languages.", "《罗摩衍那》和《摩诃婆罗多》是戏剧、绘画和电影的灵感来源。木版印花、马杜巴尼画和瓦利画、金属工艺和地毯繁荣发展，电影以多种语言拍摄。"],
+  "lifestyle": ["Life differs widely by region, faith and income, but family, festivals, tea and cricket are shared pleasures. Yoga, which began here, is practised worldwide.", "生活因地区、信仰和收入差异很大，但家庭、节日、奶茶和板球是共同乐趣。发源于此的瑜伽风靡全球。"]
+ },
+ "festivals": [
+  ["Diwali", "排灯节", 11, "Rows of lamps, sweets and fireworks celebrate light over darkness, in October or November. It was added to UNESCO's heritage list in 2025.", "10月或11月，人们点亮排灯、分享甜食、燃放烟花，庆祝光明战胜黑暗。2025年列入联合国教科文组织非遗名录。", "Diwali"],
+  ["Holi", "洒红节", 3, "People throw coloured powder and water to welcome spring.", "人们抛洒彩粉和彩水，迎接春天。", "Holi"],
+  ["Durga Puja", "杜尔迦女神节", 10, "Kolkata builds artistic pavilions for the goddess Durga; the celebration is on UNESCO's list.", "加尔各答为杜尔迦女神搭建艺术彩棚，该节庆列入联合国教科文组织名录。", "Durga Puja in Kolkata"],
+  ["Pongal and Makar Sankranti", "庞格尔节与摩羯节", 1, "Harvest festivals with sweet rice in Tamil Nadu and kite flying in Gujarat.", "丰收节：泰米尔纳德邦煮甜米饭，古吉拉特邦放风筝。", "Pongal (festival)"]
+ ],
+ "food": [
+  {"n": ["Biryani", "印度香饭"], "wiki": "Biryani", "type": "dish", "d": ["Layers of fragrant rice with spiced meat or vegetables; Hyderabad and Lucknow have famous styles.", "香米与香料肉类或蔬菜分层焖制，海得拉巴和勒克瑙各有名派。"]},
+  {"n": ["Masala dosa", "玛萨拉多萨"], "wiki": "Masala dosa", "type": "dish", "d": ["Crisp fermented rice-and-lentil crêpe filled with spiced potato, with sambar and chutney.", "发酵米豆浆煎成的脆薄饼，内夹香料土豆，配桑巴汤和酸辣酱。"]},
+  {"n": ["Butter chicken", "黄油鸡"], "wiki": "Butter chicken", "type": "dish", "d": ["Tandoori chicken in a creamy tomato sauce, made popular by Delhi restaurants after 1947.", "坦都里烤鸡配奶油番茄汁，1947年后由德里餐馆推广开来。"]},
+  {"n": ["Vada pav", "炸土豆包"], "wiki": "Vada pav", "type": "street", "d": ["Mumbai's spiced potato fritter in a soft bun with chutneys.", "孟买街头小吃，香料炸土豆球夹软面包配酸辣酱。"]},
+  {"n": ["Pani puri", "脆球饼"], "wiki": "Panipuri", "type": "street", "d": ["Crisp hollow puffs filled with potato, chickpeas and tangy spiced water.", "酥脆空心球灌入土豆、鹰嘴豆和酸辣香料水。"]},
+  {"n": ["Gulab jamun", "玫瑰奶球"], "wiki": "Gulab jamun", "type": "sweet", "d": ["Fried milk-solid balls soaked in rose and cardamom syrup.", "炸奶球浸泡在玫瑰小豆蔻糖浆中。"]},
+  {"n": ["Masala chai", "玛萨拉奶茶"], "wiki": "Masala chai", "type": "drink", "d": ["Black tea boiled with milk, sugar, ginger and spices, sold on every corner.", "红茶加牛奶、糖、姜和香料煮成，街头随处可见。"]}
+ ],
+ "ingredients": ["Rice, wheat, lentils, chickpeas, ghee, yoghurt, paneer, coconut, mustard seed, cumin, turmeric, coriander, cardamom, chilli, tamarind and curry leaves.", "大米、小麦、扁豆、鹰嘴豆、酥油、酸奶、印度奶酪、椰子、芥末籽、孜然、姜黄、芫荽、小豆蔻、辣椒、罗望子和咖喱叶。"],
+ "cuisines": ["The north favours breads, tandoor cooking and dairy gravies; the south rice, coconut and fermented batters; Bengal fish and milk sweets; Gujarat and Rajasthan rich vegetarian meals; the north-east smoked meat, bamboo shoot and very hot chillies.", "北方偏爱面饼、泥炉烤制和奶香浓汁；南方多米饭、椰子和发酵面糊；孟加拉以鱼和奶甜点见长；古吉拉特和拉贾斯坦素食丰富；东北部有烟熏肉、竹笋和极辣的辣椒。"],
+ "landmarks": [
+  {"n": ["Taj Mahal, Agra", "阿格拉泰姬陵"], "wiki": "Taj Mahal", "lat": 27.175, "lon": 78.042, "d": ["White marble tomb built by Shah Jahan for Mumtaz Mahal from about 1632.", "沙贾汗自1632年前后为穆姆塔兹·马哈尔修建的白色大理石陵墓。"]},
+  {"n": ["Golden Temple, Amritsar", "阿姆利则金庙"], "wiki": "Golden Temple", "lat": 31.62, "lon": 74.877, "d": ["The holiest gurdwara of Sikhism, whose kitchen serves free meals to all.", "锡克教最神圣的谒师所，厨房向所有人提供免费餐食。"]},
+  {"n": ["Varanasi ghats", "瓦拉纳西河坛"], "wiki": "Varanasi", "lat": 25.307, "lon": 83.01, "d": ["Steps down to the Ganges where pilgrims bathe and evening aarti lamps are raised.", "通往恒河的台阶，信徒在此沐浴，夜间举行阿尔蒂灯祭。"]},
+  {"n": ["Amber Fort, Jaipur", "斋浦尔琥珀堡"], "wiki": "Amber Fort", "lat": 26.985, "lon": 75.851, "d": ["Rajput hill palace of honey-coloured stone with a hall of mirrors.", "蜜色石料建成的拉其普特山顶宫殿，内有镜宫。"]},
+  {"n": ["Hampi", "亨比"], "wiki": "Hampi", "lat": 15.335, "lon": 76.46, "d": ["Ruins of the Vijayanagara capital among giant boulders.", "巨石间的毗奢耶那伽罗王朝都城遗址。"]},
+  {"n": ["Ellora Caves", "埃洛拉石窟"], "wiki": "Ellora Caves", "lat": 20.026, "lon": 75.179, "d": ["Buddhist, Hindu and Jain caves with the Kailasa temple cut from a single mass of rock.", "佛教、印度教和耆那教石窟群，其中凯拉萨神庙由整块岩体凿成。"]}
+ ],
+ "gems": [
+  {"n": ["Majuli", "马朱利岛"], "wiki": "Majuli", "lat": 26.95, "lon": 94.17, "d": ["A great river island in the Brahmaputra with Vaishnavite monasteries and mask makers.", "布拉马普特拉河中的大型河岛，有毗湿奴派寺院和面具匠人。"]},
+  {"n": ["Living root bridges, Meghalaya", "梅加拉亚活根桥"], "wiki": "Living root bridge", "lat": 25.25, "lon": 91.68, "d": ["Khasi and Jaintia villagers train rubber fig roots into bridges that grow stronger with age.", "卡西和贾因提亚村民引导橡胶榕气根长成桥梁，越久越坚固。"]},
+  {"n": ["Orchha", "奥恰"], "wiki": "Orchha", "lat": 25.35, "lon": 78.64, "d": ["A quiet riverside town of Bundela palaces, temples and cenotaphs.", "宁静的河畔小镇，有邦德拉王朝宫殿、神庙和陵塔。"]}
+ ],
+ "travel": {
+  "season": ["October to March suits most of the country. The high Himalaya and Ladakh are best from June to September, when the monsoon brings heavy rain elsewhere; April to June is very hot on the plains.", "10月至3月适合大部分地区。高喜马拉雅和拉达克以6月至9月为佳，而此时其他地区正值季风大雨；4月至6月平原酷热。"],
+  "transport": ["Delhi and Mumbai are the largest gateways. An enormous railway network, domestic flights, buses and app taxis cover the country; book popular trains early. Most visitors need a visa or e-visa.", "德里和孟买是最大门户。庞大的铁路网、国内航班、巴士和网约车覆盖全国，热门列车宜早订。多数游客需签证或电子签证。"],
+  "itinerary": [["1-3", "Delhi: Red Fort, Humayun's Tomb and Old Delhi food", "德里：红堡、胡马雍陵和老德里美食"], ["4-5", "Agra: Taj Mahal and Fatehpur Sikri", "阿格拉：泰姬陵和法塔赫布尔西格里"], ["6-8", "Jaipur and a Rajasthan fort town", "斋浦尔及拉贾斯坦城堡小镇"], ["9-10", "Varanasi on the Ganges", "恒河畔的瓦拉纳西"], ["11-14", "Kerala: Kochi, tea hills and backwaters", "喀拉拉：科钦、茶山和回水水乡"]],
+  "budget": [25, 75, 230]
+ },
+ "wildlife": [
+  {"n": ["Bengal tiger", "孟加拉虎"], "wiki": "Bengal tiger", "d": ["The national animal; India holds most of the world's wild tigers.", "国家象征动物，世界大部分野生虎生活在印度。"]},
+  {"n": ["Indian rhinoceros", "印度犀"], "wiki": "Indian rhinoceros", "d": ["The greater one-horned rhino has recovered in Assam, especially at Kaziranga.", "大独角犀在阿萨姆尤其是加济兰加得到恢复。"]},
+  {"n": ["Asiatic lion", "亚洲狮"], "wiki": "Asiatic lion", "d": ["Its only wild population lives in and around Gir in Gujarat.", "唯一野生种群生活在古吉拉特邦吉尔一带。"]},
+  {"n": ["Indian peafowl", "蓝孔雀"], "wiki": "Indian peafowl", "d": ["The national bird, whose male spreads a train of eye-spotted feathers.", "国鸟，雄鸟展开布满眼斑的华丽尾屏。"]}
+ ],
+ "parks": [
+  {"n": ["Kaziranga National Park", "加济兰加国家公园"], "wiki": "Kaziranga National Park", "lat": 26.58, "lon": 93.17, "d": ["Brahmaputra grassland with the largest population of one-horned rhinos.", "布拉马普特拉河草原，拥有最大的独角犀种群。"]},
+  {"n": ["Ranthambore National Park", "伦滕波尔国家公园"], "wiki": "Ranthambore National Park", "lat": 26.02, "lon": 76.5, "d": ["Dry forest and a hill fort in Rajasthan, well known for tiger sightings.", "拉贾斯坦的干旱林与山顶古堡，以观虎闻名。"]},
+  {"n": ["Valley of Flowers National Park", "花谷国家公园"], "wiki": "Valley of Flowers National Park", "lat": 30.73, "lon": 79.6, "d": ["A Himalayan valley carpeted with alpine flowers in July and August.", "喜马拉雅山谷，7月和8月高山野花遍地。"]},
+  {"n": ["Periyar National Park", "佩里亚尔国家公园"], "wiki": "Periyar National Park", "lat": 9.47, "lon": 77.17, "d": ["Forest around a lake in Kerala's Western Ghats, home to elephants.", "喀拉拉邦西高止山环湖森林，是大象家园。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Himalayan peaks, the Thar Desert, Gangetic plains, the wet Western Ghats, Sundarbans mangroves and the coral islands of Lakshadweep and the Andamans.", "喜马拉雅山峰、塔尔沙漠、恒河平原、湿润的西高止山、孙德尔本斯红树林，以及拉克沙群岛和安达曼的珊瑚岛。"],
+  "challenges": ["Air pollution in northern cities, falling groundwater, heatwaves, erratic monsoons, polluted rivers and human-wildlife conflict. Solar power is expanding quickly.", "北方城市空气污染、地下水位下降、热浪、季风不稳、河流污染和人兽冲突；太阳能发电迅速扩张。"]
+ },
+ "people": [
+  {"n": ["Ashoka", "阿育王"], "wiki": "Ashoka", "cat": "leader", "life": "c. 304-232 BC", "d": ["Maurya emperor who embraced Buddhism and whose lion capital is the state emblem.", "孔雀王朝皇帝，皈依佛教，其石狮柱头成为国徽。"]},
+  {"n": ["Aryabhata", "阿耶波多"], "wiki": "Aryabhata", "cat": "science", "life": "476-550", "d": ["Mathematician and astronomer who explained the daily rotation of the Earth.", "数学家和天文学家，阐述地球自转。"]},
+  {"n": ["Rabindranath Tagore", "泰戈尔"], "wiki": "Rabindranath Tagore", "cat": "arts", "life": "1861-1941", "d": ["Poet, composer and educator, winner of the 1913 Nobel Prize in Literature.", "诗人、作曲家和教育家，1913年诺贝尔文学奖得主。"]},
+  {"n": ["Mahatma Gandhi", "圣雄甘地"], "wiki": "Mahatma Gandhi", "cat": "leader", "life": "1869-1948", "d": ["Leader of the freedom movement whose non-violent methods influenced the world.", "独立运动领袖，其非暴力方式影响世界。"]},
+  {"n": ["Srinivasa Ramanujan", "拉马努金"], "wiki": "Srinivasa Ramanujan", "cat": "science", "life": "1887-1920", "d": ["Largely self-taught mathematician who left thousands of remarkable results.", "主要靠自学成才的数学家，留下数千条非凡成果。"]},
+  {"n": ["C. V. Raman", "拉曼"], "wiki": "C. V. Raman", "cat": "science", "life": "1888-1970", "d": ["Physicist awarded the 1930 Nobel Prize for discovering how light scatters in matter.", "物理学家，因发现光的散射效应获1930年诺贝尔奖。"]},
+  {"n": ["B. R. Ambedkar", "安贝德卡尔"], "wiki": "B. R. Ambedkar", "cat": "thought", "life": "1891-1956", "d": ["Jurist who led the drafting of the constitution and fought caste discrimination.", "法学家，主持起草宪法，反对种姓歧视。"]},
+  {"n": ["Satyajit Ray", "萨蒂亚吉特·雷伊"], "wiki": "Satyajit Ray", "cat": "arts", "life": "1921-1992", "d": ["Film director of the Apu Trilogy, given an honorary Academy Award.", "电影导演，代表作《阿普三部曲》，获奥斯卡荣誉奖。"]},
+  {"n": ["Lata Mangeshkar", "拉塔·曼吉茜卡"], "wiki": "Lata Mangeshkar", "cat": "arts", "life": "1929-2022", "d": ["Playback singer whose voice carried Indian film songs for more than half a century.", "幕后代唱歌手，歌声陪伴印度电影歌曲半个多世纪。"]},
+  {"n": ["Sachin Tendulkar", "萨钦·滕杜尔卡"], "wiki": "Sachin Tendulkar", "cat": "sport", "life": "b. 1973", "d": ["Batter who scored 100 international centuries, a record in cricket.", "板球击球手，创下国际比赛100次“百分”的纪录。"]}
+ ],
+ "zh": {
+  "climate": "从南部热带季风气候到北部温带气候不等",
+  "terrain": "南部为高原（德干高原），恒河沿岸为平坦至起伏的平原，西部为沙漠，北部为喜马拉雅山脉",
+  "resources": "煤（储量居世界第四）、锑、铁矿石、铅、锰、云母、铝土矿、稀土元素、钛矿、铬铁矿、天然气、钻石、石油、石灰石、耕地",
+  "hazards": "干旱；季风降雨引发骤发洪水和大范围破坏性洪水；强雷暴；地震。火山活动：安达曼海的巴伦岛（354米）近年来较为活跃",
+  "ethnic": "印度-雅利安人72%，达罗毗荼人25%，其他3%（2000年）",
+  "languages": "印地语43.6%，孟加拉语8%，马拉地语6.9%，泰卢固语6.7%，泰米尔语5.7%，古吉拉特语4.6%，乌尔都语4.2%，卡纳达语3.6%，奥里亚语3.1%，马拉雅拉姆语2.9%，旁遮普语2.7%，阿萨姆语1.3%，迈蒂利语1.1%，其他5.6%；英语为辅助官方语言，但在国家、政治和商业交流中最为重要（2011年估计）",
+  "religions": "印度教79.8%，伊斯兰教14.2%，基督教2.3%，锡克教1.7%，其他及未说明2%（2011年估计）",
+  "govType": "联邦议会制共和国",
+  "independence": "1947年8月15日（脱离英国）",
+  "holiday": "共和国日，1月26日（1950年）",
+  "symbols": "阿育王狮子柱头，四只亚洲狮背靠背立于圆形顶板之上（官方）；孟加拉虎和莲花（传统）",
+  "colors": "橙黄、白、绿",
+  "industries": "纺织、化工、食品加工、钢铁、运输设备、水泥、采矿、石油、机械、软件、制药",
+  "agri": "甘蔗、稻米、牛奶、小麦、水牛奶、土豆、蔬菜、玉米、香蕉、洋葱（2023年）",
+  "expGoods": "成品油、包装药品、钻石、广播设备、服装（2023年）",
+  "impGoods": "原油、黄金、煤炭、天然气、集成电路（2023年）",
+  "expPartners": "美国19%，阿联酋7%，中国4%，德国3%，英国3%（2023年）",
+  "impPartners": "中国19%，俄罗斯10%，美国6%，阿联酋6%，沙特阿拉伯5%（2023年）",
+  "envIssues": "森林砍伐；土壤侵蚀；过度放牧；荒漠化；工业废物和车辆排放造成空气污染；未处理污水和农药造成水污染；自来水不可饮用；人口增长使自然资源负担过重；生物多样性丧失",
+  "overview": "南亚最大经济体；技术和服务业、外国投资及监管改善带动GDP强劲持续增长；贫困率和收入不平等较高；推进基础设施、数字化、制造业和金融普惠等举措",
+  "highest": "干城章嘉峰8,586米",
+  "lowest": "印度洋0米"
+ },
+ "unescoZh": {"251": "阿格拉古堡", "242": "阿旃陀石窟群", "243": "埃洛拉石窟群", "252": "泰姬陵", "249": "默哈伯利布勒姆古迹群", "246": "科纳拉克太阳神庙", "337": "加济兰加国家公园", "340": "凯奥拉德奥国家公园", "338": "马纳斯野生生物禁猎区", "234": "果阿的教堂和修道院", "255": "法塔赫布尔·西格里", "241": "汉皮古迹群", "240": "克久拉霍建筑群", "244": "埃勒凡塔石窟（象岛石窟）", "250": "朱罗王朝现存的神庙", "239": "帕塔达卡尔建筑群", "452": "孙德尔本斯国家公园", "335": "楠达戴维山国家公园和花谷国家公园", "524": "桑吉佛教古迹", "232": "德里的胡马雍陵", "233": "德里的顾特卜塔及其古建筑", "944": "印度山区铁路", "1056": "菩提伽耶的摩诃菩提寺", "925": "温迪亚山脉的比莫贝卡特石窟", "1101": "尚庞-巴瓦加德考古公园", "945": "贾特拉帕蒂·希瓦吉终点站（前维多利亚终点站）", "231": "德里红堡群", "1338": "斋浦尔的简塔·曼塔天文台", "1342": "西高止山脉", "247": "拉贾斯坦邦的山地要塞", "1406": "大喜马拉雅国家公园", "922": "古吉拉特邦帕坦的皇后阶梯井", "1502": "比哈尔邦那烂陀寺考古遗址", "1513": "干城章嘉峰国家公园", "1321": "勒·柯布西耶的建筑作品，对现代主义运动的杰出贡献", "1551": "艾哈迈达巴德历史城区", "1480": "孟买维多利亚哥特式和装饰艺术建筑群", "1605": "拉贾斯坦邦斋浦尔城", "1645": "朵拉维拉：哈拉帕文明古城", "1570": "特伦甘纳邦的卡卡提亚王朝卢德什瓦拉（拉玛帕）神庙", "1670": "霍伊萨拉王朝的神庙建筑群", "1375": "圣蒂尼克坦", "1711": "阿洪姆王朝的土丘墓葬", "1739": "印度马拉塔军事景观", "927": "鹿野苑古代佛教遗址"},
+ "video": {"id": "xUphsn5b1w8", "title": "Wonders of India"}
+}

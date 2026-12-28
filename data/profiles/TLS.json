@@ -1,0 +1,117 @@
+{
+ "iso3": "TLS",
+ "intro": ["Timor-Leste, also called East Timor, covers the eastern half of the island of Timor, the Oecusse enclave and the islands of Atauro and Jaco. After Portuguese rule and Indonesian occupation it restored its independence in 2002, among the first new states of the century. It offers rugged mountains, coffee, woven tais cloth, strong Catholic and ancestral traditions, and remarkably rich reefs.", "东帝汶（帝汶-莱斯特）包括帝汶岛东半部、欧库西飞地以及阿陶罗岛和雅库岛。历经葡萄牙统治和印度尼西亚占领后，它于2002年恢复独立，是本世纪最早诞生的国家之一。这里有崎岖群山、咖啡、手织布“泰斯”、深厚的天主教与祖先信仰，以及物种极其丰富的珊瑚礁。"],
+ "history": [
+  ["c. 44,000 years ago", "Early islanders", "早期岛民", "Finds in limestone caves such as Asitau Kuru (Jerimalai) show early people who fished and made shell tools.", "阿西陶库鲁（杰里马莱）等石灰岩洞的发现表明，早期居民已会捕鱼并制作贝壳工具。"],
+  ["Before 1500", "Sandalwood trade", "檀香木贸易", "Traders from Java, Malacca and China visited Timor for sandalwood, dealing with local rulers called liurai.", "爪哇、马六甲和中国商人前来采购檀香木，与称为“利乌莱”的地方首领交易。"],
+  ["16th century", "Portuguese arrival", "葡萄牙人到来", "Portuguese traders and Dominican missionaries reached the area and slowly built influence.", "葡萄牙商人和多明我会传教士来到此地，逐步建立影响。"],
+  ["1769", "Dili becomes the capital", "帝力成为首府", "The Portuguese moved their base from Lifau in Oecusse to Dili. Treaties with the Dutch later divided the island.", "葡萄牙人将据点从欧库西的利福迁至帝力，后来与荷兰签订条约瓜分全岛。"],
+  ["1911-1912", "Manufahi rebellion", "马努法希起义", "Dom Boaventura led the largest uprising against colonial rule, which was defeated.", "多姆·博阿文图拉领导了最大规模的反殖民起义，最终失败。"],
+  ["1942-1945", "Second World War", "第二次世界大战", "Japan occupied Timor. Tens of thousands of Timorese are estimated to have died during the occupation.", "日本占领帝汶，据估计有数万帝汶人在占领期间丧生。"],
+  ["1975", "Declaration of independence and invasion", "宣布独立与入侵", "The Fretilin party declared independence on 28 November. Indonesia invaded on 7 December and annexed the territory the next year, which the UN did not recognise.", "11月28日革阵宣布独立。12月7日印度尼西亚入侵，次年宣布吞并，联合国未予承认。"],
+  ["1991", "Santa Cruz massacre", "圣克鲁斯屠杀", "Indonesian troops fired on mourners and protesters in Dili. Footage of the event drew world attention.", "印尼军队在帝力向送葬和抗议人群开枪，现场影像引起全球关注。"],
+  ["1999", "Vote for independence", "独立公投", "In a UN-run vote 78.5% chose independence. Violence by militias followed, and an international force and UN administration arrived.", "在联合国主持的投票中，78.5%选择独立。随后民兵制造暴力，国际部队和联合国行政当局进驻。"],
+  ["20 May 2002", "Independence restored", "恢复独立", "Timor-Leste became a sovereign state and joined the United Nations later that year.", "东帝汶成为主权国家，同年加入联合国。"],
+  ["2025", "Joins ASEAN", "加入东盟", "On 26 October Timor-Leste became the 11th member of ASEAN.", "10月26日，东帝汶成为东盟第11个成员国。"]
+ ],
+ "politics": {
+  "system": ["Timor-Leste is a semi-presidential republic. A directly elected president shares roles with a prime minister who leads the government and depends on support in the single-chamber National Parliament.", "东帝汶是半总统制共和国。直选总统与领导政府的总理分享职权，总理须获一院制国民议会支持。"],
+  "relations": ["It is a member of the UN, ASEAN and the Community of Portuguese Language Countries. Relations with Indonesia have been rebuilt, and a 2018 treaty with Australia settled their maritime boundary.", "它是联合国、东盟和葡语国家共同体成员。与印度尼西亚的关系已重建，2018年与澳大利亚签约划定海上边界。"],
+  "challenges": ["The state budget relies on savings from offshore petroleum, and producing fields are near their end. Creating jobs for a very young population, improving nutrition and developing the Greater Sunrise gas field are key debates.", "国家预算依赖海上石油积累的基金，而在产油气田已接近枯竭。为极其年轻的人口创造就业、改善营养以及开发大日升气田是关键议题。"]
+ },
+ "society": {
+  "customs": ["Respect for elders and ancestors is central, and sacred houses called uma lulik connect clans to their past. Greetings are important, and asking before taking photos is polite.", "尊敬长辈和祖先是核心价值，称为“乌玛卢利克”的圣屋维系着家族与过去的联系。见面问候很重要，拍照前应先征得同意。"],
+  "education": ["Many schools were destroyed in 1999 and have since been rebuilt. Portuguese and Tetum are the official teaching languages, with the National University of Timor Lorosa'e in Dili.", "1999年许多学校被毁，此后陆续重建。葡萄牙语和德顿语是官方教学语言，帝力设有东帝汶国立大学。"],
+  "health": ["Public health care is free but basic. Many doctors trained through a programme with Cuba. The WHO certified the country malaria-free in 2025.", "公共医疗免费但较为基础。许多医生通过与古巴的合作项目培养。2025年世界卫生组织认证该国已消除疟疾。"]
+ },
+ "culture": {
+  "dress": ["Tais, handwoven by women, is worn as a wrapped skirt or tube and given at ceremonies. It is on UNESCO's list of heritage in urgent need of safeguarding.", "“泰斯”由女性手工织成，作围裙或筒裙穿着，也是仪式礼物，已列入联合国教科文组织急需保护的非遗名录。"],
+  "architecture": ["Tall-roofed sacred houses on wooden posts are icons of the Lautém area. Portuguese forts, pousadas and churches remain in Dili, Baucau and elsewhere.", "以木柱支撑、屋顶高耸的圣屋是劳滕地区的象征。帝力、包考等地保留有葡萄牙堡垒、旅舍和教堂。"],
+  "music": ["Women play the babadok hand drum for the tebe-tebe line dance. Songs with guitar carried messages during the independence struggle.", "女性敲“巴巴多克”手鼓，伴奏“特贝特贝”群舞。吉他歌曲曾在独立斗争中传递信息。"],
+  "arts": ["Weaving, wood carving on Atauro, silver and storytelling are traditional. Contemporary art schools and murals are lively in Dili.", "传统艺术有织布、阿陶罗岛木雕、银饰和讲故事。帝力的当代艺术学校和壁画也很活跃。"],
+  "lifestyle": ["Most families farm maize, rice, cassava and coffee, and extended kin share large ceremonies. In Dili, evenings gather along the seafront for grilled fish.", "多数家庭种植玉米、稻米、木薯和咖啡，大家族共同操办隆重仪式。帝力傍晚，人们聚在海边吃烤鱼。"]
+ },
+ "festivals": [
+  ["Restoration of Independence Day", "恢复独立日", 5, "Flag ceremonies, music and sports on 20 May recall the return of independence in 2002.", "5月20日以升旗、音乐和体育活动纪念2002年恢复独立。", "Public holidays in Timor-Leste"],
+  ["Popular Consultation Day", "全民公决日", 8, "30 August honours the 1999 vote for independence.", "8月30日纪念1999年独立公投。", "1999 East Timorese independence referendum"],
+  ["All Souls' Day", "万灵节", 11, "On 2 November families decorate graves with flowers and candles, one of the most widely kept days of the year.", "11月2日家家以鲜花和蜡烛装点墓地，是全年最受重视的日子之一。", "All Souls' Day"],
+  ["National Youth Day", "国家青年日", 11, "12 November remembers the young people killed at Santa Cruz in 1991.", "11月12日悼念1991年圣克鲁斯遇难的青年。", "Santa Cruz massacre"]
+ ],
+ "food": [
+  {"n": ["Ikan pepes", "香料蕉叶鱼"], "wiki": "Pepes", "type": "dish", "d": ["Fish coated with spice paste, wrapped in banana leaf and grilled, shared with neighbouring Indonesia.", "鱼抹香料酱，用蕉叶包裹烤制，与邻国印度尼西亚共有的菜式。"]},
+  {"n": ["Batar da'an", "玉米南瓜绿豆煮"], "wiki": "Batar da'an", "type": "dish", "d": ["A home-style stew of maize, mung beans and pumpkin.", "玉米、绿豆和南瓜炖成的家常菜。"]},
+  {"n": ["Katupa", "椰叶椰浆饭"], "wiki": "Ketupat", "type": "street", "d": ["Rice cooked with coconut milk inside small woven palm-leaf parcels.", "用编织的棕榈叶小包装米，加椰奶煮成。"]},
+  {"n": ["Ikan sabuko", "罗勒酸角烤鱼"], "wiki": "Cuisine of East Timor", "type": "dish", "d": ["Spanish mackerel marinated in tamarind with basil and capsicum, then grilled.", "马鲛鱼以罗望子、罗勒和甜椒腌制后烤熟。"]},
+  {"n": ["Grilled fish on sticks", "海滨烤鱼串"], "wiki": "Cuisine of East Timor", "type": "street", "d": ["Seafront stalls in Dili grill fresh fish and chicken over coals, served with ai-manas chilli relish.", "帝力海滨摊档用炭火烤鲜鱼和鸡肉，配“艾马纳斯”辣酱。"]},
+  {"n": ["Timorese coffee", "帝汶咖啡"], "wiki": "Coffee production in Timor-Leste", "type": "drink", "d": ["Mountain coffee, often shade-grown and organic, is a leading export. The disease-resistant Timor Hybrid plant was found here.", "山地咖啡多为树荫下有机种植，是重要出口品。抗病的“帝汶杂交种”即在此发现。"]}
+ ],
+ "ingredients": ["Maize, rice, cassava, sweet potato, pumpkin, beans, coconut, tamarind, chillies, basil, fish and coffee.", "玉米、大米、木薯、红薯、南瓜、豆类、椰子、罗望子、辣椒、罗勒、鱼和咖啡。"],
+ "cuisines": ["Highland meals rely on maize, beans and root crops, while coastal food features fish. Portuguese habits remain in bread, stews and grilled meat, and Indonesian and Chinese dishes are common in towns.", "高地饮食以玉米、豆类和薯类为主，沿海多鱼。面包、炖菜和烤肉保留葡萄牙习惯，城镇中印尼菜和中餐也很常见。"],
+ "landmarks": [
+  {"n": ["Cristo Rei of Dili", "帝力耶稣像"], "wiki": "Cristo Rei of Dili", "lat": -8.521, "lon": 125.607, "d": ["A tall statue of Christ on a globe above a sandy headland, reached by several hundred steps.", "矗立于海岬地球仪上的高大耶稣像，需登数百级台阶。"]},
+  {"n": ["Timorese Resistance Archive and Museum", "帝汶抵抗运动档案馆与博物馆"], "wiki": "Timorese Resistance Archive and Museum", "lat": -8.553, "lon": 125.578, "d": ["Documents, photographs and objects tell the story of the struggle for independence.", "以文献、照片和实物讲述争取独立的历程。"]},
+  {"n": ["Mount Ramelau (Tatamailau)", "拉梅劳山（塔塔迈劳峰）"], "wiki": "Tatamailau", "lat": -8.907, "lon": 125.493, "d": ["The highest peak, climbed before dawn by hikers and pilgrims to a statue of the Virgin Mary.", "全国最高峰，徒步者和朝圣者常在黎明前登顶，山顶有圣母像。"]},
+  {"n": ["Atauro Island", "阿陶罗岛"], "wiki": "Atauro Island", "lat": -8.25, "lon": 125.58, "d": ["A mountainous island facing Dili whose reefs have some of the highest fish diversity ever recorded.", "与帝力隔海相望的多山岛屿，珊瑚礁鱼类多样性为有记录以来最高之列。"]},
+  {"n": ["Baucau old town", "包考老城"], "wiki": "Baucau", "lat": -8.47, "lon": 126.455, "d": ["The second city, with a Portuguese-era market building and a spring-fed pool.", "全国第二大城市，有葡萄牙时期的市场建筑和泉水泳池。"]},
+  {"n": ["Balibo Fort", "巴利博堡"], "wiki": "Balibo", "lat": -8.968, "lon": 125.043, "d": ["A hilltop colonial fort in a town also remembered for the five journalists killed there in 1975.", "山顶殖民堡垒，小镇也因1975年五名记者在此遇害而为人铭记。"]}
+ ],
+ "gems": [
+  {"n": ["Jaco Island", "雅库岛"], "wiki": "Jaco Island", "lat": -8.42, "lon": 127.32, "d": ["An uninhabited, sacred island with white beaches at the eastern tip. Local people ask visitors not to stay overnight.", "最东端无人居住的神圣小岛，沙滩洁白。当地人请游客勿在岛上过夜。"]},
+  {"n": ["Maubisse", "毛比西"], "wiki": "Maubisse", "lat": -8.835, "lon": 125.6, "d": ["A cool mountain town with coffee farms, a Sunday market and a hilltop pousada.", "凉爽的山城，有咖啡园、周日集市和山顶旅舍。"]}
+ ],
+ "travel": {
+  "season": ["May to November is dry and best for hiking, diving and mountain roads. From December to April heavy rain can cut roads.", "5月至11月为旱季，最适合徒步、潜水和山路旅行。12月至4月暴雨可能使道路中断。"],
+  "transport": ["Flights reach Dili from places such as Bali and Darwin; schedules change, so check ahead. Outside the capital, hire a 4x4 with driver or use local buses. Boats go to Atauro.", "可从巴厘岛、达尔文等地飞往帝力，航班时有变动，请提前查询。首都以外可包四驱车或乘当地巴士，有船前往阿陶罗岛。"],
+  "itinerary": [["1-2", "Dili: museums, Cristo Rei and the seafront", "帝力：博物馆、耶稣像和海滨"], ["3-4", "Atauro Island for snorkelling and village stays", "阿陶罗岛浮潜和村宿"], ["5-6", "Maubisse and Mount Ramelau sunrise", "毛比西与拉梅劳山日出"], ["7-9", "Baucau, Tutuala and Jaco Island", "包考、图图阿拉和雅库岛"]],
+  "budget": [45, 100, 200]
+ },
+ "wildlife": [
+  {"n": ["Saltwater crocodile", "湾鳄"], "wiki": "Saltwater crocodile", "d": ["A creation story says the island was formed from a crocodile, so many people call it grandfather. Take care near rivers and beaches.", "创世传说中岛屿由鳄鱼化成，因此许多人称它为“祖父”。在河口和海滩须注意安全。"]},
+  {"n": ["Timor green pigeon", "帝汶绿鸠"], "wiki": "Timor green pigeon", "d": ["A threatened fruit-eating pigeon found only on Timor and nearby islands.", "受威胁的食果鸠鸽，仅见于帝汶及附近岛屿。"]},
+  {"n": ["Yellow-crested cockatoo", "小葵花凤头鹦鹉"], "wiki": "Yellow-crested cockatoo", "d": ["A critically endangered parrot that still survives in the forests of the east.", "极度濒危的鹦鹉，仍存于东部森林。"]},
+  {"n": ["Pygmy blue whale", "侏儒蓝鲸"], "wiki": "Pygmy blue whale", "d": ["Whales pass close to the north coast on migration, mainly from about October to December.", "鲸群洄游时贴近北海岸，主要在10月至12月前后。"]}
+ ],
+ "parks": [
+  {"n": ["Nino Konis Santana National Park", "尼诺·科尼斯·桑塔纳国家公园"], "wiki": "Nino Konis Santana National Park", "lat": -8.45, "lon": 127.15, "d": ["The first national park, created in 2007, protecting eastern forest, Lake Ira Lalaro, rock art and coral reefs.", "2007年设立的首个国家公园，保护东部森林、伊拉拉拉罗湖、岩画和珊瑚礁。"]},
+  {"n": ["Kay Rala Xanana Gusmão National Park", "凯·拉拉·沙纳纳·古斯芒国家公园"], "wiki": "Kay Rala Xanana Gusmão National Park", "lat": -9.05, "lon": 125.65, "d": ["A mountain protected area around the Cablac range in the south-west.", "西南部卡布拉克山脉一带的山地保护区。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Dry monsoon forest, savanna, cloud forest on high peaks, mangroves and coral reefs inside the Coral Triangle, close to the deep Wetar Strait.", "季风旱林、稀树草原、高峰云雾林、红树林，以及紧邻深邃韦塔海峡、位于珊瑚三角区内的珊瑚礁。"],
+  "challenges": ["Steep slopes lose soil after clearing and burning. Water shortage in the dry season, floods, plastic waste and climate change affect farming and coasts.", "陡坡因砍伐和烧荒而水土流失。旱季缺水、洪水、塑料垃圾和气候变化影响农业和海岸。"]
+ },
+ "people": [
+  {"n": ["Dom Boaventura", "多姆·博阿文图拉"], "wiki": "Boaventura da Costa", "cat": "leader", "life": "died after 1912", "d": ["Ruler of Manufahi who led the 1911-1912 uprising against Portuguese rule.", "马努法希首领，领导1911至1912年反葡萄牙统治起义。"]},
+  {"n": ["Nicolau Lobato", "尼古劳·洛巴托"], "wiki": "Nicolau dos Reis Lobato", "cat": "leader", "life": "1946-1978", "d": ["First prime minister in 1975 and resistance leader, killed in fighting with Indonesian forces.", "1975年首任总理、抵抗运动领袖，在与印尼军队作战中牺牲。"]},
+  {"n": ["Francisco Xavier do Amaral", "弗朗西斯科·沙维尔·多·阿马拉尔"], "wiki": "Francisco Xavier do Amaral", "cat": "leader", "life": "1937-2012", "d": ["Proclaimed the first president in November 1975.", "1975年11月被宣布为首任总统。"]},
+  {"n": ["Carlos Filipe Ximenes Belo", "卡洛斯·菲利佩·希门尼斯·贝洛"], "wiki": "Carlos Filipe Ximenes Belo", "cat": "other", "life": "b. 1948", "d": ["Bishop who shared the 1996 Nobel Peace Prize. In 2022 the Vatican confirmed it had restricted his ministry in 2020 after abuse allegations.", "主教，1996年诺贝尔和平奖共同得主。2022年梵蒂冈证实，因涉及性侵指控，已于2020年限制其圣职活动。"]},
+  {"n": ["Rosa 'Muki' Bonaparte", "罗莎·“穆基”·波拿巴"], "wiki": "Rosa Bonaparte", "cat": "leader", "life": "1957-1975", "d": ["Independence activist who founded a women's organisation and was killed during the 1975 invasion.", "独立活动家，创立妇女组织，1975年入侵期间遇害。"]},
+  {"n": ["Luís Cardoso", "路易斯·卡多佐"], "wiki": "Luís Cardoso", "cat": "arts", "life": "b. 1958", "d": ["Novelist writing in Portuguese, author of The Crossing.", "以葡萄牙语写作的小说家，著有《穿越》。"]},
+  {"n": ["Bella Galhos", "贝拉·加尔霍斯"], "wiki": "Bella Galhos", "cat": "other", "life": "b. 1970s", "d": ["Independence campaigner who later founded a green school in Maubisse.", "独立运动倡导者，后来在毛比西创办绿色学校。"]}
+ ],
+ "zh": {
+  "climate": "热带气候；炎热潮湿；雨季和旱季分明",
+  "terrain": "多山",
+  "resources": "黄金、石油、天然气、锰、大理石",
+  "hazards": "洪水和山体滑坡常见；地震；海啸；热带气旋",
+  "ethnic": "南岛语族（马来-波利尼西亚人）（包括德顿、曼拜、托科德德、加洛利、克马克、拜克诺），美拉尼西亚-巴布亚人（包括布纳克、法塔卢库、巴卡赛），少数华人",
+  "languages": "德顿普拉萨语30.6%，曼拜语16.6%，马卡赛语10.5%，德顿特里克语6.1%，拜克努语5.9%，克马克语5.8%，布纳克语5.5%，托科德德语4%，法塔卢库语3.5%，外马阿语1.8%，加洛利语1.4%，瑙埃蒂语1.4%，伊达特语1.2%，米迪基语1.2%，其他4.5%（2015年估计）",
+  "religions": "天主教90.7%，其他7.1%，新教福音派1.9%；不足1%：伊斯兰教、佛教、印度教（2022年估计）",
+  "govType": "半总统制共和国",
+  "independence": "1975年11月28日（脱离葡萄牙）；2002年5月20日（脱离印度尼西亚）",
+  "holiday": "恢复独立日，5月20日（2002年）；宣布独立日，11月28日（1975年）",
+  "symbols": "拉梅劳山",
+  "colors": "红、黄、黑、白",
+  "industries": "印刷、肥皂制造、手工艺品、织布",
+  "agri": "玉米、稻米、椰子、根茎类蔬菜、蔬菜、木薯、其他肉类、猪肉、豆类、咖啡（2023年）",
+  "expGoods": "原油、天然气、咖啡、废铁、电话（2023年）",
+  "impGoods": "成品油、大米、汽车、塑料制品、卡车（2023年）",
+  "expPartners": "中国46%，新加坡25%，日本15%，印度尼西亚5%，美国3%（2023年）",
+  "impPartners": "印度尼西亚34%，中国26%，新加坡9%，台湾5%，印度4%（2023年）",
+  "envIssues": "空气污染和空气质量恶化；水质、缺水和取水问题；土地和土壤退化；森林减少；刀耕火种导致森林砍伐和土壤侵蚀；生物多样性丧失",
+  "overview": "中等偏下收入的东南亚经济体；政府开支依靠提取石油基金；普遍腐败阻碍增长；依赖外援；大范围贫困、失业和文盲",
+  "highest": "塔塔迈劳峰2,963米",
+  "lowest": "帝汶海、萨武海和班达海0米"
+ },
+ "unescoZh": {},
+ "video": {"id": "ze0cD3rbw0k", "title": "Real Life in TIMOR-LESTE! Asia’s Newest Country You’ve Never Heard Of - Travel Documentary - YouTube"}
+}

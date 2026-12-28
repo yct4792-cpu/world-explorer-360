@@ -1,0 +1,656 @@
+{
+ "iso3": "DZA",
+ "history": [
+  [
+   "c. 10,000–2000 BCE",
+   "Saharan rock art",
+   "撒哈拉岩画",
+   "People at Tassili n'Ajjer painted hunters, cattle and wildlife when the Sahara was far greener.",
+   "当撒哈拉远比今日湿润葱绿时，阿杰尔高原的居民绘下猎人、牛群和野生动物。"
+  ],
+  [
+   "c. 202 BCE",
+   "Numidia united",
+   "努米底亚统一",
+   "King Massinissa brought the Numidian Amazigh kingdoms together with a capital at Cirta, today's Constantine.",
+   "国王马西尼萨统一努米底亚的阿马齐格诸国，定都锡尔塔，即今君士坦丁。"
+  ],
+  [
+   "46 BCE–5th century CE",
+   "Roman North Africa",
+   "罗马时期的北非",
+   "Rome founded or enlarged cities such as Timgad, Djémila and Hippo, home of Augustine.",
+   "罗马人兴建或扩建提姆加德、杰米拉以及奥古斯丁所在的希波等城市。"
+  ],
+  [
+   "7th–8th century",
+   "Arrival of Islam",
+   "伊斯兰教传入",
+   "Arab-Muslim armies overcame resistance led by Amazigh figures including Kahina, and Islam spread widely.",
+   "阿拉伯穆斯林军队击败卡希娜等阿马齐格人领导的抵抗，伊斯兰教广泛传播。"
+  ],
+  [
+   "1007–1152",
+   "Hammadid dynasty",
+   "哈马德王朝",
+   "Amazigh Hammadid rulers governed from Al Qal'a of Beni Hammad and later Béjaïa.",
+   "阿马齐格人的哈马德王朝先后以贝尼·哈玛德城堡和贝贾亚为都。"
+  ],
+  [
+   "1516–1830",
+   "Ottoman Regency of Algiers",
+   "奥斯曼阿尔及尔摄政区",
+   "The Barbarossa brothers brought Algiers into the Ottoman sphere, and it became a strong naval power.",
+   "巴巴罗萨兄弟使阿尔及尔纳入奥斯曼势力范围，并发展为强大的海上力量。"
+  ],
+  [
+   "1830",
+   "French invasion",
+   "法国入侵",
+   "France seized Algiers and then conquered the interior against resistance led by Emir Abdelkader and others.",
+   "法国攻占阿尔及尔，随后征服内陆，遭到埃米尔阿卜杜卡迪尔等人的抵抗。"
+  ],
+  [
+   "1954–1962",
+   "War of Independence",
+   "独立战争",
+   "The National Liberation Front fought a bitter war with very heavy loss of life. Independence came on 5 July 1962.",
+   "民族解放阵线展开艰苦战争，生命损失极为惨重。1962年7月5日获得独立。"
+  ],
+  [
+   "1992–2002",
+   "Civil conflict",
+   "国内冲突",
+   "The cancellation of elections that an Islamist party was set to win led to a decade of violence known as the Black Decade.",
+   "因取消一个伊斯兰主义政党即将获胜的选举，引发长达十年的暴力冲突，史称“黑暗十年”。"
+  ],
+  [
+   "2019",
+   "Hirak movement",
+   "“希拉克”民众运动",
+   "Mass peaceful protests led President Abdelaziz Bouteflika to resign after 20 years in office.",
+   "大规模和平示威促使执政20年的总统阿卜杜勒-阿齐兹·布特弗利卡辞职。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Algeria is a presidential republic. The president is directly elected for five years, with a limit of two terms, and parliament has a National People's Assembly and a Council of the Nation. The military has long had political influence.",
+   "阿尔及利亚为总统制共和国。总统直选产生，任期五年，最多两任；议会由国民议会和民族院组成。军方长期具有政治影响力。"
+  ],
+  "relations": [
+   "Algeria belongs to the UN, African Union, Arab League and OPEC and follows a non-aligned tradition. It supports the Polisario Front's call for self-determination in Western Sahara; Morocco claims the territory. Algeria cut diplomatic ties with Morocco in 2021.",
+   "阿尔及利亚是联合国、非洲联盟、阿拉伯国家联盟和欧佩克成员，奉行不结盟传统。它支持波利萨里奥阵线关于西撒哈拉自决的主张，摩洛哥则主张对该地拥有主权。2021年阿尔及利亚与摩洛哥断交。"
+  ],
+  "challenges": [
+   "Priorities include moving beyond oil and gas, creating jobs for the young, water shortages and security along the Sahel borders. Rights groups have raised concerns about limits on protest and the press.",
+   "当务之急包括摆脱油气依赖、为青年创造就业、应对缺水和保障萨赫勒边境安全。人权组织对限制示威和新闻自由表示关切。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Say salam and use the right hand when eating or greeting. Accepting coffee or mint tea is a courtesy. Dress modestly and be considerate during Ramadan.",
+   "见面道一声“萨拉姆”，进食和问候用右手。接受咖啡或薄荷茶是礼貌之举。着装宜得体，斋月期间应体谅他人。"
+  ],
+  "education": [
+   "State education is free and school attendance is high. Arabic is the main language, Tamazight is taught in many areas, and French and English are also studied.",
+   "公立教育免费，入学率高。以阿拉伯语为主，许多地区教授塔马齐格特语，也学习法语和英语。"
+  ],
+  "health": [
+   "Public healthcare is largely free, with private clinics growing in cities. Coverage is broad, but specialist care is concentrated in the north.",
+   "公共医疗基本免费，城市私立诊所不断增加。覆盖面广，但专科资源集中在北部。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The haik, a white wrap, was once common in cities. The gold-embroidered karakou jacket, colourful Kabyle dress and Tuareg veil are strong regional styles.",
+   "白色罩袍“海克”昔日常见于城市。金线刺绣的“卡拉库”上衣、色彩鲜艳的卡比利亚裙装和图阿雷格面巾各具地方特色。"
+  ],
+  "architecture": [
+   "Highlights range from Roman ruins and the terraced Casbah of Algiers to the simple, clever desert towns of the M'Zab. Ottoman palaces and French boulevards also shape Algiers.",
+   "从罗马遗迹、阿尔及尔层叠的卡斯巴，到姆扎卜简洁巧妙的沙漠城镇，精彩纷呈。奥斯曼宫殿与法式林荫大道也塑造了阿尔及尔的面貌。"
+  ],
+  "music": [
+   "Raï grew up in Oran and became world-famous; UNESCO listed it in 2022. Andalusian classical music, chaabi, Kabyle song and Tuareg music are also loved.",
+   "拉伊音乐兴起于奥兰并风靡世界，2022年列入联合国教科文组织非遗名录。安达卢西亚古典音乐、沙比、卡比利亚歌曲和图阿雷格音乐也深受喜爱。"
+  ],
+  "arts": [
+   "Kabyle pottery and silver jewellery, carpets, copperware and miniature painting are prized. Writers such as Kateb Yacine, Mohammed Dib and Assia Djebar won international readers.",
+   "卡比利亚陶器与银饰、地毯、铜器和细密画备受珍视。卡特布·亚辛、穆罕默德·迪布和阿西娅·杰巴尔等作家赢得国际读者。"
+  ],
+  "lifestyle": [
+   "Family meals, cafés, football and seaside summers are central in the north. Desert communities keep strong oasis and nomadic traditions, and Friday is the main day of prayer.",
+   "北部生活离不开家庭聚餐、咖啡馆、足球和海滨之夏。沙漠社区保留着浓厚的绿洲与游牧传统，星期五是主要礼拜日。"
+  ]
+ },
+ "festivals": [
+  [
+   "Yennayer",
+   "阿马齐格新年",
+   1,
+   "The Amazigh New Year on 12 January is a public holiday marked with couscous and family meals.",
+   "1月12日的阿马齐格新年是公共假日，人们以古斯古斯和家宴庆祝。",
+   "Yennayer"
+  ],
+  [
+   "Sebeiba",
+   "塞贝巴节",
+   0,
+   "Tuareg communities in Djanet perform dance and mock battle during Ashura in the Islamic calendar.",
+   "伊斯兰历阿舒拉期间，贾奈特的图阿雷格人表演舞蹈和模拟战斗。",
+   "Sebiba"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   7,
+   "5 July is celebrated with parades, concerts and fireworks.",
+   "7月5日以游行、音乐会和烟花庆祝。",
+   "Independence Day (Algeria)"
+  ],
+  [
+   "Eid al-Adha",
+   "古尔邦节",
+   0,
+   "Families pray, share meat with relatives and people in need, and visit one another.",
+   "家家礼拜，将肉分给亲友和有需要者，并互相拜访。",
+   "Eid al-Adha"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Couscous",
+    "古斯古斯"
+   ],
+   "wiki": "Couscous",
+   "type": "dish",
+   "d": [
+    "Steamed semolina with vegetables, chickpeas and lamb or chicken; the classic Friday meal.",
+    "蒸粗粒小麦粉配蔬菜、鹰嘴豆和羊肉或鸡肉，是经典的周五大餐。"
+   ]
+  },
+  {
+   "n": [
+    "Chorba frik",
+    "青麦汤"
+   ],
+   "wiki": "Chorba",
+   "type": "dish",
+   "d": [
+    "A tomato and herb soup with cracked green wheat and lamb, loved during Ramadan.",
+    "以碎青麦、羊肉、番茄和香草熬成的汤，斋月期间最受喜爱。"
+   ]
+  },
+  {
+   "n": [
+    "Rechta",
+    "雷什塔面"
+   ],
+   "wiki": "Rechta",
+   "type": "dish",
+   "d": [
+    "Fine flat noodles with chicken, chickpeas and turnip in a light cinnamon sauce.",
+    "细扁面配鸡肉、鹰嘴豆和芜菁，浇以淡淡肉桂味的酱汁。"
+   ]
+  },
+  {
+   "n": [
+    "Garantita",
+    "鹰嘴豆烤饼"
+   ],
+   "wiki": "Karantika",
+   "type": "street",
+   "d": [
+    "A soft baked chickpea-flour flan served hot in bread with cumin and harissa.",
+    "鹰嘴豆粉烤制的软糕，趁热夹入面包，撒孜然配哈里萨辣酱。"
+   ]
+  },
+  {
+   "n": [
+    "Mhadjeb",
+    "姆哈杰布馅饼"
+   ],
+   "wiki": "Msemen",
+   "type": "street",
+   "d": [
+    "Folded semolina flatbread filled with onion, tomato and chilli.",
+    "粗麦粉折叠薄饼，内包洋葱、番茄和辣椒。"
+   ]
+  },
+  {
+   "n": [
+    "Makroudh",
+    "马克鲁德椰枣糕"
+   ],
+   "wiki": "Makroudh",
+   "type": "sweet",
+   "d": [
+    "Semolina pastry stuffed with dates and dipped in honey.",
+    "包椰枣馅的粗麦糕点，蘸裹蜂蜜。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Casbah of Algiers",
+    "阿尔及尔卡斯巴"
+   ],
+   "wiki": "Casbah of Algiers",
+   "lat": 36.785,
+   "lon": 3.06,
+   "d": [
+    "The steep old quarter of alleys, Ottoman palaces and mosques above the bay.",
+    "俯瞰海湾的老城区，小巷陡峭，有奥斯曼宫殿和清真寺。"
+   ]
+  },
+  {
+   "n": [
+    "Timgad",
+    "提姆加德"
+   ],
+   "wiki": "Timgad",
+   "lat": 35.484,
+   "lon": 6.468,
+   "d": [
+    "A remarkably clear Roman grid city founded by Emperor Trajan around 100 CE.",
+    "约公元100年由图拉真皇帝建立，棋盘式罗马城市格局清晰。"
+   ]
+  },
+  {
+   "n": [
+    "Djémila",
+    "杰米拉"
+   ],
+   "wiki": "Djémila",
+   "lat": 36.321,
+   "lon": 5.737,
+   "d": [
+    "Mountain Roman ruins with temples, a theatre and fine mosaics.",
+    "山间罗马遗址，有神庙、剧场和精美马赛克。"
+   ]
+  },
+  {
+   "n": [
+    "M'Zab Valley",
+    "姆扎卜山谷"
+   ],
+   "wiki": "M'zab",
+   "lat": 32.483,
+   "lon": 3.683,
+   "d": [
+    "Five fortified Ibadi towns around Ghardaïa with cube-like houses and palm groves.",
+    "盖尔达耶一带五座伊巴德派筑防城镇，方块状房屋与棕榈园相映。"
+   ]
+  },
+  {
+   "n": [
+    "Constantine bridges",
+    "君士坦丁桥城"
+   ],
+   "wiki": "Constantine, Algeria",
+   "lat": 36.365,
+   "lon": 6.615,
+   "d": [
+    "Dramatic bridges span the Rhumel gorge in this ancient clifftop city.",
+    "古老的悬崖之城，壮观的桥梁横跨鲁梅尔峡谷。"
+   ]
+  },
+  {
+   "n": [
+    "Tipaza",
+    "提帕萨"
+   ],
+   "wiki": "Tipaza",
+   "lat": 36.594,
+   "lon": 2.443,
+   "d": [
+    "Roman ruins, early Christian remains and pine trees beside the sea.",
+    "海滨的罗马遗迹、早期基督教遗存与松林。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Ghoufi Canyon",
+    "古菲峡谷"
+   ],
+   "wiki": "Ghoufi",
+   "lat": 35.05,
+   "lon": 6.17,
+   "d": [
+    "Stone villages cling to the cliffs of a palm-filled canyon in the Aurès Mountains.",
+    "奥雷斯山中，石砌村落依附于棕榈满谷的峡谷峭壁。"
+   ]
+  },
+  {
+   "n": [
+    "Timimoun",
+    "提米蒙"
+   ],
+   "wiki": "Timimoun",
+   "lat": 29.26,
+   "lon": 0.24,
+   "d": [
+    "The red oasis on the edge of the Grand Erg Occidental, with dunes and earthen forts.",
+    "西部大沙漠边缘的“红色绿洲”，有沙丘和土堡。"
+   ]
+  },
+  {
+   "n": [
+    "Santa Cruz Fort, Oran",
+    "奥兰圣克鲁斯堡"
+   ],
+   "wiki": "Fort of Santa Cruz (Oran)",
+   "lat": 35.71,
+   "lon": -0.665,
+   "d": [
+    "A hilltop Spanish fort with sweeping views of Oran's bay.",
+    "山顶的西班牙要塞，可俯瞰奥兰湾全景。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-3",
+    "Algiers: Casbah, museums and Tipaza",
+    "阿尔及尔：卡斯巴、博物馆与提帕萨"
+   ],
+   [
+    "4-6",
+    "Constantine, Djémila and Timgad",
+    "君士坦丁、杰米拉与提姆加德"
+   ],
+   [
+    "7-8",
+    "Ghardaïa and the M'Zab Valley",
+    "盖尔达耶与姆扎卜山谷"
+   ],
+   [
+    "9-13",
+    "Fly to Djanet for a guided Tassili n'Ajjer desert trip",
+    "飞往贾奈特，随向导游览阿杰尔高原沙漠"
+   ]
+  ],
+  "season": [
+   "April to May and September to October are pleasant in the north. The Sahara is best from November to March; summer desert heat is dangerous.",
+   "北部4月至5月和9月至10月气候宜人。撒哈拉最佳时间为11月至次年3月，夏季沙漠酷热危险。"
+  ],
+  "transport": [
+   "Fly into Algiers, Oran or Constantine. Trains and a major east-west motorway link northern cities, while domestic flights reach the Sahara. Desert areas generally require a licensed local agency, and some borders should be avoided.",
+   "可飞抵阿尔及尔、奥兰或君士坦丁。火车和东西向高速公路连接北部城市，国内航班通往撒哈拉。沙漠地区一般须由持证当地旅行社安排，部分边境应避免前往。"
+  ],
+  "budget": [
+   40,
+   100,
+   240
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Fennec fox",
+    "耳廓狐"
+   ],
+   "wiki": "Fennec fox",
+   "d": [
+    "The small, big-eared desert fox is a popular national symbol.",
+    "体型小、耳朵大的沙漠狐狸，是深受喜爱的国家象征。"
+   ]
+  },
+  {
+   "n": [
+    "Barbary macaque",
+    "巴巴里猕猴"
+   ],
+   "wiki": "Barbary macaque",
+   "d": [
+    "North Africa's only native monkey lives in cedar and oak forests of the northern mountains.",
+    "北非唯一的本土猴类，栖息于北部山区的雪松与栎树林。"
+   ]
+  },
+  {
+   "n": [
+    "Algerian nuthatch",
+    "阿尔及利亚䴓"
+   ],
+   "wiki": "Algerian nuthatch",
+   "d": [
+    "A small bird found only in a few mountain forests of north-eastern Algeria.",
+    "仅见于阿尔及利亚东北部少数山地森林的小鸟。"
+   ]
+  },
+  {
+   "n": [
+    "Saharan cheetah",
+    "撒哈拉猎豹"
+   ],
+   "wiki": "Northwest African cheetah",
+   "d": [
+    "A critically endangered cheetah that survives in tiny numbers in the Ahaggar and Tassili regions.",
+    "极度濒危的猎豹亚种，在霍加尔和阿杰尔地区仅存极少数。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Tassili n'Ajjer National Park",
+    "阿杰尔高原国家公园"
+   ],
+   "wiki": "Tassili n'Ajjer",
+   "lat": 25.5,
+   "lon": 9.0,
+   "d": [
+    "Sandstone \"forests\" and one of the world's great collections of prehistoric rock art.",
+    "砂岩“森林”与世界最重要的史前岩画群之一。"
+   ]
+  },
+  {
+   "n": [
+    "Ahaggar National Park",
+    "霍加尔国家公园"
+   ],
+   "wiki": "Ahaggar National Park",
+   "lat": 23.27,
+   "lon": 5.53,
+   "d": [
+    "Volcanic peaks, desert wildlife and the hermitage of Assekrem near Tamanrasset.",
+    "塔曼拉塞特附近的火山峰林、沙漠野生动物与阿塞克雷姆隐修所。"
+   ]
+  },
+  {
+   "n": [
+    "Djurdjura National Park",
+    "朱尔朱拉国家公园"
+   ],
+   "wiki": "Djurdjura National Park",
+   "lat": 36.47,
+   "lon": 4.13,
+   "d": [
+    "Snowy winter mountains in Kabylia with cedar woods and macaques.",
+    "卡比利亚冬季积雪的山地，有雪松林和猕猴。"
+   ]
+  },
+  {
+   "n": [
+    "El Kala National Park",
+    "卡拉国家公园"
+   ],
+   "wiki": "El Kala National Park",
+   "lat": 36.83,
+   "lon": 8.42,
+   "d": [
+    "Lakes, forests and coast near Tunisia that are important for migrating birds.",
+    "靠近突尼斯的湖泊、森林与海岸，是候鸟重要栖息地。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Mediterranean woods and wetlands line the coast, steppe spreads over the high plains, and desert plateaus, sand seas and oases fill the south.",
+   "沿海有地中海林地与湿地，高原上为草原，南部则是沙漠高原、沙海和绿洲。"
+  ],
+  "challenges": [
+   "Water scarcity, wildfire, desertification, coastal pollution and pressure on groundwater are major challenges. A long-running green barrier project aims to slow desert spread.",
+   "缺水、野火、荒漠化、沿海污染和地下水压力是主要挑战。长期推进的“绿色屏障”工程旨在减缓沙漠扩张。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Masinissa",
+    "马西尼萨"
+   ],
+   "wiki": "Masinissa",
+   "cat": "leader",
+   "life": "c. 238-148 BCE",
+   "d": [
+    "First king of a united Numidia and an ally of Rome.",
+    "统一的努米底亚首任国王，罗马的盟友。"
+   ]
+  },
+  {
+   "n": [
+    "Augustine of Hippo",
+    "希波的奥古斯丁"
+   ],
+   "wiki": "Augustine of Hippo",
+   "cat": "thought",
+   "life": "354-430",
+   "d": [
+    "Theologian born at Thagaste, today's Souk Ahras, whose Confessions influenced Christian and Western thought.",
+    "生于塔加斯特（今苏格艾赫拉斯）的神学家，其《忏悔录》影响了基督教与西方思想。"
+   ]
+  },
+  {
+   "n": [
+    "Emir Abdelkader",
+    "埃米尔阿卜杜卡迪尔"
+   ],
+   "wiki": "Emir Abdelkader",
+   "cat": "leader",
+   "life": "1808-1883",
+   "d": [
+    "Scholar and leader of resistance to France, also honoured for protecting Christians in Damascus in 1860.",
+    "学者、抗法领袖，1860年在大马士革保护基督徒而受尊敬。"
+   ]
+  },
+  {
+   "n": [
+    "Lalla Fatma N'Soumer",
+    "拉拉·法特玛·恩苏梅尔"
+   ],
+   "wiki": "Lalla Fatma N'Soumer",
+   "cat": "leader",
+   "life": "c. 1830-1863",
+   "d": [
+    "Kabyle religious figure who helped lead resistance to French conquest in the 1850s.",
+    "卡比利亚宗教人物，19世纪50年代参与领导抗法斗争。"
+   ]
+  },
+  {
+   "n": [
+    "Albert Camus",
+    "阿尔贝·加缪"
+   ],
+   "wiki": "Albert Camus",
+   "cat": "arts",
+   "life": "1913-1960",
+   "d": [
+    "Nobel Prize-winning writer born in colonial Algeria, setting of The Stranger and The Plague.",
+    "生于殖民时期阿尔及利亚的诺贝尔文学奖得主，《局外人》与《鼠疫》均以此地为背景。"
+   ]
+  },
+  {
+   "n": [
+    "Assia Djebar",
+    "阿西娅·杰巴尔"
+   ],
+   "wiki": "Assia Djebar",
+   "cat": "arts",
+   "life": "1936-2015",
+   "d": [
+    "Novelist, film-maker and member of the Académie française who wrote about women's lives and history.",
+    "小说家、电影人、法兰西学术院院士，书写女性生活与历史。"
+   ]
+  },
+  {
+   "n": [
+    "Elias Zerhouni",
+    "伊莱亚斯·泽尔胡尼"
+   ],
+   "wiki": "Elias Zerhouni",
+   "cat": "science",
+   "life": "b. 1951",
+   "d": [
+    "Radiologist who led the US National Institutes of Health from 2002 to 2008.",
+    "放射学家，2002年至2008年任美国国立卫生研究院院长。"
+   ]
+  },
+  {
+   "n": [
+    "Hassiba Boulmerka",
+    "哈西巴·布勒梅尔卡"
+   ],
+   "wiki": "Hassiba Boulmerka",
+   "cat": "sport",
+   "life": "b. 1968",
+   "d": [
+    "1,500 m runner who won Algeria's first Olympic gold medal in 1992.",
+    "1500米跑运动员，1992年为阿尔及利亚赢得首枚奥运金牌。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "干旱至半干旱；沿海冬季温和湿润、夏季炎热干燥；高原较干燥，冬冷夏热；西洛可风是夏季尤为常见的炎热沙尘风",
+  "terrain": "大部分为高原和沙漠；最北部为阿特拉斯山脉，南部为霍加尔山脉；沿海平原狭窄且不连续",
+  "highest": "塔哈特山 2,908米",
+  "lowest": "迈勒吉尔盐沼 -40米",
+  "resources": "石油、天然气、铁矿石、磷酸盐、铀、铅、锌",
+  "hazards": "山区易发生强烈地震；雨季有泥石流和洪水；干旱",
+  "ethnic": "阿拉伯-阿马齐格人99%，欧洲人不足1%",
+  "languages": "阿拉伯语（官方语言），法语（通用语），塔马齐格特语（官方语言）（方言包括卡比尔语、沙维亚语、姆扎卜语、图阿雷格语）",
+  "religions": "穆斯林（官方宗教，以逊尼派为主）99%，其他（包括基督徒、犹太教徒、艾哈迈迪亚派、什叶派、伊巴德派穆斯林）<1%（2012年估计）",
+  "govType": "总统制共和国",
+  "independence": "1962年7月5日（脱离法国）",
+  "holiday": "独立日，7月5日（1962年）；革命日，11月1日（1954年）",
+  "symbols": "新月两角间的五角星；耳廓狐",
+  "colors": "绿、白、红",
+  "industries": "石油、天然气、轻工业、采矿、电气、石化、食品加工",
+  "agri": "马铃薯、西瓜、小麦、牛奶、洋葱、番茄、蔬菜、橙子、椰枣、大麦（2023年）",
+  "expGoods": "天然气、原油、成品油、化肥、铁条（2023年）",
+  "impGoods": "小麦、塑料、汽车、牛奶、玉米（2023年）",
+  "expPartners": "意大利29%，法国14%，西班牙13%，美国6%，荷兰4%（2023年）",
+  "impPartners": "中国24%，法国12%，意大利8%，土耳其7%，巴西6%（2023年）",
+  "envIssues": "主要城市空气污染；过度放牧和不良耕作造成水土流失；荒漠化；未处理污水、炼油废物和其他工业废水排放造成河流与沿海污染；石油废物、水土流失和化肥径流造成地中海污染；饮用水不足",
+  "overview": "油气经济低迷；产业和市场缺乏多元化；政治不稳定抑制国内消费；信贷获取困难、商业信心下降；新冠疫情期间实行紧缩政策；承诺的社会经济改革推迟"
+ },
+ "unescoZh": {
+  "102": "贝尼·哈玛德的卡拉城",
+  "191": "杰米拉",
+  "188": "姆扎卜山谷",
+  "179": "阿杰尔的塔西利",
+  "194": "提姆加德",
+  "193": "提帕萨",
+  "565": "阿尔及尔城堡（卡斯巴）"
+ },
+ "video": {
+  "id": "2Pg3ACdsJR8",
+  "title": "ALGERIA: The Hidden Secrets of an Ancient Land"
+ },
+ "intro": [
+  "Algeria is Africa's largest country by area. A green Mediterranean strip and the Atlas ranges give way to the immense Sahara, with its dunes, oases and prehistoric rock art. Amazigh roots, Roman cities, Islamic dynasties, Ottoman rule and a hard-won independence from France in 1962 have shaped a proud, multilingual nation.",
+  "阿尔及利亚是非洲面积最大的国家。地中海沿岸的绿色地带与阿特拉斯山脉以南，便是浩瀚的撒哈拉，散布着沙丘、绿洲与史前岩画。阿马齐格人的根基、罗马古城、伊斯兰王朝、奥斯曼统治以及1962年艰难赢得的独立，塑造了这个自豪而多语的国家。"
+ ],
+ "ingredients": [
+  "Semolina, wheat, olive oil, lamb, chicken, chickpeas, tomatoes, peppers, dates, almonds, cinnamon and coriander.",
+  "粗粒小麦粉、小麦、橄榄油、羊肉、鸡肉、鹰嘴豆、番茄、甜椒、椰枣、杏仁、肉桂和芫荽。"
+ ],
+ "cuisines": [
+  "Algiers has delicate white sauces and noodles, Oran shows Spanish influence and seafood, Constantine is known for refined sweets, Kabylia uses olive oil and vegetables, and the Sahara favours dates, flatbread and slow-cooked meat.",
+  "阿尔及尔以清雅白酱和面食见长，奥兰带有西班牙风味并多海鲜，君士坦丁以精致甜点闻名，卡比利亚多用橄榄油和蔬菜，撒哈拉则偏爱椰枣、烤饼和慢炖肉。"
+ ]
+}

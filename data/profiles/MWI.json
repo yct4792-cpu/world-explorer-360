@@ -1,0 +1,663 @@
+{
+ "iso3": "MWI",
+ "intro": [
+  "Malawi is a long, narrow country beside Lake Malawi, one of Africa's largest and most species-rich lakes. Often called the Warm Heart of Africa, it offers fishing villages, tea estates, the granite massif of Mulanje and wildlife reserves restored in recent years. Most people farm, and Chichewa and English are widely used in public life.",
+  "马拉维国土狭长，紧邻非洲最大、物种最丰富的湖泊之一——马拉维湖。这里常被称为“非洲温暖之心”，有渔村、茶园、姆兰杰花岗岩山体和近年恢复的野生动物保护区。大多数人务农，公共生活中广泛使用奇切瓦语和英语。"
+ ],
+ "history": [
+  [
+   "Prehistory",
+   "Rock painters of Chongoni",
+   "琼戈尼岩画先民",
+   "Hunter-gatherers and later Chewa farmers left paintings in shelters around Dedza.",
+   "狩猎采集者和后来的切瓦农民在代扎一带的岩棚留下岩画。"
+  ],
+  [
+   "c. 15th–18th century",
+   "Maravi confederacy",
+   "马拉维联盟",
+   "A Chewa-led state spread around the lake; the country's name comes from Maravi.",
+   "切瓦人主导的国家在湖区扩展，今国名即源自“马拉维”。"
+  ],
+  [
+   "19th century",
+   "Slave trade and migrations",
+   "奴隶贸易与迁徙",
+   "Raids for the Indian Ocean slave trade and the arrival of Ngoni and Yao groups changed the region.",
+   "面向印度洋的掠奴贸易以及恩戈尼人和尧人的到来改变了该地区。"
+  ],
+  [
+   "1859",
+   "Livingstone reaches the lake",
+   "利文斯通抵达湖区",
+   "The Scottish missionary David Livingstone reached Lake Malawi, and mission stations followed.",
+   "苏格兰传教士大卫·利文斯通抵达马拉维湖，此后传教站相继建立。"
+  ],
+  [
+   "1891",
+   "British protectorate",
+   "英国保护地",
+   "Britain established a protectorate, called Nyasaland from 1907.",
+   "英国建立保护地，1907年起称尼亚萨兰。"
+  ],
+  [
+   "1915",
+   "Chilembwe uprising",
+   "奇伦布韦起义",
+   "The pastor John Chilembwe led a short revolt against colonial injustice.",
+   "牧师约翰·奇伦布韦领导了一场反抗殖民不公的短暂起义。"
+  ],
+  [
+   "1953–1963",
+   "Central African Federation",
+   "中非联邦",
+   "Nyasaland was joined with the Rhodesias, which many Africans opposed.",
+   "尼亚萨兰与南北罗得西亚合并为联邦，许多非洲人表示反对。"
+  ],
+  [
+   "1964",
+   "Independence",
+   "独立",
+   "Malawi became independent on 6 July. Hastings Banda led it as a one-party state from 1966.",
+   "马拉维于7月6日独立，1966年起由黑斯廷斯·班达以一党制治理。"
+  ],
+  [
+   "1994",
+   "Multiparty democracy",
+   "多党民主",
+   "After a 1993 referendum, voters ended Banda's long rule in free elections.",
+   "1993年公投后，选民在自由选举中结束了班达的长期统治。"
+  ],
+  [
+   "2019–2020",
+   "Election annulled and rerun",
+   "选举被宣告无效并重选",
+   "The Constitutional Court cancelled the 2019 presidential result, and the opposition won the 2020 rerun.",
+   "宪法法院宣布2019年总统选举结果无效，反对派在2020年重选中获胜。"
+  ],
+  [
+   "2023",
+   "Cyclone Freddy",
+   "气旋“弗雷迪”",
+   "The storm caused deadly floods and landslides, especially around Blantyre.",
+   "风暴引发致命的洪水和山体滑坡，布兰太尔一带受灾尤重。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Malawi is a presidential republic. The president is elected directly and since 2020 has needed more than half of the votes, with a second round if necessary. The National Assembly is a single chamber.",
+   "马拉维是总统制共和国，总统由直接选举产生，自2020年起须获过半数选票，必要时举行第二轮。国民议会为一院制。"
+  ],
+  "relations": [
+   "Malawi is a member of the African Union, SADC, COMESA and the Commonwealth and has sent troops to peace missions in the region. It and Tanzania disagree over their border in Lake Malawi, which Tanzania calls Lake Nyasa.",
+   "马拉维是非洲联盟、南部非洲发展共同体、东南非共同市场和英联邦成员，曾向区域和平行动派兵。该国与坦桑尼亚对马拉维湖（坦方称尼亚萨湖）的边界存在分歧。"
+  ],
+  "challenges": [
+   "Foreign currency, fuel and fertiliser shortages, high debt and reliance on tobacco make the economy fragile. Droughts, floods and cyclones often cause food shortages.",
+   "外汇、燃料和化肥短缺，债务高企以及依赖烟草使经济脆弱。旱灾、洪水和气旋常造成粮食短缺。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "People greet with a handshake, often holding the right forearm with the left hand to show respect. Kneeling or curtseying to elders is common in villages. Chewa villages keep alive the masked gule wamkulu dance.",
+   "人们握手问候时常以左手托右前臂表示尊重。乡村中向长者屈膝行礼很常见。切瓦村庄仍传承“大舞”面具舞。"
+  ],
+  "education": [
+   "Primary school has been free since 1994, which filled classrooms far beyond capacity. Secondary places are fewer, though fees have been reduced. The University of Malawi was founded in 1964.",
+   "小学自1994年起免费，教室因此严重超员。中学名额较少，但学费已有所减免。马拉维大学创建于1964年。"
+  ],
+  "health": [
+   "Public care is free at the point of use, and church-run hospitals serve many rural areas. The country has made strong progress against HIV, though staff and drug shortages persist.",
+   "公立医疗就诊免费，教会医院服务许多乡村地区。该国在防治艾滋病方面进展显著，但人员和药品仍然短缺。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The chitenje, a bright printed cotton wrap, is worn by women and used to carry babies. Ngoni dancers wear skins and carry shields at ceremonies.",
+   "“奇滕杰”是色彩鲜艳的印花棉布，女性用来裹身或背孩子。恩戈尼舞者在典礼上身披兽皮、手持盾牌。"
+  ],
+  "architecture": [
+   "Village homes are made of brick or mud with thatch or iron roofs. The brick church of St Michael and All Angels in Blantyre and the mission at Livingstonia are notable historic buildings.",
+   "乡村房屋多为砖或土墙，配茅草或铁皮屋顶。布兰太尔的圣米迦勒及众天使砖砌教堂和利文斯敦尼亚传教站是著名历史建筑。"
+  ],
+  "music": [
+   "Drumming and dance mark most ceremonies. Gule wamkulu and the healing dance vimbuza are on UNESCO's intangible heritage list. Gospel, reggae and Afro-fusion are popular.",
+   "多数典礼都有鼓乐和舞蹈。“大舞”和治疗舞“温布扎”列入联合国教科文组织非遗名录。福音、雷鬼和非洲融合音乐广受欢迎。"
+  ],
+  "arts": [
+   "Woodcarving, chief's chairs from Mua, basketry and Dedza pottery are well known. Poets such as Jack Mapanje gave voice to political criticism.",
+   "木雕、穆阿的酋长椅、编篮和代扎陶器颇负盛名。杰克·马潘杰等诗人以诗歌表达政治批评。"
+  ],
+  "lifestyle": [
+   "Most households grow maize and live in close-knit villages. Lakeside life turns around night fishing, drying racks and small markets.",
+   "多数家庭种植玉米，生活在关系紧密的村庄。湖畔生活围绕夜间捕鱼、晒鱼架和小集市展开。"
+  ]
+ },
+ "festivals": [
+  [
+   "Independence Day",
+   "独立日",
+   7,
+   "Parades, dances and football matches are held on 6 July.",
+   "7月6日举行游行、舞蹈和足球赛。",
+   "Public holidays in Malawi"
+  ],
+  [
+   "Lake of Stars Festival",
+   "星湖音乐节",
+   9,
+   "Music festival by the lake, held around September in the years when it takes place.",
+   "湖畔音乐节，举办年份多在9月前后。",
+   "Lake of Stars Festival"
+  ],
+  [
+   "Kulamba",
+   "库兰巴仪式",
+   8,
+   "Chewa people from Malawi, Zambia and Mozambique gather in Zambia to honour their king, usually in late August.",
+   "通常在8月下旬，马拉维、赞比亚和莫桑比克的切瓦人聚集赞比亚向国王致敬。",
+   "Kulamba"
+  ],
+  [
+   "John Chilembwe Day",
+   "约翰·奇伦布韦日",
+   1,
+   "On 15 January, the nation remembers the leader of the 1915 uprising.",
+   "1月15日，全国纪念1915年起义领袖。",
+   "John Chilembwe"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Nsima",
+    "恩西马玉米糊团"
+   ],
+   "wiki": "Nsima",
+   "type": "dish",
+   "d": [
+    "Thick maize porridge shaped into patties and dipped in relish.",
+    "浓稠玉米糊塑成饼团，蘸配菜食用。"
+   ]
+  },
+  {
+   "n": [
+    "Chambo",
+    "烤坎博鱼"
+   ],
+   "wiki": "Chambo",
+   "type": "dish",
+   "d": [
+    "Tilapia from Lake Malawi, grilled or fried.",
+    "马拉维湖罗非鱼，烤或炸食。"
+   ]
+  },
+  {
+   "n": [
+    "Ndiwo",
+    "恩迪沃配菜"
+   ],
+   "wiki": "Malawian cuisine",
+   "type": "dish",
+   "d": [
+    "Side relish of pumpkin leaves, beans or greens, often with groundnut flour.",
+    "用南瓜叶、豆类或青菜做成的配菜，常加花生粉。"
+   ]
+  },
+  {
+   "n": [
+    "Kondowole",
+    "木薯糊团"
+   ],
+   "wiki": "Kondowole",
+   "type": "dish",
+   "d": [
+    "Stretchy cassava-flour staple of northern Malawi, eaten with fish.",
+    "北部有韧性的木薯粉主食，配鱼食用。"
+   ]
+  },
+  {
+   "n": [
+    "Chips (street style)",
+    "街头炸薯条"
+   ],
+   "wiki": "French fries",
+   "type": "street",
+   "d": [
+    "Potatoes fried on metal pans at roadside stands with cabbage salad.",
+    "路边摊用铁盘炸制的土豆，配卷心菜沙拉。"
+   ]
+  },
+  {
+   "n": [
+    "Mandasi",
+    "曼达西炸面团"
+   ],
+   "wiki": "Mandazi",
+   "type": "street",
+   "d": [
+    "Fried dough balls eaten with tea in the morning.",
+    "早晨配茶吃的油炸面团。"
+   ]
+  },
+  {
+   "n": [
+    "Thobwa",
+    "托布瓦谷物饮"
+   ],
+   "wiki": "Thobwa",
+   "type": "drink",
+   "d": [
+    "Sweet, lightly fermented drink of maize and millet or sorghum.",
+    "用玉米和小米或高粱制成的微发酵甜饮。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Maize flour, cassava, groundnuts, beans, pumpkin leaves, chambo, usipa (small dried fish), tomatoes and Mzuzu coffee.",
+  "玉米粉、木薯、花生、豆类、南瓜叶、坎博鱼、小鱼干“乌西帕”、番茄和姆祖祖咖啡。"
+ ],
+ "cuisines": [
+  "Maize nsima is eaten nationwide. Lakeside areas rely on fish, the north on cassava, and tea-growing Thyolo and Mulanje enjoy many fruits. Indian and Portuguese influences appear in towns.",
+  "全国都吃玉米恩西马。湖区多吃鱼，北部以木薯为主，产茶的乔洛和姆兰杰水果丰富。城镇可见印度和葡萄牙风味。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Cape Maclear",
+    "麦克利尔角"
+   ],
+   "wiki": "Cape Maclear",
+   "lat": -14.02,
+   "lon": 34.84,
+   "d": [
+    "Lakeside village and beach at the edge of Lake Malawi National Park.",
+    "马拉维湖国家公园边的湖畔村落和沙滩。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Mulanje",
+    "姆兰杰山"
+   ],
+   "wiki": "Mulanje Massif",
+   "lat": -15.95,
+   "lon": 35.6,
+   "d": [
+    "Granite massif with hut-to-hut hikes and the summit of Sapitwa.",
+    "花岗岩山体，可沿山屋徒步，最高峰为萨皮图瓦峰。"
+   ]
+  },
+  {
+   "n": [
+    "Likoma Island cathedral",
+    "利科马岛大教堂"
+   ],
+   "wiki": "St Peter's Cathedral, Likoma",
+   "lat": -12.07,
+   "lon": 34.735,
+   "d": [
+    "Large Anglican stone cathedral of the early 1900s on a small lake island.",
+    "湖中小岛上20世纪初建造的大型圣公会石砌教堂。"
+   ]
+  },
+  {
+   "n": [
+    "Zomba Plateau",
+    "松巴高原"
+   ],
+   "wiki": "Zomba Plateau",
+   "lat": -15.33,
+   "lon": 35.3,
+   "d": [
+    "Cool, forested tableland above the former capital, with streams and viewpoints.",
+    "前首都之上的凉爽森林台地，有溪流和观景点。"
+   ]
+  },
+  {
+   "n": [
+    "Chongoni rock art",
+    "琼戈尼岩画"
+   ],
+   "wiki": "Chongoni Rock Art Area",
+   "lat": -14.29,
+   "lon": 34.28,
+   "d": [
+    "Dense group of painted rock shelters in the hills near Dedza.",
+    "代扎附近山丘中密集分布的岩画岩棚。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Livingstonia",
+    "利文斯敦尼亚"
+   ],
+   "wiki": "Livingstonia, Malawi",
+   "lat": -10.6,
+   "lon": 34.11,
+   "d": [
+    "Historic mission town high above the lake, near Manchewe Falls.",
+    "高踞湖上的历史传教小镇，邻近曼切韦瀑布。"
+   ]
+  },
+  {
+   "n": [
+    "Mua Mission and Kungoni Centre",
+    "穆阿传教站与昆戈尼中心"
+   ],
+   "wiki": "Mua, Malawi",
+   "lat": -14.28,
+   "lon": 34.52,
+   "d": [
+    "Mission with a museum of Chewa, Ngoni and Yao culture and a carving school.",
+    "设有切瓦、恩戈尼和尧族文化博物馆及木雕学校。"
+   ]
+  },
+  {
+   "n": [
+    "Thyolo tea estates",
+    "乔洛茶园"
+   ],
+   "wiki": "Thyolo",
+   "lat": -16.07,
+   "lon": 35.14,
+   "d": [
+    "Rolling green tea fields planted since the early 20th century.",
+    "20世纪初以来种植的连绵茶园。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "May to October is dry and the best time for wildlife and the lake. September and October are hot, and heavy rain falls from December to March.",
+   "5月至10月干燥，最适合观赏野生动物和游湖。9、10月炎热，12月至次年3月多暴雨。"
+  ],
+  "transport": [
+   "Airports at Lilongwe and Blantyre have regional flights. Buses and minibuses link towns, and the Ilala ferry has long served the lake, though schedules vary.",
+   "利隆圭和布兰太尔机场有区域航班。大巴和小巴连接城镇，“伊拉拉”号渡轮长期往来湖上，但班期不定。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Lilongwe, Dedza pottery and Chongoni",
+    "利隆圭、代扎陶艺与琼戈尼"
+   ],
+   [
+    "3-5",
+    "Lake Malawi at Cape Maclear",
+    "麦克利尔角马拉维湖"
+   ],
+   [
+    "6-7",
+    "Liwonde National Park safari",
+    "利翁代国家公园观赏野生动物"
+   ],
+   [
+    "8-10",
+    "Zomba Plateau and Mount Mulanje",
+    "松巴高原与姆兰杰山"
+   ],
+   [
+    "11-12",
+    "Blantyre and the Thyolo tea estates",
+    "布兰太尔与乔洛茶园"
+   ]
+  ],
+  "budget": [
+   35,
+   100,
+   280
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Lake Malawi cichlids (mbuna)",
+    "马拉维湖慈鲷（姆布纳）"
+   ],
+   "wiki": "Mbuna",
+   "d": [
+    "Colourful rock-dwelling fish; the lake holds hundreds of cichlid species, most found nowhere else.",
+    "色彩鲜艳的岩栖鱼类；湖中有数百种慈鲷，多为当地特有。"
+   ]
+  },
+  {
+   "n": [
+    "African bush elephant",
+    "非洲草原象"
+   ],
+   "wiki": "African bush elephant",
+   "d": [
+    "Hundreds were moved from Liwonde and Majete to Nkhotakota in 2016 and 2017.",
+    "2016至2017年，数百头大象从利翁代和马杰泰迁往恩科塔科塔。"
+   ]
+  },
+  {
+   "n": [
+    "Hippopotamus",
+    "河马"
+   ],
+   "wiki": "Hippopotamus",
+   "d": [
+    "Common along the Shire River in Liwonde.",
+    "在利翁代的希雷河沿岸十分常见。"
+   ]
+  },
+  {
+   "n": [
+    "African fish eagle",
+    "非洲海雕"
+   ],
+   "wiki": "African fish eagle",
+   "d": [
+    "White-headed eagle whose ringing call is heard along the lake.",
+    "白头海雕，响亮的鸣叫声回荡湖畔。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Lake Malawi National Park",
+    "马拉维湖国家公园"
+   ],
+   "wiki": "Lake Malawi National Park",
+   "lat": -14.03,
+   "lon": 34.88,
+   "d": [
+    "Freshwater park created to protect the lake's remarkable fish.",
+    "为保护湖中非凡鱼类而设立的淡水公园。"
+   ]
+  },
+  {
+   "n": [
+    "Liwonde National Park",
+    "利翁代国家公园"
+   ],
+   "wiki": "Liwonde National Park",
+   "lat": -14.85,
+   "lon": 35.35,
+   "d": [
+    "River safaris with elephants, hippos and reintroduced cheetahs and lions.",
+    "可乘船观赏大象、河马以及重新引入的猎豹和狮子。"
+   ]
+  },
+  {
+   "n": [
+    "Nyika National Park",
+    "尼卡国家公园"
+   ],
+   "wiki": "Nyika National Park",
+   "lat": -10.58,
+   "lon": 33.8,
+   "d": [
+    "Rolling highland grassland with wildflowers, zebra and roan antelope.",
+    "起伏的高原草地，有野花、斑马和马羚。"
+   ]
+  },
+  {
+   "n": [
+    "Majete Wildlife Reserve",
+    "马杰泰野生动物保护区"
+   ],
+   "wiki": "Majete Wildlife Reserve",
+   "lat": -15.95,
+   "lon": 34.7,
+   "d": [
+    "Once emptied by poaching, now restocked with lion, rhino and elephant.",
+    "曾因盗猎几近空无，如今重新引入狮子、犀牛和大象。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "The lake, miombo woodland, high grassland, wetlands and the forests of Mulanje support varied life.",
+   "湖泊、米翁波林地、高山草地、湿地和姆兰杰森林孕育着多样生命。"
+  ],
+  "challenges": [
+   "Charcoal burning and farm expansion drive forest loss, and overfishing has reduced chambo stocks. Mulanje cedar has nearly vanished from the wild.",
+   "烧炭和农地扩张导致森林减少，过度捕捞使坎博鱼资源下降。姆兰杰雪松在野外已近绝迹。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "John Chilembwe",
+    "约翰·奇伦布韦"
+   ],
+   "wiki": "John Chilembwe",
+   "cat": "leader",
+   "life": "c. 1871-1915",
+   "d": [
+    "Baptist pastor who led the 1915 uprising; his portrait appears on banknotes.",
+    "浸信会牧师，领导1915年起义，肖像印于纸币。"
+   ]
+  },
+  {
+   "n": [
+    "Hastings Banda",
+    "黑斯廷斯·班达"
+   ],
+   "wiki": "Hastings Banda",
+   "cat": "leader",
+   "life": "c. 1898-1997",
+   "d": [
+    "Doctor who led the country to independence and ruled as president until 1994.",
+    "医生出身，领导国家独立并执政至1994年。"
+   ]
+  },
+  {
+   "n": [
+    "Rose Chibambo",
+    "罗丝·奇班博"
+   ],
+   "wiki": "Rose Chibambo",
+   "cat": "leader",
+   "life": "1928-2016",
+   "d": [
+    "Independence campaigner and the first woman in Malawi's cabinet.",
+    "独立运动活动家，马拉维首位女性内阁成员。"
+   ]
+  },
+  {
+   "n": [
+    "Jack Mapanje",
+    "杰克·马潘杰"
+   ],
+   "wiki": "Jack Mapanje",
+   "cat": "arts",
+   "life": "b. 1944",
+   "d": [
+    "Poet and linguist jailed without charge from 1987 to 1991.",
+    "诗人、语言学家，1987至1991年未经起诉遭监禁。"
+   ]
+  },
+  {
+   "n": [
+    "William Kamkwamba",
+    "威廉·坎宽巴"
+   ],
+   "wiki": "William Kamkwamba",
+   "cat": "science",
+   "life": "b. 1987",
+   "d": [
+    "Built a wind turbine from scrap as a teenager; author of The Boy Who Harnessed the Wind.",
+    "少年时用废料造出风力发电机，著有《驭风男孩》。"
+   ]
+  },
+  {
+   "n": [
+    "Samson Kambalu",
+    "萨姆森·坎巴卢"
+   ],
+   "wiki": "Samson Kambalu",
+   "cat": "arts",
+   "life": "b. 1975",
+   "d": [
+    "Artist whose sculpture Antelope, showing John Chilembwe, stood on London's Fourth Plinth.",
+    "艺术家，其表现奇伦布韦的雕塑《羚羊》曾立于伦敦第四基座。"
+   ]
+  },
+  {
+   "n": [
+    "Mary Waya",
+    "玛丽·瓦亚"
+   ],
+   "wiki": "Mary Waya",
+   "cat": "sport",
+   "life": "b. 1968",
+   "d": [
+    "Netball star who played for the national team, the Queens, for many years.",
+    "篮网球明星，长期效力国家队“女王队”。"
+   ]
+  },
+  {
+   "n": [
+    "Theresa Kachindamoto",
+    "特蕾莎·卡钦达莫托"
+   ],
+   "wiki": "Theresa Kachindamoto",
+   "cat": "other",
+   "life": "d. 2025",
+   "d": [
+    "Senior chief in Dedza known for annulling child marriages and sending girls back to school.",
+    "代扎地区高级酋长，以废除童婚、让女孩重返校园闻名。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "亚热带气候；雨季（11月至5月）；旱季（5月至11月）",
+  "terrain": "狭长高原，有起伏平原、圆丘和一些山地",
+  "resources": "石灰石、耕地、水力，未开发的铀、煤和铝土矿",
+  "hazards": "洪水；干旱；地震",
+  "ethnic": "切瓦族34.3%，隆韦族18.8%，尧族13.2%，恩戈尼族10.4%，通布卡族9.2%，塞纳族3.8%，芒甘加族3.2%，汤加族1.8%，尼扬贾族1.8%，恩孔德族1%，其他2.2%，外国人0.3%（2018年估计）",
+  "languages": "英语（官方）、切瓦语（主要语言）、兰比亚语、隆韦语、恩戈尼语、恩孔德语、尼亚库萨语、尼扬贾语、塞纳语、汤加语、通布卡语、尧语",
+  "religions": "新教33.5%（包括中非长老会14.2%，基督复临安息日会/浸信会9.4%，五旬节派7.6%，圣公会2.3%），罗马天主教17.2%，其他基督教26.6%，伊斯兰教13.8%，传统信仰1.1%，其他5.6%，无宗教2.1%（2018年估计）",
+  "govType": "总统制共和国",
+  "independence": "1964年7月6日（脱离英国）",
+  "holiday": "独立日，7月6日（1964年）",
+  "symbols": "狮子",
+  "colors": "黑、红、绿",
+  "industries": "烟草、茶叶、制糖、锯木产品、水泥、消费品",
+  "agri": "红薯、木薯、玉米、甘蔗、芒果/番石榴、土豆、番茄、木豆、南瓜、大蕉（2023年）",
+  "expGoods": "烟草、茶叶、干豆类、豆粕、原糖（2023年）",
+  "impGoods": "成品油、化肥、塑料、服装、邮票/文件（2023年）",
+  "expPartners": "德国11%、印度7%、津巴布韦6%、南非5%、美国5%（2023年）",
+  "impPartners": "中国17%、南非16%、阿联酋12%、印度7%、坦桑尼亚7%（2023年）",
+  "envIssues": "森林砍伐；土地退化；农业径流、污水和工业废物造成的水污染；鱼类产卵场淤积；高温和降水格局变化",
+  "overview": "东非低收入经济体；以农业为主；投资人力资本；新冠疫情使城市贫困加剧；公共债务高；腐败普遍、产权保护薄弱；水电网落后；有本地化制药业",
+  "highest": "萨皮图瓦峰（姆兰杰山） 3,002米",
+  "lowest": "希雷河与莫桑比克国界交汇处 37米"
+ },
+ "unescoZh": {
+  "289": "马拉维湖国家公园",
+  "476": "琼戈尼岩石艺术区",
+  "1201": "姆兰杰山文化景观"
+ },
+ "video": {
+  "id": "BgKmrHJLjaA",
+  "title": "Glimpses of Malawi, 2015 - YouTube"
+ }
+}

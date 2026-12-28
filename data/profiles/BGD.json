@@ -1,0 +1,121 @@
+{
+ "iso3": "BGD",
+ "intro": ["Bangladesh lies in one of the world's largest river deltas, where the Ganges, Brahmaputra and Meghna meet the Bay of Bengal. Independent since 1971, this densely settled country has a rich Bengali language, poetry and music, a huge garment industry and a strong rural development record. The Sundarbans mangrove forest, tea hills and long sandy beaches show its natural variety.", "孟加拉国位于世界最大的河流三角洲之一，恒河、布拉马普特拉河和梅克纳河在此汇入孟加拉湾。这个1971年独立、人口稠密的国家拥有丰富的孟加拉语言、诗歌和音乐，庞大的成衣业，以及突出的乡村发展成就。孙德尔本斯红树林、茶山和绵长沙滩展现了它多样的自然风貌。"],
+ "history": [
+  ["c. 3rd century BC", "Mahasthangarh", "摩诃斯坦戈尔古城", "The fortified city of Pundranagara, now Mahasthangarh, is among the earliest known urban sites in the country.", "设防城市奔那伐弹那（今摩诃斯坦戈尔）是国内已知最早的城市遗址之一。"],
+  ["8th-12th centuries", "Pala Empire", "波罗王朝", "Pala rulers supported Buddhist learning and built the great monastery at Paharpur.", "波罗王朝扶持佛学，兴建帕哈尔普尔大寺。"],
+  ["1204 onwards", "Bengal Sultanate and Islam", "孟加拉苏丹国与伊斯兰教", "Turkic forces took Bengal, and an independent sultanate flourished from the 14th century with fine brick mosques.", "突厥军队占领孟加拉，14世纪起独立的苏丹国繁荣发展，兴建精美的砖造清真寺。"],
+  ["1610", "Mughal Dhaka", "莫卧儿时期的达卡", "Dhaka became the Mughal provincial capital and a world centre for fine muslin cloth.", "达卡成为莫卧儿帝国省会和世界细棉布“穆斯林”的中心。"],
+  ["1757", "Battle of Plassey", "普拉西战役", "The British East India Company defeated the Nawab of Bengal and began its rise to power in India.", "英国东印度公司击败孟加拉纳瓦布，开始在印度崛起。"],
+  ["1943", "Bengal famine", "孟加拉大饥荒", "A wartime famine killed an estimated two to three million people in Bengal under British rule.", "英国统治下的孟加拉战时大饥荒，估计造成两百万至三百万人死亡。"],
+  ["1947", "Partition", "印巴分治", "Bengal was divided and its eastern part became a province of Pakistan, later called East Pakistan.", "孟加拉被分割，东部成为巴基斯坦的一个省，后称东巴基斯坦。"],
+  ["21 February 1952", "Language Movement", "语言运动", "Students were killed in Dhaka while demanding recognition of Bangla. UNESCO later made the date International Mother Language Day.", "达卡学生争取承认孟加拉语时遇难，联合国教科文组织后来将这一天定为国际母语日。"],
+  ["1971", "Liberation War", "独立战争", "After independence was declared on 26 March, a nine-month war with mass killings of civilians ended on 16 December, following India's entry.", "3月26日宣布独立后，爆发历时九个月的战争，大量平民遇害；印度参战后，战争于12月16日结束。"],
+  ["1991", "Return to parliamentary rule", "恢复议会制", "After periods of military government, a popular movement led to elections and a parliamentary system.", "经历军人执政时期后，民众运动促成选举并恢复议会制。"],
+  ["2024", "July uprising", "七月起义", "Student-led protests over job quotas grew into a mass movement. Hundreds were killed, and Prime Minister Sheikh Hasina left office on 5 August; an interim government followed.", "由学生发起的反对公职配额抗议发展为群众运动，数百人死亡。8月5日总理谢赫·哈西娜下台，随后成立临时政府。"],
+  ["12 February 2026", "Election and referendum", "大选与公投", "The Bangladesh Nationalist Party won a large majority, and voters approved the July Charter of institutional reforms.", "孟加拉国民族主义党赢得大多数议席，选民并通过制度改革方案“七月宪章”。"]
+ ],
+ "politics": {
+  "system": ["Bangladesh is a parliamentary republic. The prime minister leads the government with a majority in the Jatiya Sangsad, while the president, elected by parliament, has a mainly ceremonial role. Reforms approved in the 2026 referendum were due to change parts of this system.", "孟加拉国是议会制共和国。总理凭国民议会多数领导政府，总统由议会选举产生，主要为礼仪性职务。2026年公投通过的改革将调整部分制度。"],
+  "relations": ["A member of the UN, the Commonwealth, SAARC, BIMSTEC and the Organisation of Islamic Cooperation, and one of the largest contributors to UN peacekeeping. India, China, the United States and the EU are key partners.", "联合国、英联邦、南亚区域合作联盟、环孟加拉湾合作倡议和伊斯兰合作组织成员，也是联合国维和行动最大出兵国之一。印度、中国、美国和欧盟是重要伙伴。"],
+  "challenges": ["Reform of institutions, jobs, inflation and garment-worker safety are major themes. About a million Rohingya refugees from Myanmar live around Cox's Bazar, and river-sharing with India remains under discussion.", "制度改革、就业、通胀和制衣工人安全是主要议题。约百万来自缅甸的罗兴亚难民居住在科克斯巴扎尔一带，与印度的河水分配仍在商讨中。"]
+ },
+ "society": {
+  "customs": ["Say salam or namaskar in greeting, eat and give with the right hand, and dress modestly. Guests are pressed to eat well, and feet should be kept away from people and books.", "以“萨拉姆”或“纳马斯卡”问候，用右手进食和递物，衣着得体。主人会热情劝食；脚不可碰触他人或书本。"],
+  "education": ["Primary enrolment is near universal and girls attend school in equal or higher numbers than boys, helped by stipends. The University of Dhaka dates from 1921.", "小学入学接近普及，在助学金支持下，女生入学率不低于男生。达卡大学创办于1921年。"],
+  "health": ["Community clinics, health workers and NGOs such as BRAC have helped cut child deaths sharply. Oral rehydration therapy for diarrhoea was developed and spread here. Hospital care often requires private payment.", "社区诊所、卫生工作者和BRAC等非政府组织助力大幅降低儿童死亡率。治疗腹泻的口服补液疗法在此研发和推广。住院常需自费。"]
+ },
+ "culture": {
+  "dress": ["Women wear the sari or salwar kameez, and the handwoven Jamdani sari is on UNESCO's heritage list. Men wear the lungi at home and the panjabi for festivals.", "女性穿纱丽或长衫裤，手织贾姆达尼纱丽列入联合国教科文组织非遗名录。男性在家穿笼吉，节日穿旁遮比长衫。"],
+  "architecture": ["Terracotta-decorated temples, multi-domed brick mosques and river-country houses are typical. Louis Kahn's National Parliament in Dhaka is a landmark of modern architecture.", "陶饰庙宇、多穹顶砖造清真寺和水乡民居颇具代表性。路易斯·康设计的达卡国民议会大厦是现代建筑杰作。"],
+  "music": ["Baul singers wander with mystic songs, recognised by UNESCO. Rabindra Sangeet, Nazrul Geeti and the boatmen's bhatiali are loved throughout the country.", "“包尔”行吟歌手传唱神秘主义歌曲，已获联合国教科文组织认定。泰戈尔歌曲、纳兹鲁尔歌曲和船夫曲“巴蒂亚利”深受全国喜爱。"],
+  "arts": ["Nakshi kantha embroidered quilts, rickshaw painting, pottery and jute craft are popular arts. The Ekushey Book Fair each February honours the Bangla language.", "纳克希坎塔绣被、人力三轮车彩绘、陶器和黄麻工艺是大众艺术。每年2月的“二二一”书展致敬孟加拉语。"],
+  "lifestyle": ["Rivers, rice fields and family set the rhythm of the countryside, while Dhaka is one of the world's busiest cities. Cricket and long tea-stall conversations called adda are national passions.", "河流、稻田和家庭构成乡村节奏，达卡则是世界最繁忙的城市之一。板球和茶摊长聊“阿达”是全民所爱。"]
+ },
+ "festivals": [
+  ["Pohela Boishakh", "孟加拉新年", 4, "14 April brings red-and-white clothes, music and a colourful procession from Dhaka University's art faculty.", "4月14日，人们身着红白服装，欣赏音乐，达卡大学美术系举行多彩游行。", "Pohela Boishakh"],
+  ["Language Martyrs' Day", "语言烈士日", 2, "Barefoot walkers lay flowers at the Shaheed Minar on 21 February.", "2月21日，人们赤脚前往语言烈士纪念碑献花。", "Language Movement Day"],
+  ["Eid al-Fitr", "开斋节", 0, "Millions travel home from the cities to celebrate the end of Ramadan with their families.", "数百万人从城市返乡，与家人庆祝斋月结束。", "Eid al-Fitr"],
+  ["Durga Puja", "杜尔迦女神节", 10, "Hindu communities honour the goddess Durga with decorated images, music and river immersion.", "印度教社群以装饰神像、音乐和送神入河敬奉杜尔迦女神。", "Durga Puja"]
+ ],
+ "food": [
+  {"n": ["Shorshe ilish", "芥末鲥鱼"], "wiki": "Shorshe Ilish", "type": "dish", "d": ["Hilsa, the national fish, cooked in a sharp mustard sauce.", "以辛香芥末酱烹制国鱼云鲥。"]},
+  {"n": ["Kacchi biryani", "生肉焖香饭"], "wiki": "Biryani", "type": "dish", "d": ["Marinated mutton layered with raw rice and potato and slowly cooked in a sealed pot, a wedding favourite.", "腌羊肉与生米、土豆分层放入密封锅慢焖，是婚宴名菜。"]},
+  {"n": ["Bhuna khichuri", "扁豆香料饭"], "wiki": "Khichdi", "type": "dish", "d": ["Rice and lentils cooked with spices, the comfort food of rainy days.", "大米与扁豆加香料同煮，是雨天的暖心美食。"]},
+  {"n": ["Fuchka", "脆球饼"], "wiki": "Panipuri", "type": "street", "d": ["Crisp hollow shells filled with spiced chickpeas and potato and dipped in tamarind water.", "酥脆空心球填入香料鹰嘴豆和土豆，蘸罗望子水吃。"]},
+  {"n": ["Jhalmuri", "香辣膨米"], "wiki": "Jhalmuri", "type": "street", "d": ["Puffed rice tossed with mustard oil, chilli, onion and peanuts, served in a paper cone.", "膨化米拌芥末油、辣椒、洋葱和花生，盛在纸筒里。"]},
+  {"n": ["Mishti doi", "甜酸奶"], "wiki": "Mishti doi", "type": "sweet", "d": ["Sweet caramel-coloured yoghurt set in clay pots; Bogura's is especially famous.", "在陶罐中凝固的焦糖色甜酸奶，博古拉所产尤为有名。"]}
+ ],
+ "ingredients": ["Rice, river fish, mustard oil and seed, lentils, turmeric, green chilli, panch phoron five-spice mix, coconut, date-palm jaggery and mangoes.", "大米、河鱼、芥末油和芥末籽、扁豆、姜黄、青辣椒、五香籽“潘奇福伦”、椰子、椰枣糖和芒果。"],
+ "cuisines": ["Old Dhaka is known for Mughal-style biryani and kebabs, Chattogram for the fiery beef feast mezban, Sylhet for shatkora citrus curries, and Khulna for prawns and chui jhal spice.", "老达卡以莫卧儿风味香饭和烤肉闻名；吉大港有辛辣牛肉宴“梅兹班”；锡尔赫特用沙特科拉柑橘入咖喱；库尔纳有大虾和丘伊辣藤香料。"],
+ "landmarks": [
+  {"n": ["National Parliament House", "国民议会大厦"], "wiki": "Jatiya Sangsad Bhaban", "lat": 23.762, "lon": 90.379, "d": ["Louis Kahn's vast concrete complex set in water, completed in 1982.", "路易斯·康设计、四周环水的宏大混凝土建筑，1982年竣工。"]},
+  {"n": ["Lalbagh Fort", "拉尔巴格堡"], "wiki": "Lalbagh Fort", "lat": 23.719, "lon": 90.388, "d": ["An unfinished 17th-century Mughal fort in old Dhaka.", "老达卡一座未完工的17世纪莫卧儿城堡。"]},
+  {"n": ["Sixty Dome Mosque, Bagerhat", "巴格尔哈特六十圆顶清真寺"], "wiki": "Sixty Dome Mosque", "lat": 22.675, "lon": 89.742, "d": ["A 15th-century brick mosque in the lost city founded by Khan Jahan Ali.", "汗·贾汗·阿里所建古城中的15世纪砖造清真寺。"]},
+  {"n": ["Somapura Mahavihara, Paharpur", "帕哈尔普尔索玛普利大寺"], "wiki": "Somapura Mahavihara", "lat": 25.031, "lon": 88.977, "d": ["One of the largest Buddhist monasteries south of the Himalayas, from about the 8th century.", "喜马拉雅山以南最大的佛教寺院之一，约建于8世纪。"]},
+  {"n": ["Cox's Bazar beach", "科克斯巴扎尔海滩"], "wiki": "Cox's Bazar", "lat": 21.427, "lon": 91.97, "d": ["An unbroken sandy beach about 120 km long, the favourite holiday spot in the country.", "约120公里不间断的沙滩，是国内最受欢迎的度假地。"]},
+  {"n": ["Ahsan Manzil", "阿赫桑宫（粉红宫）"], "wiki": "Ahsan Manzil", "lat": 23.7086, "lon": 90.406, "d": ["The pink riverside palace of the Nawabs of Dhaka, now a museum.", "达卡纳瓦布的河畔粉红宫殿，现为博物馆。"]}
+ ],
+ "gems": [
+  {"n": ["Sreemangal", "斯里蒙戈尔"], "wiki": "Sreemangal Upazila", "lat": 24.31, "lon": 91.73, "d": ["Rolling tea gardens and forest, famous for layered seven-colour tea.", "起伏的茶园与森林，以分层的“七色茶”闻名。"]},
+  {"n": ["Sonargaon and Panam City", "索纳尔冈与帕纳姆古城"], "wiki": "Panam Nagar", "lat": 23.656, "lon": 90.603, "d": ["A row of faded merchants' mansions near an old capital, close to Dhaka.", "达卡附近旧都旁一排褪色的商人宅邸。"]},
+  {"n": ["Kuakata", "库阿卡塔"], "wiki": "Kuakata", "lat": 21.82, "lon": 90.12, "d": ["A southern beach where both sunrise and sunset can be seen over the sea.", "南部海滩，可在海上同时欣赏日出与日落。"]}
+ ],
+ "travel": {
+  "season": ["November to February is cool and dry. The monsoon from June to October brings floods but also beautiful wetland scenery; cyclones are most likely in April-May and October-November.", "11月至2月凉爽干燥。6月至10月季风期多洪水，但湿地景色优美；气旋多发于4至5月和10至11月。"],
+  "transport": ["International flights land in Dhaka, Chattogram and Sylhet. Trains, coaches and the traditional overnight launches connect regions; a metro rail line eases travel in Dhaka.", "国际航班抵达达卡、吉大港和锡尔赫特。火车、长途巴士和传统夜航客轮连接各地，达卡地铁方便市内出行。"],
+  "itinerary": [["1-2", "Dhaka: old city, Lalbagh Fort and Sonargaon", "达卡：老城、拉尔巴格堡和索纳尔冈"], ["3-5", "Sreemangal: tea gardens and Lawachara forest", "斯里蒙戈尔：茶园和拉瓦查拉森林"], ["6-8", "Bagerhat and a Sundarbans boat trip", "巴格尔哈特和孙德尔本斯乘船游"], ["9-11", "Cox's Bazar", "科克斯巴扎尔"]],
+  "budget": [25, 65, 160]
+ },
+ "wildlife": [
+  {"n": ["Bengal tiger", "孟加拉虎"], "wiki": "Bengal tiger", "d": ["The national animal, adapted to swim among the mangrove creeks of the Sundarbans.", "国家象征动物，善于在孙德尔本斯红树林水道中游泳。"]},
+  {"n": ["Ganges river dolphin", "恒河豚"], "wiki": "South Asian river dolphin", "d": ["A nearly blind dolphin that hunts by echolocation in muddy rivers.", "几乎失明的淡水豚，靠回声定位在浑浊河水中觅食。"]},
+  {"n": ["Western hoolock gibbon", "西白眉长臂猿"], "wiki": "Western hoolock gibbon", "d": ["A small ape of the eastern forests, best known from Lawachara.", "东部森林的小型猿类，以拉瓦查拉最为知名。"]},
+  {"n": ["Oriental magpie-robin", "鹊鸲"], "wiki": "Oriental magpie-robin", "d": ["The doel is the national bird, a black-and-white songster of gardens and villages.", "当地称“多埃尔”，国鸟，是庭院和村庄中黑白相间的歌手。"]}
+ ],
+ "parks": [
+  {"n": ["The Sundarbans", "孙德尔本斯"], "wiki": "Sundarbans", "lat": 21.95, "lon": 89.4, "d": ["The world's largest continuous mangrove forest, shared with India.", "世界最大的连片红树林，与印度共有。"]},
+  {"n": ["Lawachara National Park", "拉瓦查拉国家公园"], "wiki": "Lawachara National Park", "lat": 24.32, "lon": 91.78, "d": ["Semi-evergreen forest near Sreemangal with gibbons and rich birdlife.", "斯里蒙戈尔附近的半常绿林，有长臂猿和丰富鸟类。"]},
+  {"n": ["Tanguar Haor", "坦瓜尔湿地"], "wiki": "Tanguar Haor", "lat": 25.13, "lon": 91.07, "d": ["A wetland basin that shelters large flocks of winter birds and is a Ramsar site.", "冬季候鸟成群的湿地盆地，列入拉姆萨尔湿地名录。"]}
+ ],
+ "nature": {
+  "ecosystems": ["River floodplains, seasonal wetlands called haors, mangroves, sal forest and the evergreen Chittagong Hill Tracts.", "河流泛滥平原、称为“豪尔”的季节性湿地、红树林、娑罗树林和常绿的吉大港山区。"],
+  "challenges": ["Low land is exposed to cyclones, erosion and rising seas, while salt water moves inland. Early warning systems and shelters have greatly reduced cyclone deaths. Dhaka's air and river pollution are severe.", "低地易受气旋、侵蚀和海平面上升影响，咸水不断内侵。预警系统和避难所大幅减少了气旋死亡人数。达卡空气和河流污染严重。"]
+ },
+ "people": [
+  {"n": ["Lalon Shah", "拉隆"], "wiki": "Lalon", "cat": "arts", "life": "c. 1774-1890", "d": ["Baul mystic and songwriter who taught beyond divisions of religion and caste.", "包尔神秘主义者和词曲作者，教义超越宗教与种姓界限。"]},
+  {"n": ["Begum Rokeya", "罗凯亚夫人"], "wiki": "Begum Rokeya", "cat": "thought", "life": "1880-1932", "d": ["Writer and pioneer of education for Muslim girls, author of Sultana's Dream.", "作家、穆斯林女子教育先驱，著有《苏丹娜之梦》。"]},
+  {"n": ["Kazi Nazrul Islam", "卡齐·纳兹鲁尔·伊斯拉姆"], "wiki": "Kazi Nazrul Islam", "cat": "arts", "life": "1899-1976", "d": ["The 'Rebel Poet' and composer, honoured as national poet.", "“叛逆诗人”、作曲家，被尊为国家诗人。"]},
+  {"n": ["Satyendra Nath Bose", "萨特延德拉·纳特·玻色"], "wiki": "Satyendra Nath Bose", "cat": "science", "life": "1894-1974", "d": ["Physicist who wrote his famous paper on quantum statistics while teaching at the University of Dhaka.", "物理学家，在达卡大学任教时写下关于量子统计的著名论文。"]},
+  {"n": ["Sheikh Mujibur Rahman", "谢赫·穆吉布·拉赫曼"], "wiki": "Sheikh Mujibur Rahman", "cat": "leader", "life": "1920-1975", "d": ["Leader of the Awami League and founding president of Bangladesh, assassinated in 1975.", "人民联盟领导人、孟加拉国开国总统，1975年遇刺。"]},
+  {"n": ["Fazlur Rahman Khan", "法兹勒·拉赫曼·汗"], "wiki": "Fazlur Rahman Khan", "cat": "science", "life": "1929-1982", "d": ["Structural engineer whose tube systems made modern skyscrapers possible, including Chicago's Willis Tower.", "结构工程师，其筒体结构使现代摩天楼成为可能，代表作有芝加哥威利斯大厦。"]},
+  {"n": ["Muhammad Yunus", "穆罕默德·尤努斯"], "wiki": "Muhammad Yunus", "cat": "other", "life": "b. 1940", "d": ["Economist who shared the 2006 Nobel Peace Prize with Grameen Bank for microcredit; he led the 2024-2026 interim government.", "经济学家，因小额信贷与格莱珉银行共获2006年诺贝尔和平奖；2024至2026年领导临时政府。"]},
+  {"n": ["Shakib Al Hasan", "沙基布·哈桑"], "wiki": "Shakib Al Hasan", "cat": "sport", "life": "b. 1987", "d": ["Cricketer long ranked among the world's best all-rounders.", "板球运动员，长期名列世界最佳全能选手。"]}
+ ],
+ "zh": {
+  "climate": "热带气候；冬季温和（10月至3月）；夏季炎热潮湿（3月至6月）；湿热多雨的季风期（6月至10月）",
+  "terrain": "大部分为平坦冲积平原；东南部多丘陵",
+  "resources": "天然气、耕地、木材、煤",
+  "hazards": "干旱；气旋；夏季季风期全国大部分地区经常被淹",
+  "ethnic": "孟加拉族至少99%，其他原住民族1%（2022年估计）",
+  "languages": "孟加拉语98.8%（官方），其他1.2%（2011年估计）",
+  "religions": "伊斯兰教91%，印度教8%，其他1%（2022年估计）",
+  "govType": "议会制共和国",
+  "independence": "1971年12月16日（脱离巴基斯坦）",
+  "holiday": "独立日，3月26日（1971年）；胜利日，12月16日（1971年）",
+  "symbols": "孟加拉虎、睡莲",
+  "colors": "绿、红",
+  "industries": "棉花、纺织服装、黄麻、茶叶、造纸、水泥、化肥、制糖、轻型工程",
+  "agri": "稻米、牛奶、土豆、玉米、甘蔗、洋葱、黄麻、蔬菜、芒果/番石榴、热带水果（2023年）",
+  "expGoods": "服装、鞋类、织物、纺织品、箱包（2023年）",
+  "impGoods": "成品油、棉织物、天然气、棉花、织物（2023年）",
+  "expPartners": "美国16%，德国15%，英国8%，西班牙7%，波兰6%（2023年）",
+  "impPartners": "中国34%，印度17%，印度尼西亚5%，新加坡5%，马来西亚4%（2023年）",
+  "envIssues": "洪水；商业农药造成水污染，尤其是渔区；天然砷造成地下水污染；北部和中部地下水位下降；土壤退化和侵蚀；森林砍伐；湿地破坏；严重人口过密及噪声污染",
+  "overview": "增长最快的新兴市场经济体之一；新冠疫情后经济强劲反弹；显著减贫；出口以纺织业为主；出口和侨汇减弱导致外汇储备下降，并于2022年向国际货币基金组织申请贷款",
+  "highest": "莫多克峰1,060米",
+  "lowest": "孟加拉湾0米"
+ },
+ "unescoZh": {"321": "巴凯尔哈特清真寺历史名城", "322": "帕哈尔普尔的佛教毗诃罗遗址", "798": "孙德尔本斯国家公园"},
+ "video": {"id": "YEByQP7D-S0", "title": "Wonders of Bangladesh - The Most Unreal Places in Bangladesh"}
+}

@@ -1,0 +1,650 @@
+{
+ "iso3": "COL",
+ "video": {
+  "id": "DWchxY3XhXQ",
+  "title": "Exploring Colombia - Full Travel Documentary - YouTube"
+ },
+ "history": [
+  [
+   "c. 600-1600",
+   "Muisca and Tairona",
+   "穆伊斯卡与泰罗纳",
+   "Muisca chiefdoms in the highlands traded salt, emeralds and gold, while the Tairona built stone towns in the Sierra Nevada.",
+   "高原上的穆伊斯卡酋邦从事盐、祖母绿和黄金贸易，泰罗纳人则在内华达山脉修建石城。"
+  ],
+  [
+   "1525-1538",
+   "Spanish foundations",
+   "西班牙人建城",
+   "Santa Marta (1525), Cartagena (1533) and Bogotá (1538) were founded as the Spanish conquered the region.",
+   "西班牙人征服该地区，先后建立圣玛尔塔（1525年）、卡塔赫纳（1533年）和波哥大（1538年）。"
+  ],
+  [
+   "1717-1739",
+   "Viceroyalty of New Granada",
+   "新格拉纳达总督辖区",
+   "Spain set up a viceroyalty with Bogotá as capital, covering much of northern South America.",
+   "西班牙设立以波哥大为首府的总督辖区，管辖南美洲北部大部分地区。"
+  ],
+  [
+   "1810",
+   "Cry of independence",
+   "独立呼声",
+   "On 20 July a revolt in Bogotá led to a local junta, now marked as Independence Day.",
+   "7月20日波哥大起义促成地方执政委员会成立，这一天如今为独立日。"
+  ],
+  [
+   "1819",
+   "Battle of Boyacá",
+   "博亚卡战役",
+   "Simón Bolívar's victory secured freedom, and Gran Colombia united today's Colombia, Venezuela, Ecuador and Panama until about 1830.",
+   "西蒙·玻利瓦尔的胜利确保了独立；大哥伦比亚将今哥伦比亚、委内瑞拉、厄瓜多尔和巴拿马联合在一起，直至约1830年。"
+  ],
+  [
+   "1899-1903",
+   "Thousand Days' War and Panama",
+   "千日战争与巴拿马独立",
+   "A civil war between Liberals and Conservatives caused heavy losses. Panama separated in 1903 with US support.",
+   "自由党与保守党之间的内战造成惨重伤亡。1903年巴拿马在美国支持下独立。"
+  ],
+  [
+   "1948",
+   "La Violencia",
+   "“暴力时期”",
+   "The murder of politician Jorge Eliécer Gaitán set off riots in Bogotá and a decade of partisan killing.",
+   "政治家豪尔赫·埃利塞尔·盖坦遇刺，引发波哥大骚乱和约十年的党派仇杀。"
+  ],
+  [
+   "1964 onwards",
+   "Armed conflict",
+   "武装冲突",
+   "Guerrilla groups including the FARC and ELN, paramilitaries, drug cartels and state forces fought for decades, displacing millions.",
+   "哥伦比亚革命武装力量、民族解放军等游击队与准军事组织、贩毒集团和政府军冲突数十年，数百万人流离失所。"
+  ],
+  [
+   "1991",
+   "New constitution",
+   "新宪法",
+   "A new constitution recognised a multi-ethnic nation and widened citizens' rights.",
+   "新宪法承认国家的多民族性，并扩大公民权利。"
+  ],
+  [
+   "2016",
+   "Peace agreement",
+   "和平协议",
+   "The government and the FARC signed a peace deal, revised after voters narrowly rejected the first version. Other armed groups remain active.",
+   "政府与哥伦比亚革命武装力量签署和平协议；首个版本在公投中以微弱差距被否决后作出修订。其他武装组织仍在活动。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Barranquilla Carnival",
+   "巴兰基亚狂欢节",
+   2,
+   "Four days of cumbia, masks and floats before Lent, recognised by UNESCO.",
+   "大斋期前四天，昆比亚舞、面具和花车齐聚，列入联合国教科文组织名录。",
+   "Barranquilla's Carnival"
+  ],
+  [
+   "Festival of the Flowers",
+   "花卉节",
+   8,
+   "Medellín celebrates flower growers who carry huge displays on their backs.",
+   "麦德林庆祝花农传统，他们背着巨大的花架游行。",
+   "Festival of the Flowers"
+  ],
+  [
+   "Blacks and Whites' Carnival",
+   "黑白狂欢节",
+   1,
+   "Early January festivities in Pasto with giant floats and playful face paint, celebrating cultural mixing.",
+   "1月初在帕斯托举行，有巨型花车和趣味彩绘，庆祝文化交融。",
+   "Blacks and Whites' Carnival"
+  ],
+  [
+   "Cali Fair",
+   "卡利节",
+   12,
+   "Salsa parades and concerts from 25 to 30 December.",
+   "12月25日至30日的萨尔萨游行和音乐会。",
+   "Cali Fair"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Bandeja paisa",
+    "派萨拼盘"
+   ],
+   "wiki": "Bandeja paisa",
+   "type": "dish",
+   "d": [
+    "A big Antioquian plate of beans, rice, minced beef, pork belly, egg, plantain and avocado.",
+    "安蒂奥基亚的丰盛拼盘，有豆子、米饭、碎牛肉、五花肉、鸡蛋、大蕉和牛油果。"
+   ]
+  },
+  {
+   "n": [
+    "Arepa",
+    "玉米饼（阿雷帕）"
+   ],
+   "wiki": "Arepa",
+   "type": "street",
+   "d": [
+    "A griddled maize cake eaten plain, with cheese or stuffed with egg.",
+    "铁板烤玉米饼，可原味、加奶酪或夹鸡蛋。"
+   ]
+  },
+  {
+   "n": [
+    "Ajiaco",
+    "波哥大鸡肉土豆汤"
+   ],
+   "wiki": "Ajiaco",
+   "type": "dish",
+   "d": [
+    "Bogotá's chicken soup with three kinds of potato, maize and guasca herb.",
+    "波哥大名汤，用鸡肉、三种土豆、玉米和瓜斯卡香草煮成。"
+   ]
+  },
+  {
+   "n": [
+    "Sancocho",
+    "桑科乔炖汤"
+   ],
+   "wiki": "Sancocho",
+   "type": "dish",
+   "d": [
+    "A hearty soup of meat or fish with plantain, cassava and corn.",
+    "用肉或鱼配大蕉、木薯和玉米炖成的浓汤。"
+   ]
+  },
+  {
+   "n": [
+    "Buñuelo",
+    "奶酪炸球"
+   ],
+   "wiki": "Buñuelo",
+   "type": "street",
+   "d": [
+    "Round cheese fritters, especially popular at Christmas with natilla custard.",
+    "圆形炸奶酪球，圣诞节时常配奶冻食用。"
+   ]
+  },
+  {
+   "n": [
+    "Lulada",
+    "露露果饮"
+   ],
+   "wiki": "Lulada",
+   "type": "drink",
+   "d": [
+    "An icy drink from Cali made with crushed lulo fruit, lime and sugar.",
+    "来自卡利的冰饮，以捣碎的露露果、青柠和糖调制。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Walled city of Cartagena",
+    "卡塔赫纳古城"
+   ],
+   "wiki": "Cartagena, Colombia",
+   "lat": 10.424,
+   "lon": -75.551,
+   "d": [
+    "A colonial port with thick walls, balconies and the great San Felipe fortress nearby.",
+    "殖民港城，有厚实城墙和花卉阳台，附近是宏伟的圣费利佩城堡。"
+   ]
+  },
+  {
+   "n": [
+    "Gold Museum, Bogotá",
+    "波哥大黄金博物馆"
+   ],
+   "wiki": "Gold Museum, Bogotá",
+   "lat": 4.602,
+   "lon": -74.072,
+   "d": [
+    "One of the finest collections of pre-Hispanic gold, including the Muisca raft.",
+    "收藏顶级前西班牙时期金器，包括穆伊斯卡木筏。"
+   ]
+  },
+  {
+   "n": [
+    "Salt Cathedral of Zipaquirá",
+    "锡帕基拉盐教堂"
+   ],
+   "wiki": "Salt Cathedral of Zipaquirá",
+   "lat": 5.019,
+   "lon": -74.01,
+   "d": [
+    "An underground church carved in the tunnels of a salt mine.",
+    "在盐矿隧道中开凿的地下教堂。"
+   ]
+  },
+  {
+   "n": [
+    "Ciudad Perdida",
+    "失落之城"
+   ],
+   "wiki": "Ciudad Perdida",
+   "lat": 11.038,
+   "lon": -73.925,
+   "d": [
+    "Tairona stone terraces in the jungle, reached by a multi-day hike.",
+    "丛林中的泰罗纳石砌梯台，需徒步数日抵达。"
+   ]
+  },
+  {
+   "n": [
+    "San Agustín Archaeological Park",
+    "圣奥古斯丁考古公园"
+   ],
+   "wiki": "San Agustín Archaeological Park",
+   "lat": 1.888,
+   "lon": -76.295,
+   "d": [
+    "The largest group of carved megalithic statues in South America.",
+    "南美洲最大的巨石雕像群。"
+   ]
+  },
+  {
+   "n": [
+    "Cocora Valley",
+    "科科拉山谷"
+   ],
+   "wiki": "Cocora Valley",
+   "lat": 4.638,
+   "lon": -75.487,
+   "d": [
+    "Green hills dotted with towering wax palms near Salento.",
+    "萨伦托附近的绿色山谷，高耸的蜡棕榈点缀其间。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Mompox",
+    "蒙波斯"
+   ],
+   "wiki": "Santa Cruz de Mompox",
+   "lat": 9.242,
+   "lon": -74.426,
+   "d": [
+    "A quiet river town with colonial churches and gold filigree workshops.",
+    "宁静的河畔古镇，有殖民时期教堂和金银丝作坊。"
+   ]
+  },
+  {
+   "n": [
+    "Caño Cristales",
+    "彩虹河"
+   ],
+   "wiki": "Caño Cristales",
+   "lat": 2.264,
+   "lon": -73.794,
+   "d": [
+    "A river that turns red, yellow and green when its water plants bloom, about June to November.",
+    "约6月至11月水生植物盛放时，河水呈现红、黄、绿等色彩。"
+   ]
+  },
+  {
+   "n": [
+    "Tierradentro",
+    "铁拉登特罗"
+   ],
+   "wiki": "Tierradentro",
+   "lat": 2.58,
+   "lon": -76.03,
+   "d": [
+    "Painted underground tombs in the mountains of Cauca.",
+    "考卡山区中带彩绘的地下墓室。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Tayrona National Natural Park",
+    "泰罗纳国家自然公园"
+   ],
+   "wiki": "Tayrona National Natural Park",
+   "lat": 11.31,
+   "lon": -74.03,
+   "d": [
+    "Jungle-backed Caribbean beaches with sacred Indigenous sites.",
+    "加勒比海滩背靠丛林，内有原住民圣地。"
+   ]
+  },
+  {
+   "n": [
+    "Chiribiquete National Park",
+    "奇里比克特国家公园"
+   ],
+   "wiki": "Chiribiquete National Park",
+   "lat": 0.9,
+   "lon": -72.7,
+   "d": [
+    "Remote table mountains with tens of thousands of rock paintings; closed to ordinary tourism.",
+    "偏远的平顶山地，有数万幅岩画，不对普通游客开放。"
+   ]
+  },
+  {
+   "n": [
+    "Los Nevados National Natural Park",
+    "洛斯内瓦多斯国家自然公园"
+   ],
+   "wiki": "Los Nevados National Natural Park",
+   "lat": 4.8,
+   "lon": -75.37,
+   "d": [
+    "Snow-capped volcanoes and páramo moorland in the coffee region.",
+    "咖啡区的雪顶火山与高山湿草原。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Andean condor",
+    "安第斯神鹫"
+   ],
+   "wiki": "Andean condor",
+   "d": [
+    "National bird, now rare and being reintroduced in several areas.",
+    "国鸟，如今稀少，正在多地重新引入。"
+   ]
+  },
+  {
+   "n": [
+    "Spectacled bear",
+    "眼镜熊"
+   ],
+   "wiki": "Spectacled bear",
+   "d": [
+    "South America's only bear, living in Andean cloud forest.",
+    "南美洲唯一的熊，生活在安第斯云雾林。"
+   ]
+  },
+  {
+   "n": [
+    "Cotton-top tamarin",
+    "棉冠狨"
+   ],
+   "wiki": "Cotton-top tamarin",
+   "d": [
+    "A tiny white-crested monkey found only in north-west Colombia, critically endangered.",
+    "仅见于哥伦比亚西北部的白冠小猴，极度濒危。"
+   ]
+  },
+  {
+   "n": [
+    "Golden poison frog",
+    "金色箭毒蛙"
+   ],
+   "wiki": "Golden poison frog",
+   "d": [
+    "A bright yellow frog of the Pacific coast, among the most toxic animals known.",
+    "太平洋沿岸的亮黄色小蛙，是已知毒性最强的动物之一。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Policarpa Salavarrieta",
+    "波利卡帕·萨拉瓦列塔"
+   ],
+   "wiki": "Policarpa Salavarrieta",
+   "cat": "leader",
+   "life": "c. 1795-1817",
+   "d": [
+    "Seamstress and spy for the independence cause, executed by the Spanish.",
+    "裁缝，为独立事业充当间谍，被西班牙当局处决。"
+   ]
+  },
+  {
+   "n": [
+    "Francisco de Paula Santander",
+    "弗朗西斯科·德保拉·桑坦德"
+   ],
+   "wiki": "Francisco de Paula Santander",
+   "cat": "leader",
+   "life": "1792-1840",
+   "d": [
+    "Independence general and president known as the Man of Laws.",
+    "独立战争将领、总统，人称“法律之人”。"
+   ]
+  },
+  {
+   "n": [
+    "Gabriel García Márquez",
+    "加夫列尔·加西亚·马尔克斯"
+   ],
+   "wiki": "Gabriel García Márquez",
+   "cat": "arts",
+   "life": "1927-2014",
+   "d": [
+    "Author of One Hundred Years of Solitude and 1982 Nobel laureate.",
+    "《百年孤独》作者，1982年诺贝尔文学奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Fernando Botero",
+    "费尔南多·博特罗"
+   ],
+   "wiki": "Fernando Botero",
+   "cat": "arts",
+   "life": "1932-2023",
+   "d": [
+    "Painter and sculptor of generously rounded figures.",
+    "以圆润丰满造型著称的画家和雕塑家。"
+   ]
+  },
+  {
+   "n": [
+    "Rodolfo Llinás",
+    "鲁道夫·利纳斯"
+   ],
+   "wiki": "Rodolfo Llinás",
+   "cat": "science",
+   "life": "b. 1934",
+   "d": [
+    "Neuroscientist known for research on the cerebellum and brain rhythms.",
+    "神经科学家，以小脑和脑节律研究闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Shakira",
+    "夏奇拉"
+   ],
+   "wiki": "Shakira",
+   "cat": "arts",
+   "life": "b. 1977",
+   "d": [
+    "Singer from Barranquilla who brought Latin pop to a world audience.",
+    "来自巴兰基亚的歌手，将拉丁流行乐推向世界。"
+   ]
+  },
+  {
+   "n": [
+    "Mariana Pajón",
+    "玛丽安娜·帕洪"
+   ],
+   "wiki": "Mariana Pajón",
+   "cat": "sport",
+   "life": "b. 1991",
+   "d": [
+    "BMX racer and winner of two Olympic gold medals.",
+    "小轮车选手，两枚奥运金牌得主。"
+   ]
+  },
+  {
+   "n": [
+    "Egan Bernal",
+    "埃甘·贝尔纳尔"
+   ],
+   "wiki": "Egan Bernal",
+   "cat": "sport",
+   "life": "b. 1997",
+   "d": [
+    "Cyclist who became the first Latin American to win the Tour de France, in 2019.",
+    "自行车手，2019年成为首位赢得环法赛的拉丁美洲人。"
+   ]
+  }
+ ],
+ "intro": [
+  "Colombia is the only South American country with coasts on both the Pacific and the Caribbean. Three Andean ranges, wide eastern plains and Amazon forest make it one of the most biodiverse places on Earth, with more bird species than any other country. Coffee, emeralds, cumbia, colonial Cartagena and creative cities such as Medellín shape its image abroad.",
+  "哥伦比亚是南美洲唯一同时濒临太平洋和加勒比海的国家。三条安第斯山脉、辽阔的东部平原和亚马孙森林，使其成为地球上生物多样性最丰富的国家之一，鸟类种数居世界首位。咖啡、祖母绿、昆比亚音乐、殖民古城卡塔赫纳以及麦德林等创意城市，构成了它的国际形象。"
+ ],
+ "politics": {
+  "system": [
+   "A presidential republic of 32 departments and the capital district. The president is elected for four years and cannot be re-elected. Congress has a Senate and a House of Representatives, and a Constitutional Court protects basic rights.",
+   "总统制共和国，由32个省和首都区组成。总统任期四年，不得连选连任。国会由参议院和众议院组成，宪法法院负责保障基本权利。"
+  ],
+  "relations": [
+   "A member of the UN, OAS, OECD, Andean Community and Pacific Alliance, and a NATO global partner. The US is a major partner; ties with Venezuela are shaped by a long border, trade and migration.",
+   "联合国、美洲国家组织、经合组织、安第斯共同体和太平洋联盟成员，也是北约全球伙伴。美国是其重要伙伴；与委内瑞拉的关系受漫长边界、贸易和移民影响。"
+  ],
+  "challenges": [
+   "Carrying out the peace accord, violence by armed groups and drug trafficking, and rural inequality remain central. The country also hosts millions of Venezuelan migrants.",
+   "落实和平协议、武装组织暴力、毒品贩运和农村不平等仍是核心问题。该国还接纳了数百万委内瑞拉移民。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Politeness is valued: people greet everyone on entering a room and often use the formal usted. A handshake or a single cheek kiss is normal, and an offered coffee, or tinto, is a friendly gesture.",
+   "讲究礼貌：进门时要向所有人问好，常用敬称“usted”。握手或单侧贴面吻很常见，请喝一杯黑咖啡“tinto”是友好的表示。"
+  ],
+  "education": [
+   "Basic education is free in public schools, and many people attend private universities. Gaps between city and countryside are a policy priority.",
+   "公立学校基础教育免费，许多人就读私立大学。缩小城乡差距是政策重点。"
+  ],
+  "health": [
+   "Nearly everyone is covered by a system of contributory and subsidised insurance created in 1993. Large cities have advanced hospitals, while remote regions lack staff.",
+   "1993年建立的缴费型与补贴型保险几乎覆盖全民。大城市拥有先进医院，偏远地区则缺乏医务人员。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The woven sombrero vueltiao of the Zenú people is a national symbol. Other styles include the Andean ruana wool cape, Caribbean pollera skirts and Wayuu woven bags.",
+   "塞努人编织的“武埃尔蒂奥”草帽是国家象征。其他服饰有安第斯羊毛披肩“鲁阿纳”、加勒比大摆裙和瓦尤族编织包。"
+  ],
+  "architecture": [
+   "Cartagena's walled city and Villa de Leyva show Spanish colonial design. Coffee-region houses use bamboo and bright wood, and Rogelio Salmona's brick buildings define modern Bogotá.",
+   "卡塔赫纳古城和莱瓦镇展现西班牙殖民风格。咖啡区房屋使用竹子和鲜艳木构，罗赫略·萨尔莫纳的砖砌建筑则塑造了现代波哥大。"
+  ],
+  "music": [
+   "Cumbia blends African, Indigenous and Spanish elements, and vallenato is led by the accordion. Cali is famous for fast salsa dancing, and the marimba music of the Pacific coast is on UNESCO's heritage list.",
+   "昆比亚融合非洲、原住民和西班牙元素，巴耶纳托以手风琴为主。卡利以快节奏萨尔萨舞闻名，太平洋沿岸的马林巴音乐列入联合国教科文组织遗产名录。"
+  ],
+  "arts": [
+   "Gabriel García Márquez made magical realism world-famous, and Fernando Botero is known for his rounded figures. Crafts include filigree from Mompox, Ráquira pottery and barniz de Pasto lacquer.",
+   "加西亚·马尔克斯使魔幻现实主义享誉世界，费尔南多·博特罗以圆润的人物造型著称。手工艺有蒙波斯金银丝工艺、拉基拉陶器和帕斯托漆艺。"
+  ],
+  "lifestyle": [
+   "Regional identity is strong, from coastal costeños to Andean paisas. On Sundays many cities close main roads for cyclists and walkers, a custom known as ciclovía.",
+   "地域认同感强，从沿海的“科斯特尼奥”到安第斯的“派萨”各具特色。周日许多城市封闭主干道供骑行和步行，称为“自行车道日”。"
+  ]
+ },
+ "ingredients": [
+  "Maize, potatoes, plantain, cassava, rice, beans, beef, fresh cheese, panela cane sugar, coconut, avocado, coffee and tropical fruit such as lulo and guava.",
+  "玉米、土豆、大蕉、木薯、米、豆类、牛肉、鲜奶酪、红糖块、椰子、牛油果、咖啡以及露露果、番石榴等热带水果。"
+ ],
+ "cuisines": [
+  "The Andes favour soups, potatoes and maize; the Caribbean coast coconut rice and fried fish; the Pacific seafood stews with coconut milk; the Llanos slow-roasted veal; and the Amazon river fish and cassava bread.",
+  "安第斯地区偏爱汤、土豆和玉米；加勒比沿岸有椰浆饭和炸鱼；太平洋沿岸有椰奶海鲜炖菜；东部平原以慢烤小牛肉闻名；亚马孙则食河鱼和木薯饼。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Páramo moorlands, cloud forest, Amazon jungle, Llanos savanna, the very wet Chocó rainforest, dry La Guajira and coral reefs all lie within one country.",
+   "境内有高山湿草原（帕拉莫）、云雾林、亚马孙丛林、大草原、极为湿润的乔科雨林、干旱的瓜希拉和珊瑚礁。"
+  ],
+  "challenges": [
+   "Forest loss from cattle ranching, coca growing and illegal mining is a key issue. Mercury pollution, shrinking glaciers and threats to environmental defenders also cause concern.",
+   "养牛、古柯种植和非法采矿造成的毁林是关键问题。汞污染、冰川退缩以及环保人士受到威胁也令人关注。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "December to March and July to August are drier in much of the country. Temperatures depend on altitude rather than season.",
+   "12月至次年3月和7月至8月，全国大部分地区较干燥。气温取决于海拔而非季节。"
+  ],
+  "transport": [
+   "Bogotá's El Dorado airport is the main hub. Domestic flights avoid slow mountain roads, buses are frequent, and Medellín has a metro with cable cars. Check official advice, as some rural areas are affected by armed groups.",
+   "波哥大黄金国机场为主要枢纽。乘国内航班可避开缓慢的山路，巴士班次频繁，麦德林有地铁和缆车。部分农村地区受武装组织影响，请查阅官方旅行提示。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Bogotá and the Salt Cathedral",
+    "波哥大与盐教堂"
+   ],
+   [
+    "4-6",
+    "Coffee region: Salento and the Cocora Valley",
+    "咖啡区：萨伦托与科科拉山谷"
+   ],
+   [
+    "7-9",
+    "Medellín and Guatapé",
+    "麦德林与瓜塔佩"
+   ],
+   [
+    "10-12",
+    "Cartagena and the Rosario Islands",
+    "卡塔赫纳与罗萨里奥群岛"
+   ],
+   [
+    "13-14",
+    "Santa Marta and Tayrona National Park",
+    "圣玛尔塔与泰罗纳国家公园"
+   ]
+  ],
+  "budget": [
+   35,
+   85,
+   200
+  ]
+ },
+ "zh": {
+  "climate": "沿海和东部平原为热带气候；高原较凉爽",
+  "terrain": "平坦的沿海低地、中部高原、高耸的安第斯山脉、东部低地平原（亚诺斯平原）",
+  "highest": "克里斯托瓦尔·科隆峰 5,730米",
+  "lowest": "太平洋 0米",
+  "resources": "石油、天然气、煤、铁矿石、镍、金、铜、祖母绿、水电",
+  "hazards": "高原易发生火山喷发；偶有地震；周期性干旱。火山活动：加莱拉斯火山（4,276米）是哥伦比亚最活跃的火山之一，因喷发历史剧烈且邻近人口密集区，被国际火山学与地球内部化学协会列为“十年火山”；波哥大以西129公里的内瓦多-德尔鲁伊斯火山（5,321米）曾于1985年喷发，引发的火山泥流造成23,000人死亡，最近一次喷发为1991年；内瓦多-德尔维拉火山休眠500年后于2007年复苏，此后频繁喷发；其他历史上活跃的火山包括昆巴尔、多尼亚胡安娜、内瓦多-德尔托利马和普拉塞",
+  "ethnic": "梅斯蒂索人和白人87.6%，非裔哥伦比亚人（包括穆拉托人、赖萨尔人和帕伦克人）6.8%，原住民4.3%，未说明1.4%（2018年估计）",
+  "languages": "西班牙语（官方）98.9%，原住民语言1%，葡萄牙语0.1%；共有65种原住民语言（2023年估计）",
+  "religions": "罗马天主教63.6%，新教17.2%（福音派16.7%，复临派0.3%，其他新教0.2%），耶和华见证人0.6%，耶稣基督教会0.1%，其他0.3%，信徒0.2%，不可知论1%，无神论1%，无宗教14.2%，未说明1.8%（2023年估计）",
+  "govType": "总统制共和国",
+  "independence": "1810年7月20日（脱离西班牙）",
+  "holiday": "独立日，7月20日（1810年）",
+  "symbols": "安第斯神鹫",
+  "colors": "黄、蓝、红",
+  "industries": "纺织、食品加工、石油、服装鞋类、饮料、化工、水泥；黄金、煤炭、祖母绿",
+  "agri": "甘蔗、油棕果、牛奶、水稻、大蕉、土豆、香蕉、玉米、鸡肉、牛油果（2023年）",
+  "expGoods": "原油、煤炭、黄金、咖啡、成品油（2023年）",
+  "impGoods": "成品油、汽车、广播设备、飞机、包装药品（2023年）",
+  "expPartners": "美国27%，巴拿马9%，印度5%，中国5%，荷兰4%（2023年）",
+  "impPartners": "美国26%，中国22%，巴西6%，墨西哥5%，德国4%（2023年）",
+  "envIssues": "亚马孙和乔科地区木材开采造成的森林砍伐；水土流失；过度使用农药造成的土壤和水污染；空气污染，尤其是波哥大的车辆排放",
+  "overview": "新冠疫情前是增长最稳定的经济体之一；贫困下降；大规模刺激计划缓解了经济冲击，但推迟了关键基础设施投资；通胀管理成功；浮动汇率制度稳健；国内经济受制于贸易一体化和基础设施不足"
+ },
+ "unescoZh": {
+  "285": "卡塔赫纳港口、要塞和古迹群",
+  "711": "洛斯卡蒂奥斯国家公园",
+  "742": "蒙波斯的圣克鲁斯历史中心",
+  "743": "铁拉登特罗国家考古公园",
+  "744": "圣奥古斯丁考古公园",
+  "1216": "马尔佩洛岛动植物保护区",
+  "1121": "哥伦比亚咖啡文化景观",
+  "1459": "印加路网",
+  "1174": "奇里比克特国家公园——“美洲豹的居所”"
+ }
+}

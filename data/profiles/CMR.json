@@ -1,0 +1,652 @@
+{
+ "iso3": "CMR",
+ "history": [
+  [
+   "1st millennium BCE onward",
+   "Bantu expansion",
+   "班图人扩张",
+   "Linguists place the homeland of Bantu languages near today's Cameroon–Nigeria border, from where speakers spread across much of Africa.",
+   "语言学家认为班图语的发源地在今喀麦隆与尼日利亚边境附近，其使用者由此扩散至非洲大部。"
+  ],
+  [
+   "c. 9th–15th century",
+   "Sao and Kotoko towns",
+   "萨奥与科托科城邦",
+   "Walled settlements near Lake Chad left terracotta and bronze objects linked to the Sao culture.",
+   "乍得湖附近的筑墙聚落留下了与萨奥文化相关的陶塑和青铜器。"
+  ],
+  [
+   "1472",
+   "Portuguese name the coast",
+   "葡萄牙人命名海岸",
+   "Sailors called the Wouri estuary Rio dos Camarões, \"river of prawns\", the origin of the country's name.",
+   "水手将武里河口称为“虾河”（Rio dos Camarões），国名由此而来。"
+  ],
+  [
+   "19th century",
+   "Adamawa and Bamum",
+   "阿达马瓦与巴蒙",
+   "A Fulani-led emirate spread Islam in the north, while the Bamum kingdom at Foumban later created its own script.",
+   "富拉尼人建立的酋长国在北部传播伊斯兰教，丰班的巴蒙王国后来还创制了自己的文字。"
+  ],
+  [
+   "1884",
+   "German Kamerun",
+   "德属喀麦隆",
+   "Duala leaders signed a treaty with German agents, and Germany declared a protectorate.",
+   "杜阿拉首领与德国代表签约，德国随即宣布建立保护国。"
+  ],
+  [
+   "1916–1922",
+   "Division",
+   "分割",
+   "After Germany's defeat in the First World War, Cameroon was split between French and British administration as League of Nations mandates.",
+   "德国在一战中战败后，喀麦隆被法英分治，成为国际联盟委任统治地。"
+  ],
+  [
+   "1960–1961",
+   "Independence and reunification",
+   "独立与统一",
+   "French Cameroon became independent on 1 January 1960. In 1961 the southern British Cameroons voted to join it, while the north joined Nigeria.",
+   "法属喀麦隆于1960年1月1日独立。1961年，英属喀麦隆南部公投并入，北部则加入尼日利亚。"
+  ],
+  [
+   "1972",
+   "Unitary state",
+   "单一制国家",
+   "A referendum replaced the two-state federation with a single unitary republic.",
+   "经公投，由两个州组成的联邦改为单一制共和国。"
+  ],
+  [
+   "1986",
+   "Lake Nyos disaster",
+   "尼奥斯湖灾难",
+   "A sudden release of carbon dioxide from the crater lake killed about 1,700 people. Pipes now release the gas safely.",
+   "火山口湖突然释放二氧化碳，造成约1,700人死亡。如今湖中装有管道，可安全排气。"
+  ],
+  [
+   "2016–present",
+   "Anglophone crisis",
+   "英语区危机",
+   "Protests over legal and education systems in the two English-speaking regions grew into an armed conflict between separatists and government forces.",
+   "两个英语区因司法和教育制度引发抗议，后演变为分离主义者与政府军之间的武装冲突。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Cameroon is a presidential republic with a directly elected president, a prime minister, a National Assembly and a Senate. French-style civil law and English-style common law operate side by side in different regions.",
+   "喀麦隆为总统制共和国，总统由直选产生，设总理、国民议会和参议院。法式大陆法和英式普通法在不同地区并行。"
+  ],
+  "relations": [
+   "Cameroon belongs to the UN, African Union, the Commonwealth, La Francophonie and CEMAC, and shares the Central African CFA franc. Its dispute with Nigeria over the Bakassi peninsula was settled in Cameroon's favour by the International Court of Justice in 2002.",
+   "喀麦隆是联合国、非洲联盟、英联邦、法语国家组织和中非经济与货币共同体成员，使用中非法郎。它与尼日利亚的巴卡西半岛争端，2002年由国际法院裁决归喀麦隆。"
+  ],
+  "challenges": [
+   "The country faces the conflict in the North-West and South-West regions, attacks linked to Boko Haram in the Far North, and hosts many refugees. Governance, youth employment and the question of political succession are widely debated.",
+   "该国面临西北、西南大区冲突和极北大区与“博科圣地”有关的袭击，同时收容大量难民。治理、青年就业和政治接班问题受到广泛讨论。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Greetings matter and handshakes are common; in the north, use the right hand. In grassfields kingdoms special etiquette applies before a fon, or king, such as not shaking hands with him.",
+   "问候十分重要，通常握手，北部须用右手。在草原王国谒见国王（称“丰”）时有特殊礼节，例如不可与其握手。"
+  ],
+  "education": [
+   "French-style and English-style school systems coexist, with separate examinations. Attendance is lower in the far north and has been disrupted by conflict in the west.",
+   "法式与英式两套教育体系并存，考试各自独立。极北地区入学率较低，西部则因冲突受到影响。"
+  ],
+  "health": [
+   "Care is provided by public, faith-based and private facilities, with most families paying directly. Specialists are concentrated in Yaoundé and Douala.",
+   "医疗由公立、教会和私营机构提供，多数家庭需自费。专科医生集中在雅温得和杜阿拉。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The toghu, a black velvet garment with bright embroidery, comes from the North-West. Women on the coast wear the loose kabba, and men in the north wear the flowing gandoura.",
+   "“托古”是来自西北大区的黑色天鹅绒绣花礼服。沿海女性穿宽松的“卡巴”长裙，北部男性穿飘逸的“甘杜拉”长袍。"
+  ],
+  "architecture": [
+   "Highlights include tall Bamiléké houses with conical roofs and carved pillars, the Musgum people's domed clay homes, and the Foumban royal palace.",
+   "代表性建筑有锥形高顶、雕柱环绕的巴米累克房屋，穆斯古姆人的穹顶泥屋，以及丰班王宫。"
+  ],
+  "music": [
+   "Makossa from Douala and bikutsi from the Beti area are the best-known styles. Balafons, drums and royal masked dances accompany ceremonies.",
+   "杜阿拉的马科萨和贝蒂地区的比库奇是最著名的乐风。仪式上常有巴拉风木琴、鼓乐和王室面具舞。"
+  ],
+  "arts": [
+   "The grassfields are renowned for beadwork, carved stools, masks and indigo ndop cloth. Writers such as Mongo Beti and Ferdinand Oyono shaped African literature in French.",
+   "草原地区以珠绣、雕凳、面具和靛蓝“恩多普”布闻名。蒙戈·贝蒂和费迪南·奥约诺等作家影响了非洲法语文学。"
+  ],
+  "lifestyle": [
+   "Village and family associations stay strong even in cities, and savings groups called njangi or tontines are widespread. Football is followed with passion.",
+   "即使在城市，同乡会和家族组织依然紧密，互助储蓄会（称“恩强吉”或“唐提”）十分普遍。人们对足球充满热情。"
+  ]
+ },
+ "festivals": [
+  [
+   "National Day",
+   "国庆日",
+   5,
+   "Parades on 20 May mark the 1972 creation of the unitary state.",
+   "5月20日举行游行，纪念1972年单一制国家成立。",
+   "National Day (Cameroon)"
+  ],
+  [
+   "Ngondo",
+   "恩贡多节",
+   12,
+   "The Sawa coastal peoples honour water spirits with canoe races and ceremonies on the Wouri River in Douala; UNESCO listed the event in 2024.",
+   "萨瓦沿海族群在杜阿拉武里河上赛舟并举行仪式，敬奉水之精灵；2024年列入联合国教科文组织非遗名录。",
+   "Ngondo"
+  ],
+  [
+   "Nguon",
+   "恩古翁节",
+   12,
+   "The Bamum people gather in Foumban, where the king listens to public judgement of his rule; held every two years or so.",
+   "巴蒙人齐聚丰班，国王听取民众对其施政的评议；大约每两年一次。",
+   "Nguon"
+  ],
+  [
+   "Youth Day",
+   "青年节",
+   2,
+   "School parades and cultural events take place on 11 February.",
+   "2月11日举行学生游行和文化活动。",
+   "Public holidays in Cameroon"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Ndolé",
+    "恩多莱"
+   ],
+   "wiki": "Ndolé",
+   "type": "dish",
+   "d": [
+    "Bitterleaf stewed with ground peanuts, prawns or beef; widely regarded as the national dish.",
+    "苦叶与花生碎、虾或牛肉同炖，被普遍视为国菜。"
+   ]
+  },
+  {
+   "n": [
+    "Poulet DG",
+    "“总经理”鸡"
+   ],
+   "wiki": "Poulet DG",
+   "type": "dish",
+   "d": [
+    "Chicken pan-cooked with fried ripe plantain and vegetables; the name means \"director general's chicken\".",
+    "鸡肉与炸熟大蕉和蔬菜同烩，名称意为“总经理鸡”。"
+   ]
+  },
+  {
+   "n": [
+    "Eru",
+    "埃鲁"
+   ],
+   "wiki": "Eru (soup)",
+   "type": "dish",
+   "d": [
+    "Finely shredded forest leaves cooked with waterleaf and palm oil, eaten with water fufu.",
+    "切成细丝的森林野菜与水叶、棕榈油同煮，配木薯富富食用。"
+   ]
+  },
+  {
+   "n": [
+    "Soya",
+    "索亚烤肉串"
+   ],
+   "wiki": "Suya",
+   "type": "street",
+   "d": [
+    "Thin slices of beef coated in spices and peanut powder, grilled on skewers at night.",
+    "薄切牛肉裹香料和花生粉，穿串夜间炭烤。"
+   ]
+  },
+  {
+   "n": [
+    "Puff-puff and beans",
+    "炸面球配豆子"
+   ],
+   "wiki": "Puff-puff",
+   "type": "street",
+   "d": [
+    "Fried dough balls served with stewed beans, a favourite breakfast often paired with maize porridge.",
+    "油炸面球配炖豆，常与玉米糊搭配，是人气早餐。"
+   ]
+  },
+  {
+   "n": [
+    "Folléré",
+    "洛神花饮"
+   ],
+   "wiki": "Hibiscus tea",
+   "type": "drink",
+   "d": [
+    "A chilled red drink made from hibiscus calyces, common in the north.",
+    "用洛神花萼制成的冰镇红色饮料，常见于北部。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Mount Cameroon",
+    "喀麦隆火山"
+   ],
+   "wiki": "Mount Cameroon",
+   "lat": 4.217,
+   "lon": 9.173,
+   "d": [
+    "An active volcano rising from near the sea to more than 4,000 metres; hikers start from Buea.",
+    "从海边拔起四千多米的活火山，徒步者从布埃亚出发。"
+   ]
+  },
+  {
+   "n": [
+    "Royal Palace of Foumban",
+    "丰班王宫"
+   ],
+   "wiki": "Foumban",
+   "lat": 5.728,
+   "lon": 10.9,
+   "d": [
+    "Seat of the Bamum kings, with a museum shaped like a two-headed snake and spider.",
+    "巴蒙国王的宫殿，旁边的博物馆以双头蛇和蜘蛛造型建成。"
+   ]
+  },
+  {
+   "n": [
+    "Limbe Botanic Garden",
+    "林贝植物园"
+   ],
+   "wiki": "Limbe Botanic Garden",
+   "lat": 4.013,
+   "lon": 9.21,
+   "d": [
+    "Gardens founded in 1892 beside the Atlantic, near black-sand beaches and a wildlife centre.",
+    "1892年建于大西洋畔的植物园，附近有黑沙滩和野生动物中心。"
+   ]
+  },
+  {
+   "n": [
+    "Lobé Waterfalls",
+    "洛贝瀑布"
+   ],
+   "wiki": "Lobé Falls",
+   "lat": 2.88,
+   "lon": 9.9,
+   "d": [
+    "Cascades near Kribi that flow almost directly into the Atlantic Ocean.",
+    "位于克里比附近，几乎直接注入大西洋的瀑布。"
+   ]
+  },
+  {
+   "n": [
+    "Rhumsiki",
+    "鲁姆西基"
+   ],
+   "wiki": "Rhumsiki",
+   "lat": 10.49,
+   "lon": 13.59,
+   "d": [
+    "Volcanic plugs tower over a village in the Mandara Mountains. Check security advice first.",
+    "曼达拉山区的村庄，火山颈巍然耸立。前往前须查询安全提示。"
+   ]
+  },
+  {
+   "n": [
+    "Reunification Monument",
+    "统一纪念碑"
+   ],
+   "wiki": "Reunification Monument (Cameroon)",
+   "lat": 3.843,
+   "lon": 11.51,
+   "d": [
+    "Twin spiralling forms in Yaoundé symbolise the joining of the two Cameroons.",
+    "雅温得的双螺旋造型纪念碑，象征两个喀麦隆的统一。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Bandjoun Station",
+    "班君艺术站"
+   ],
+   "wiki": "Bandjoun",
+   "lat": 5.37,
+   "lon": 10.41,
+   "d": [
+    "An art centre founded by Barthélémy Toguo near the richly carved Bandjoun chiefdom.",
+    "由艺术家巴泰勒米·托果创办的艺术中心，邻近雕饰华美的班君酋长宫。"
+   ]
+  },
+  {
+   "n": [
+    "Ekom-Nkam Waterfalls",
+    "埃科姆-恩卡姆瀑布"
+   ],
+   "wiki": "Ekom-Nkam Waterfalls",
+   "lat": 5.07,
+   "lon": 10.03,
+   "d": [
+    "A tall forest waterfall near Melong that appeared in the 1984 film Greystoke.",
+    "梅隆附近的森林高瀑，曾出现在1984年电影《泰山王子》中。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Oku",
+    "奥库湖"
+   ],
+   "wiki": "Lake Oku",
+   "lat": 6.2,
+   "lon": 10.46,
+   "d": [
+    "A sacred crater lake in the Bamenda highlands; the area is currently affected by conflict.",
+    "巴门达高地的神圣火山口湖，目前该地区受冲突影响。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-2",
+    "Douala: markets, the river and food",
+    "杜阿拉：市场、武里河与美食"
+   ],
+   [
+    "3-5",
+    "Kribi beaches and the Lobé Waterfalls",
+    "克里比海滩与洛贝瀑布"
+   ],
+   [
+    "6-7",
+    "Yaoundé: museums and nearby primate sanctuary",
+    "雅温得：博物馆与附近灵长类保护中心"
+   ],
+   [
+    "8-10",
+    "Western highlands: Bafoussam, Bandjoun and Foumban",
+    "西部高地：巴富萨姆、班君与丰班"
+   ]
+  ],
+  "season": [
+   "November to February is driest across most of the country and best for hiking and wildlife. The south-west coast is extremely wet from June to October.",
+   "11月至次年2月全国大部最为干燥，适合徒步和观赏野生动物。西南沿海6月至10月降雨极多。"
+  ],
+  "transport": [
+   "Fly into Douala or Yaoundé. Buses link main towns, and trains run between Douala, Yaoundé and Ngaoundéré. Several regions carry travel warnings, so check official advice.",
+   "可飞抵杜阿拉或雅温得。主要城镇间有长途汽车，火车连接杜阿拉、雅温得和恩冈代雷。多个大区有旅行警告，请查阅官方提示。"
+  ],
+  "budget": [
+   40,
+   100,
+   220
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Cross River gorilla",
+    "克罗斯河大猩猩"
+   ],
+   "wiki": "Cross River gorilla",
+   "d": [
+    "One of the rarest great apes, living in the hills along the Nigerian border.",
+    "最稀有的类人猿之一，栖息于与尼日利亚接壤的山地。"
+   ]
+  },
+  {
+   "n": [
+    "Mandrill",
+    "山魈"
+   ],
+   "wiki": "Mandrill",
+   "d": [
+    "A large forest monkey with a vividly coloured face, found in the south.",
+    "面部色彩艳丽的大型森林猴类，见于南部。"
+   ]
+  },
+  {
+   "n": [
+    "Goliath frog",
+    "巨蛙"
+   ],
+   "wiki": "Goliath frog",
+   "d": [
+    "The world's largest frog, found near fast rivers in Cameroon and Equatorial Guinea.",
+    "世界最大的蛙，栖息于喀麦隆和赤道几内亚的急流附近。"
+   ]
+  },
+  {
+   "n": [
+    "Kordofan giraffe",
+    "科尔多凡长颈鹿"
+   ],
+   "wiki": "Kordofan giraffe",
+   "d": [
+    "A critically endangered giraffe that survives in and around Waza National Park.",
+    "极度濒危的长颈鹿亚种，存续于瓦扎国家公园一带。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Dja Faunal Reserve",
+    "贾河动物保护区"
+   ],
+   "wiki": "Dja Faunal Reserve",
+   "lat": 3.1,
+   "lon": 13.0,
+   "d": [
+    "A large tract of rainforest almost encircled by the Dja River, a World Heritage site.",
+    "几乎被贾河环绕的大片雨林，世界遗产。"
+   ]
+  },
+  {
+   "n": [
+    "Waza National Park",
+    "瓦扎国家公园"
+   ],
+   "wiki": "Waza National Park",
+   "lat": 11.33,
+   "lon": 14.67,
+   "d": [
+    "Sahel savanna with giraffes and waterbirds; currently affected by insecurity.",
+    "萨赫勒稀树草原，有长颈鹿和水鸟；目前受安全局势影响。"
+   ]
+  },
+  {
+   "n": [
+    "Korup National Park",
+    "科鲁普国家公园"
+   ],
+   "wiki": "Korup National Park",
+   "lat": 5.07,
+   "lon": 8.85,
+   "d": [
+    "Ancient lowland rainforest exceptionally rich in plants and primates.",
+    "古老的低地雨林，植物和灵长类极为丰富。"
+   ]
+  },
+  {
+   "n": [
+    "Campo Ma'an National Park",
+    "坎波-马安国家公园"
+   ],
+   "wiki": "Campo Ma'an National Park",
+   "lat": 2.35,
+   "lon": 10.1,
+   "d": [
+    "Coastal rainforest where gorilla conservation and turtle beaches lie close together.",
+    "滨海雨林，大猩猩保护区与海龟产卵滩相距不远。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Habitats run from mangroves and Congo Basin rainforest to cloud forest, grassy highlands, savanna and Sahel wetlands near Lake Chad.",
+   "生境涵盖红树林、刚果盆地雨林、云雾林、草原高地、稀树草原以及乍得湖附近的萨赫勒湿地。"
+  ],
+  "challenges": [
+   "Logging, farm expansion, poaching and overfishing threaten southern forests and coasts, while drought and soil loss affect the north.",
+   "伐木、农业扩张、偷猎和过度捕捞威胁南部森林与海岸，北部则受干旱和水土流失影响。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Ibrahim Njoya",
+    "易卜拉欣·恩乔亚"
+   ],
+   "wiki": "Ibrahim Njoya",
+   "cat": "leader",
+   "life": "c. 1860-1933",
+   "d": [
+    "Bamum king who oversaw the invention of the Bamum script and founded a palace museum.",
+    "巴蒙国王，主持创制巴蒙文字并兴建王宫。"
+   ]
+  },
+  {
+   "n": [
+    "Rudolf Duala Manga Bell",
+    "鲁道夫·杜阿拉·曼加·贝尔"
+   ],
+   "wiki": "Rudolf Duala Manga Bell",
+   "cat": "leader",
+   "life": "c. 1873-1914",
+   "d": [
+    "Duala king who used petitions and law to oppose land seizures and was executed by German authorities.",
+    "杜阿拉国王，以请愿和法律途径反对征地，后被德国当局处决。"
+   ]
+  },
+  {
+   "n": [
+    "Ahmadou Ahidjo",
+    "阿马杜·阿希乔"
+   ],
+   "wiki": "Ahmadou Ahidjo",
+   "cat": "leader",
+   "life": "1924-1989",
+   "d": [
+    "First president of Cameroon, in office from 1960 to 1982.",
+    "喀麦隆首任总统，1960年至1982年在任。"
+   ]
+  },
+  {
+   "n": [
+    "Mongo Beti",
+    "蒙戈·贝蒂"
+   ],
+   "wiki": "Mongo Beti",
+   "cat": "arts",
+   "life": "1932-2001",
+   "d": [
+    "Novelist and essayist whose satires of colonial rule include The Poor Christ of Bomba.",
+    "小说家、散文家，著有讽刺殖民统治的《邦巴的可怜基督》。"
+   ]
+  },
+  {
+   "n": [
+    "Manu Dibango",
+    "曼努·迪班戈"
+   ],
+   "wiki": "Manu Dibango",
+   "cat": "arts",
+   "life": "1933-2020",
+   "d": [
+    "Saxophonist whose 1972 hit Soul Makossa influenced disco and pop worldwide.",
+    "萨克斯演奏家，1972年名曲《灵魂马科萨》影响了全球迪斯科与流行乐。"
+   ]
+  },
+  {
+   "n": [
+    "Roger Milla",
+    "罗杰·米拉"
+   ],
+   "wiki": "Roger Milla",
+   "cat": "sport",
+   "life": "b. 1952",
+   "d": [
+    "Striker who starred at the 1990 World Cup and scored at the 1994 finals aged 42.",
+    "1990年世界杯明星前锋，1994年世界杯以42岁之龄进球。"
+   ]
+  },
+  {
+   "n": [
+    "Samuel Eto'o",
+    "萨穆埃尔·埃托奥"
+   ],
+   "wiki": "Samuel Eto'o",
+   "cat": "sport",
+   "life": "b. 1981",
+   "d": [
+    "Four-time African Footballer of the Year who won the Champions League with Barcelona and Inter Milan.",
+    "四届非洲足球先生，曾随巴塞罗那和国际米兰夺得欧冠。"
+   ]
+  },
+  {
+   "n": [
+    "Achille Mbembe",
+    "阿希尔·姆本贝"
+   ],
+   "wiki": "Achille Mbembe",
+   "cat": "thought",
+   "life": "b. 1957",
+   "d": [
+    "Historian and political philosopher known for On the Postcolony.",
+    "历史学家、政治哲学家，以《论后殖民》闻名。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "随地形而异，沿海为热带气候，北部为炎热半干旱气候",
+  "terrain": "多样：西南为沿海平原，中部为切割高原，西部为山地，北部为平原",
+  "highest": "喀麦隆火山法科峰 4,045米",
+  "lowest": "大西洋 0米",
+  "resources": "石油、铝土矿、铁矿石、木材、水力",
+  "hazards": "火山活动，尼奥斯湖和莫努恩湖火山周期性释放有毒气体；火山：喀麦隆火山（4,095米）上次喷发于2000年，是西非活动最频繁的火山；奥库火山区的湖泊有时释放致命气体，1986年曾造成约1,700人死亡",
+  "ethnic": "巴米累克-巴穆人22.2%，比乌-曼达拉人16.4%，阿拉伯-舒瓦/豪萨/卡努里人13.5%，贝蒂/巴萨、姆巴姆人13.1%，草原族群9.9%，阿达马瓦-乌班吉人9.8%，沿海/恩戈/奥罗科人4.6%，西南班图人4.3%，卡科/梅卡人2.3%，外国人及其他3.8%（2022年估计）",
+  "languages": "24个主要非洲语言群，英语（官方语言），法语（官方语言）",
+  "religions": "罗马天主教33.1%，穆斯林30.6%，新教27.1%，其他基督教6.1%，泛灵论1.3%，其他0.7%，无宗教1.2%（2022年估计）",
+  "govType": "总统制共和国",
+  "independence": "1960年1月1日（脱离法国管理的联合国托管）",
+  "holiday": "国家统一日（国庆日），5月20日（1972年）",
+  "symbols": "狮子",
+  "colors": "绿、红、黄",
+  "industries": "石油生产与炼制、铝生产、食品加工、轻工消费品、纺织、木材、船舶修理",
+  "agri": "木薯、大蕉、油棕果、玉米、芋头、番茄、高粱、甘蔗、香蕉、蔬菜（2023年）",
+  "expGoods": "原油、天然气、黄金、可可豆、木材（2023年）",
+  "impGoods": "服装、成品油、塑料制品、小麦、大米（2023年）",
+  "expPartners": "荷兰21%，法国14%，阿联酋13%，印度9%，中国8%（2023年）",
+  "impPartners": "中国43%，法国6%，印度6%，比利时4%，阿联酋4%（2023年）",
+  "envIssues": "森林砍伐；过度放牧；水土流失；荒漠化；偷猎；过度捕捞；过度狩猎",
+  "overview": "中非经货共同体最大经济体，自然资源丰富；近期政治不稳定和恐怖主义削弱经济产出；系统性腐败；产权执行不力；北部地区贫困加剧"
+ },
+ "unescoZh": {
+  "407": "贾河动物保护区",
+  "1380": "桑加河三国保护区",
+  "1745": "曼达拉山脉的迪吉德比文化景观"
+ },
+ "video": {
+  "id": "TNugLK3Ffgs",
+  "title": "Cameroon: Crossroads of Diversity"
+ },
+ "intro": [
+  "Often described as \"Africa in miniature\", Cameroon packs rainforest, volcanoes, grassland kingdoms, savanna and dry Sahel plains into one country. More than 200 languages are spoken alongside official French and English. Mount Cameroon, the palaces of Foumban and Bafut, makossa music and the national football team, the Indomitable Lions, give it a vivid identity.",
+  "喀麦隆常被称为“微缩非洲”，一国之内汇集雨林、火山、草原王国、稀树草原和干旱的萨赫勒平原。除官方语言法语和英语外，还有200多种语言。喀麦隆火山、丰班与巴富特王宫、马科萨音乐，以及绰号“非洲雄狮”的国家足球队，赋予它鲜明的个性。"
+ ],
+ "ingredients": [
+  "Plantain, cassava, cocoyam, maize, millet, peanuts, palm oil, leafy greens, njangsa seeds, prawns, beef and freshwater fish.",
+  "大蕉、木薯、芋头、玉米、小米、花生、棕榈油、绿叶菜、恩姜萨籽、虾、牛肉和淡水鱼。"
+ ],
+ "cuisines": [
+  "The coast favours fish, prawns and miondo cassava sticks. The west eats achu (pounded taro) and fufu corn with greens, forest areas use cassava leaves, and the north relies on millet, sorghum, beef and dairy.",
+  "沿海偏好鱼虾和木薯条“米翁多”。西部吃芋泥“阿丘”和玉米富富配青菜，森林地区多用木薯叶，北部以小米、高粱、牛肉和奶制品为主。"
+ ]
+}

@@ -1,0 +1,646 @@
+{
+ "iso3": "KGZ",
+ "intro": [
+  "Kyrgyzstan is a mountainous, landlocked country in Central Asia, almost entirely within the Tien Shan and Pamir-Alay ranges. Its high summer pastures, glacier-fed lakes and nomadic heritage shape daily life, from felt yurts to horse games. Once crossed by Silk Road caravans and later a Soviet republic, it became independent in 1991 and is now a favourite with trekkers.",
+  "吉尔吉斯斯坦是中亚内陆山国，国土几乎全部位于天山和帕米尔-阿赖山系之中。高山夏季牧场、冰川湖泊与游牧传统塑造了当地生活，从毡房到马上竞技处处可见。这里曾是丝绸之路商队必经之地，后为苏联加盟共和国，1991年独立，如今深受徒步旅行者喜爱。"
+ ],
+ "history": [
+  [
+   "1st millennium BC",
+   "Saka nomads",
+   "塞种游牧民",
+   "Saka (Scythian-related) horse nomads grazed the Tien Shan valleys and left burial mounds and rock carvings, including the petroglyph field at Cholpon-Ata.",
+   "与斯基泰人相关的塞种骑马游牧民在天山山谷放牧，留下古墓和岩画，乔尔蓬阿塔岩画群即为其中一处。"
+  ],
+  [
+   "6th-8th centuries",
+   "Western Turks and Silk Road towns",
+   "西突厥与丝路城镇",
+   "The Western Turkic Khaganate controlled the Chuy Valley, where Sogdian merchants ran trading towns such as Suyab (Ak-Beshim).",
+   "西突厥汗国控制楚河河谷，粟特商人在碎叶（阿克贝希姆）等地经营商贸城镇。"
+  ],
+  [
+   "10th-12th centuries",
+   "Karakhanid state",
+   "喀喇汗王朝",
+   "The Karakhanids, a Turkic dynasty that adopted Islam, ruled from Balasagun and other centres; the Burana Tower survives from this era.",
+   "信奉伊斯兰教的突厥王朝喀喇汗以巴拉沙衮等地为中心统治该地区，布拉纳塔即为当时遗存。"
+  ],
+  [
+   "13th century",
+   "Mongol conquest",
+   "蒙古征服",
+   "The region became part of the Mongol Empire and then the Chagatai domain, and many of its towns declined.",
+   "该地区并入蒙古帝国，后归察合台汗国，许多城镇走向衰落。"
+  ],
+  [
+   "15th-16th centuries",
+   "Kyrgyz people in the Tien Shan",
+   "天山吉尔吉斯民族",
+   "Kyrgyz tribes with links to the Yenisei region consolidated in the Tien Shan as a distinct people.",
+   "与叶尼塞河流域有渊源的吉尔吉斯各部在天山地区逐渐凝聚为独立的民族。"
+  ],
+  [
+   "1876",
+   "Russian rule",
+   "归入俄国",
+   "After the Kokand Khanate was abolished, southern Kyrgyz lands joined the north under the Russian Empire.",
+   "浩罕汗国被废除后，吉尔吉斯南部与北部一同处于俄罗斯帝国统治之下。"
+  ],
+  [
+   "1916",
+   "Urkun",
+   "1916年大逃亡",
+   "A Central Asian revolt against wartime labour conscription was suppressed, and many Kyrgyz died while fleeing across the mountains to China.",
+   "中亚民众反抗战时征调劳役的起义遭到镇压，许多吉尔吉斯人在翻山逃往中国途中丧生。"
+  ],
+  [
+   "1936",
+   "Kirghiz Soviet Socialist Republic",
+   "吉尔吉斯苏维埃社会主义共和国",
+   "Kyrgyzstan became a full union republic of the USSR; collectivisation had already ended most year-round nomadism.",
+   "吉尔吉斯成为苏联正式加盟共和国，此前的集体化已使大部分全年游牧生活终结。"
+  ],
+  [
+   "1991",
+   "Independence",
+   "独立",
+   "Kyrgyzstan declared independence on 31 August 1991 as the Soviet Union broke up.",
+   "苏联解体之际，吉尔吉斯斯坦于1991年8月31日宣布独立。"
+  ],
+  [
+   "2005-2010",
+   "Uprisings and a new constitution",
+   "政局更迭与新宪法",
+   "Popular protests removed presidents in 2005 and 2010. Deadly inter-ethnic violence struck Osh in June 2010, and a new constitution strengthened parliament.",
+   "2005年和2010年的民众抗议先后导致总统下台。2010年6月奥什发生造成人员死亡的族群冲突，同年新宪法加强了议会权力。"
+  ],
+  [
+   "2020-2025",
+   "Political change and border accord",
+   "政治变动与边界协议",
+   "Protests after the 2020 election led to a change of leadership and a 2021 constitution with a stronger presidency. In 2025 Kyrgyzstan and Tajikistan signed a border agreement after earlier clashes.",
+   "2020年选举后的抗议导致领导层更替，2021年宪法加强了总统权力。2025年，吉、塔两国在此前多次冲突后签署边界协议。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Kyrgyzstan is a republic with a directly elected president and a single-chamber parliament, the Jogorku Kenesh. The 2021 constitution gave the president greater executive power, with a cabinet led by a chairman. Traditional assemblies called kurultai also have a consultative role.",
+   "吉尔吉斯斯坦为共和国，总统由直接选举产生，议会为一院制，称“最高议会”。2021年宪法扩大了总统的行政权，内阁由内阁主席领导。传统的“库鲁尔泰”大会也具有协商作用。"
+  ],
+  "relations": [
+   "It belongs to the UN, the Eurasian Economic Union, the CSTO, the Shanghai Cooperation Organisation and the Organization of Turkic States. Russia, China, Kazakhstan and Turkey are key partners.",
+   "该国是联合国、欧亚经济联盟、集体安全条约组织、上海合作组织和突厥语国家组织成员，俄罗斯、中国、哈萨克斯坦和土耳其是其重要伙伴。"
+  ],
+  "challenges": [
+   "Issues include dependence on remittances, corruption, energy shortages in winter, and debate over media and civil-society space. Water sharing and the management of formerly disputed borders remain regional concerns.",
+   "主要问题包括依赖侨汇、腐败、冬季能源短缺，以及围绕媒体和公民社会空间的争论。水资源分配和昔日争议边界的管理仍是地区性议题。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Hospitality is central: guests are offered tea and bread, which should never be placed upside down or thrown away. Elders are greeted first and seated in the place of honour opposite the door of a yurt.",
+   "热情好客是核心传统，客人会被奉上茶和面包；面包不可倒放或丢弃。人们先向长者致意，并请其坐在毡房正对门的尊位。"
+  ],
+  "education": [
+   "Basic schooling is compulsory and literacy is nearly universal, a legacy of the Soviet period. Teaching is in Kyrgyz, Russian and some minority languages, with most universities in Bishkek and Osh.",
+   "基础教育为义务教育，识字率接近普及，这与苏联时期的基础有关。教学语言有吉尔吉斯语、俄语及部分少数民族语言，大学多集中在比什凯克和奥什。"
+  ],
+  "health": [
+   "A mandatory health insurance fund and family medicine centres provide basic care, but patients often pay extra and mountain villages have limited services.",
+   "国家设有强制医疗保险基金，家庭医疗中心提供基本服务，但患者常需自付部分费用，山区村庄的医疗资源有限。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Men wear the ak-kalpak, a tall white felt hat; women traditionally wore the elechek, a wound white turban, with embroidered skirts and velvet waistcoats.",
+   "男子戴高顶白毡帽“阿克卡尔帕克”；妇女传统上缠白色头巾“埃列切克”，配刺绣裙和天鹅绒背心。"
+  ],
+  "architecture": [
+   "The portable felt yurt (boz-ui) is the best-known structure. Towns mix medieval brick monuments, tsarist wooden churches and Soviet modernist buildings.",
+   "可拆装的毡房（博孜于）是最具代表性的建筑。城镇中则并存中世纪砖塔、沙俄时期木教堂和苏联现代主义建筑。"
+  ],
+  "music": [
+   "The three-stringed komuz lute accompanies solo pieces and songs, while the mouth harp and bowed kyl-kyiak are also heard. Aitysh is a contest of improvised sung verse.",
+   "三弦琴“科穆兹”用于独奏和伴唱，此外还有口弦和弓弦乐器“克雅克”。“阿依特什”是即兴对唱诗歌的比赛。"
+  ],
+  "arts": [
+   "The vast oral Epic of Manas is recited by manaschi performers. Crafts include shyrdak and ala-kiyiz felt carpets, saddlery and silver work.",
+   "宏大的口传史诗《玛纳斯》由“玛纳斯奇”演唱。手工艺包括希尔达克和阿拉基伊兹毡毯、马具与银饰。"
+  ],
+  "lifestyle": [
+   "Many families still move livestock to high jailoo pastures in summer. City life centres on markets, tea houses and parks, and Sunday animal markets draw people from afar.",
+   "许多家庭夏季仍赶着牲畜前往高山牧场“贾伊洛”。城市生活围绕集市、茶馆和公园展开，周日牲畜市场吸引远近乡民。"
+  ]
+ },
+ "festivals": [
+  [
+   "Nowruz",
+   "纳乌鲁孜节",
+   3,
+   "The spring new year on 21 March brings horse games, street concerts and sumolok, a sweet wheat paste stirred overnight.",
+   "3月21日的春季新年，有马上竞技、街头音乐会，以及整夜搅拌熬制的甜麦芽糊“苏莫洛克”。",
+   "Nowruz"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   8,
+   "31 August is marked with concerts, sports and parades in Bishkek.",
+   "8月31日，比什凯克举行音乐会、体育活动和游行。",
+   "Public holidays in Kyrgyzstan"
+  ],
+  [
+   "Eid al-Adha",
+   "古尔邦节",
+   0,
+   "Known locally as Kurman Ait, this Islamic feast of sacrifice moves with the lunar calendar.",
+   "当地称“库尔曼艾特”，这一伊斯兰教宰牲节日期随伊斯兰历变动。",
+   "Eid al-Adha"
+  ],
+  [
+   "Birds of Prey Festival",
+   "猛禽节",
+   8,
+   "Eagle hunters and falconers show their skills on the southern shore of Issyk-Kul, usually in summer.",
+   "驯鹰人在伊塞克湖南岸展示驯鹰技艺，通常在夏季举行。",
+   "Falconry"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Beshbarmak",
+    "别什巴尔马克（手抓肉面）"
+   ],
+   "wiki": "Beshbarmak",
+   "type": "dish",
+   "d": [
+    "Finely cut boiled meat on noodles with onion broth, served at celebrations and eaten with the hands.",
+    "细切的煮肉铺在面条上，配洋葱肉汤，多在喜庆场合食用，传统上用手抓食。"
+   ]
+  },
+  {
+   "n": [
+    "Laghman",
+    "拉格曼（拉面）"
+   ],
+   "wiki": "Lagman (dish)",
+   "type": "dish",
+   "d": [
+    "Hand-pulled noodles with meat, peppers and vegetables, linked with Dungan and Uyghur cooks.",
+    "手工拉面配肉、辣椒和蔬菜，与东干族和维吾尔族厨艺有关。"
+   ]
+  },
+  {
+   "n": [
+    "Samsa",
+    "烤包子"
+   ],
+   "wiki": "Samsa (food)",
+   "type": "street",
+   "d": [
+    "Flaky pastry filled with mutton and onion, baked on the wall of a clay tandoor.",
+    "酥皮包入羊肉和洋葱，贴在馕坑壁上烤制。"
+   ]
+  },
+  {
+   "n": [
+    "Ashlan-fu",
+    "凉粉面（阿什兰粉）"
+   ],
+   "wiki": "Ashlan-fu",
+   "type": "street",
+   "d": [
+    "A cold, spicy and sour noodle and starch-jelly soup, a speciality of Karakol.",
+    "酸辣冷汤面配淀粉凉粉，是卡拉科尔的名小吃。"
+   ]
+  },
+  {
+   "n": [
+    "Boorsok",
+    "油炸面团"
+   ],
+   "wiki": "Boorsok",
+   "type": "sweet",
+   "d": [
+    "Small pillows of fried dough heaped on the table for guests, eaten with jam, honey or tea.",
+    "小块油炸面团，待客时堆放在桌上，配果酱、蜂蜜或茶食用。"
+   ]
+  },
+  {
+   "n": [
+    "Kumis",
+    "马奶酒"
+   ],
+   "wiki": "Kumis",
+   "type": "drink",
+   "d": [
+    "Lightly fermented mare's milk, drunk fresh on summer pastures.",
+    "轻度发酵的马奶，夏季在牧场上新鲜饮用。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Mutton, horse meat, beef, wheat flour, potatoes, onions, dairy products such as kurut (dried yoghurt balls), walnuts and Issyk-Kul apricots.",
+  "羊肉、马肉、牛肉、小麦粉、土豆、洋葱、“库鲁特”干酸奶球等乳制品、核桃及伊塞克湖杏子。"
+ ],
+ "cuisines": [
+  "Northern cooking is closest to nomadic tradition, with boiled meat and dairy. The south around Osh shares plov, tandoor bread and samsa with the Fergana Valley, while Karakol is known for Dungan dishes.",
+  "北部饮食最接近游牧传统，以煮肉和乳制品为主；南部奥什一带与费尔干纳盆地相同，盛行抓饭、馕和烤包子；卡拉科尔则以东干菜闻名。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Issyk-Kul",
+    "伊塞克湖"
+   ],
+   "wiki": "Issyk-Kul",
+   "lat": 42.45,
+   "lon": 77.25,
+   "d": [
+    "One of the world's largest and deepest mountain lakes, slightly salty and ice-free in winter.",
+    "世界上最大、最深的高山湖泊之一，湖水微咸，冬季不结冰。"
+   ]
+  },
+  {
+   "n": [
+    "Burana Tower",
+    "布拉纳塔"
+   ],
+   "wiki": "Burana Tower",
+   "lat": 42.746,
+   "lon": 75.25,
+   "d": [
+    "An 11th-century brick minaret near Tokmok, all that stands high of the city of Balasagun, beside carved stone figures.",
+    "托克马克附近的11世纪砖砌宣礼塔，是巴拉沙衮古城的主要地上遗存，旁边有石人像。"
+   ]
+  },
+  {
+   "n": [
+    "Sulayman Mountain",
+    "苏莱曼圣山"
+   ],
+   "wiki": "Sulayman Mountain",
+   "lat": 40.531,
+   "lon": 72.783,
+   "d": [
+    "A sacred rocky hill above Osh with caves, shrines and petroglyphs, visited by pilgrims for centuries.",
+    "矗立于奥什市的圣山，有洞穴、圣祠和岩画，数百年来吸引朝圣者。"
+   ]
+  },
+  {
+   "n": [
+    "Song-Kul",
+    "松格湖"
+   ],
+   "wiki": "Song-Köl",
+   "lat": 41.83,
+   "lon": 75.13,
+   "d": [
+    "A high alpine lake at about 3,000 m ringed by summer pastures and yurt camps.",
+    "海拔约3000米的高山湖，四周是夏季牧场和毡房营地。"
+   ]
+  },
+  {
+   "n": [
+    "Tash Rabat",
+    "塔什拉巴特"
+   ],
+   "wiki": "Tash Rabat",
+   "lat": 40.823,
+   "lon": 75.289,
+   "d": [
+    "A stone caravanserai in a remote valley near At-Bashy, usually dated to the 15th century.",
+    "位于阿特巴希附近偏远山谷的石砌商队客栈，通常认为建于15世纪。"
+   ]
+  },
+  {
+   "n": [
+    "Ala-Too Square",
+    "阿拉套广场"
+   ],
+   "wiki": "Ala-Too Square",
+   "lat": 42.8765,
+   "lon": 74.6037,
+   "d": [
+    "Bishkek's main square, the setting for national celebrations, with the history museum on its north side.",
+    "比什凯克的中心广场，国家庆典在此举行，北侧为国家历史博物馆。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Arslanbob",
+    "阿尔斯兰博布"
+   ],
+   "wiki": "Arslanbob",
+   "lat": 41.333,
+   "lon": 72.93,
+   "d": [
+    "A mainly Uzbek-speaking village amid one of the world's largest natural walnut forests, with waterfalls nearby.",
+    "以乌兹别克语居民为主的村庄，坐落于世界最大的天然核桃林之一，附近有瀑布。"
+   ]
+  },
+  {
+   "n": [
+    "Jeti-Ögüz Rocks",
+    "七头牛红崖"
+   ],
+   "wiki": "Jeti-Ögüz Rocks",
+   "lat": 42.33,
+   "lon": 78.23,
+   "d": [
+    "Red sandstone cliffs whose name means 'seven bulls', southwest of Karakol.",
+    "卡拉科尔西南的红色砂岩峭壁，名称意为“七头公牛”。"
+   ]
+  },
+  {
+   "n": [
+    "Sary-Chelek",
+    "萨雷切列克湖"
+   ],
+   "wiki": "Sary-Chelek Nature Reserve",
+   "lat": 41.87,
+   "lon": 71.97,
+   "d": [
+    "A deep blue lake in a forested biosphere reserve in the western Tien Shan.",
+    "位于西天山森林生物圈保护区内的深蓝色湖泊。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "June to September is best for trekking and yurt stays, when high passes are clear; December to March suits skiing near Karakol.",
+   "6月至9月高山垭口畅通，最适合徒步和住毡房；12月至3月适合在卡拉科尔附近滑雪。"
+  ],
+  "transport": [
+   "Fly into Bishkek (Manas) or Osh. Shared taxis and marshrutka minibuses link towns; mountain roads often need a 4x4 or horses.",
+   "可飞抵比什凯克（玛纳斯机场）或奥什。城镇间有拼车和小巴，山路常需越野车或骑马。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Bishkek, Ala-Archa gorge and Burana Tower",
+    "比什凯克、阿拉阿尔查峡谷与布拉纳塔"
+   ],
+   [
+    "3-5",
+    "Song-Kul: yurt stay and horse riding",
+    "松格湖：住毡房、骑马"
+   ],
+   [
+    "6-8",
+    "South shore of Issyk-Kul to Karakol, Jeti-Ögüz",
+    "伊塞克湖南岸至卡拉科尔、七头牛红崖"
+   ],
+   [
+    "9-10",
+    "Hike in the Karakol area, return along the north shore",
+    "卡拉科尔一带徒步，沿北岸返回"
+   ]
+  ],
+  "budget": [
+   30,
+   65,
+   150
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Snow leopard",
+    "雪豹"
+   ],
+   "wiki": "Snow leopard",
+   "d": [
+    "An elusive cat of the high Tien Shan and a focus of protection at Sarychat-Ertash.",
+    "栖息于天山高处的神秘大猫，是萨雷恰特-埃尔塔什保护区的重点保护对象。"
+   ]
+  },
+  {
+   "n": [
+    "Argali",
+    "盘羊"
+   ],
+   "wiki": "Argali",
+   "d": [
+    "The Marco Polo and Tien Shan forms of this great wild sheep graze high plateaus.",
+    "这种大型野羊的马可波罗亚种和天山亚种活动于高原。"
+   ]
+  },
+  {
+   "n": [
+    "Siberian ibex",
+    "北山羊"
+   ],
+   "wiki": "Siberian ibex",
+   "d": [
+    "A sure-footed mountain goat and the snow leopard's main prey here.",
+    "善于攀岩的野山羊，是当地雪豹的主要猎物。"
+   ]
+  },
+  {
+   "n": [
+    "Golden eagle",
+    "金雕"
+   ],
+   "wiki": "Golden eagle",
+   "d": [
+    "Trained by traditional hunters known as berkutchi.",
+    "由被称为“别尔库特奇”的传统猎人驯养。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Ala Archa National Park",
+    "阿拉阿尔查国家公园"
+   ],
+   "wiki": "Ala Archa National Park",
+   "lat": 42.56,
+   "lon": 74.48,
+   "d": [
+    "An alpine gorge with glaciers and peaks less than an hour from Bishkek.",
+    "距比什凯克不到一小时车程的高山峡谷，有冰川与雪峰。"
+   ]
+  },
+  {
+   "n": [
+    "Issyk-Kul Biosphere Reserve",
+    "伊塞克湖生物圈保护区"
+   ],
+   "wiki": "Issyk Kul Biosphere Reserve",
+   "lat": 42.2,
+   "lon": 77.5,
+   "d": [
+    "Protects the lake basin from shoreline to glaciers.",
+    "保护从湖岸到冰川的整个湖盆。"
+   ]
+  },
+  {
+   "n": [
+    "Sary-Chelek Nature Reserve",
+    "萨雷切列克自然保护区"
+   ],
+   "wiki": "Sary-Chelek Nature Reserve",
+   "lat": 41.87,
+   "lon": 71.97,
+   "d": [
+    "Lakes, walnut and fruit forests; part of the Western Tien-Shan World Heritage site.",
+    "拥有湖泊、核桃林与野果林，属西天山世界遗产的一部分。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Habitats rise from dry foothill steppe through spruce, walnut and wild-fruit forests to alpine meadows, tundra and glaciers.",
+   "生态带由干旱的山麓草原，经云杉林、核桃林和野果林，上升至高山草甸、苔原和冰川。"
+  ],
+  "challenges": [
+   "Glacier retreat threatens long-term water supply. Overgrazing, winter smog in Bishkek and Soviet-era uranium tailings, notably at Mailuu-Suu, are further problems.",
+   "冰川退缩威胁长期供水。过度放牧、比什凯克冬季雾霾以及迈卢苏等地苏联时期的铀尾矿也是突出问题。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Kurmanjan Datka",
+    "库尔曼江·达特卡"
+   ],
+   "wiki": "Kurmanjan Datka",
+   "cat": "leader",
+   "life": "1811-1907",
+   "d": [
+    "Stateswoman of the Alay Kyrgyz who negotiated with Kokand and Russia to protect her people.",
+    "阿赖吉尔吉斯人的女政治家，为保护族人与浩罕及俄国周旋。"
+   ]
+  },
+  {
+   "n": [
+    "Toktogul Satylganov",
+    "托克托古尔·萨特尔甘诺夫"
+   ],
+   "wiki": "Toktogul Satylganov",
+   "cat": "arts",
+   "life": "1864-1933",
+   "d": [
+    "Celebrated akyn (bard) and komuz player whose songs addressed social injustice.",
+    "著名的“阿肯”（弹唱诗人）和科穆兹琴手，其歌曲抨击社会不公。"
+   ]
+  },
+  {
+   "n": [
+    "Sayakbay Karalaev",
+    "萨亚克拜·卡拉拉耶夫"
+   ],
+   "wiki": "Sayakbay Karalaev",
+   "cat": "arts",
+   "life": "1894-1971",
+   "d": [
+    "Manaschi who dictated one of the longest recorded versions of the Epic of Manas.",
+    "著名玛纳斯奇，口述了史诗《玛纳斯》已记录的最长版本之一。"
+   ]
+  },
+  {
+   "n": [
+    "Chinghiz Aitmatov",
+    "钦吉斯·艾特玛托夫"
+   ],
+   "wiki": "Chinghiz Aitmatov",
+   "cat": "arts",
+   "life": "1928-2008",
+   "d": [
+    "Novelist of Jamila and The Day Lasts More Than a Hundred Years, translated worldwide.",
+    "小说家，著有《查密莉雅》和《一日长于百年》，作品译介至世界各地。"
+   ]
+  },
+  {
+   "n": [
+    "Bübüsara Beyshenalieva",
+    "布布萨拉·别伊舍纳利耶娃"
+   ],
+   "wiki": "Bubusara Beyshenalieva",
+   "cat": "arts",
+   "life": "1926-1973",
+   "d": [
+    "The first great Kyrgyz ballerina, honoured on a banknote.",
+    "第一位杰出的吉尔吉斯芭蕾舞演员，其肖像印在纸币上。"
+   ]
+  },
+  {
+   "n": [
+    "Suimenkul Chokmorov",
+    "苏伊门库尔·乔克莫罗夫"
+   ],
+   "wiki": "Suimenkul Chokmorov",
+   "cat": "arts",
+   "life": "1939-1992",
+   "d": [
+    "Painter and leading actor of Kyrgyz cinema.",
+    "画家，也是吉尔吉斯电影的代表演员。"
+   ]
+  },
+  {
+   "n": [
+    "Aisuluu Tynybekova",
+    "艾苏卢·特尼别科娃"
+   ],
+   "wiki": "Aisuluu Tynybekova",
+   "cat": "sport",
+   "life": "b. 1993",
+   "d": [
+    "Freestyle wrestler, world champion and Olympic medallist.",
+    "自由式摔跤运动员，世界冠军、奥运奖牌得主。"
+   ]
+  },
+  {
+   "n": [
+    "Kasym Tynystanov",
+    "卡瑟姆·特尼斯塔诺夫"
+   ],
+   "wiki": "Kasym Tynystanov",
+   "cat": "science",
+   "life": "1901-1938",
+   "d": [
+    "Linguist and poet who helped create a modern written Kyrgyz language.",
+    "语言学家、诗人，为现代吉尔吉斯书面语的形成作出贡献。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "天山高处为干燥大陆性至极地气候；西南部（费尔干纳盆地）为亚热带气候；北部山麓地带为温带气候",
+  "terrain": "天山山脉诸峰及其间的谷地和盆地覆盖全国",
+  "resources": "水力资源丰富；黄金、稀土金属；可供当地开采的煤、石油和天然气；另有霞石、汞、铋、铅和锌矿床",
+  "hazards": "融雪期大洪水；地震多发",
+  "ethnic": "吉尔吉斯族73.8%，乌兹别克族14.8%，俄罗斯族5.1%，东干族1.1%，其他5.2%（包括维吾尔族、塔吉克族、土耳其族、哈萨克族、鞑靼族、乌克兰族、朝鲜族、德意志族）（2021年估计）",
+  "languages": "吉尔吉斯语（国语）71.4%，乌兹别克语14.4%，俄语（官方语言）9%，其他5.2%（2009年估计）",
+  "religions": "穆斯林90%（多数为逊尼派），基督徒7%（俄罗斯东正教3%），其他3%（包括犹太教、佛教、巴哈伊教）（2017年估计）",
+  "govType": "议会制共和国",
+  "independence": "1991年8月31日（脱离苏联）",
+  "holiday": "独立日，8月31日（1991年）",
+  "symbols": "白隼",
+  "colors": "红色、黄色",
+  "industries": "小型机械、纺织、食品加工、水泥、制鞋、木材、冰箱、家具、电动机、黄金、稀土金属",
+  "agri": "牛奶、土豆、玉米、甜菜、小麦、大麦、番茄、洋葱、西瓜、胡萝卜/萝卜（2023年）",
+  "expGoods": "黄金、煤炭、贵金属矿石、成品油、服装（2023年）",
+  "impGoods": "汽车、服装、成品油、织物、鞋类（2023年）",
+  "expPartners": "瑞士30%、俄罗斯19%、哈萨克斯坦14%、阿联酋10%、土耳其8%（2023年）",
+  "impPartners": "中国44%、俄罗斯12%、哈萨克斯坦6%、土耳其6%、乌兹别克斯坦4%（2023年）",
+  "envIssues": "水污染；灌溉导致土壤盐碱化加剧；机动车造成的空气污染",
+  "overview": "中亚内陆中低收入经济体；自然资源丰富；水电和旅游业不断增长；侨汇规模大；腐败制约投资；新冠疫情和政治动荡损害了国内生产总值，限制了公共收入并增加了支出",
+  "highest": "托木尔峰（胜利峰，Jengish Chokusu）7,439米",
+  "lowest": "卡拉河 132米"
+ },
+ "unescoZh": {
+  "1230": "苏莱曼-图圣山",
+  "1442": "丝绸之路：长安-天山廊道的路网",
+  "1490": "西部天山"
+ },
+ "video": {
+  "id": "-WU-tt3qSgQ",
+  "title": "What is Kyrgyzstan? - A travel documentary / [Что такое Киргистан?] - YouTube"
+ }
+}

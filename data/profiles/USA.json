@@ -1,0 +1,688 @@
+{
+ "iso3": "USA",
+ "video": {
+  "id": "cB8hQ2ykDt0",
+  "title": "Road Trip USA super-travelogue: A 90-day adventure across America (1/3) - YouTube"
+ },
+ "history": [
+  [
+   "c. 1050",
+   "Cahokia flourishes",
+   "卡霍基亚兴盛",
+   "Near today's St. Louis, the Mississippian city of Cahokia grew into the largest settlement north of Mexico before European contact, with great earthen mounds.",
+   "在今圣路易斯附近，密西西比文化的卡霍基亚发展为欧洲人到来之前墨西哥以北最大的聚落，建有巨大的土丘。"
+  ],
+  [
+   "1607",
+   "Jamestown founded",
+   "詹姆斯敦建立",
+   "English colonists set up Jamestown in Virginia, the first lasting English settlement in North America. Colonisation brought disease, war and dispossession to Native peoples, and enslaved Africans arrived from 1619.",
+   "英国殖民者在弗吉尼亚建立詹姆斯敦，这是英国在北美第一个长久存在的定居点。殖民给原住民带来疾病、战争和土地丧失；1619年起，被奴役的非洲人被运抵此地。"
+  ],
+  [
+   "1776",
+   "Declaration of Independence",
+   "《独立宣言》",
+   "Thirteen colonies declared independence on 4 July. Britain recognised it in the 1783 Treaty of Paris.",
+   "十三个殖民地于7月4日宣布独立，英国在1783年《巴黎条约》中予以承认。"
+  ],
+  [
+   "1787-1789",
+   "The Constitution",
+   "联邦宪法",
+   "Delegates in Philadelphia drafted a constitution dividing power among three branches. It took effect in 1789, with George Washington as first president.",
+   "代表们在费城起草宪法，将权力分属三个部门。宪法于1789年生效，乔治·华盛顿出任首任总统。"
+  ],
+  [
+   "1803",
+   "Louisiana Purchase",
+   "路易斯安那购地",
+   "The country roughly doubled in size by buying territory from France. Westward expansion that followed displaced many Native nations.",
+   "美国向法国购得大片土地，国土面积约增加一倍。随后的西进扩张使许多原住民族被迫离开家园。"
+  ],
+  [
+   "1861-1865",
+   "Civil War and abolition",
+   "南北战争与废奴",
+   "Southern states seceded in a conflict rooted in slavery. The Union won, and the 13th Amendment abolished slavery in 1865.",
+   "南方各州因奴隶制问题脱离联邦，引发内战。联邦一方获胜，1865年宪法第十三修正案废除奴隶制。"
+  ],
+  [
+   "1929-1945",
+   "Depression and world war",
+   "大萧条与世界大战",
+   "The 1929 crash led to mass unemployment and the New Deal. After Pearl Harbor in 1941 the US entered the Second World War and emerged as a leading power.",
+   "1929年股市崩盘带来大规模失业，并催生“新政”。1941年珍珠港事件后美国加入第二次世界大战，战后成为主要强国。"
+  ],
+  [
+   "1964-1965",
+   "Civil rights laws",
+   "民权立法",
+   "After years of mass campaigning, the Civil Rights Act and the Voting Rights Act outlawed segregation and racial discrimination in voting.",
+   "经过多年群众运动，《民权法》和《投票权法》相继通过，禁止种族隔离及投票中的种族歧视。"
+  ],
+  [
+   "1969",
+   "Moon landing",
+   "登月",
+   "Apollo 11 astronauts Neil Armstrong and Buzz Aldrin became the first people to walk on the Moon.",
+   "阿波罗11号宇航员尼尔·阿姆斯特朗和巴兹·奥尔德林成为最早在月球上行走的人。"
+  ],
+  [
+   "2001",
+   "September 11 attacks",
+   "九一一袭击",
+   "Al-Qaeda hijackers killed nearly 3,000 people in New York, near Washington and in Pennsylvania. Wars in Afghanistan and Iraq followed.",
+   "“基地”组织劫机者在纽约、华盛顿附近和宾夕法尼亚造成近3000人遇难，其后美国在阿富汗和伊拉克发动战争。"
+  ],
+  [
+   "2020",
+   "Pandemic year",
+   "疫情之年",
+   "COVID-19 caused heavy loss of life and economic disruption, while large protests over race and policing took place across the country.",
+   "新冠疫情造成大量死亡和经济冲击，全国各地还爆发了有关种族与警务问题的大规模抗议。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Independence Day",
+   "独立日",
+   7,
+   "Fireworks, parades and picnics mark 4 July 1776.",
+   "以烟花、游行和野餐纪念1776年7月4日。",
+   "Independence Day (United States)"
+  ],
+  [
+   "Thanksgiving",
+   "感恩节",
+   11,
+   "Families gather on the fourth Thursday of November for a meal of turkey and pumpkin pie. Some Native Americans observe it as a day of mourning.",
+   "每年11月第四个星期四，家人团聚享用火鸡和南瓜派。部分原住民则将这一天视为哀悼日。",
+   "Thanksgiving (United States)"
+  ],
+  [
+   "Mardi Gras in New Orleans",
+   "新奥尔良狂欢节",
+   2,
+   "Parades, masks, beads and brass bands fill the city before Lent.",
+   "大斋期前，花车游行、面具、珠链和铜管乐队遍布全城。",
+   "Mardi Gras in New Orleans"
+  ],
+  [
+   "Juneteenth",
+   "六月节",
+   6,
+   "Held on 19 June, it recalls the 1865 announcement of freedom to enslaved people in Texas; a federal holiday since 2021.",
+   "每年6月19日举行，纪念1865年得克萨斯州被奴役者获知自由；2021年起成为联邦假日。",
+   "Juneteenth"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Hamburger",
+    "汉堡包"
+   ],
+   "wiki": "Hamburger",
+   "type": "street",
+   "d": [
+    "A grilled beef patty in a soft bun with salad, cheese and sauces.",
+    "软面包夹煎烤牛肉饼，配蔬菜、奶酪和酱料。"
+   ]
+  },
+  {
+   "n": [
+    "Hot dog",
+    "热狗"
+   ],
+   "wiki": "Hot dog",
+   "type": "street",
+   "d": [
+    "A sausage in a sliced bun, sold from city carts and at ball games; Chicago and New York have their own styles.",
+    "面包夹香肠，常见于街头餐车和球场，芝加哥与纽约各有特色。"
+   ]
+  },
+  {
+   "n": [
+    "Southern barbecue",
+    "美式烤肉"
+   ],
+   "wiki": "Barbecue in the United States",
+   "type": "dish",
+   "d": [
+    "Pork, ribs or brisket smoked slowly over wood, with sauces that differ between Texas, Kansas City, Memphis and the Carolinas.",
+    "用木柴慢熏猪肉、肋排或牛胸肉，得州、堪萨斯城、孟菲斯和卡罗来纳各有不同酱汁。"
+   ]
+  },
+  {
+   "n": [
+    "Gumbo",
+    "秋葵浓汤"
+   ],
+   "wiki": "Gumbo",
+   "type": "dish",
+   "d": [
+    "A thick Louisiana stew of seafood, chicken or sausage served over rice, blending African, French and Native influences.",
+    "路易斯安那的浓稠炖汤，以海鲜、鸡肉或香肠制成，浇在米饭上，融合非洲、法国与原住民风味。"
+   ]
+  },
+  {
+   "n": [
+    "Clam chowder",
+    "蛤蜊浓汤"
+   ],
+   "wiki": "Clam chowder",
+   "type": "dish",
+   "d": [
+    "A New England soup of clams, potatoes and milk or cream.",
+    "新英格兰地区的浓汤，以蛤蜊、土豆和牛奶或奶油煮成。"
+   ]
+  },
+  {
+   "n": [
+    "Apple pie",
+    "苹果派"
+   ],
+   "wiki": "Apple pie",
+   "type": "sweet",
+   "d": [
+    "Spiced apples baked in pastry; brought from Europe and now a national symbol.",
+    "加香料的苹果馅饼，源自欧洲，如今已成为国民象征。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Statue of Liberty",
+    "自由女神像"
+   ],
+   "wiki": "Statue of Liberty",
+   "lat": 40.689,
+   "lon": -74.045,
+   "d": [
+    "A gift from France dedicated in 1886, this copper statue greeted ships entering New York Harbor.",
+    "法国赠送的铜像，1886年落成，矗立在纽约港迎接来往船只。"
+   ]
+  },
+  {
+   "n": [
+    "Grand Canyon",
+    "大峡谷"
+   ],
+   "wiki": "Grand Canyon",
+   "lat": 36.06,
+   "lon": -112.12,
+   "d": [
+    "The Colorado River has carved a gorge about 1.6 km deep, exposing nearly two billion years of rock.",
+    "科罗拉多河切割出深约1.6公里的峡谷，裸露的岩层记录了近二十亿年的历史。"
+   ]
+  },
+  {
+   "n": [
+    "Golden Gate Bridge",
+    "金门大桥"
+   ],
+   "wiki": "Golden Gate Bridge",
+   "lat": 37.82,
+   "lon": -122.478,
+   "d": [
+    "The orange suspension bridge opened in 1937 at the mouth of San Francisco Bay.",
+    "橙红色悬索桥，1937年通车，横跨旧金山湾入口。"
+   ]
+  },
+  {
+   "n": [
+    "National Mall",
+    "国家广场"
+   ],
+   "wiki": "National Mall",
+   "lat": 38.89,
+   "lon": -77.023,
+   "d": [
+    "Washington's central park links the Capitol, the Lincoln Memorial and the free Smithsonian museums.",
+    "华盛顿的中央绿地，连接国会大厦、林肯纪念堂和免费开放的史密森尼博物馆群。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Rushmore",
+    "拉什莫尔山"
+   ],
+   "wiki": "Mount Rushmore",
+   "lat": 43.879,
+   "lon": -103.459,
+   "d": [
+    "The faces of four presidents were carved into granite in 1927-1941, in Black Hills land that is sacred to the Lakota.",
+    "1927至1941年间在花岗岩上雕成四位总统头像，所在的黑山地区是拉科塔人的圣地。"
+   ]
+  },
+  {
+   "n": [
+    "Independence Hall",
+    "独立厅"
+   ],
+   "wiki": "Independence Hall",
+   "lat": 39.949,
+   "lon": -75.15,
+   "d": [
+    "The Philadelphia building where the Declaration of Independence and the Constitution were debated and adopted.",
+    "费城的这座建筑见证了《独立宣言》和宪法的讨论与通过。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Chaco Culture National Historical Park",
+    "查科文化国家历史公园"
+   ],
+   "wiki": "Chaco Culture National Historical Park",
+   "lat": 36.06,
+   "lon": -107.96,
+   "d": [
+    "Great stone houses of the Ancestral Puebloans, built between about 850 and 1250 in the New Mexico desert.",
+    "位于新墨西哥沙漠，保存着约850至1250年间古普韦布洛人建造的大型石屋。"
+   ]
+  },
+  {
+   "n": [
+    "Taos Pueblo",
+    "陶斯普韦布洛"
+   ],
+   "wiki": "Taos Pueblo",
+   "lat": 36.438,
+   "lon": -105.545,
+   "d": [
+    "A many-storeyed adobe village that has been lived in for around a thousand years.",
+    "有人居住约千年的多层土坯村落。"
+   ]
+  },
+  {
+   "n": [
+    "Apostle Islands",
+    "使徒群岛"
+   ],
+   "wiki": "Apostle Islands National Lakeshore",
+   "lat": 46.97,
+   "lon": -90.66,
+   "d": [
+    "Wisconsin islands in Lake Superior with sea caves, lighthouses and kayaking.",
+    "位于威斯康星州苏必利尔湖中，有湖蚀洞穴、灯塔，适合划皮艇。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Yellowstone National Park",
+    "黄石国家公园"
+   ],
+   "wiki": "Yellowstone National Park",
+   "lat": 44.6,
+   "lon": -110.5,
+   "d": [
+    "The world's first national park (1872), with geysers, hot springs, wolves and bison.",
+    "世界上第一座国家公园（1872年设立），有间歇泉、温泉、狼群和野牛。"
+   ]
+  },
+  {
+   "n": [
+    "Yosemite National Park",
+    "约塞米蒂国家公园"
+   ],
+   "wiki": "Yosemite National Park",
+   "lat": 37.85,
+   "lon": -119.55,
+   "d": [
+    "Granite cliffs, waterfalls and giant sequoias in California's Sierra Nevada.",
+    "位于加州内华达山脉，以花岗岩峭壁、瀑布和巨杉闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Everglades National Park",
+    "大沼泽地国家公园"
+   ],
+   "wiki": "Everglades National Park",
+   "lat": 25.3,
+   "lon": -80.9,
+   "d": [
+    "A slow-moving river of grass in Florida, home to alligators, manatees and wading birds.",
+    "佛罗里达缓缓流动的“草之河”，栖息着短吻鳄、海牛和涉禽。"
+   ]
+  },
+  {
+   "n": [
+    "Denali National Park",
+    "迪纳利国家公园"
+   ],
+   "wiki": "Denali National Park and Preserve",
+   "lat": 63.3,
+   "lon": -150.5,
+   "d": [
+    "Alaskan wilderness around the highest peak in North America.",
+    "环绕北美最高峰的阿拉斯加荒野。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "American bison",
+    "美洲野牛"
+   ],
+   "wiki": "American bison",
+   "d": [
+    "The national mammal, brought back from near extinction in the late 1800s; Yellowstone holds famous herds.",
+    "国家哺乳动物，19世纪末濒临灭绝后得以恢复，黄石公园有著名的野牛群。"
+   ]
+  },
+  {
+   "n": [
+    "Bald eagle",
+    "白头海雕"
+   ],
+   "wiki": "Bald eagle",
+   "d": [
+    "The national bird recovered after the pesticide DDT was banned in 1972.",
+    "国鸟，1972年禁用滴滴涕后数量回升。"
+   ]
+  },
+  {
+   "n": [
+    "Grizzly bear",
+    "灰熊"
+   ],
+   "wiki": "Grizzly bear",
+   "d": [
+    "A brown bear of Alaska and the northern Rockies.",
+    "棕熊的一类，见于阿拉斯加和落基山脉北部。"
+   ]
+  },
+  {
+   "n": [
+    "American alligator",
+    "美国短吻鳄"
+   ],
+   "wiki": "American alligator",
+   "d": [
+    "A large reptile of south-eastern swamps, and a conservation success story.",
+    "生活在东南部沼泽的大型爬行动物，是保护成功的范例。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "George Washington",
+    "乔治·华盛顿"
+   ],
+   "wiki": "George Washington",
+   "cat": "leader",
+   "life": "1732-1799",
+   "d": [
+    "Commander in the War of Independence and first president.",
+    "独立战争统帅、首任总统。"
+   ]
+  },
+  {
+   "n": [
+    "Abraham Lincoln",
+    "亚伯拉罕·林肯"
+   ],
+   "wiki": "Abraham Lincoln",
+   "cat": "leader",
+   "life": "1809-1865",
+   "d": [
+    "President who led the Union in the Civil War and issued the Emancipation Proclamation.",
+    "内战时期领导联邦的总统，颁布《解放奴隶宣言》。"
+   ]
+  },
+  {
+   "n": [
+    "Harriet Tubman",
+    "哈丽雅特·塔布曼"
+   ],
+   "wiki": "Harriet Tubman",
+   "cat": "leader",
+   "life": "c. 1822-1913",
+   "d": [
+    "Escaped slavery and guided others to freedom on the Underground Railroad.",
+    "逃离奴役后，经“地下铁路”带领他人奔向自由。"
+   ]
+  },
+  {
+   "n": [
+    "Martin Luther King Jr.",
+    "马丁·路德·金"
+   ],
+   "wiki": "Martin Luther King Jr.",
+   "cat": "leader",
+   "life": "1929-1968",
+   "d": [
+    "Civil rights leader who championed non-violence and received the 1964 Nobel Peace Prize.",
+    "倡导非暴力的民权领袖，1964年获诺贝尔和平奖。"
+   ]
+  },
+  {
+   "n": [
+    "Thomas Edison",
+    "托马斯·爱迪生"
+   ],
+   "wiki": "Thomas Edison",
+   "cat": "science",
+   "life": "1847-1931",
+   "d": [
+    "Inventor and businessman known for the phonograph and a practical light bulb.",
+    "发明家和企业家，以留声机和实用电灯泡闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Katherine Johnson",
+    "凯瑟琳·约翰逊"
+   ],
+   "wiki": "Katherine Johnson",
+   "cat": "science",
+   "life": "1918-2020",
+   "d": [
+    "NASA mathematician whose calculations supported early crewed space flights.",
+    "美国航天局数学家，其计算支持了早期载人航天飞行。"
+   ]
+  },
+  {
+   "n": [
+    "Toni Morrison",
+    "托妮·莫里森"
+   ],
+   "wiki": "Toni Morrison",
+   "cat": "arts",
+   "life": "1931-2019",
+   "d": [
+    "Novelist of Beloved and winner of the 1993 Nobel Prize in Literature.",
+    "小说《宠儿》作者，1993年诺贝尔文学奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Muhammad Ali",
+    "穆罕默德·阿里"
+   ],
+   "wiki": "Muhammad Ali",
+   "cat": "sport",
+   "life": "1942-2016",
+   "d": [
+    "Three-time world heavyweight boxing champion and outspoken public figure.",
+    "三度获得世界重量级拳王，也是敢于发声的公众人物。"
+   ]
+  }
+ ],
+ "intro": [
+  "The United States is a federal republic of 50 states stretching across North America from the Atlantic to the Pacific, plus Alaska, Hawaii and several island territories. Its landscapes run from Arctic tundra to deserts, prairies and subtropical wetlands. Shaped by Indigenous nations, enslaved Africans and generations of immigrants, it has worldwide influence in science, technology, business, music, film and sport.",
+  "美国是由50个州组成的联邦共和国，横跨北美洲大西洋与太平洋之间，另有阿拉斯加、夏威夷和若干海岛领地。境内从北极苔原到沙漠、草原和亚热带湿地，地貌极为多样。原住民各民族、被奴役的非洲人以及一代代移民共同塑造了这个国家，其科学、技术、商业、音乐、电影和体育影响遍及全球。"
+ ],
+ "politics": {
+  "system": [
+   "The president heads the executive and is elected every four years through the Electoral College. Congress has a 435-seat House of Representatives and a 100-seat Senate, and the Supreme Court can strike down unconstitutional laws. States keep wide powers of their own, and two parties, the Democrats and Republicans, dominate.",
+   "总统领导行政部门，每四年经选举人团选出。国会由435席的众议院和100席的参议院组成，最高法院可裁定法律违宪。各州保有广泛权力，政坛由民主党和共和党两大党主导。"
+  ],
+  "relations": [
+   "A permanent member of the UN Security Council and a founding member of NATO, the G7 and the G20, with treaty allies in Europe and Asia. Trade, security and technology shape its relations with China, Russia, its neighbours and the Middle East.",
+   "联合国安理会常任理事国，北约、七国集团和二十国集团创始成员，在欧洲和亚洲拥有条约盟友。贸易、安全与技术问题影响着其与中国、俄罗斯、邻国及中东的关系。"
+  ],
+  "challenges": [
+   "Debate centres on political polarisation, immigration, inequality, gun violence, health costs and public debt. Abroad, strategic competition, tariffs and the extent of overseas commitments are contested issues.",
+   "国内争论集中在政治极化、移民、不平等、枪支暴力、医疗费用和公共债务。对外方面，战略竞争、关税以及海外承担义务的程度均存在争议。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Greetings are informal, often a handshake and first names. Tipping about 15-20% is normal in sit-down restaurants, and punctuality is expected.",
+   "问候较随意，多为握手并直呼其名。在有服务员的餐厅通常给约15%至20%的小费，守时被视为基本礼貌。"
+  ],
+  "education": [
+   "Schooling is run by states and local districts, usually from kindergarten to grade 12. The university sector is large and includes many leading research institutions, though tuition costs are a public concern.",
+   "教育由各州和地方学区管理，一般从幼儿园到十二年级。大学体系庞大，拥有众多顶尖研究机构，但学费高昂受到社会关注。"
+  ],
+  "health": [
+   "Care is provided mainly by private and non-profit hospitals, paid for by private insurance and public schemes such as Medicare and Medicaid. Medical standards are high, but costs are among the world's highest and some people lack cover.",
+   "医疗主要由私立和非营利医院提供，费用由私人保险以及联邦医疗保险、医疗补助等公共计划支付。医疗水平很高，但费用位居世界前列，部分民众没有保险。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Everyday wear is casual; denim jeans are an American creation. Regional and heritage dress includes Western cowboy wear, Hawaiian aloha shirts and the regalia of Native nations.",
+   "日常着装以休闲为主，牛仔裤即起源于美国。具有地域和传统特色的服饰包括西部牛仔装、夏威夷衬衫以及原住民各民族的礼服。"
+  ],
+  "architecture": [
+   "Styles range from Pueblo adobe villages and colonial wooden houses to neoclassical public buildings. Chicago and New York pioneered the skyscraper, and Frank Lloyd Wright developed an organic modern style.",
+   "建筑风格从普韦布洛土坯村落、殖民时期木屋到新古典主义公共建筑，十分多样。芝加哥和纽约是摩天大楼的先驱，弗兰克·劳埃德·赖特则发展出有机现代风格。"
+  ],
+  "music": [
+   "Blues, jazz, gospel, country, rock and roll, soul and hip-hop all grew up here, many rooted in African American communities. Broadway musicals and tap dance are also distinctive.",
+   "蓝调、爵士、福音、乡村、摇滚、灵魂乐和嘻哈都诞生于此，其中许多源自非裔社区。百老汇音乐剧和踢踏舞也独具特色。"
+  ],
+  "arts": [
+   "Hollywood is a global centre of film. Writers from Mark Twain to Toni Morrison and movements such as abstract expressionism and pop art have been widely influential, alongside quilting, basketry and Native pottery.",
+   "好莱坞是全球电影中心。从马克·吐温到托妮·莫里森的作家，以及抽象表现主义、波普艺术等流派影响深远；拼布、编篮和原住民陶艺同样著名。"
+  ],
+  "lifestyle": [
+   "Life varies greatly by region, but suburbs, car travel and long working hours are common. American football, basketball and baseball, barbecues and road trips are popular pastimes.",
+   "各地生活差异很大，但郊区居住、开车出行和较长工时颇为普遍。美式橄榄球、篮球、棒球、烧烤和公路旅行都是受欢迎的休闲方式。"
+  ]
+ },
+ "ingredients": [
+  "Maize, wheat, beef, chicken, pork, potatoes, beans, squash, cheese, apples, maple syrup, pecans and seafood.",
+  "玉米、小麦、牛肉、鸡肉、猪肉、土豆、豆类、南瓜、奶酪、苹果、枫糖浆、山核桃和海鲜。"
+ ],
+ "cuisines": [
+  "The South is known for soul food and barbecue, Louisiana for Creole and Cajun cooking, New England for seafood, the Southwest for chilli-rich Tex-Mex and New Mexican food, and Hawaii for Polynesian-Asian fusion such as poke.",
+  "南方以灵魂食物和烤肉著称，路易斯安那以克里奥尔和卡津菜闻名，新英格兰盛产海鲜，西南部有多辣椒的得州墨西哥菜和新墨西哥菜，夏威夷则有波奇饭等波利尼西亚与亚洲融合美食。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Ecosystems include Arctic tundra, conifer and deciduous forests, prairie, desert, wetlands, coral reefs and Hawaiian rainforest with many species found nowhere else.",
+   "生态系统包括北极苔原、针叶林和落叶林、草原、沙漠、湿地、珊瑚礁，以及拥有众多特有物种的夏威夷雨林。"
+  ],
+  "challenges": [
+   "Large wildfires, drought on the Colorado River, stronger storms, farm runoff and invasive species are major concerns, along with high greenhouse gas emissions.",
+   "主要问题包括大规模山火、科罗拉多河流域干旱、风暴增强、农业径流和外来入侵物种，以及较高的温室气体排放。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "April to June and September to October are mild in most regions. Summer is best for northern parks, winter for skiing, Florida and the desert Southwest; hurricane season runs June to November.",
+   "多数地区4月至6月和9月至10月气候宜人。夏季适合北部公园，冬季适合滑雪、佛罗里达和西南沙漠；飓风季为6月至11月。"
+  ],
+  "transport": [
+   "Major air hubs include Atlanta, New York, Chicago, Dallas and Los Angeles. Flights are quickest between regions; a car is needed outside big cities, while Amtrak trains and buses work best in the Northeast.",
+   "主要航空枢纽有亚特兰大、纽约、芝加哥、达拉斯和洛杉矶。跨地区以飞机最快，大城市以外通常需要开车，美铁列车和巴士在东北部最为便利。"
+  ],
+  "itinerary": [
+   [
+    "1-4",
+    "New York: Statue of Liberty, museums, Broadway and Central Park",
+    "纽约：自由女神像、博物馆、百老汇和中央公园"
+   ],
+   [
+    "5-6",
+    "Washington, D.C.: National Mall and Smithsonian museums",
+    "华盛顿：国家广场和史密森尼博物馆"
+   ],
+   [
+    "7-9",
+    "Fly to Las Vegas; Grand Canyon and desert parks",
+    "飞往拉斯维加斯，游大峡谷和沙漠公园"
+   ],
+   [
+    "10-11",
+    "Yosemite National Park",
+    "约塞米蒂国家公园"
+   ],
+   [
+    "12-14",
+    "San Francisco and the Pacific coast",
+    "旧金山与太平洋海岸"
+   ]
+  ],
+  "budget": [
+   90,
+   220,
+   480
+  ]
+ },
+ "zh": {
+  "climate": "大部分地区为温带气候，但夏威夷和佛罗里达为热带气候，阿拉斯加为极地气候，密西西比河以西的大平原为半干旱气候，西南部大盆地为干旱气候；西北部冬季低温在一二月间偶尔因落基山脉东坡吹来的温暖钦诺克风而缓和",
+  "terrain": "中部为广阔平原，西部为山脉，东部为丘陵和低山；阿拉斯加有崎岖山脉和宽阔河谷；夏威夷为崎岖的火山地形",
+  "highest": "麦金利山（迪纳利山）6,190米（北美洲最高点）",
+  "lowest": "死亡谷 -86米（北美洲最低点）",
+  "resources": "煤、铜、铅、钼、磷酸盐、稀土元素、铀、铝土矿、金、铁、汞、镍、钾盐、银、钨、锌、石油、天然气、木材、耕地",
+  "hazards": "海啸；火山；太平洋盆地周边地震活动；大西洋和墨西哥湾（美国政府称“美国湾”）沿岸飓风；中西部和东南部龙卷风；加利福尼亚泥石流；西部森林火灾；洪水；阿拉斯加北部的永久冻土是开发的主要障碍。火山活动：夏威夷群岛、阿拉斯加西部、太平洋西北地区和北马里亚纳群岛有火山活动；夏威夷的冒纳罗亚火山（4,170米）和华盛顿州的雷尼尔山（4,392米）被列为“十年火山”",
+  "ethnic": "白人61.6%，黑人或非裔12.4%，亚裔6%，原住民和阿拉斯加原住民1.1%，夏威夷原住民及其他太平洋岛民0.2%，其他8.4%，两个或以上种族10.2%（2020年估计）",
+  "languages": "仅说英语（官方语言）78.2%，西班牙语13.4%，汉语1.1%，其他7.3%（2017年估计）",
+  "religions": "新教46.5%，罗马天主教20.8%，犹太教1.9%，耶稣基督后期圣徒教会1.6%，其他基督教0.9%，伊斯兰教0.9%，耶和华见证人0.8%，佛教0.7%，印度教0.7%，其他1.8%，无宗教归属22.8%，不知道或拒答0.6%（2014年估计）",
+  "govType": "宪政联邦共和国",
+  "independence": "1776年7月4日（宣布脱离大不列颠独立）；1783年9月3日（获大不列颠承认）",
+  "holiday": "独立日，7月4日（1776年）",
+  "symbols": "白头海雕",
+  "colors": "红、白、蓝",
+  "industries": "高度多元化，世界领先，高科技创新者，工业产出居世界第二；石油、钢铁、汽车、航空航天、电信、化工、电子、食品加工、消费品、木材、采矿",
+  "agri": "玉米、大豆、牛奶、小麦、甜菜、甘蔗、土豆、鸡肉、猪肉、番茄（2023年）",
+  "expGoods": "原油、成品油、天然气、燃气轮机、汽车（2023年）",
+  "impGoods": "汽车、原油、广播设备、计算机、服装（2023年）",
+  "expPartners": "加拿大14%，墨西哥13%，中国8%，德国5%，日本4%（2023年）",
+  "impPartners": "墨西哥15%，中国15%，加拿大14%，德国5%，日本5%（2023年）",
+  "envIssues": "空气污染；农药和化肥径流造成的水污染；西部天然淡水资源减少；森林砍伐；采矿；荒漠化；物种保护；入侵物种",
+  "overview": "按名义GDP计为世界最大经济体；最大进口国和第二大出口国；拥有主要金融交易所和全球储备货币；公共债务高且持续增长；通胀趋缓但仍高于疫情前水平"
+ },
+ "unescoZh": {
+  "27": "梅萨维德国家公园",
+  "28": "黄石国家公园",
+  "76": "大沼泽地国家公园",
+  "75": "大峡谷国家公园",
+  "78": "独立厅",
+  "72": "克卢恩/兰格尔-圣伊莱亚斯/冰川湾/塔琴希尼-阿尔塞克",
+  "134": "红杉国家公园及州立公园",
+  "150": "猛犸洞国家公园",
+  "151": "奥林匹克国家公园",
+  "198": "卡霍基亚土丘历史遗址",
+  "259": "大烟雾山国家公园",
+  "266": "波多黎各的古堡与圣胡安历史遗址",
+  "307": "自由女神像",
+  "308": "约塞米蒂国家公园",
+  "353": "查科文化",
+  "409": "夏威夷火山国家公园",
+  "442": "夏洛茨维尔的蒙蒂塞洛和弗吉尼亚大学",
+  "492": "陶斯印第安村",
+  "721": "卡尔斯巴德洞窟国家公园",
+  "354": "沃特顿冰川国际和平公园",
+  "1326": "帕帕哈瑙莫夸基亚国家海洋保护区",
+  "1435": "波弗蒂角纪念土冢",
+  "1468": "摩拉维亚教会定居点",
+  "1466": "圣安东尼奥传教区",
+  "1496": "弗兰克·劳埃德·赖特的20世纪建筑作品",
+  "1689": "霍普韦尔仪式土方工程",
+  "1751": "奥克弗诺基国家野生动物保护区"
+ }
+}

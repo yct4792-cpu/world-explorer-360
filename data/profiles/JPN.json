@@ -1,0 +1,690 @@
+{
+ "iso3": "JPN",
+ "intro": [
+  "Japan is a chain of mountainous, volcanic islands off the east coast of Asia, stretching from snowy Hokkaido to subtropical Okinawa. Ancient shrines, castles and tea traditions exist alongside neon cities, precision industry and a worldwide pop culture of manga, anime and games. The seasons, from cherry blossom to autumn leaves, strongly shape its festivals, food and art.",
+  "日本是亚洲东岸外的多山火山列岛，从多雪的北海道延伸至亚热带的冲绳。古老的神社、城堡和茶道，与霓虹都市、精密工业以及风靡世界的漫画、动画和游戏文化并存。从樱花到红叶，四季深刻影响着节庆、饮食与艺术。"
+ ],
+ "history": [
+  [
+   "c. 14,000-900 BC",
+   "Jomon culture",
+   "绳文文化",
+   "Hunter-gatherers made some of the world's oldest pottery and lived in long-lasting settlements.",
+   "狩猎采集者制作了世界上最早的陶器之一，并形成长期定居的聚落。"
+  ],
+  [
+   "c. 3rd-6th centuries",
+   "Kofun era",
+   "古坟时代",
+   "Keyhole-shaped burial mounds mark the rise of the Yamato court.",
+   "前方后圆的古坟标志着大和王权的兴起。"
+  ],
+  [
+   "538-710",
+   "Asuka period",
+   "飞鸟时代",
+   "Buddhism arrived from the Korean Peninsula, and Chinese-style laws and government were adopted.",
+   "佛教自朝鲜半岛传入，并采用中国式律令与政制。"
+  ],
+  [
+   "710-1185",
+   "Nara and Heian",
+   "奈良与平安时代",
+   "Permanent capitals at Nara and then Kyoto fostered court culture; Murasaki Shikibu wrote The Tale of Genji in the early 11th century.",
+   "先后定都奈良和京都，宫廷文化繁荣；紫式部于11世纪初写成《源氏物语》。"
+  ],
+  [
+   "1185-1333",
+   "Kamakura shogunate",
+   "镰仓幕府",
+   "Samurai government began under Minamoto no Yoritomo. Mongol invasions failed in 1274 and 1281.",
+   "源赖朝开启武家政治。1274年和1281年蒙古两次来袭均告失败。"
+  ],
+  [
+   "1467-1603",
+   "Civil war and unification",
+   "战国与统一",
+   "A century of conflict ended through Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu.",
+   "百年战乱经织田信长、丰臣秀吉和德川家康终告统一。"
+  ],
+  [
+   "1603-1868",
+   "Edo period",
+   "江户时代",
+   "The Tokugawa shogunate brought long peace, limited foreign contact and a rich urban culture.",
+   "德川幕府带来长期和平，限制对外往来，城市文化繁荣。"
+  ],
+  [
+   "1868",
+   "Meiji Restoration",
+   "明治维新",
+   "Imperial rule was restored and Japan industrialised quickly, adopting a constitution in 1889.",
+   "恢复天皇亲政，迅速工业化，并于1889年颁布宪法。"
+  ],
+  [
+   "1895-1945",
+   "Empire and war",
+   "帝国与战争",
+   "Japan took Taiwan and Korea, invaded China and entered the Second World War. Its expansion caused immense suffering across Asia; atomic bombs struck Hiroshima and Nagasaki in August 1945.",
+   "日本占据台湾和朝鲜，侵略中国并卷入第二次世界大战，扩张给亚洲带来深重苦难；1945年8月，广岛和长崎遭原子弹轰炸。"
+  ],
+  [
+   "1947-1973",
+   "New constitution and recovery",
+   "新宪法与经济复兴",
+   "The 1947 constitution renounced war and established popular sovereignty. Rapid growth followed, and Tokyo hosted the 1964 Olympics.",
+   "1947年宪法宣布放弃战争并确立国民主权。此后经济高速增长，1964年东京举办奥运会。"
+  ],
+  [
+   "2011",
+   "Tohoku disaster",
+   "东日本大地震",
+   "A magnitude 9 earthquake and tsunami killed about 18,000 people and triggered the Fukushima nuclear accident.",
+   "9级地震及海啸造成约1.8万人死亡，并引发福岛核事故。"
+  ],
+  [
+   "2019-2025",
+   "Reiwa era",
+   "令和时代",
+   "A new emperor acceded in 2019. Tokyo held the delayed 2020 Olympics in 2021, and Osaka hosted Expo 2025.",
+   "2019年新天皇即位。延期的2020年东京奥运会于2021年举行，2025年大阪举办世博会。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Japan is a constitutional monarchy with a parliamentary government. The emperor is a symbol of the state without political power. The two-chamber National Diet chooses the prime minister, and the Liberal Democratic Party has led most governments since 1955.",
+   "日本为君主立宪制国家，实行议会内阁制。天皇是国家象征，不具政治权力。两院制国会选出首相，自由民主党自1955年以来多数时间执政。"
+  ],
+  "relations": [
+   "Japan is a member of the UN, G7, G20, OECD and CPTPP, and its security rests on a treaty with the United States. China, the US and Southeast Asia are main economic partners.",
+   "日本是联合国、七国集团、二十国集团、经合组织和CPTPP成员，安全以日美条约为基石。中国、美国和东南亚是主要经济伙伴。"
+  ],
+  "challenges": [
+   "Ageing, public debt and labour shortages dominate domestic debate. Japan administers the Senkaku Islands, also claimed by China and Taiwan (Diaoyu); it claims the southern Kurils held by Russia and Takeshima (Dokdo) held by South Korea. Wartime history also affects regional ties.",
+   "老龄化、公共债务和劳动力短缺主导国内讨论。日本管辖尖阁诸岛，中国大陆和台湾也主张主权（称钓鱼岛/钓鱼台）；日本还对俄罗斯控制的南千岛群岛和韩国控制的竹岛（独岛）提出主张。战时历史也影响地区关系。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Bow when greeting, take off shoes in homes and many inns, and keep quiet on trains. Tipping is not customary; wash fully before entering a shared hot-spring bath.",
+   "见面鞠躬，进入住宅和许多旅馆须脱鞋，乘车保持安静。没有给小费的习惯；进公共温泉前须先洗净身体。"
+  ],
+  "education": [
+   "Nine years of schooling are compulsory, and nearly all pupils continue to high school. Pupils help clean classrooms and serve lunch, building shared responsibility.",
+   "九年义务教育，几乎所有学生都升入高中。学生参与打扫教室和分餐，培养共同责任感。"
+  ],
+  "health": [
+   "Universal health insurance lets patients choose clinics and usually pay part of the cost. Life expectancy is among the world's highest, and long-term care insurance supports older people.",
+   "全民健康保险允许患者自选诊所，通常自付部分费用。人均寿命居世界前列，长期护理保险为老年人提供支持。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Kimono are worn for ceremonies, tea and festivals, with lighter cotton yukata in summer. Obi sashes, zori sandals and seasonal patterns complete the outfit.",
+   "和服用于典礼、茶会和节日，夏季穿轻便的棉质浴衣，配以腰带、草履和时令花纹。"
+  ],
+  "architecture": [
+   "Wooden temples with joinery, castles, machiya townhouses and tatami rooms stand beside acclaimed modern architecture. Buildings are designed with earthquakes in mind.",
+   "榫卯木构寺院、城堡、町家和榻榻米房间，与备受赞誉的现代建筑并立。建筑设计注重抗震。"
+  ],
+  "music": [
+   "Gagaku court music, taiko drums, shamisen and koto are traditional. Noh, kabuki and bunraku combine music with theatre, while J-pop and game music have wide appeal.",
+   "雅乐、太鼓、三味线和古筝属传统音乐。能剧、歌舞伎和文乐融音乐与戏剧于一体，日本流行音乐和游戏音乐也广受欢迎。"
+  ],
+  "arts": [
+   "Ukiyo-e prints, ceramics, lacquerware, ikebana and calligraphy are renowned. Haiku is a famous short poetic form, and manga and anime are major modern arts.",
+   "浮世绘、陶瓷、漆器、花道和书法享有盛名。俳句是著名短诗体，漫画和动画是重要的现代艺术。"
+  ],
+  "lifestyle": [
+   "Efficient trains, convenience stores and careful recycling mark city life. Baths, seasonal flower viewing, school clubs and local matsuri strengthen community ties.",
+   "高效的列车、便利店和细致的垃圾分类是城市生活特点。泡汤、赏花、社团活动和地方祭典增进社区联系。"
+  ]
+ },
+ "festivals": [
+  [
+   "Gion Matsuri",
+   "祇园祭",
+   7,
+   "Kyoto's month-long festival with tall decorated floats, dating back to the 9th century.",
+   "京都为期一个月的祭典，有高大华丽的山鉾，可追溯至9世纪。",
+   "Gion Matsuri"
+  ],
+  [
+   "Hanami",
+   "赏樱",
+   4,
+   "Picnics beneath cherry blossom, from late March to early May depending on latitude.",
+   "在樱花树下野餐，依纬度不同从3月下旬至5月初。",
+   "Hanami"
+  ],
+  [
+   "Obon",
+   "盂兰盆节",
+   8,
+   "Families honour ancestral spirits with lanterns and bon dances, mostly in mid-August.",
+   "多在8月中旬，以灯笼和盆舞迎送祖先之灵。",
+   "Bon Festival"
+  ],
+  [
+   "Sapporo Snow Festival",
+   "札幌雪祭",
+   2,
+   "Giant snow and ice sculptures fill the Hokkaido city.",
+   "巨大的雪雕和冰雕装点北海道札幌。",
+   "Sapporo Snow Festival"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Sushi",
+    "寿司"
+   ],
+   "wiki": "Sushi",
+   "type": "dish",
+   "d": [
+    "Vinegared rice with raw fish, seafood, egg or vegetables.",
+    "醋饭配生鱼、海鲜、鸡蛋或蔬菜。"
+   ]
+  },
+  {
+   "n": [
+    "Ramen",
+    "拉面"
+   ],
+   "wiki": "Ramen",
+   "type": "dish",
+   "d": [
+    "Wheat noodles in broth, with regional soy, miso, salt and pork-bone styles.",
+    "小麦面条配汤头，各地有酱油、味噌、盐味和豚骨等风味。"
+   ]
+  },
+  {
+   "n": [
+    "Takoyaki",
+    "章鱼烧"
+   ],
+   "wiki": "Takoyaki",
+   "type": "street",
+   "d": [
+    "Round batter balls with octopus, an Osaka street favourite.",
+    "内含章鱼的圆形面糊小丸，大阪街头名吃。"
+   ]
+  },
+  {
+   "n": [
+    "Okonomiyaki",
+    "大阪烧（御好烧）"
+   ],
+   "wiki": "Okonomiyaki",
+   "type": "street",
+   "d": [
+    "Savoury cabbage pancake grilled on a hot plate; Hiroshima's version is layered with noodles.",
+    "铁板煎制的卷心菜咸饼，广岛式加面条分层。"
+   ]
+  },
+  {
+   "n": [
+    "Mochi",
+    "麻糬（年糕）"
+   ],
+   "wiki": "Mochi",
+   "type": "sweet",
+   "d": [
+    "Pounded glutinous rice, filled with bean paste or eaten in soup at New Year.",
+    "捣制的糯米糕，可包豆沙，新年时也放入汤中食用。"
+   ]
+  },
+  {
+   "n": [
+    "Matcha",
+    "抹茶"
+   ],
+   "wiki": "Matcha",
+   "type": "drink",
+   "d": [
+    "Powdered green tea whisked for the tea ceremony.",
+    "茶道中以茶筅搅打的绿茶粉。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Short-grain rice, soy sauce, miso, dashi stock from kombu and bonito, tofu, seaweed, daikon, wasabi, fish, noodles and green tea.",
+  "短粒米、酱油、味噌、昆布和鲣鱼高汤、豆腐、海藻、白萝卜、山葵、鱼类、面条和绿茶。"
+ ],
+ "cuisines": [
+  "Kyoto is known for refined kaiseki and tofu, Osaka for hearty flour-based snacks, Hokkaido for dairy and crab, Kyushu for tonkotsu ramen, and Okinawa for pork, bitter melon and island influences.",
+  "京都以精致的怀石料理和豆腐闻名，大阪以粉物小吃著称，北海道盛产乳制品和螃蟹，九州有豚骨拉面，冲绳则有猪肉、苦瓜和海岛风味。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Mount Fuji",
+    "富士山"
+   ],
+   "wiki": "Mount Fuji",
+   "lat": 35.3606,
+   "lon": 138.7274,
+   "d": [
+    "Japan's highest peak, a sacred volcano often seen in art.",
+    "日本最高峰，常见于艺术作品的神圣火山。"
+   ]
+  },
+  {
+   "n": [
+    "Fushimi Inari-taisha",
+    "伏见稻荷大社"
+   ],
+   "wiki": "Fushimi Inari-taisha",
+   "lat": 34.9671,
+   "lon": 135.7727,
+   "d": [
+    "Kyoto shrine with thousands of vermilion torii gates climbing a hill.",
+    "京都神社，数千座朱红鸟居沿山而上。"
+   ]
+  },
+  {
+   "n": [
+    "Himeji Castle",
+    "姬路城"
+   ],
+   "wiki": "Himeji Castle",
+   "lat": 34.8394,
+   "lon": 134.6939,
+   "d": [
+    "An elegant white castle, finished in its present form in the early 17th century.",
+    "优雅的白色城堡，现存规模成于17世纪初。"
+   ]
+  },
+  {
+   "n": [
+    "Hiroshima Peace Memorial",
+    "广岛和平纪念碑（原爆圆顶屋）"
+   ],
+   "wiki": "Hiroshima Peace Memorial",
+   "lat": 34.3955,
+   "lon": 132.4536,
+   "d": [
+    "The preserved ruin near the centre of the 1945 atomic blast.",
+    "1945年原子弹爆炸中心附近保留的遗址。"
+   ]
+  },
+  {
+   "n": [
+    "Itsukushima Shrine",
+    "严岛神社"
+   ],
+   "wiki": "Itsukushima Shrine",
+   "lat": 34.296,
+   "lon": 132.3198,
+   "d": [
+    "A shrine and great gate that seem to float at high tide on Miyajima.",
+    "宫岛上涨潮时宛如浮于海面的神社与大鸟居。"
+   ]
+  },
+  {
+   "n": [
+    "Sensō-ji",
+    "浅草寺"
+   ],
+   "wiki": "Sensō-ji",
+   "lat": 35.7148,
+   "lon": 139.7967,
+   "d": [
+    "Tokyo's oldest temple, reached through a street of traditional shops.",
+    "东京最古老的寺院，门前为传统商店街。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Shirakawa-go",
+    "白川乡"
+   ],
+   "wiki": "Shirakawa, Gifu (village)",
+   "lat": 36.257,
+   "lon": 136.906,
+   "d": [
+    "Steep thatched farmhouses in a snowy mountain valley.",
+    "多雪山谷中的陡坡茅草屋顶农舍。"
+   ]
+  },
+  {
+   "n": [
+    "Naoshima",
+    "直岛"
+   ],
+   "wiki": "Naoshima, Kagawa",
+   "lat": 34.46,
+   "lon": 133.995,
+   "d": [
+    "An Inland Sea island of contemporary art and architecture.",
+    "濑户内海上的当代艺术与建筑之岛。"
+   ]
+  },
+  {
+   "n": [
+    "Yakushima",
+    "屋久岛"
+   ],
+   "wiki": "Yakushima",
+   "lat": 30.34,
+   "lon": 130.51,
+   "d": [
+    "Rainy island with ancient cedars and mossy trails.",
+    "多雨岛屿，有古老杉树和苔藓步道。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "March-May brings blossom and October-November autumn colour. June is rainy in most areas, late summer has typhoons, and winter is excellent for skiing.",
+   "3至5月赏花，10至11月赏红叶。6月多数地区多雨，夏末有台风，冬季适合滑雪。"
+  ],
+  "transport": [
+   "Fly to Tokyo, Osaka, Fukuoka or Sapporo. Shinkansen trains link main cities, and IC cards work on most urban transport.",
+   "可飞抵东京、大阪、福冈或札幌。新干线连接主要城市，交通IC卡适用于大多数市内交通。"
+  ],
+  "itinerary": [
+   [
+    "1-4",
+    "Tokyo with a day in Nikko or Kamakura",
+    "东京，并一日游日光或镰仓"
+   ],
+   [
+    "5-6",
+    "Hakone or the Fuji Five Lakes",
+    "箱根或富士五湖"
+   ],
+   [
+    "7-10",
+    "Kyoto and Nara",
+    "京都与奈良"
+   ],
+   [
+    "11-13",
+    "Hiroshima, Miyajima and Osaka",
+    "广岛、宫岛与大阪"
+   ]
+  ],
+  "budget": [
+   60,
+   160,
+   400
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Japanese macaque",
+    "日本猕猴"
+   ],
+   "wiki": "Japanese macaque",
+   "d": [
+    "The northernmost-living wild monkey, seen in hot springs at Jigokudani.",
+    "分布最北的野生猴类，在地狱谷可见其泡温泉。"
+   ]
+  },
+  {
+   "n": [
+    "Red-crowned crane",
+    "丹顶鹤"
+   ],
+   "wiki": "Red-crowned crane",
+   "d": [
+    "A symbol of long life, seen in eastern Hokkaido.",
+    "长寿的象征，见于北海道东部。"
+   ]
+  },
+  {
+   "n": [
+    "Japanese giant salamander",
+    "日本大鲵"
+   ],
+   "wiki": "Japanese giant salamander",
+   "d": [
+    "A river amphibian that can exceed a metre in length.",
+    "可长逾一米的河流两栖动物。"
+   ]
+  },
+  {
+   "n": [
+    "Iriomote cat",
+    "西表山猫"
+   ],
+   "wiki": "Iriomote cat",
+   "d": [
+    "A rare wildcat found on a single Okinawan island.",
+    "仅见于冲绳西表岛的稀有野猫。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Fuji-Hakone-Izu National Park",
+    "富士箱根伊豆国立公园"
+   ],
+   "wiki": "Fuji-Hakone-Izu National Park",
+   "lat": 35.36,
+   "lon": 138.73,
+   "d": [
+    "Mount Fuji, hot springs, lakes and volcanic islands.",
+    "包括富士山、温泉、湖泊与火山岛。"
+   ]
+  },
+  {
+   "n": [
+    "Shiretoko National Park",
+    "知床国立公园"
+   ],
+   "wiki": "Shiretoko National Park",
+   "lat": 44.1,
+   "lon": 145.1,
+   "d": [
+    "Remote peninsula with brown bears and winter sea ice.",
+    "偏远半岛，有棕熊和冬季流冰。"
+   ]
+  },
+  {
+   "n": [
+    "Daisetsuzan National Park",
+    "大雪山国立公园"
+   ],
+   "wiki": "Daisetsuzan National Park",
+   "lat": 43.66,
+   "lon": 142.85,
+   "d": [
+    "Hokkaido's volcanic highlands, known for early autumn colour.",
+    "北海道火山高地，以早到的秋色闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Iriomote-Ishigaki National Park",
+    "西表石垣国立公园"
+   ],
+   "wiki": "Iriomote-Ishigaki National Park",
+   "lat": 24.33,
+   "lon": 123.8,
+   "d": [
+    "Subtropical forest, mangroves and coral reefs.",
+    "亚热带森林、红树林与珊瑚礁。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Forests cover about two-thirds of the land, ranging from boreal conifers through beech woods to subtropical evergreen forest, with rich surrounding seas.",
+   "森林约占国土三分之二，从亚寒带针叶林、山毛榉林到亚热带常绿林，周围海域物产丰富。"
+  ],
+  "challenges": [
+   "Reliance on imported fossil fuels, warming seas, coral bleaching, ageing cedar plantations and plastic waste are concerns. Decommissioning Fukushima Daiichi will take decades.",
+   "依赖进口化石燃料、海水变暖、珊瑚白化、老化的杉树人工林和塑料垃圾令人关注。福岛第一核电站的退役将耗时数十年。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Murasaki Shikibu",
+    "紫式部"
+   ],
+   "wiki": "Murasaki Shikibu",
+   "cat": "arts",
+   "life": "c. 973-c. 1014",
+   "d": [
+    "Court writer of The Tale of Genji, often called the first novel.",
+    "宫廷女作家，著有常被称为世界首部长篇小说的《源氏物语》。"
+   ]
+  },
+  {
+   "n": [
+    "Tokugawa Ieyasu",
+    "德川家康"
+   ],
+   "wiki": "Tokugawa Ieyasu",
+   "cat": "leader",
+   "life": "1543-1616",
+   "d": [
+    "Founder of the shogunate that ruled for over 250 years.",
+    "建立统治逾250年的德川幕府。"
+   ]
+  },
+  {
+   "n": [
+    "Matsuo Bashō",
+    "松尾芭蕉"
+   ],
+   "wiki": "Matsuo Bashō",
+   "cat": "arts",
+   "life": "1644-1694",
+   "d": [
+    "Master of haiku and travel writing.",
+    "俳句与纪行文学大师。"
+   ]
+  },
+  {
+   "n": [
+    "Hokusai",
+    "葛饰北斋"
+   ],
+   "wiki": "Hokusai",
+   "cat": "arts",
+   "life": "1760-1849",
+   "d": [
+    "Print artist of The Great Wave off Kanagawa.",
+    "浮世绘画家，作品有《神奈川冲浪里》。"
+   ]
+  },
+  {
+   "n": [
+    "Hideki Yukawa",
+    "汤川秀树"
+   ],
+   "wiki": "Hideki Yukawa",
+   "cat": "science",
+   "life": "1907-1981",
+   "d": [
+    "Physicist and first Japanese Nobel laureate, in 1949.",
+    "物理学家，1949年成为首位日本诺贝尔奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Akira Kurosawa",
+    "黑泽明"
+   ],
+   "wiki": "Akira Kurosawa",
+   "cat": "arts",
+   "life": "1910-1998",
+   "d": [
+    "Film director of Seven Samurai and Rashomon.",
+    "电影导演，作品有《七武士》和《罗生门》。"
+   ]
+  },
+  {
+   "n": [
+    "Hayao Miyazaki",
+    "宫崎骏"
+   ],
+   "wiki": "Hayao Miyazaki",
+   "cat": "arts",
+   "life": "b. 1941",
+   "d": [
+    "Animator and co-founder of Studio Ghibli.",
+    "动画大师，吉卜力工作室联合创始人。"
+   ]
+  },
+  {
+   "n": [
+    "Shohei Ohtani",
+    "大谷翔平"
+   ],
+   "wiki": "Shohei Ohtani",
+   "cat": "sport",
+   "life": "b. 1994",
+   "d": [
+    "Baseball player known for both pitching and hitting.",
+    "以投打“二刀流”著称的棒球运动员。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "从南部热带到北部寒温带气候不等",
+  "terrain": "大部分崎岖多山",
+  "resources": "矿产资源微乎其微，有渔业资源",
+  "hazards": "众多休眠火山和一些活火山；每年约1,500次地震活动（多为微震，偶有严重地震）；海啸；台风；火山活动：云仙岳（1,500米）和靠近人口稠密的鹿儿岛市的樱岛（1,117米）均被国际火山学与地球内部化学协会列为“十年火山”，因其喷发历史和邻近人口聚居区而值得研究",
+  "ethnic": "日本人97.5%，中国人0.6%，越南人0.4%，韩国人0.3%，其他1.2%（包括菲律宾人、巴西人、尼泊尔人、印度尼西亚人、美国人和台湾人）（2022年估计）",
+  "languages": "日语",
+  "religions": "神道教48.6%，佛教46.4%，基督教1.1%，其他4%（2021年估计）",
+  "govType": "议会制君主立宪国",
+  "independence": "1947年5月3日（现行宪法作为明治宪法修正案施行）；较早的重要日期：公元前660年2月11日（神武天皇建国的神话日期）；1890年11月29日（明治宪法规定君主立宪制）",
+  "holiday": "德仁天皇诞生日，2月23日（1960年）",
+  "symbols": "红日圆盘、菊花",
+  "colors": "红色、白色",
+  "industries": "机动车、电子设备、机床、钢铁和有色金属、船舶、化工、纺织、加工食品",
+  "agri": "大米、牛奶、甜菜、蔬菜、鸡蛋、鸡肉、土豆、洋葱、卷心菜、猪肉（2023年）",
+  "expGoods": "汽车、集成电路、机械、汽车零部件、工程车辆（2023年）",
+  "impGoods": "原油、天然气、煤炭、集成电路、广播设备（2023年）",
+  "expPartners": "美国19%、中国18%、台湾6%、韩国6%、香港4%（2023年）",
+  "impPartners": "中国22%、美国11%、澳大利亚8%、阿联酋5%、沙特阿拉伯5%（2023年）",
+  "envIssues": "电厂造成空气污染并导致酸雨；湖泊和水库酸化使水质下降；废物管理问题；2011年核事故后福岛小范围地区仍在进行环境清理",
+  "overview": "东亚第二大经济体；贸易导向且高度多元化；公共债务水平高；在多年近零利率后逐步加息以应对通胀和日元贬值；旅游业强劲反弹；人口老龄化给劳动参与率带来挑战",
+  "highest": "富士山 3,776米",
+  "lowest": "八郎潟 -4米"
+ },
+ "unescoZh": {
+  "660": "法隆寺地区的佛教古迹",
+  "661": "姬路城",
+  "662": "屋久岛",
+  "663": "白神山地",
+  "688": "古京都遗址（京都、宇治和大津城）",
+  "734": "白川乡和五个山历史村落",
+  "775": "广岛和平纪念碑（原爆遗址）",
+  "776": "严岛神社",
+  "870": "古奈良历史遗迹",
+  "913": "日光神殿与庙宇",
+  "972": "琉球王国时期的遗迹",
+  "1142": "纪伊山地的圣地与参拜道",
+  "1193": "知床半岛",
+  "1246": "石见银山遗迹及其文化景观",
+  "1277": "平泉——象征佛教净土的庙宇、园林与考古遗址",
+  "1321": "勒·柯布西耶的建筑作品，对现代主义运动的杰出贡献",
+  "1362": "小笠原群岛",
+  "1418": "富士山——信仰的对象与艺术的源泉",
+  "1449": "富冈制丝厂及相关遗迹",
+  "1484": "明治工业革命遗迹：钢铁、造船和煤矿",
+  "1495": "长崎地区隐秘基督徒相关遗产",
+  "1535": "“神宿之岛”冲之岛·宗像及相关遗产群",
+  "1574": "奄美大岛、德之岛、冲绳岛北部与西表岛",
+  "1593": "百舌鸟和古市古坟群：古日本墓葬群",
+  "1632": "日本北部的绳文史前遗址群",
+  "1698": "佐渡岛金山",
+  "1757": "飞鸟和藤原的古都"
+ },
+ "video": {
+  "id": "guF_Pvc2P9U",
+  "title": "A Journey In Japan"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "iso3": "AFG",
+ "intro": ["Afghanistan is a mountainous, landlocked country where Central Asia, South Asia and the Iranian plateau meet. Merchants, monks and empires crossed it along the Silk Roads, leaving Buddhist, Greek and Islamic heritage. Its many peoples share strong traditions of poetry, hospitality, carpet weaving and horsemanship. Decades of conflict and the Taliban's return to power in 2021 have deeply affected daily life.", "阿富汗是多山的内陆国，地处中亚、南亚和伊朗高原交汇处。商人、僧侣和帝国沿丝绸之路穿行而过，留下佛教、希腊和伊斯兰遗产。众多民族共享诗歌、好客、织毯和骑术的深厚传统。数十年冲突以及2021年塔利班重新掌权，深刻影响着人们的日常生活。"],
+ "history": [
+  ["c. 2300-1700 BC", "Oxus civilisation", "奥克苏斯文明", "Bronze Age communities in the north made fine gold and stone work and traded lapis lazuli from Badakhshan.", "北部青铜时代居民制作精美的金器和石器，并贩运巴达赫尚的青金石。"],
+  ["330-327 BC", "Alexander the Great", "亚历山大大帝", "Alexander campaigned through the region, and Greek-influenced cities such as Ai-Khanoum followed.", "亚历山大征战此地，随后出现阿伊哈努姆等受希腊影响的城市。"],
+  ["1st-3rd centuries", "Kushan Empire", "贵霜帝国", "The Kushans linked India, China and Rome through trade, and Buddhist art flourished.", "贵霜以贸易连接印度、中国和罗马，佛教艺术兴盛。"],
+  ["6th-7th centuries", "Buddhas of Bamiyan", "巴米扬大佛", "Two giant Buddhas were carved into cliffs in the Bamiyan valley.", "巴米扬山谷崖壁上开凿了两尊巨佛。"],
+  ["977-1186", "Ghaznavid Empire", "伽色尼帝国", "From Ghazni, rulers such as Mahmud built an empire and supported scholars and poets. Islam had spread across the region since the 7th century.", "马哈茂德等统治者以加兹尼为中心建立帝国，扶持学者和诗人。伊斯兰教自7世纪起在此传播。"],
+  ["15th century", "Timurid Herat", "帖木儿时代的赫拉特", "Herat became a leading centre of painting, poetry and architecture.", "赫拉特成为绘画、诗歌和建筑的重要中心。"],
+  ["1747", "Durrani Empire", "杜兰尼王朝", "Ahmad Shah Durrani was chosen as ruler in Kandahar, often seen as the start of the modern state.", "艾哈迈德沙·杜兰尼在坎大哈被推举为统治者，常被视为现代国家的开端。"],
+  ["1919", "Independence", "独立", "After the third Anglo-Afghan war, Afghanistan regained control of its foreign affairs under King Amanullah.", "第三次英阿战争后，阿曼努拉国王时期的阿富汗收回外交自主权。"],
+  ["1978-1989", "Revolution and Soviet war", "革命与苏联战争", "A communist takeover led to rebellion, and Soviet troops fought in the country from 1979 to 1989. Millions became refugees.", "共产党夺权引发叛乱，苏军于1979至1989年在此作战，数百万人沦为难民。"],
+  ["1996-2001", "Civil war and first Taliban rule", "内战与塔利班首次执政", "The Taliban took Kabul in 1996 and destroyed the Bamiyan Buddhas in March 2001. A US-led coalition removed them from power later that year after the 11 September attacks.", "塔利班1996年占领喀布尔，2001年3月炸毁巴米扬大佛。九一一袭击后，美国领导的联军于同年将其推翻。"],
+  ["2004", "Islamic Republic", "伊斯兰共和国", "A new constitution was adopted and presidential elections were held, while fighting continued.", "通过新宪法并举行总统选举，但战事仍在持续。"],
+  ["15 August 2021", "Taliban return to power", "塔利班重新掌权", "The Taliban entered Kabul as foreign forces withdrew and the republic collapsed.", "外国军队撤离之际，塔利班进入喀布尔，共和国政府瓦解。"]
+ ],
+ "politics": {
+  "system": ["The Taliban, who call the state the Islamic Emirate of Afghanistan, have governed since August 2021 by decree of their supreme leader in Kandahar, with a cabinet in Kabul. There is no elected legislature and the 2004 constitution is not in force in practice.", "塔利班称其国家为“阿富汗伊斯兰酋长国”，自2021年8月起由坎大哈的最高领导人以法令治理，内阁设在喀布尔。没有民选立法机构，2004年宪法事实上不再施行。"],
+  "relations": ["Most countries do not formally recognise the Taliban government; Russia did so in July 2025. The UN seat is still held by a representative of the former republic, while several neighbours and others keep working contacts in Kabul.", "多数国家未正式承认塔利班政府，俄罗斯于2025年7月予以承认。联合国席位仍由前共和国代表担任，一些邻国和其他国家在喀布尔保持工作往来。"],
+  "challenges": ["Poverty, drought, returning refugees, cuts in aid and attacks by the local Islamic State branch are pressing. Severe restrictions on women and girls have drawn wide condemnation, and in 2025 the International Criminal Court issued warrants for two Taliban leaders. Relations with Pakistan have seen armed clashes.", "贫困、干旱、难民回流、援助削减以及“伊斯兰国”当地分支的袭击问题紧迫。对妇女和女童的严格限制受到广泛谴责，2025年国际刑事法院对两名塔利班领导人发出逮捕令。与巴基斯坦关系紧张，曾发生武装冲突。"]
+ },
+ "society": {
+  "customs": ["Hospitality is a point of honour and guests are served tea first. Greetings are long and warm, men and women who are not related usually do not shake hands, and conservative dress is expected.", "好客关乎荣誉，待客先奉茶。问候绵长而热情，非亲属的男女通常不握手，衣着应保守。"],
+  "education": ["Schooling grew quickly after 2001. Since 2021 girls have been barred from secondary school and, from December 2022, women from universities; some families rely on home or online lessons.", "2001年后学校教育迅速发展。自2021年起女孩不得上中学，2022年12月起女性不得上大学，一些家庭依靠家庭或网络课程。"],
+  "health": ["Clinics depend heavily on international aid and charities. Rural access, maternal care and child nutrition are serious concerns, and polio is still endemic.", "诊所高度依赖国际援助和慈善机构。农村就医、孕产保健和儿童营养问题严峻，脊髓灰质炎仍在流行。"]
+ },
+ "culture": {
+  "dress": ["Men wear the perahan tunban, a long shirt with loose trousers, with a turban, pakol wool cap or embroidered hat. Women's festive dresses are bright with embroidery and mirrors; many women cover fully in public.", "男性穿“佩拉汉通班”长衫宽裤，配头巾、帕科尔羊毛帽或绣花帽。女性节日裙装色彩鲜艳，饰有刺绣和小镜片；许多女性在公共场合全身遮盖。"],
+  "architecture": ["Mud-brick walled compounds suit the climate. Tiled masterpieces include Herat's Friday Mosque and the shrine at Mazar-i-Sharif, while the Minaret of Jam rises about 65 m in a remote gorge.", "土坯围院适应当地气候。瓷砖杰作有赫拉特星期五清真寺和马扎里沙里夫圣陵，贾姆宣礼塔则在偏远峡谷中耸立约65米。"],
+  "music": ["The rubab lute is the national instrument, and the attan is a circular dance often performed at weddings. Public music has been restricted since 2021, and many musicians now work abroad.", "热瓦普琴是国家代表乐器，“阿坦”是婚礼上常跳的圆圈舞。2021年以来公开音乐受限，许多音乐人移居国外。"],
+  "arts": ["Hand-knotted carpets, Herat glass, Istalif pottery, calligraphy and miniature painting are prized. Persian and Pashto poetry is loved across society.", "手工打结地毯、赫拉特玻璃、伊斯塔利夫陶器、书法和细密画广受珍视。波斯语和普什图语诗歌深受社会各界喜爱。"],
+  "lifestyle": ["Extended families often live together, and meals are shared on a cloth spread on the floor. Kite flying, cricket and buzkashi, a horseback game, are popular pastimes.", "大家庭常同住，席地铺布共餐。放风筝、板球和马背叼羊“布兹卡希”是受欢迎的消遣。"]
+ },
+ "festivals": [
+  ["Nowruz", "诺鲁孜节", 3, "The spring new year is traditionally marked with haft mewa, a drink of seven dried fruits. It is no longer an official holiday under the Taliban.", "春季新年，传统上以七种干果制成的“哈夫特梅瓦”庆祝。塔利班执政后不再是法定假日。", "Nowruz"],
+  ["Eid al-Fitr", "开斋节", 0, "Families visit, exchange sweets and give to those in need at the end of Ramadan.", "斋月结束时，家人互访、分享糖果并接济贫困者。", "Eid al-Fitr"],
+  ["Eid al-Adha", "宰牲节", 0, "Meat from sacrificed animals is shared with relatives and people in need.", "宰牲后将肉分给亲属和有需要的人。", "Eid al-Adha"],
+  ["Independence Day", "独立日", 8, "19 August recalls the restoration of independence in 1919.", "8月19日纪念1919年恢复独立。", "Afghan Independence Day"]
+ ],
+ "food": [
+  {"n": ["Kabuli palaw", "喀布尔抓饭"], "wiki": "Kabuli palaw", "type": "dish", "d": ["Rice steamed in meat broth with lamb, carrots, raisins and nuts, regarded as the national dish.", "以肉汤蒸煮的米饭配羊肉、胡萝卜、葡萄干和坚果，被视为国菜。"]},
+  {"n": ["Mantu", "阿富汗蒸饺"], "wiki": "Manti (food)", "type": "dish", "d": ["Steamed dumplings of minced meat and onion with yoghurt and split-pea sauce.", "肉末洋葱馅蒸饺，淋酸奶和豌豆酱。"]},
+  {"n": ["Ashak", "韭葱饺"], "wiki": "Ashak", "type": "dish", "d": ["Dumplings filled with leeks or chives, topped with yoghurt, meat sauce and mint.", "韭葱馅饺子，浇酸奶、肉酱和薄荷。"]},
+  {"n": ["Bolani", "博拉尼馅饼"], "wiki": "Bolani (food)", "type": "street", "d": ["Thin flatbread stuffed with potato, leek or pumpkin and fried, eaten with yoghurt.", "薄饼夹土豆、韭葱或南瓜馅煎制，配酸奶吃。"]},
+  {"n": ["Chapli kebab", "恰普利烤肉饼"], "wiki": "Chapli kebab", "type": "street", "d": ["Spiced minced-meat patties fried on a wide pan, common in the east.", "加香料的肉末饼，在大平锅中煎制，常见于东部。"]},
+  {"n": ["Sheer yakh", "手工牛奶冰"], "wiki": "Sheer yakh", "type": "sweet", "d": ["Hand-churned milk ice flavoured with cardamom and rosewater and topped with nuts.", "手工搅制的牛奶冰，以小豆蔻和玫瑰水调味，撒坚果。"]}
+ ],
+ "ingredients": ["Wheat bread, rice, lamb, yoghurt and dried whey (qurut), carrots, raisins, almonds, pistachios, cardamom, coriander, mint, grapes, melons and pomegranates.", "小麦馕、大米、羊肉、酸奶和干酪乳“库鲁特”、胡萝卜、葡萄干、杏仁、开心果、小豆蔻、香菜、薄荷、葡萄、甜瓜和石榴。"],
+ "cuisines": ["Northern food shares noodles, dumplings and pilaf with Uzbek and Turkmen cooking. The west around Herat is close to Persian taste, the south and east favour grilled meat and flatbread, and Badakhshan uses many dairy dishes.", "北部与乌兹别克、土库曼饮食相通，多面条、饺子和抓饭；西部赫拉特接近波斯口味；南部和东部偏爱烤肉和馕；巴达赫尚多奶制品。"],
+ "landmarks": [
+  {"n": ["Bamiyan Valley", "巴米扬山谷"], "wiki": "Bamyan", "lat": 34.833, "lon": 67.827, "d": ["Cliffs with the empty niches of the giant Buddhas, monks' caves and fortress ruins.", "崖壁上留有巨佛空龛、僧侣洞窟和堡垒遗址。"]},
+  {"n": ["Blue Mosque, Mazar-i-Sharif", "马扎里沙里夫蓝色清真寺"], "wiki": "Blue Mosque, Mazar-i-Sharif", "lat": 36.708, "lon": 67.111, "d": ["A tiled shrine that local tradition links to Ali, the cousin and son-in-law of the Prophet.", "贴满瓷砖的圣陵，当地传统认为与先知的堂弟兼女婿阿里有关。"]},
+  {"n": ["Friday Mosque of Herat", "赫拉特星期五清真寺"], "wiki": "Great Mosque of Herat", "lat": 34.343, "lon": 62.196, "d": ["A great mosque with brilliant tilework, begun in its present form under the Ghurids around 1200.", "瓷砖绚丽的大清真寺，现存形制始于1200年前后的古尔王朝。"]},
+  {"n": ["Minaret of Jam", "贾姆宣礼塔"], "wiki": "Minaret of Jam", "lat": 34.396, "lon": 64.516, "d": ["A 12th-century Ghurid tower of patterned brick deep in Ghor province.", "古尔省深谷中12世纪的古尔王朝花砖塔。"]},
+  {"n": ["Gardens of Babur, Kabul", "喀布尔巴布尔花园"], "wiki": "Gardens of Babur", "lat": 34.503, "lon": 69.158, "d": ["Terraced garden with the tomb of the first Mughal emperor, restored in the 2000s.", "阶梯式园林，内有莫卧儿帝国开国皇帝陵墓，2000年代修复。"]}
+ ],
+ "gems": [
+  {"n": ["Wakhan Corridor", "瓦罕走廊"], "wiki": "Wakhan Corridor", "lat": 37.0, "lon": 73.0, "d": ["A high valley between the Pamir and Hindu Kush, home of Wakhi villagers and Kyrgyz herders.", "帕米尔与兴都库什之间的高谷，居住着瓦罕村民和吉尔吉斯牧民。"]},
+  {"n": ["Istalif", "伊斯塔利夫"], "wiki": "Istalif", "lat": 34.83, "lon": 69.08, "d": ["A hillside village north of Kabul known for blue and green glazed pottery.", "喀布尔以北的山坡村庄，以蓝绿釉陶器闻名。"]}
+ ],
+ "travel": {
+  "season": ["April to June and September to October have the mildest weather. Most governments advise against all travel because of the risk of attack, detention and limited help for foreigners; budget figures are rough.", "4月至6月和9月至10月气候最温和。由于袭击、拘押风险以及对外国人的协助有限，多数国家建议不要前往；预算仅供粗略参考。"],
+  "transport": ["Kabul has limited international flights. Long road journeys link the cities through high passes and checkpoints, and permits may be needed. Women face added travel rules.", "喀布尔有少量国际航班。各城市间须长途驾车翻越高山隘口并经过检查站，可能需要许可证。女性出行另有规定。"],
+  "itinerary": [["1-2", "Kabul: Babur's garden and old quarters (only if official advice allows)", "喀布尔：巴布尔花园和老城区（仅在官方建议允许时）"], ["3-5", "Bamiyan and the lakes of Band-e Amir", "巴米扬和班达米尔湖群"], ["6-7", "Mazar-i-Sharif and Balkh", "马扎里沙里夫和巴尔赫"], ["8-10", "Herat: citadel and Friday Mosque", "赫拉特：城堡和星期五清真寺"]],
+  "budget": [45, 100, 200]
+ },
+ "wildlife": [
+  {"n": ["Snow leopard", "雪豹"], "wiki": "Snow leopard", "d": ["The national animal, living in the high Wakhan and Badakhshan.", "国家象征动物，生活在瓦罕和巴达赫尚高山。"]},
+  {"n": ["Marco Polo sheep", "马可·波罗盘羊"], "wiki": "Marco Polo sheep", "d": ["A mountain sheep of the Pamirs with very long spiral horns.", "帕米尔高原的盘羊，螺旋长角极为壮观。"]},
+  {"n": ["Markhor", "捻角山羊"], "wiki": "Markhor", "d": ["A wild goat with corkscrew horns found in the eastern mountains.", "生活在东部山区、角如螺旋的野山羊。"]},
+  {"n": ["Afghan snowfinch", "阿富汗雪雀"], "wiki": "Afghan snowfinch", "d": ["A small bird of high stony ground, usually considered the country's only endemic bird.", "栖于高海拔石质地的小鸟，通常被认为是该国唯一的特有鸟种。"]}
+ ],
+ "parks": [
+  {"n": ["Band-e Amir National Park", "班达米尔国家公园"], "wiki": "Band-e Amir National Park", "lat": 34.84, "lon": 67.23, "d": ["The first national park, declared in 2009: deep blue lakes held by natural travertine dams.", "2009年宣布成立的首个国家公园：由天然石灰华坝拦蓄的深蓝湖泊。"]},
+  {"n": ["Wakhan National Park", "瓦罕国家公园"], "wiki": "Wakhan National Park", "lat": 37.0, "lon": 73.3, "d": ["Created in 2014 to protect Pamir landscapes, snow leopards and Marco Polo sheep.", "2014年设立，保护帕米尔景观、雪豹和马可·波罗盘羊。"]}
+ ],
+ "nature": {
+  "ecosystems": ["High alpine valleys, dry steppe, southern deserts, river wetlands such as those of the Helmand, and cedar and oak forest in the east.", "高山河谷、干草原、南部沙漠、赫尔曼德河等湿地，以及东部雪松和栎树林。"],
+  "challenges": ["Severe droughts, flash floods, melting glaciers, forest cutting and overgrazing. Land mines remain in some areas.", "严重干旱、骤发洪水、冰川融化、砍伐森林和过度放牧；部分地区仍有地雷。"]
+ },
+ "people": [
+  {"n": ["Rumi (Jalal al-Din Balkhi)", "鲁米"], "wiki": "Rumi", "cat": "arts", "life": "1207-1273", "d": ["Persian-language poet and Sufi, linked by family with Balkh, who settled in Konya. Several nations share his heritage.", "波斯语诗人和苏菲，家族源自巴尔赫，后定居科尼亚，其遗产由多国共享。"]},
+  {"n": ["Al-Biruni", "比鲁尼"], "wiki": "Al-Biruni", "cat": "science", "life": "973-c. 1050", "d": ["Scientist born in Khwarazm who did much of his work at the Ghaznavid court.", "生于花剌子模的科学家，许多研究在伽色尼宫廷完成。"]},
+  {"n": ["Goharshad Begum", "高哈尔沙德"], "wiki": "Goharshad", "cat": "leader", "life": "c. 1378-1457", "d": ["Timurid queen who sponsored great buildings and scholarship in Herat and Mashhad.", "帖木儿王朝王后，资助赫拉特和马什哈德的宏伟建筑和学术。"]},
+  {"n": ["Kamal ud-Din Behzad", "毕扎德"], "wiki": "Kamāl ud-Dīn Behzād", "cat": "arts", "life": "c. 1455-1535", "d": ["Master miniature painter from Herat.", "赫拉特的细密画大师。"]},
+  {"n": ["Khushal Khan Khattak", "胡沙尔汗·哈塔克"], "wiki": "Khushal Khattak", "cat": "arts", "life": "1613-1689", "d": ["Pashto poet and chief whose verse is treasured by Pashtuns on both sides of today's border.", "普什图语诗人和部落首领，其诗作为今日边界两侧的普什图人所珍视。"]},
+  {"n": ["Ahmad Shah Durrani", "艾哈迈德沙·杜兰尼"], "wiki": "Ahmad Shah Durrani", "cat": "leader", "life": "c. 1722-1772", "d": ["Founder of the Durrani Empire.", "杜兰尼帝国缔造者。"]},
+  {"n": ["Ahmad Zahir", "艾哈迈德·扎希尔"], "wiki": "Ahmad Zahir", "cat": "arts", "life": "1946-1979", "d": ["Singer whose recordings remain hugely popular with Dari and Pashto speakers.", "歌手，其录音至今深受达里语和普什图语听众喜爱。"]},
+  {"n": ["Rohullah Nikpai", "鲁胡拉·尼克帕伊"], "wiki": "Rohullah Nikpai", "cat": "sport", "life": "b. 1987", "d": ["Taekwondo athlete who won the country's first Olympic medal, a bronze in 2008, and another in 2012.", "跆拳道运动员，2008年夺得该国首枚奥运奖牌（铜牌），2012年再获一枚。"]},
+  {"n": ["Rashid Khan", "拉希德·汗"], "wiki": "Rashid Khan", "cat": "sport", "life": "b. 1998", "d": ["Leg-spin bowler among the most successful players in short-form cricket.", "腿旋投手，短赛制板球最成功的球员之一。"]}
+ ],
+ "zh": {
+  "climate": "干旱至半干旱；冬季寒冷，夏季炎热",
+  "terrain": "大部分为崎岖山地；北部和西南部为平原",
+  "resources": "天然气、石油、煤、铜、铬铁矿、滑石、重晶石、硫、铅、锌、铁矿石、盐、宝石和半宝石、耕地",
+  "hazards": "兴都库什山区发生破坏性地震；洪水；干旱",
+  "ethnic": "目前没有可靠的阿富汗民族统计数据；2004年宪法列举普什图、塔吉克、哈扎拉、乌兹别克、土库曼、俾路支、帕沙伊、努里斯坦、艾马克、阿拉伯、吉尔吉斯、基兹尔巴什、古贾尔和布拉灰等民族；另有数十个小民族",
+  "languages": "阿富汗波斯语即达里语（官方、通用语）77%，普什图语（官方）48%，乌兹别克语11%，英语6%，土库曼语3%，乌尔都语3%，帕沙伊语1%，努里斯坦语1%，阿拉伯语1%，俾路支语1%，其他<1%（2020年估计）",
+  "religions": "伊斯兰教99.7%（逊尼派84.7 - 89.7%，什叶派10 - 15%），其他<0.3%（2009年估计）",
+  "govType": "神权政体；美国不承认塔利班政府",
+  "independence": "1919年8月19日（脱离英国对阿富汗外交的控制）",
+  "holiday": "此前：独立日，8月19日（1919年）；塔利班政府宣布8月15日（2022年起）为国家假日，纪念阿富汗圣战胜利周年",
+  "symbols": "狮子",
+  "colors": "红、绿、黑",
+  "industries": "小规模生产砖、纺织品、肥皂、家具、鞋、化肥、服装、食品、非酒精饮料、矿泉水、水泥；手工地毯；天然气、煤、铜",
+  "agri": "小麦、牛奶、葡萄、西瓜、土豆、甜瓜、蔬菜、稻米、洋葱、玉米（2023年）",
+  "expGoods": "煤炭、葡萄、热带水果、树胶树脂、其他坚果（2023年）",
+  "impGoods": "小麦粉、烟草、棕榈油、广播设备、合成织物（2023年）",
+  "expPartners": "巴基斯坦42%，印度40%，中国4%，阿联酋2%，土耳其2%（2023年）",
+  "impPartners": "阿联酋28%，巴基斯坦15%，中国15%，乌兹别克斯坦12%，哈萨克斯坦9%（2023年）",
+  "envIssues": "天然淡水资源有限；饮用水不足；土壤退化；过度放牧；森林砍伐（用作燃料和建材）；荒漠化；城市地区空气和水污染",
+  "overview": "低收入南亚经济体；塔利班接管导致经济大幅萎缩后趋于稳定，但复苏仍脆弱；普遍贫困，人类发展受阻；食品、燃料和机械依赖进口；制裁持续、发展援助暂停、储备资产被冻结",
+  "highest": "诺沙克峰7,492米",
+  "lowest": "阿姆河258米"
+ },
+ "unescoZh": {"211": "贾姆宣礼塔和考古遗址", "208": "巴米扬山谷的文化景观和考古遗迹"},
+ "video": {"id": "GhMH7CvEDPE", "title": "Exploring Bamyan, Afghanistan: Buddha Statues, Band-e Amir Lakes & Gholghola City - YouTube"}
+}

@@ -1,0 +1,622 @@
+{
+ "iso3": "SOM",
+ "intro": [
+  "Somalia occupies the tip of the Horn of Africa, with mainland Africa's longest coastline along the Gulf of Aden and the Indian Ocean. Its people are largely united by the Somali language, Islam and a famous tradition of oral poetry. Ancient ports, camel herding and prehistoric rock art tell a long story, alongside decades of conflict and rebuilding.",
+  "索马里位于非洲之角尖端，濒临亚丁湾和印度洋，拥有非洲大陆最长的海岸线。人民大多以索马里语、伊斯兰教和著名的口传诗歌传统相连。古老港口、骆驼放牧和史前岩画诉说着悠久历史，也伴随着数十年的冲突与重建。"
+ ],
+ "history": [
+  [
+   "Prehistory",
+   "Laas Geel rock art",
+   "拉斯吉尔岩画",
+   "Painted shelters near Hargeisa show decorated cattle and people from several thousand years ago.",
+   "哈尔格萨附近的岩棚绘有数千年前装饰华丽的牛群和人物。"
+  ],
+  [
+   "Antiquity",
+   "Land of incense",
+   "香料之地",
+   "Northern ports traded frankincense and myrrh with Egypt, Arabia and the Greco-Roman world.",
+   "北部港口与埃及、阿拉伯和希腊罗马世界交易乳香和没药。"
+  ],
+  [
+   "c. 10th–14th century",
+   "Mogadishu's rise",
+   "摩加迪沙兴起",
+   "Mogadishu became a wealthy Muslim trading city. Ibn Battuta visited in 1331.",
+   "摩加迪沙成为富庶的穆斯林商业城市，伊本·白图泰于1331年到访。"
+  ],
+  [
+   "c. 13th–17th century",
+   "Ajuran Sultanate",
+   "阿朱兰苏丹国",
+   "A powerful state in the south was known for wells, forts and control of trade.",
+   "南部的强大国家，以水井、堡垒和掌控贸易著称。"
+  ],
+  [
+   "1880s",
+   "Colonial division",
+   "殖民瓜分",
+   "Britain, Italy and France divided Somali-inhabited lands, and Ethiopia took the Ogaden.",
+   "英国、意大利和法国瓜分索马里人居住地区，埃塞俄比亚取得欧加登。"
+  ],
+  [
+   "1899–1920",
+   "Dervish movement",
+   "德尔维希运动",
+   "Mohammed Abdullah Hassan led a long armed resistance to colonial forces.",
+   "穆罕默德·阿卜杜拉·哈桑领导了反抗殖民军队的长期武装斗争。"
+  ],
+  [
+   "1960",
+   "Independence and union",
+   "独立与合并",
+   "British Somaliland and the Italian-run trust territory became independent and united on 1 July.",
+   "英属索马里兰与意大利托管地先后独立，并于7月1日合并。"
+  ],
+  [
+   "1969",
+   "Military government",
+   "军政府",
+   "Siad Barre took power in a coup and declared a socialist state. An official Latin script for Somali followed in 1972.",
+   "西亚德·巴雷政变上台，宣布建立社会主义国家。1972年索马里语正式采用拉丁字母。"
+  ],
+  [
+   "1977–1978",
+   "Ogaden War",
+   "欧加登战争",
+   "Somalia invaded Ethiopia's Ogaden region and was defeated.",
+   "索马里进攻埃塞俄比亚欧加登地区，最终战败。"
+  ],
+  [
+   "1991",
+   "State collapse",
+   "国家崩溃",
+   "Barre was overthrown, civil war spread and famine followed. Somaliland declared independence, which Somalia rejects.",
+   "巴雷被推翻，内战蔓延，饥荒随之而来。索马里兰宣布独立，索马里不予承认。"
+  ],
+  [
+   "2012",
+   "Federal government",
+   "联邦政府成立",
+   "A provisional constitution and new parliament ended the transitional period.",
+   "临时宪法和新议会结束了过渡时期。"
+  ],
+  [
+   "2022–2024",
+   "Offensives, debt relief and EAC entry",
+   "攻势、减债与加入东共体",
+   "The government fought al-Shabaab with local allies, reached major debt relief in December 2023 and joined the East African Community.",
+   "政府与地方盟友共同打击“青年党”，2023年12月达成大规模减债，并加入东非共同体。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Somalia is a federal parliamentary republic with a president chosen by parliament and a prime minister. Seats have been shared among clans through indirect elections, and a move to direct voting is under debate. Federal member states hold wide powers.",
+   "索马里是联邦议会制共和国，总统由议会选出，设总理一职。席位一直通过间接选举在各部族间分配，是否转向直接选举仍在讨论。联邦成员州拥有广泛权力。"
+  ],
+  "relations": [
+   "Somalia is a member of the African Union, Arab League, Organisation of Islamic Cooperation and East African Community. African Union troops, Turkey, the United States and others support its security forces. Somaliland governs itself in the north-west and seeks recognition as a state; Somalia regards it as part of its territory.",
+   "索马里是非洲联盟、阿拉伯国家联盟、伊斯兰合作组织和东非共同体成员。非盟部队、土耳其、美国等支持其安全部队。西北部的索马里兰自行治理并寻求国际承认，索马里则视其为本国领土的一部分。"
+  ],
+  "challenges": [
+   "Attacks by al-Shabaab and a branch of Islamic State, clan disputes and disagreements over the constitution strain the state. Drought and floods push many people from their homes and into food insecurity.",
+   "“青年党”和“伊斯兰国”分支的袭击、部族争端以及宪法分歧给国家带来压力。旱灾和洪水使许多人流离失所、陷入粮食不安全。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Guests are offered sweet tea, and hospitality is a matter of honour. Clan ties and customary law, called xeer, help settle disputes. Men and women who are unrelated usually do not shake hands.",
+   "主人以甜茶待客，好客关乎荣誉。部族关系和习惯法“黑尔”有助于解决纠纷。无亲属关系的男女通常不握手。"
+  ],
+  "education": [
+   "Many schools are private or community-run, and a large share of children are out of school, especially among nomads and displaced families. Quranic schools are widespread. Universities have multiplied in the main cities.",
+   "许多学校为私立或社区兴办，大量儿童失学，尤以游牧和流离失所家庭为多。古兰经学校十分普遍。主要城市的大学数量迅速增加。"
+  ],
+  "health": [
+   "Decades of conflict left a thin public system, with much care given by private clinics and aid groups. Maternal and child death rates are among the world's highest.",
+   "数十年冲突使公共医疗体系薄弱，许多服务由私人诊所和援助组织提供。孕产妇和儿童死亡率位居世界前列。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Women wear the light dirac or the draped guntiino, with headscarves or longer veils in public. Men wear the macawiis wrap and an embroidered cap.",
+   "女性穿轻盈的“迪拉克”或披裹式“贡蒂诺”，公共场合佩戴头巾或长面纱。男性穿裹裙“马卡维斯”，戴绣花帽。"
+  ],
+  "architecture": [
+   "Old Mogadishu and Barawa had coral-stone houses, carved doors and early mosques such as Fakr ad-Din. Nomads carry the aqal, a dome of branches and mats.",
+   "旧摩加迪沙和巴拉韦有珊瑚石房屋、雕花门和法赫尔丁等早期清真寺。游牧民携带“阿卡尔”，即以树枝和席子搭成的圆顶屋。"
+  ],
+  "music": [
+   "Songs are built on poetry and the five-note scale, often with the oud called kaban. Dhaanto is a lively dance said to imitate the camel's movement.",
+   "歌曲以诗歌和五声音阶为基础，常以称为“卡班”的乌德琴伴奏。“丹托”是一种据说模仿骆驼步态的欢快舞蹈。"
+  ],
+  "arts": [
+   "Somalia is often called a nation of poets, and verse has long been used in love, politics and peacemaking. Weaving, wood carving and meerschaum incense burners are typical crafts.",
+   "索马里常被称为“诗人之国”，诗歌长期用于表达爱情、政治与调解。编织、木雕和海泡石香炉是典型手工艺。"
+  ],
+  "lifestyle": [
+   "Many families herd camels, goats and sheep with the seasons. In cities, phone-based payments, tea stalls and family remittances from abroad are part of everyday life.",
+   "许多家庭随季节放牧骆驼、山羊和绵羊。在城市，手机支付、茶摊和海外亲人汇款是日常生活的一部分。"
+  ]
+ },
+ "festivals": [
+  [
+   "Independence Day",
+   "独立日",
+   7,
+   "Flag ceremonies and songs on 1 July recall independence and union in 1960.",
+   "7月1日以升旗仪式和歌曲纪念1960年独立与合并。",
+   "Public holidays in Somalia"
+  ],
+  [
+   "Eid al-Fitr",
+   "开斋节",
+   0,
+   "The end of Ramadan is celebrated with prayers, new clothes and halwo sweets.",
+   "斋月结束时，人们礼拜、穿新衣、吃“哈尔沃”甜点。",
+   "Eid al-Fitr"
+  ],
+  [
+   "Eid al-Adha",
+   "宰牲节",
+   0,
+   "Families share meat after the sacrifice of a sheep, goat or camel.",
+   "宰杀绵羊、山羊或骆驼后，家人与邻里分享肉食。",
+   "Eid al-Adha"
+  ],
+  [
+   "Dabshid (Neeroosh)",
+   "火节（达布希德）",
+   7,
+   "An old solar new year in which people light fires and splash water, usually in late July or early August.",
+   "古老的太阳历新年，通常在7月下旬或8月初，人们点火并泼水。",
+   "Dabshid"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Bariis iskukaris",
+    "索马里香料饭"
+   ],
+   "wiki": "Bariis iskukaris",
+   "type": "dish",
+   "d": [
+    "Rice cooked in spiced broth with goat, lamb or camel, often served with a banana.",
+    "用香料高汤与山羊、绵羊或骆驼肉同煮的米饭，常配一根香蕉。"
+   ]
+  },
+  {
+   "n": [
+    "Suqaar",
+    "炒肉丁"
+   ],
+   "wiki": "Somali cuisine",
+   "type": "dish",
+   "d": [
+    "Small cubes of beef or goat fried with onion, peppers and spices.",
+    "牛肉或羊肉小丁与洋葱、甜椒和香料同炒。"
+   ]
+  },
+  {
+   "n": [
+    "Baasto",
+    "索马里意面"
+   ],
+   "wiki": "Somali cuisine",
+   "type": "dish",
+   "d": [
+    "Spaghetti with spiced meat sauce, a legacy of Italian rule.",
+    "配香辣肉酱的意大利面，是意大利统治时期的遗产。"
+   ]
+  },
+  {
+   "n": [
+    "Canjeero",
+    "坎杰罗薄饼"
+   ],
+   "wiki": "Lahoh",
+   "type": "dish",
+   "d": [
+    "Thin fermented pancake eaten at breakfast with ghee, sugar or stew.",
+    "发酵薄饼，早餐时配酥油、糖或炖菜。"
+   ]
+  },
+  {
+   "n": [
+    "Sambuus",
+    "三角饺"
+   ],
+   "wiki": "Samosa",
+   "type": "street",
+   "d": [
+    "Fried pastry triangles with spiced meat or fish, a Ramadan favourite.",
+    "包有香料肉馅或鱼馅的油炸三角饺，斋月最爱。"
+   ]
+  },
+  {
+   "n": [
+    "Bajiye",
+    "炸豆饼"
+   ],
+   "wiki": "Pakora",
+   "type": "street",
+   "d": [
+    "Crisp black-eyed bean fritters with hot green sauce.",
+    "香脆的眉豆炸饼，配辣绿酱。"
+   ]
+  },
+  {
+   "n": [
+    "Shaah",
+    "索马里香料茶"
+   ],
+   "wiki": "Somali tea",
+   "type": "drink",
+   "d": [
+    "Sweet black tea with cardamom, cinnamon and cloves, usually with milk.",
+    "加小豆蔻、肉桂和丁香的甜红茶，通常加奶。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, pasta, goat, camel meat and milk, sorghum, beans, bananas, ghee, xawaash spice mix, cumin and cardamom.",
+  "大米、意面、山羊肉、骆驼肉和骆驼奶、高粱、豆类、香蕉、酥油、“哈瓦什”混合香料、孜然和小豆蔻。"
+ ],
+ "cuisines": [
+  "Nomads depend on milk, meat and grain, while the farming south uses maize, sorghum and bananas. Coastal towns eat more fish and show Arab, Indian and Italian influence.",
+  "游牧民以奶、肉和谷物为主；南部农区多用玉米、高粱和香蕉。沿海城镇多吃鱼，体现阿拉伯、印度和意大利影响。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Laas Geel",
+    "拉斯吉尔岩画"
+   ],
+   "wiki": "Laas Geel",
+   "lat": 9.78,
+   "lon": 44.445,
+   "d": [
+    "Vivid prehistoric cattle paintings outside Hargeisa, in the area run by Somaliland.",
+    "哈尔格萨郊外色彩鲜明的史前牛群岩画，位于索马里兰管辖地区。"
+   ]
+  },
+  {
+   "n": [
+    "Lido Beach, Mogadishu",
+    "摩加迪沙利多海滩"
+   ],
+   "wiki": "Lido Beach (Mogadishu)",
+   "lat": 2.045,
+   "lon": 45.37,
+   "d": [
+    "Popular city beach for swimming and football, which has also suffered attacks.",
+    "市民游泳踢球的热门海滩，也曾遭受袭击。"
+   ]
+  },
+  {
+   "n": [
+    "Arba'a Rukun Mosque",
+    "四柱清真寺"
+   ],
+   "wiki": "Arba'a Rukun Mosque",
+   "lat": 2.034,
+   "lon": 45.341,
+   "d": [
+    "One of Mogadishu's oldest mosques, dated to the 13th century.",
+    "摩加迪沙最古老的清真寺之一，建于13世纪。"
+   ]
+  },
+  {
+   "n": [
+    "Berbera",
+    "柏培拉"
+   ],
+   "wiki": "Berbera",
+   "lat": 10.435,
+   "lon": 45.015,
+   "d": [
+    "Historic Gulf of Aden port with old Ottoman-era quarters and beaches.",
+    "亚丁湾历史港口，有奥斯曼时期老街区和海滩。"
+   ]
+  },
+  {
+   "n": [
+    "Cape Guardafui lighthouse",
+    "瓜达富伊角灯塔"
+   ],
+   "wiki": "Cape Guardafui",
+   "lat": 11.83,
+   "lon": 51.29,
+   "d": [
+    "Remote headland at the tip of the Horn, with an Italian-era lighthouse.",
+    "非洲之角尖端的偏远海岬，有意大利时期的灯塔。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Zeila",
+    "泽拉"
+   ],
+   "wiki": "Zeila",
+   "lat": 11.354,
+   "lon": 43.473,
+   "d": [
+    "Medieval trading port with ruins of the early Masjid al-Qiblatayn.",
+    "中世纪商港，有早期“双朝向清真寺”遗迹。"
+   ]
+  },
+  {
+   "n": [
+    "Daallo Mountain",
+    "达洛山"
+   ],
+   "wiki": "Daallo Mountain",
+   "lat": 10.77,
+   "lon": 47.28,
+   "d": [
+    "Juniper-clad escarpment with frankincense trees and sea views in the north.",
+    "北部生长刺柏和乳香树的断崖，可远眺大海。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "December to February is the mildest period. Most governments strongly advise against all travel because of terrorism and kidnapping, so these places are given for learning, and costs are rough estimates that include little of the security many visits need.",
+   "12月至2月最为温和。由于恐怖主义和绑架风险，多数国家政府强烈建议避免一切前往，此处景点仅供学习；费用为粗略估计，基本未含多数行程所需的安保开支。"
+  ],
+  "transport": [
+   "Mogadishu and Hargeisa have international flights. Road travel is dangerous in much of the country, and visitors usually rely on local security and guides.",
+   "摩加迪沙和哈尔格萨有国际航班。全国大部分地区公路出行危险，访客通常依靠当地安保和向导。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Hargeisa: city and livestock markets (only with specialist local support)",
+    "哈尔格萨：市集与牲畜市场（仅限有专业当地团队支持时）"
+   ],
+   [
+    "3",
+    "Laas Geel rock art",
+    "拉斯吉尔岩画"
+   ],
+   [
+    "4-5",
+    "Berbera old town and coast",
+    "柏培拉老城与海岸"
+   ],
+   [
+    "6-7",
+    "Sheikh pass and Daallo highlands",
+    "谢赫山口与达洛高地"
+   ]
+  ],
+  "budget": [
+   80,
+   180,
+   400
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Dromedary",
+    "单峰骆驼"
+   ],
+   "wiki": "Dromedary",
+   "d": [
+    "Somalia has one of the world's largest camel herds, central to pastoral life.",
+    "索马里拥有世界最大的骆驼群之一，是牧民生活的核心。"
+   ]
+  },
+  {
+   "n": [
+    "Gerenuk",
+    "长颈羚"
+   ],
+   "wiki": "Gerenuk",
+   "d": [
+    "Long-necked antelope that stands on its hind legs to browse.",
+    "能用后腿站立取食树叶的长颈羚羊。"
+   ]
+  },
+  {
+   "n": [
+    "Dibatag",
+    "迪巴塔格羚"
+   ],
+   "wiki": "Dibatag",
+   "d": [
+    "Rare slender gazelle found only in Somalia and Ethiopia.",
+    "仅见于索马里和埃塞俄比亚的稀有纤细羚羊。"
+   ]
+  },
+  {
+   "n": [
+    "Somali ostrich",
+    "索马里鸵鸟"
+   ],
+   "wiki": "Somali ostrich",
+   "d": [
+    "Ostrich species with blue-grey neck and legs.",
+    "颈部和腿呈蓝灰色的鸵鸟。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Lag Badana National Park",
+    "拉格巴达纳国家公园"
+   ],
+   "wiki": "Lag Badana National Park",
+   "lat": -1.35,
+   "lon": 41.4,
+   "d": [
+    "Forest and coast in the far south, with little active protection because of insecurity.",
+    "位于最南端的森林和海岸，因安全问题几乎未得到有效保护。"
+   ]
+  },
+  {
+   "n": [
+    "Hargeisa National Park",
+    "哈尔格萨国家公园"
+   ],
+   "wiki": "Hargeisa National Park",
+   "lat": 9.5,
+   "lon": 44.1,
+   "d": [
+    "Dry bushland recorded as a protected area in the north-west.",
+    "西北部列为保护区的干旱灌丛地。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Acacia bushland, semi-desert, northern juniper mountains, the Jubba and Shabelle river valleys and coral coast form the main landscapes.",
+   "主要景观包括金合欢灌丛、半荒漠、北部刺柏山地、朱巴河与谢贝利河谷地以及珊瑚海岸。"
+  ],
+  "challenges": [
+   "Charcoal cutting, overgrazing and drought strip the land. Illegal fishing and past dumping reports harm coastal communities.",
+   "砍树烧炭、过度放牧和干旱使土地裸露。非法捕鱼以及过去有关倾倒废物的报道影响沿海社区。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Ahmad ibn Ibrahim al-Ghazi",
+    "艾哈迈德·伊本·易卜拉欣·加齐"
+   ],
+   "wiki": "Ahmad ibn Ibrahim al-Ghazi",
+   "cat": "leader",
+   "life": "c. 1506-1543",
+   "d": [
+    "Leader of the Adal Sultanate who fought the Ethiopian Empire.",
+    "阿达尔苏丹国领袖，曾与埃塞俄比亚帝国交战。"
+   ]
+  },
+  {
+   "n": [
+    "Mohammed Abdullah Hassan",
+    "穆罕默德·阿卜杜拉·哈桑"
+   ],
+   "wiki": "Mohammed Abdullah Hassan",
+   "cat": "leader",
+   "life": "1856-1920",
+   "d": [
+    "Religious leader and poet who headed the Dervish resistance.",
+    "宗教领袖、诗人，领导德尔维希抵抗运动。"
+   ]
+  },
+  {
+   "n": [
+    "Hawa Tako",
+    "哈瓦·塔科"
+   ],
+   "wiki": "Hawa Tako",
+   "cat": "leader",
+   "life": "d. 1948",
+   "d": [
+    "Somali Youth League activist killed in Mogadishu and honoured with a monument.",
+    "索马里青年联盟活动家，在摩加迪沙遇害，后立碑纪念。"
+   ]
+  },
+  {
+   "n": [
+    "Aden Abdullah Osman Daar",
+    "亚丁·阿卜杜拉·欧斯曼·达尔"
+   ],
+   "wiki": "Aden Adde",
+   "cat": "leader",
+   "life": "1908-2007",
+   "d": [
+    "First president, who accepted election defeat in 1967.",
+    "首任总统，1967年接受选举失利并交权。"
+   ]
+  },
+  {
+   "n": [
+    "Hawa Abdi",
+    "哈瓦·阿卜迪"
+   ],
+   "wiki": "Hawa Abdi",
+   "cat": "science",
+   "life": "1947-2020",
+   "d": [
+    "Doctor who sheltered and treated tens of thousands of displaced people on her family land.",
+    "医生，在自家土地上收容并救治数以万计的流离失所者。"
+   ]
+  },
+  {
+   "n": [
+    "Nuruddin Farah",
+    "努鲁丁·法拉赫"
+   ],
+   "wiki": "Nuruddin Farah",
+   "cat": "arts",
+   "life": "b. 1945",
+   "d": [
+    "Novelist whose trilogies explore dictatorship, family and exile.",
+    "小说家，三部曲作品探讨独裁、家庭与流亡。"
+   ]
+  },
+  {
+   "n": [
+    "Hadraawi",
+    "哈德拉维"
+   ],
+   "wiki": "Hadrawi",
+   "cat": "arts",
+   "life": "1943-2022",
+   "d": [
+    "Celebrated poet and songwriter known for calls for peace.",
+    "著名诗人和词作者，以呼吁和平闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Abdi Bile",
+    "阿卜迪·比勒"
+   ],
+   "wiki": "Abdi Bile",
+   "cat": "sport",
+   "life": "b. 1962",
+   "d": [
+    "World 1500 metres champion in 1987.",
+    "1987年世界田径锦标赛1500米冠军。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "以沙漠气候为主；东北季风（12月至2月），北部气温适中、南部炎热；西南季风（5月至10月），北部酷热、南部炎热，降雨不规律，两季风之间为湿热期（坦甘比利）",
+  "terrain": "大部分为平坦至起伏的高原，北部升为丘陵",
+  "resources": "铀，以及大量未开发的铁矿石、锡、石膏、铝土矿、铜、盐、天然气储量，可能有石油储量",
+  "hazards": "反复干旱；夏季东部平原频发沙尘暴；雨季洪水",
+  "ethnic": "以索马里族为主，另有少量阿拉伯人、班图人等",
+  "languages": "索马里语（官方）、阿拉伯语（官方）、意大利语、英语",
+  "religions": "穆斯林99.9%（逊尼派98.1%，什叶派1.2%，其他伊斯兰教派0.6%），民族宗教信徒0.1%（2020年估计）",
+  "govType": "联邦议会制共和国",
+  "independence": "1960年7月1日（由英属索马里兰与意属索马里合并而成：前者于1960年6月26日脱离英国独立，后者于1960年7月1日脱离意大利管理的联合国托管独立，共同组成索马里共和国）",
+  "holiday": "索马里共和国成立日，7月1日（1960年）；注：索马里兰为6月26日（1960年）",
+  "symbols": "豹",
+  "colors": "蓝、白",
+  "industries": "轻工业，包括制糖、纺织、无线通信",
+  "agri": "骆驼奶、牛奶、山羊奶、绵羊奶、甘蔗、水果、高粱、木薯、蔬菜、玉米（2023年）",
+  "expGoods": "绵羊和山羊、黄金、邮票/文件、其他动物、牛（2023年）",
+  "impGoods": "原糖、烟草、广播设备、大米、牛奶（2023年）",
+  "expPartners": "阿联酋35%、沙特阿拉伯27%、阿曼18%、吉布提8%、印度3%（2023年）",
+  "impPartners": "阿联酋29%、中国19%、印度15%、土耳其8%、阿曼5%（2023年）",
+  "envIssues": "缺水；水源污染；废物处置不当；森林砍伐；土地退化；过度放牧；水土流失；荒漠化",
+  "overview": "低收入的非洲之角经济体；30年战争和动荡严重削弱经济潜力；高度依赖侨汇维持基本生存；实行新的财政联邦制；清偿部分不可持续债务；环境脆弱；数字化推动城市化",
+  "highest": "辛比里斯山 2,460米",
+  "lowest": "印度洋 0米"
+ },
+ "unescoZh": {},
+ "video": {
+  "id": "o7CWjZXTHQg",
+  "title": "Somalia: A Story of Vibrance and Resilience - YouTube"
+ }
+}

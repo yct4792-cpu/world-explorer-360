@@ -1,0 +1,650 @@
+{
+ "iso3": "EGY",
+ "history": [
+  [
+   "c. 3100 BCE",
+   "Unification of Egypt",
+   "埃及统一",
+   "Upper and Lower Egypt were joined under one king, traditionally identified with Narmer or Menes.",
+   "上下埃及统一于一位国王治下，传统上认为是纳尔迈或美尼斯。"
+  ],
+  [
+   "c. 2600–2500 BCE",
+   "Pyramids of Giza",
+   "吉萨金字塔",
+   "Old Kingdom rulers Khufu, Khafre and Menkaure built the three great pyramids at Giza.",
+   "古王国君主胡夫、哈夫拉和孟卡拉在吉萨兴建三座大金字塔。"
+  ],
+  [
+   "c. 1550–1070 BCE",
+   "New Kingdom",
+   "新王国",
+   "Pharaohs including Hatshepsut, Akhenaten, Tutankhamun and Ramesses II ruled an empire centred on the Nile.",
+   "哈特谢普苏特、埃赫那吞、图坦卡蒙和拉美西斯二世等法老统治以尼罗河为中心的帝国。"
+  ],
+  [
+   "332–30 BCE",
+   "Alexander and the Ptolemies",
+   "亚历山大与托勒密王朝",
+   "Alexander the Great took Egypt and founded Alexandria. Rome annexed the country after the death of Cleopatra VII.",
+   "亚历山大大帝占领埃及并建立亚历山大城。克利奥帕特拉七世死后，罗马吞并埃及。"
+  ],
+  [
+   "641",
+   "Arab conquest",
+   "阿拉伯征服",
+   "Arab-Muslim forces took Egypt from the Byzantine Empire. Arabic and Islam gradually became dominant alongside a lasting Coptic Christian community.",
+   "阿拉伯穆斯林军队从拜占庭帝国手中夺取埃及。阿拉伯语和伊斯兰教逐渐占据主导，科普特基督徒社群则延续至今。"
+  ],
+  [
+   "969–1517",
+   "Fatimids to Mamluks",
+   "从法蒂玛到马穆鲁克",
+   "The Fatimids founded Cairo, Saladin set up the Ayyubid dynasty, and Mamluk sultans filled the city with monuments before the Ottoman conquest.",
+   "法蒂玛王朝建立开罗，萨拉丁创立阿尤布王朝，马穆鲁克苏丹在城中兴建众多建筑，直至奥斯曼征服。"
+  ],
+  [
+   "1869–1922",
+   "Suez Canal and British control",
+   "苏伊士运河与英国控制",
+   "The canal opened in 1869. Britain occupied Egypt in 1882 and recognised its independence in 1922 while keeping major powers.",
+   "运河于1869年通航。英国1882年占领埃及，1922年承认其独立，但保留重要特权。"
+  ],
+  [
+   "1952–1956",
+   "Revolution and Suez",
+   "革命与苏伊士危机",
+   "The Free Officers ended the monarchy, and Gamal Abdel Nasser nationalised the canal, prompting an attack by Britain, France and Israel.",
+   "自由军官组织终结君主制，贾迈勒·阿卜杜勒·纳赛尔将运河国有化，引发英、法、以三国进攻。"
+  ],
+  [
+   "1973–1979",
+   "War and peace with Israel",
+   "与以色列的战争与和平",
+   "After the 1973 war, Anwar Sadat signed a peace treaty with Israel in 1979, and Sinai was later returned to Egypt.",
+   "1973年战争之后，安瓦尔·萨达特于1979年与以色列签署和平条约，西奈半岛随后归还埃及。"
+  ],
+  [
+   "2011–2014",
+   "Revolution and transition",
+   "革命与过渡",
+   "Mass protests ended Hosni Mubarak's rule. The elected president Mohamed Morsi was removed by the military in 2013 after further protests, and a new constitution followed in 2014.",
+   "大规模抗议结束了胡斯尼·穆巴拉克的统治。民选总统穆罕默德·穆尔西在新的抗议后于2013年被军方罢黜，2014年通过新宪法。"
+  ],
+  [
+   "2025",
+   "Grand Egyptian Museum opens",
+   "大埃及博物馆开幕",
+   "The vast museum near the Giza pyramids opened fully in November and shows Tutankhamun's treasures together.",
+   "吉萨金字塔附近的宏大博物馆于11月全面开放，集中展出图坦卡蒙的珍宝。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Egypt is a presidential republic. The president is directly elected and appoints a prime minister, while parliament consists of the House of Representatives and the Senate. Constitutional changes in 2019 extended the presidential term to six years.",
+   "埃及为总统制共和国。总统直选产生并任命总理，议会由众议院和参议院组成。2019年修宪将总统任期延长至六年。"
+  ],
+  "relations": [
+   "Egypt is a founding member of the UN and the Arab League, whose headquarters is in Cairo, and joined BRICS in 2024. It often mediates in regional conflicts, including Gaza. Egypt and Ethiopia disagree over the filling and operation of the Grand Ethiopian Renaissance Dam.",
+   "埃及是联合国和总部设于开罗的阿拉伯国家联盟创始成员，2024年加入金砖国家。它常斡旋包括加沙在内的地区冲突。埃及与埃塞俄比亚就复兴大坝的蓄水和运行存在分歧。"
+  ],
+  "challenges": [
+   "Population growth, water supply, inflation, debt and job creation are leading issues. Human rights organisations criticise restrictions on political activity and detentions; the government says its measures protect security and stability.",
+   "人口增长、供水、通胀、债务和就业是主要议题。人权组织批评其限制政治活动和拘押行为，政府则称相关措施旨在维护安全与稳定。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Greet warmly and accept tea if you can. Dress modestly away from beach resorts and remove shoes in mosques. Small tips, known as baksheesh, are customary for many services.",
+   "热情问候，如有可能请接受茶水。海滨度假区以外着装宜得体，进清真寺须脱鞋。许多服务习惯上要给少量小费，称为“巴克希什”。"
+  ],
+  "education": [
+   "State schooling is free, but large classes lead many families to pay for private lessons. Al-Azhar, founded in the 10th century, is a major centre of Islamic learning.",
+   "公立教育免费，但班级过大使许多家庭付费补习。创立于10世纪的爱资哈尔是伊斯兰学术重镇。"
+  ],
+  "health": [
+   "Public hospitals, insurance and private clinics operate side by side. A universal insurance system is being introduced in stages, and a mass campaign has sharply reduced hepatitis C.",
+   "公立医院、医保和私人诊所并存。全民医保正分阶段推行，大规模防治行动已使丙型肝炎大幅减少。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The loose galabeya is worn by many men and women, especially in the countryside. Nubian, Bedouin and Siwan embroidery and silver jewellery vary by region.",
+   "许多男女尤其是乡村居民穿宽松的“加拉比亚”长袍。努比亚、贝都因和锡瓦的刺绣与银饰各具地方特色。"
+  ],
+  "architecture": [
+   "Egypt's buildings include stone pyramids and temples, Coptic monasteries, Cairo's great mosques and minarets, and mud-brick villages. Hassan Fathy revived earth building in the 20th century.",
+   "埃及建筑涵盖石砌金字塔与神庙、科普特修道院、开罗的宏伟清真寺与宣礼塔以及泥砖村落。20世纪，哈桑·法赛复兴了生土建筑。"
+  ],
+  "music": [
+   "The oud, qanun, nay and tabla accompany classical songs. Umm Kulthum remains the great voice of Arab music, while mahraganat is a fast urban youth style.",
+   "乌德琴、卡农琴、奈笛和塔布拉鼓为古典歌曲伴奏。乌姆·库勒苏姆至今仍是阿拉伯音乐的伟大嗓音，“玛赫拉甘”则是快节奏的都市青年曲风。"
+  ],
+  "arts": [
+   "Cairo's film industry has long entertained the Arab world. Khayamiya tentwork, brass, glass, papyrus painting and calligraphy continue, and Naguib Mahfouz won the 1988 Nobel Prize in Literature.",
+   "开罗电影业长期风靡阿拉伯世界。“哈亚米亚”帐篷拼布、铜器、玻璃、纸莎草画和书法传承不息，纳吉布·马哈福兹获1988年诺贝尔文学奖。"
+  ],
+  "lifestyle": [
+   "Life is sociable and often runs late into the evening, with cafés, football, family visits and Nile walks. During Ramadan, streets glow with lanterns and people gather for the sunset meal.",
+   "人们热爱交际，常活动至深夜：泡咖啡馆、看足球、探亲、漫步尼罗河畔。斋月期间街巷灯笼闪耀，人们相聚共进日落开斋饭。"
+  ]
+ },
+ "festivals": [
+  [
+   "Sham El-Nessim",
+   "闻风节",
+   4,
+   "Egyptians of all faiths picnic outdoors on the day after Coptic Easter, often with coloured eggs and salted fish.",
+   "科普特复活节次日，各种信仰的埃及人外出野餐，常吃彩蛋和咸鱼。",
+   "Sham El Nessim"
+  ],
+  [
+   "Abu Simbel Sun Festival",
+   "阿布辛贝太阳节",
+   2,
+   "Around 22 February and 22 October, sunlight reaches the inner sanctuary of Ramesses II's temple.",
+   "每年2月22日和10月22日前后，阳光照入拉美西斯二世神庙的内殿。",
+   "Abu Simbel"
+  ],
+  [
+   "Coptic Christmas",
+   "科普特圣诞节",
+   1,
+   "Coptic Christians celebrate on 7 January after a long fast, with a midnight service and family meal.",
+   "科普特基督徒在长期斋戒后，于1月7日以午夜礼拜和家宴庆祝。",
+   "Coptic Christmas"
+  ],
+  [
+   "Mawlid",
+   "圣纪节",
+   0,
+   "The Prophet Muhammad's birthday brings sweets, processions and religious singing.",
+   "先知穆罕默德诞辰，人们享用甜点、举行游行并吟唱宗教歌曲。",
+   "Mawlid"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Koshari",
+    "库莎丽"
+   ],
+   "wiki": "Koshari",
+   "type": "street",
+   "d": [
+    "Rice, lentils, pasta, chickpeas and crisp onions under spicy tomato sauce; a national favourite.",
+    "米饭、扁豆、意面、鹰嘴豆和酥脆洋葱，浇辣味番茄酱，是国民最爱。"
+   ]
+  },
+  {
+   "n": [
+    "Ful medames",
+    "富尔豆泥"
+   ],
+   "wiki": "Ful medames",
+   "type": "dish",
+   "d": [
+    "Slow-cooked fava beans with oil, lemon and cumin, eaten for breakfast.",
+    "慢炖蚕豆加油、柠檬和孜然，是经典早餐。"
+   ]
+  },
+  {
+   "n": [
+    "Ta'ameya",
+    "埃及炸豆饼"
+   ],
+   "wiki": "Falafel",
+   "type": "street",
+   "d": [
+    "Egypt's bright-green falafel is made with fava beans and herbs.",
+    "用蚕豆和香草制成的翠绿色埃及炸豆饼。"
+   ]
+  },
+  {
+   "n": [
+    "Molokhia",
+    "锦葵菜汤"
+   ],
+   "wiki": "Mulukhiyah",
+   "type": "dish",
+   "d": [
+    "A green soup of finely chopped jute leaves with garlic and coriander, served with rice and meat.",
+    "切碎的黄麻叶加大蒜和芫荽煮成绿汤，配米饭和肉。"
+   ]
+  },
+  {
+   "n": [
+    "Mahshi",
+    "酿蔬菜"
+   ],
+   "wiki": "Dolma",
+   "type": "dish",
+   "d": [
+    "Vegetables or vine leaves stuffed with herbed rice.",
+    "以香草米饭填馅的蔬菜或葡萄叶。"
+   ]
+  },
+  {
+   "n": [
+    "Umm Ali",
+    "乌姆阿里布丁"
+   ],
+   "wiki": "Umm Ali",
+   "type": "sweet",
+   "d": [
+    "A warm bread or pastry pudding with milk, nuts and raisins.",
+    "用面包或酥皮、牛奶、坚果和葡萄干烤制的热布丁。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Pyramids of Giza and the Sphinx",
+    "吉萨金字塔与狮身人面像"
+   ],
+   "wiki": "Giza pyramid complex",
+   "lat": 29.976,
+   "lon": 31.133,
+   "d": [
+    "The Great Pyramid is the only ancient Wonder still largely standing.",
+    "大金字塔是古代世界奇迹中唯一大体尚存的一座。"
+   ]
+  },
+  {
+   "n": [
+    "Karnak and Luxor temples",
+    "卡纳克与卢克索神庙"
+   ],
+   "wiki": "Karnak",
+   "lat": 25.719,
+   "lon": 32.657,
+   "d": [
+    "Immense temple halls and avenues of sphinxes in ancient Thebes.",
+    "古底比斯的宏大神庙柱厅与狮身人面像大道。"
+   ]
+  },
+  {
+   "n": [
+    "Valley of the Kings",
+    "帝王谷"
+   ],
+   "wiki": "Valley of the Kings",
+   "lat": 25.74,
+   "lon": 32.601,
+   "d": [
+    "Painted royal tombs cut into the desert hills, including Tutankhamun's.",
+    "开凿于沙漠山中的彩绘王陵，包括图坦卡蒙墓。"
+   ]
+  },
+  {
+   "n": [
+    "Abu Simbel",
+    "阿布辛贝神庙"
+   ],
+   "wiki": "Abu Simbel",
+   "lat": 22.337,
+   "lon": 31.626,
+   "d": [
+    "Colossal temples of Ramesses II moved to higher ground in the 1960s to escape Lake Nasser.",
+    "拉美西斯二世的巨大神庙，20世纪60年代为避免被纳赛尔湖淹没而迁至高处。"
+   ]
+  },
+  {
+   "n": [
+    "Historic Cairo",
+    "开罗老城"
+   ],
+   "wiki": "Islamic Cairo",
+   "lat": 30.046,
+   "lon": 31.262,
+   "d": [
+    "Medieval mosques, gates, madrasas and the Khan el-Khalili market.",
+    "中世纪清真寺、城门、经学院和汗·哈利利市集。"
+   ]
+  },
+  {
+   "n": [
+    "Saint Catherine's Monastery",
+    "圣凯瑟琳修道院"
+   ],
+   "wiki": "Saint Catherine's Monastery",
+   "lat": 28.556,
+   "lon": 33.976,
+   "d": [
+    "A 6th-century monastery at the foot of Mount Sinai with a famous manuscript library.",
+    "西奈山脚下的6世纪修道院，藏有著名手稿。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Siwa Oasis",
+    "锡瓦绿洲"
+   ],
+   "wiki": "Siwa Oasis",
+   "lat": 29.203,
+   "lon": 25.519,
+   "d": [
+    "A remote Amazigh-speaking oasis with salt lakes, springs and mud-brick ruins.",
+    "偏远的阿马齐格语绿洲，有盐湖、泉水和泥砖古城遗迹。"
+   ]
+  },
+  {
+   "n": [
+    "Dendera Temple",
+    "丹德拉神庙"
+   ],
+   "wiki": "Dendera Temple complex",
+   "lat": 26.142,
+   "lon": 32.67,
+   "d": [
+    "A temple of Hathor known for vividly coloured ceilings.",
+    "供奉哈索尔女神的神庙，以色彩鲜艳的天花板闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Wadi Al-Hitan",
+    "鲸鱼谷"
+   ],
+   "wiki": "Wadi Al-Hitan",
+   "lat": 29.27,
+   "lon": 30.04,
+   "d": [
+    "Fossil whales with tiny hind legs lie in the desert of Fayoum.",
+    "法尤姆沙漠中散布着带有细小后肢的古鲸化石。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-3",
+    "Cairo: Giza, the Grand Egyptian Museum and the old city",
+    "开罗：吉萨、大埃及博物馆与老城"
+   ],
+   [
+    "4-6",
+    "Luxor: Karnak, the Valley of the Kings and the West Bank",
+    "卢克索：卡纳克、帝王谷与西岸"
+   ],
+   [
+    "7-9",
+    "Nile cruise to Aswan, with a trip to Abu Simbel",
+    "乘尼罗河游轮前往阿斯旺，并游阿布辛贝"
+   ],
+   [
+    "10-12",
+    "Red Sea reefs at Hurghada or Marsa Alam",
+    "赫尔格达或马萨阿拉姆的红海珊瑚礁"
+   ]
+  ],
+  "season": [
+   "October to April is most comfortable for the Nile Valley and deserts. The Red Sea is warm for much of the year, while Luxor and Aswan are extremely hot in summer.",
+   "10月至次年4月游览尼罗河谷和沙漠最舒适。红海全年大部温暖，卢克索和阿斯旺夏季酷热。"
+  ],
+  "transport": [
+   "Fly into Cairo, Hurghada, Sharm el-Sheikh or Luxor. Trains, buses, flights and Nile cruises link the main sights. Check advice for North Sinai and remote desert borders.",
+   "可飞抵开罗、赫尔格达、沙姆沙伊赫或卢克索。火车、巴士、航班和尼罗河游轮连接主要景点。前往北西奈和偏远沙漠边境前请查询安全提示。"
+  ],
+  "budget": [
+   30,
+   80,
+   220
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Nile crocodile",
+    "尼罗鳄"
+   ],
+   "wiki": "Nile crocodile",
+   "d": [
+    "Now found in Egypt mainly in Lake Nasser, above the Aswan High Dam.",
+    "在埃及现主要分布于阿斯旺大坝上游的纳赛尔湖。"
+   ]
+  },
+  {
+   "n": [
+    "Nubian ibex",
+    "努比亚羱羊"
+   ],
+   "wiki": "Nubian ibex",
+   "d": [
+    "A sure-footed wild goat of the mountains of Sinai and the Eastern Desert.",
+    "步履稳健的野山羊，栖息于西奈和东部沙漠山地。"
+   ]
+  },
+  {
+   "n": [
+    "Dugong",
+    "儒艮"
+   ],
+   "wiki": "Dugong",
+   "d": [
+    "A gentle seagrass-eating mammal seen in some Red Sea bays.",
+    "性情温和、以海草为食的哺乳动物，见于部分红海海湾。"
+   ]
+  },
+  {
+   "n": [
+    "Spinner dolphin",
+    "长吻飞旋海豚"
+   ],
+   "wiki": "Spinner dolphin",
+   "d": [
+    "Pods rest in reef lagoons near Marsa Alam, where boats and swimmers should keep their distance.",
+    "群体在马萨阿拉姆附近的礁湖休息，船只和泳客应保持距离。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Ras Muhammad National Park",
+    "穆罕默德角国家公园"
+   ],
+   "wiki": "Ras Muhammad National Park",
+   "lat": 27.73,
+   "lon": 34.25,
+   "d": [
+    "Coral walls, mangroves and rich marine life at the tip of Sinai.",
+    "西奈半岛南端的珊瑚峭壁、红树林与丰富海洋生物。"
+   ]
+  },
+  {
+   "n": [
+    "White Desert National Park",
+    "白沙漠国家公园"
+   ],
+   "wiki": "White Desert (Egypt)",
+   "lat": 27.3,
+   "lon": 28.2,
+   "d": [
+    "Wind has carved chalk into mushroom-like shapes near Farafra.",
+    "法拉弗拉附近，风将白垩雕成蘑菇般的形状。"
+   ]
+  },
+  {
+   "n": [
+    "Wadi El Gemal National Park",
+    "瓦迪杰马勒国家公园"
+   ],
+   "wiki": "Wadi El Gamal National Park",
+   "lat": 24.67,
+   "lon": 35.0,
+   "d": [
+    "Desert valley and Red Sea coast with gazelles, seagrass and turtles.",
+    "沙漠河谷与红海海岸，有瞪羚、海草床和海龟。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "The green Nile Valley and Delta are bordered by desert. Oases, coastal lagoons, Sinai's mountains and Red Sea reefs add further habitats.",
+   "绿色的尼罗河谷与三角洲为沙漠环绕，绿洲、沿海潟湖、西奈山地和红海珊瑚礁更添多样生境。"
+  ],
+  "challenges": [
+   "Water stress, sea-level rise and salt in the Delta, air pollution, plastic waste, reef damage and city growth on farmland are pressing concerns.",
+   "水资源紧张、三角洲的海平面上升与盐碱化、空气污染、塑料垃圾、珊瑚礁受损以及城市侵占农田，是紧迫问题。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Hatshepsut",
+    "哈特谢普苏特"
+   ],
+   "wiki": "Hatshepsut",
+   "cat": "leader",
+   "life": "d. c. 1458 BCE",
+   "d": [
+    "Woman pharaoh known for trade, prosperity and her temple at Deir el-Bahari.",
+    "女法老，以贸易繁荣和德尔巴赫里神庙闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Ramesses II",
+    "拉美西斯二世"
+   ],
+   "wiki": "Ramesses II",
+   "cat": "leader",
+   "life": "d. 1213 BCE",
+   "d": [
+    "Long-reigning king who built widely and concluded a famous peace with the Hittites.",
+    "在位长久的国王，大兴土木，并与赫梯缔结著名和约。"
+   ]
+  },
+  {
+   "n": [
+    "Cleopatra",
+    "克利奥帕特拉七世"
+   ],
+   "wiki": "Cleopatra",
+   "cat": "leader",
+   "life": "69-30 BCE",
+   "d": [
+    "Last active ruler of Ptolemaic Egypt and a skilled political strategist.",
+    "托勒密埃及最后一位实际统治者，善于政治谋略。"
+   ]
+  },
+  {
+   "n": [
+    "Gamal Abdel Nasser",
+    "贾迈勒·阿卜杜勒·纳赛尔"
+   ],
+   "wiki": "Gamal Abdel Nasser",
+   "cat": "leader",
+   "life": "1918-1970",
+   "d": [
+    "President who nationalised the Suez Canal and championed Arab nationalism.",
+    "将苏伊士运河国有化、倡导阿拉伯民族主义的总统。"
+   ]
+  },
+  {
+   "n": [
+    "Umm Kulthum",
+    "乌姆·库勒苏姆"
+   ],
+   "wiki": "Umm Kulthum",
+   "cat": "arts",
+   "life": "c. 1904-1975",
+   "d": [
+    "Singer known as the \"Star of the East\".",
+    "被誉为“东方之星”的歌唱家。"
+   ]
+  },
+  {
+   "n": [
+    "Naguib Mahfouz",
+    "纳吉布·马哈福兹"
+   ],
+   "wiki": "Naguib Mahfouz",
+   "cat": "arts",
+   "life": "1911-2006",
+   "d": [
+    "Novelist of the Cairo Trilogy and winner of the 1988 Nobel Prize in Literature.",
+    "“开罗三部曲”作者，1988年诺贝尔文学奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Ahmed Zewail",
+    "艾哈迈德·泽维尔"
+   ],
+   "wiki": "Ahmed Zewail",
+   "cat": "science",
+   "life": "1946-2016",
+   "d": [
+    "Chemist who won the 1999 Nobel Prize for studying reactions at femtosecond speed.",
+    "化学家，因飞秒尺度化学反应研究获1999年诺贝尔奖。"
+   ]
+  },
+  {
+   "n": [
+    "Mohamed Salah",
+    "穆罕默德·萨拉赫"
+   ],
+   "wiki": "Mohamed Salah",
+   "cat": "sport",
+   "life": "b. 1992",
+   "d": [
+    "Forward who became one of Liverpool's greatest goalscorers.",
+    "前锋，利物浦队史最伟大的射手之一。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "沙漠气候；夏季炎热干燥，冬季温和",
+  "terrain": "广阔的沙漠高原，被尼罗河谷和三角洲隔断",
+  "highest": "凯瑟琳山 2,629米",
+  "lowest": "盖塔拉洼地 -133米",
+  "resources": "石油、天然气、铁矿石、磷酸盐、锰、石灰石、石膏、滑石、石棉、铅、稀土元素、锌",
+  "hazards": "周期性干旱；地震频繁；山洪暴发；滑坡；春季有名为喀新风的炎热强风；尘暴；沙暴",
+  "ethnic": "埃及人99.7%，其他0.3%（2006年估计）",
+  "languages": "阿拉伯语（官方语言）；受教育阶层普遍通晓英语和法语",
+  "religions": "穆斯林（以逊尼派为主）90%，基督徒（多数为科普特正教会，其他包括亚美尼亚使徒教会、天主教、马龙派、东正教和圣公会）10%",
+  "govType": "总统制共和国",
+  "independence": "1922年2月28日（结束英国保护国地位；1952年7月23日开始的军人领导的革命促成1953年6月18日宣布成立共和国，1956年6月18日英军全部撤离）",
+  "holiday": "革命日，7月23日（1952年）",
+  "symbols": "金雕、白睡莲",
+  "colors": "红、白、黑",
+  "industries": "纺织、食品加工、旅游、化工、制药、油气、建筑、水泥、金属、轻工制造",
+  "agri": "甘蔗、甜菜、小麦、玉米、马铃薯、番茄、水稻、牛奶、洋葱、橙子（2023年）",
+  "expGoods": "成品油、天然气、化肥、服装、原油（2023年）",
+  "impGoods": "成品油、小麦、塑料、天然气、包装药品（2023年）",
+  "expPartners": "沙特阿拉伯10%，土耳其9%，意大利6%，美国5%，阿联酋5%（2023年）",
+  "impPartners": "中国16%，沙特阿拉伯6%，俄罗斯6%，美国6%，德国5%（2023年）",
+  "envIssues": "人口快速增长给自然资源带来压力；阿斯旺大坝下游土壤盐碱化加剧；荒漠化；沿海生态系统石油污染；农药、未处理污水和工业废水造成水污染；尼罗河以外天然淡水资源有限",
+  "overview": "非洲第二大经济体；“2030愿景”旨在实现市场和能源基础设施多元化；财政、外部和经常账户改善；私营部门表现不佳；劳动参与率低；信贷渠道扩大"
+ },
+ "unescoZh": {
+  "90": "阿布米那基督教遗址",
+  "87": "底比斯古城及其墓地",
+  "89": "开罗古城",
+  "86": "孟菲斯及其墓地——从吉萨到代赫舒尔的金字塔区",
+  "88": "从阿布辛贝到菲莱的努比亚遗址",
+  "954": "圣凯瑟琳地区",
+  "1186": "鲸鱼谷"
+ },
+ "video": {
+  "id": "gEnArSYLk1U",
+  "title": "Egypt: More than the Pyramids - YouTube"
+ },
+ "intro": [
+  "Egypt has grown along the Nile for more than five thousand years, giving the world pyramids, hieroglyphs and vast temples. It is also a lively modern Arab country of great cities, Coptic and Islamic heritage, popular cinema and warm street life. Beyond the river lie deserts, oases and the coral reefs of the Red Sea.",
+  "五千多年来，埃及沿尼罗河生息繁荣，为世界留下金字塔、象形文字和宏伟神庙。它也是充满活力的现代阿拉伯国家，拥有大都市、科普特与伊斯兰遗产、深受欢迎的电影和热闹的街头生活。河谷之外，是沙漠、绿洲和红海珊瑚礁。"
+ ],
+ "ingredients": [
+  "Fava beans, lentils, rice, wheat bread, onions, garlic, tomatoes, molokhia, okra, tahini, cumin, coriander, fish, pigeon and beef.",
+  "蚕豆、扁豆、大米、小麦面饼、洋葱、大蒜、番茄、锦葵菜、秋葵、芝麻酱、孜然、芫荽、鱼、鸽子和牛肉。"
+ ],
+ "cuisines": [
+  "Alexandria is known for seafood and spicy liver, the Delta for rice, duck and rich dairy, Upper Egypt for sun-leavened bread and okra stews, and Siwa and Sinai for dates, olive oil and lamb cooked underground.",
+  "亚历山大以海鲜和辣炒肝闻名，三角洲多米饭、鸭肉和奶制品，上埃及有太阳发酵面包和秋葵炖菜，锡瓦与西奈则有椰枣、橄榄油和地坑烤羊肉。"
+ ]
+}

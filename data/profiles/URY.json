@@ -1,0 +1,631 @@
+{
+ "iso3": "URY",
+ "video": {
+  "id": "4_olx9Uqkdc",
+  "title": "Wonders of URUGUAY"
+ },
+ "history": [
+  [
+   "before 1600",
+   "Charrúa and Guarani",
+   "查鲁亚人与瓜拉尼人",
+   "Charrúa and other mobile peoples hunted on the plains, and Guarani groups lived along the rivers.",
+   "查鲁亚人等游猎民族在平原狩猎，瓜拉尼人则沿河而居。"
+  ],
+  [
+   "1680",
+   "Colonia founded",
+   "科洛尼亚建城",
+   "The Portuguese built Colonia del Sacramento opposite Buenos Aires, starting a century of rivalry with Spain.",
+   "葡萄牙人在布宜诺斯艾利斯对岸建立科洛尼亚-德尔萨克拉门托，开启与西班牙长达百年的争夺。"
+  ],
+  [
+   "1724-1730",
+   "Montevideo founded",
+   "蒙得维的亚建城",
+   "Spain built Montevideo as a fortified port to check Portuguese expansion.",
+   "西班牙建立蒙得维的亚要塞港，以遏制葡萄牙扩张。"
+  ],
+  [
+   "1811",
+   "Artigas leads revolt",
+   "阿蒂加斯起义",
+   "José Gervasio Artigas led the fight against Spain and argued for a federal league of provinces and land for the poor.",
+   "何塞·赫瓦西奥·阿蒂加斯领导抗击西班牙，主张建立各省联邦并将土地分给穷人。"
+  ],
+  [
+   "1825-1828",
+   "Independence",
+   "独立",
+   "The Thirty-Three Orientals rose against Brazilian rule, and independence was declared on 25 August 1825. A treaty in 1828 confirmed the new state.",
+   "“三十三东岸人”起义反抗巴西统治，1825年8月25日宣布独立，1828年条约确认新国家成立。"
+  ],
+  [
+   "1903-1915",
+   "Batlle reforms",
+   "巴特列改革",
+   "President José Batlle y Ordóñez brought in the eight-hour day, divorce rights and state-run services.",
+   "总统何塞·巴特列-奥多涅斯推行八小时工作制、离婚权利和国营公共服务。"
+  ],
+  [
+   "1930",
+   "First World Cup",
+   "首届世界杯",
+   "Uruguay hosted and won the first football World Cup, and won again in Brazil in 1950.",
+   "乌拉圭主办并赢得首届足球世界杯，1950年又在巴西夺冠。"
+  ],
+  [
+   "1973-1985",
+   "Civil-military dictatorship",
+   "军民独裁",
+   "After conflict with the Tupamaros guerrillas, the armed forces took control. Thousands were jailed and many went into exile.",
+   "在与图帕马罗斯游击队冲突之后，军方掌控政权。数千人被监禁，许多人流亡。"
+  ],
+  [
+   "2005",
+   "Left coalition takes office",
+   "左翼联盟执政",
+   "The Broad Front won power for the first time, ending more than 150 years of rule by two traditional parties.",
+   "广泛阵线首次执政，结束两大传统政党150多年的轮流执政。"
+  ],
+  [
+   "2013",
+   "Social laws",
+   "社会立法",
+   "Same-sex marriage was legalised, and Uruguay became the first country to fully regulate a legal cannabis market.",
+   "同性婚姻合法化，乌拉圭成为首个全面规范合法大麻市场的国家。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Montevideo Carnival",
+   "蒙得维的亚狂欢节",
+   2,
+   "Often called the longest carnival in the world, with about 40 days of murga and candombe from January to March.",
+   "常被称为世界最长的狂欢节，1月至3月约40天的穆尔加和坎东贝演出。",
+   "Uruguayan Carnival"
+  ],
+  [
+   "Las Llamadas",
+   "拉斯亚马达斯鼓乐游行",
+   2,
+   "Candombe groups parade with drums through Barrio Sur and Palermo.",
+   "坎东贝鼓队穿行于南区和巴勒莫街区。",
+   "Candombe"
+  ],
+  [
+   "Patria Gaucha",
+   "高乔故乡节",
+   3,
+   "A gaucho festival with horse skills and camps in Tacuarembó.",
+   "在塔夸伦博举行的高乔节，有马术表演和营地生活。",
+   "Tacuarembó"
+  ],
+  [
+   "Night of Nostalgia",
+   "怀旧之夜",
+   8,
+   "On 24 August, the eve of Independence Day, the country dances to old hits.",
+   "8月24日独立日前夜，全国伴着老歌起舞。",
+   "Night of Nostalgia"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Chivito",
+    "奇维托牛排三明治"
+   ],
+   "wiki": "Chivito (sandwich)",
+   "type": "street",
+   "d": [
+    "A loaded sandwich of thin steak, ham, cheese, egg and salad, the national dish.",
+    "夹薄牛排、火腿、奶酪、鸡蛋和蔬菜的丰盛三明治，是国菜。"
+   ]
+  },
+  {
+   "n": [
+    "Asado",
+    "炭火烤肉"
+   ],
+   "wiki": "Asado",
+   "type": "dish",
+   "d": [
+    "Beef cooked over wood embers on a sloping grill.",
+    "用木炭余烬在斜架上烤制的牛肉。"
+   ]
+  },
+  {
+   "n": [
+    "Torta frita",
+    "炸面饼"
+   ],
+   "wiki": "Torta frita",
+   "type": "street",
+   "d": [
+    "Fried dough rounds traditionally eaten on rainy days.",
+    "油炸圆面饼，传统上在下雨天食用。"
+   ]
+  },
+  {
+   "n": [
+    "Fainá",
+    "鹰嘴豆烤饼"
+   ],
+   "wiki": "Farinata",
+   "type": "street",
+   "d": [
+    "A chickpea-flour flatbread of Genoese origin, eaten with pizza.",
+    "源自热那亚的鹰嘴豆粉薄饼，常搭配比萨。"
+   ]
+  },
+  {
+   "n": [
+    "Chajá",
+    "查哈蛋糕"
+   ],
+   "wiki": "Chajá",
+   "type": "sweet",
+   "d": [
+    "A cake of sponge, meringue, cream and peaches created in Paysandú.",
+    "诞生于派桑杜的蛋糕，由海绵蛋糕、蛋白霜、奶油和桃子制成。"
+   ]
+  },
+  {
+   "n": [
+    "Medio y medio",
+    "半对半酒"
+   ],
+   "wiki": "Medio y medio",
+   "type": "drink",
+   "d": [
+    "A mix of sparkling and white wine from the port market of Montevideo.",
+    "源自蒙得维的亚港口市场，以起泡酒与白葡萄酒混合而成。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Colonia del Sacramento",
+    "科洛尼亚-德尔萨克拉门托"
+   ],
+   "wiki": "Colonia del Sacramento",
+   "lat": -34.471,
+   "lon": -57.852,
+   "d": [
+    "Cobbled lanes, a lighthouse and city gate in a former smugglers' port.",
+    "昔日走私港，有卵石小巷、灯塔和城门。"
+   ]
+  },
+  {
+   "n": [
+    "Ciudad Vieja, Montevideo",
+    "蒙得维的亚老城"
+   ],
+   "wiki": "Ciudad Vieja, Montevideo",
+   "lat": -34.907,
+   "lon": -56.206,
+   "d": [
+    "The old town, with the Solís Theatre, Independence Square and the port market.",
+    "老城区有索利斯剧院、独立广场和港口市场。"
+   ]
+  },
+  {
+   "n": [
+    "Punta del Este",
+    "埃斯特角"
+   ],
+   "wiki": "Punta del Este",
+   "lat": -34.96,
+   "lon": -54.94,
+   "d": [
+    "A beach resort known for the giant sculpted hand rising from the sand.",
+    "海滨度假胜地，以从沙中伸出的巨手雕塑闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Estadio Centenario",
+    "百年纪念体育场"
+   ],
+   "wiki": "Estadio Centenario",
+   "lat": -34.894,
+   "lon": -56.153,
+   "d": [
+    "The stadium built for the first World Cup, with a football museum.",
+    "为首届世界杯而建的球场，内设足球博物馆。"
+   ]
+  },
+  {
+   "n": [
+    "Fray Bentos",
+    "弗赖本托斯"
+   ],
+   "wiki": "Fray Bentos",
+   "lat": -33.117,
+   "lon": -58.332,
+   "d": [
+    "A preserved meat-processing works that exported tinned food worldwide.",
+    "保存完好的肉类加工厂，曾向全球出口罐头。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Cabo Polonio",
+    "波洛尼奥角"
+   ],
+   "wiki": "Cabo Polonio",
+   "lat": -34.4,
+   "lon": -53.78,
+   "d": [
+    "A car-free seaside hamlet beyond dunes, with a lighthouse and sea lions.",
+    "沙丘之后的无车海滨村落，有灯塔和海狮。"
+   ]
+  },
+  {
+   "n": [
+    "Church of Atlántida",
+    "阿特兰蒂达教堂"
+   ],
+   "wiki": "Church of Christ the Worker",
+   "lat": -34.747,
+   "lon": -55.763,
+   "d": [
+    "Eladio Dieste's undulating brick church of 1960.",
+    "埃拉迪奥·迭斯特1960年建成的波浪形砖砌教堂。"
+   ]
+  },
+  {
+   "n": [
+    "Quebrada de los Cuervos",
+    "乌鸦峡谷"
+   ],
+   "wiki": "Quebrada de los Cuervos",
+   "lat": -32.93,
+   "lon": -54.46,
+   "d": [
+    "A green gorge with streams and vultures near Treinta y Tres.",
+    "三十三人城附近的绿色峡谷，溪流潺潺，秃鹫盘旋。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Santa Teresa National Park",
+    "圣特雷莎国家公园"
+   ],
+   "wiki": "Santa Teresa National Park (Uruguay)",
+   "lat": -33.98,
+   "lon": -53.54,
+   "d": [
+    "Forest, beaches and an 18th-century stone fortress.",
+    "森林、海滩和18世纪石砌要塞。"
+   ]
+  },
+  {
+   "n": [
+    "Cabo Polonio National Park",
+    "波洛尼奥角国家公园"
+   ],
+   "wiki": "Cabo Polonio",
+   "lat": -34.38,
+   "lon": -53.8,
+   "d": [
+    "Moving dunes, Atlantic forest patches and marine life.",
+    "流动沙丘、大西洋森林和丰富的海洋生物。"
+   ]
+  },
+  {
+   "n": [
+    "Esteros de Farrapos",
+    "法拉波斯湿地国家公园"
+   ],
+   "wiki": "Esteros de Farrapos e Islas del Río Uruguay National Park",
+   "lat": -32.9,
+   "lon": -58.1,
+   "d": [
+    "River islands and marshes on the Uruguay River.",
+    "乌拉圭河上的河岛与沼泽。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Capybara",
+    "水豚"
+   ],
+   "wiki": "Capybara",
+   "d": [
+    "The world's largest rodent, called carpincho here.",
+    "世界最大的啮齿动物，当地称“卡尔平乔”。"
+   ]
+  },
+  {
+   "n": [
+    "Rufous hornero",
+    "棕灶鸟"
+   ],
+   "wiki": "Rufous hornero",
+   "d": [
+    "A small brown bird that builds oven-shaped mud nests.",
+    "棕色小鸟，用泥筑成灶形巢。"
+   ]
+  },
+  {
+   "n": [
+    "South American sea lion",
+    "南美海狮"
+   ],
+   "wiki": "South American sea lion",
+   "d": [
+    "Forms large colonies on Isla de Lobos and at Cabo Polonio.",
+    "在狼岛和波洛尼奥角形成大型群落。"
+   ]
+  },
+  {
+   "n": [
+    "Greater rhea",
+    "美洲鸵"
+   ],
+   "wiki": "Greater rhea",
+   "d": [
+    "A tall flightless bird of the grasslands.",
+    "草原上的高大不飞鸟。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "José Gervasio Artigas",
+    "何塞·赫瓦西奥·阿蒂加斯"
+   ],
+   "wiki": "José Gervasio Artigas",
+   "cat": "leader",
+   "life": "1764-1850",
+   "d": [
+    "National hero and champion of federalism.",
+    "民族英雄，联邦主义倡导者。"
+   ]
+  },
+  {
+   "n": [
+    "José Batlle y Ordóñez",
+    "何塞·巴特列-奥多涅斯"
+   ],
+   "wiki": "José Batlle y Ordóñez",
+   "cat": "leader",
+   "life": "1856-1929",
+   "d": [
+    "Reforming president who shaped the welfare state.",
+    "奠定福利国家基础的改革派总统。"
+   ]
+  },
+  {
+   "n": [
+    "José Mujica",
+    "何塞·穆希卡"
+   ],
+   "wiki": "José Mujica",
+   "cat": "leader",
+   "life": "1935-2025",
+   "d": [
+    "Former guerrilla who became president (2010-2015), known for his simple way of life.",
+    "曾为游击队员，后任总统（2010-2015年），以生活简朴闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Paulina Luisi",
+    "保利娜·路易西"
+   ],
+   "wiki": "Paulina Luisi",
+   "cat": "science",
+   "life": "1875-1950",
+   "d": [
+    "The country's first woman doctor and a leader of the campaign for women's votes.",
+    "该国首位女医生，妇女选举权运动领袖。"
+   ]
+  },
+  {
+   "n": [
+    "Joaquín Torres García",
+    "华金·托雷斯·加西亚"
+   ],
+   "wiki": "Joaquín Torres-García",
+   "cat": "arts",
+   "life": "1874-1949",
+   "d": [
+    "Artist known for the upside-down map of South America.",
+    "艺术家，以倒置的南美洲地图闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Mario Benedetti",
+    "马里奥·贝内德蒂"
+   ],
+   "wiki": "Mario Benedetti",
+   "cat": "arts",
+   "life": "1920-2009",
+   "d": [
+    "Poet and novelist of The Truce.",
+    "诗人、小说家，著有《休战》。"
+   ]
+  },
+  {
+   "n": [
+    "Eduardo Galeano",
+    "爱德华多·加莱亚诺"
+   ],
+   "wiki": "Eduardo Galeano",
+   "cat": "thought",
+   "life": "1940-2015",
+   "d": [
+    "Journalist and author of Open Veins of Latin America.",
+    "记者、作家，著有《拉丁美洲被切开的血管》。"
+   ]
+  },
+  {
+   "n": [
+    "Luis Suárez",
+    "路易斯·苏亚雷斯"
+   ],
+   "wiki": "Luis Suárez",
+   "cat": "sport",
+   "life": "b. 1987",
+   "d": [
+    "Striker and the national team's record goalscorer.",
+    "前锋，国家队历史最佳射手。"
+   ]
+  }
+ ],
+ "intro": [
+  "Uruguay is a small, mostly flat country between Brazil and Argentina, with rolling pastures and long Atlantic beaches. Around half its people live in and near Montevideo. Known for stable democracy, early social reforms and a strong separation of church and state, it shares tango, mate and barbecue with its neighbours, and won the first football World Cup in 1930.",
+  "乌拉圭是位于巴西和阿根廷之间的小国，地势平缓，有起伏的牧场和漫长的大西洋海滩。约一半人口居住在蒙得维的亚及周边。该国以稳定的民主、较早的社会改革和严格的政教分离著称，与邻国共享探戈、马黛茶和烤肉文化，并于1930年赢得首届足球世界杯。"
+ ],
+ "politics": {
+  "system": [
+   "A presidential republic whose president is elected for five years and cannot serve two terms in a row. The General Assembly has a Senate and a Chamber of Representatives. Voting is compulsory, and citizens often decide issues by referendum.",
+   "总统制共和国，总统任期五年，不得连任。国会由参议院和众议院组成。投票为义务，公民常以公投决定重大事项。"
+  ],
+  "relations": [
+   "A founding member of Mercosur, whose secretariat is in Montevideo, and a member of the UN and OAS. It has long contributed troops to UN peacekeeping, and China, Brazil and Argentina are key trade partners.",
+   "南方共同市场创始成员，其秘书处设在蒙得维的亚；也是联合国和美洲国家组织成员。长期向联合国维和行动派兵，中国、巴西和阿根廷是其重要贸易伙伴。"
+  ],
+  "challenges": [
+   "Debate focuses on crime linked to drug trafficking, child poverty, the cost of living, pensions for an ageing population and secure water supplies after the 2023 drought.",
+   "讨论集中在与贩毒有关的犯罪、儿童贫困、生活成本、人口老龄化下的养老金，以及2023年干旱后的供水安全。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "One kiss on the right cheek is a normal greeting for men and women alike. People carry a thermos and mate cup almost everywhere. The society is secular, and Christmas is officially called Family Day.",
+   "男女之间通常以右脸颊一吻问候。人们几乎随处带着保温壶和马黛茶杯。社会世俗化，圣诞节官方称为“家庭日”。"
+  ],
+  "education": [
+   "Public education has been free, secular and compulsory since the 1870s, and state university is free too. In 2007-2009 Uruguay gave a laptop to every primary-school pupil in state schools.",
+   "自19世纪70年代起，公立教育免费、世俗且义务，公立大学也免费。2007至2009年，乌拉圭为每名公立小学生发放笔记本电脑。"
+  ],
+  "health": [
+   "An integrated national system joins public hospitals with non-profit mutual providers. Coverage is nearly universal, and strict tobacco laws are widely praised.",
+   "综合性国家体系将公立医院与非营利互助机构结合起来，几乎实现全民覆盖，严格的控烟法律广受好评。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Gaucho clothing, with baggy bombachas, boots, beret, neckerchief and poncho, is still used on ranches and at rodeos.",
+   "高乔服饰包括宽松灯笼裤、靴子、贝雷帽、领巾和斗篷，在牧场和牛仔竞技会上仍可见到。"
+  ],
+  "architecture": [
+   "Colonia keeps Portuguese and Spanish streets. Montevideo is rich in Art Deco, and engineer Eladio Dieste created thin, wave-like brick vaults.",
+   "科洛尼亚保留葡萄牙和西班牙式街道。蒙得维的亚有丰富的装饰艺术风格建筑，工程师埃拉迪奥·迭斯特则创造了轻薄如波浪的砖拱。"
+  ],
+  "music": [
+   "Candombe drumming, born among Afro-Uruguayans, fills the streets on many weekends. Tango is shared with Argentina: La cumparsita was written in Montevideo. Murga is satirical carnival theatre in song.",
+   "源自非裔乌拉圭人的坎东贝鼓乐在许多周末响彻街头。探戈与阿根廷共享，《假面舞会》即创作于蒙得维的亚。穆尔加是以歌唱形式讽刺时事的狂欢节戏剧。"
+  ],
+  "arts": [
+   "Joaquín Torres García founded constructive universalism in art. Writers include Mario Benedetti, Eduardo Galeano and Juan Carlos Onetti. Leather, wool and amethyst work are typical crafts.",
+   "华金·托雷斯·加西亚开创“建构普遍主义”艺术。作家有马里奥·贝内德蒂、爱德华多·加莱亚诺和胡安·卡洛斯·奥内蒂。皮革、羊毛和紫水晶制品是典型手工艺。"
+  ],
+  "lifestyle": [
+   "Life is relaxed: walks on Montevideo's long waterfront, Sunday asado, football and summer weeks at the beach.",
+   "生活悠闲：在蒙得维的亚漫长的滨海大道散步，周日烤肉，看足球，夏天到海滩度假。"
+  ]
+ },
+ "ingredients": [
+  "Beef, lamb, milk, cheese, wheat, rice, potatoes, squash, dulce de leche, honey, Tannat wine grapes and yerba mate.",
+  "牛肉、羊肉、牛奶、奶酪、小麦、大米、土豆、南瓜、牛奶焦糖酱、蜂蜜、丹娜葡萄和马黛茶叶。"
+ ],
+ "cuisines": [
+  "Beef dominates everywhere. Italian migrants brought pasta, pizza and gnocchi, eaten on the 29th of each month; the coast adds fish and seaweed fritters, and the interior rural stews.",
+  "各地皆以牛肉为主。意大利移民带来意面、比萨和每月29日食用的土豆丸子；沿海有鱼类和海藻炸饼，内陆则有乡村炖菜。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Uruguay lies in the Río de la Plata grasslands. It also has river forests, palm groves, coastal lagoons and the eastern wetlands, a UNESCO biosphere reserve.",
+   "乌拉圭地处拉普拉塔草原，另有河岸林、棕榈林、沿海潟湖和被列为联合国教科文组织生物圈保护区的东部湿地。"
+  ],
+  "challenges": [
+   "Nutrient runoff causes algae in rivers and on beaches, while tree plantations and soy replace native grassland. Most electricity comes from renewable sources.",
+   "养分径流导致河流和海滩藻类滋生，人工林和大豆取代天然草原。该国大部分电力来自可再生能源。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "December to March is warm beach season, busiest in January. Spring and autumn are mild and quieter; winter is cool and damp.",
+   "12月至次年3月为温暖的海滩季，1月最为热闹。春秋温和安静，冬季凉爽潮湿。"
+  ],
+  "transport": [
+   "Fly to Montevideo-Carrasco or take a ferry from Buenos Aires to Colonia or Montevideo. Buses are comfortable and reach most towns; hire cars suit the coast.",
+   "可飞往蒙得维的亚卡拉斯科机场，或从布宜诺斯艾利斯乘渡轮至科洛尼亚或蒙得维的亚。巴士舒适，覆盖多数城镇，沿海适合租车。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Montevideo: old town, waterfront and candombe",
+    "蒙得维的亚：老城、滨海大道与坎东贝"
+   ],
+   [
+    "4",
+    "Colonia del Sacramento",
+    "科洛尼亚-德尔萨克拉门托"
+   ],
+   [
+    "5-6",
+    "Punta del Este and José Ignacio",
+    "埃斯特角与何塞伊格纳西奥"
+   ],
+   [
+    "7-8",
+    "Cabo Polonio and Punta del Diablo",
+    "波洛尼奥角与迪亚布洛角"
+   ],
+   [
+    "9-10",
+    "A ranch stay in the interior",
+    "内陆牧场体验"
+   ]
+  ],
+  "budget": [
+   60,
+   140,
+   300
+  ]
+ },
+ "zh": {
+  "climate": "暖温带气候；几乎没有冰冻气温",
+  "terrain": "大部分为起伏平原和低矮丘陵；沿海低地肥沃",
+  "highest": "卡特德拉尔山 514米",
+  "lowest": "大西洋 0米",
+  "resources": "耕地、水电、少量矿产、鱼类",
+  "hazards": "季节性大风（潘佩罗风是从阿根廷潘帕斯向北吹来的寒冷且偶尔猛烈的风）、干旱、洪水；由于没有山脉作为天气屏障，各地特别容易受锋面引起的天气骤变影响",
+  "ethnic": "白人87.7%，黑人4.6%，原住民2.4%，其他0.3%，无或未说明5%（2011年估计）",
+  "languages": "西班牙语（官方，拉普拉塔方言使用最广）",
+  "religions": "罗马天主教36.5%，新教5%（福音派（未具体说明）4.6%，复临派0.2%，新教（未具体说明）0.3%），非裔美洲宗教/乌班达教2.8%，耶和华见证人0.6%，耶稣基督教会0.2%，其他1%，信徒（不属于任何教会）1.8%，不可知论0.3%，无神论1.3%，无宗教47.3%，未说明3.4%；另一组数据：罗马天主教42%，新教15%，其他6%，不可知论3%，无神论10%，未说明24%（2023年估计）",
+  "govType": "总统制共和国",
+  "independence": "1825年8月25日（脱离巴西）",
+  "holiday": "独立日，8月25日（1825年）",
+  "symbols": "五月太阳（带人脸的太阳标志）",
+  "colors": "蓝、白、黄",
+  "industries": "食品加工、电气机械、运输设备、石油产品、纺织、化工、饮料",
+  "agri": "牛奶、水稻、小麦、大麦、大豆、牛肉、油菜籽、甘蔗、玉米、牛杂（2023年）",
+  "expGoods": "木浆、牛肉、牛奶、大米、木材（2023年）",
+  "impGoods": "原油、成品油、汽车、卡车、化肥（2023年）",
+  "expPartners": "中国21%，巴西17%，美国8%，阿根廷5%，荷兰5%（2023年）",
+  "impPartners": "巴西22%，中国18%，阿根廷11%，美国9%，尼日利亚4%（2023年）",
+  "envIssues": "肉类加工和制革业造成的水污染；重金属污染；固体和危险废物处理不足；森林砍伐",
+  "overview": "高收入、出口导向的南美经济体；拥有南美洲比例最大的中产阶级；社会经济不平等程度低；凶杀率上升；与中国和欧盟关系发展；受2019年阿根廷衰退冲击；重要的牛奶、牛肉、大米和羊毛出口国"
+ },
+ "unescoZh": {
+  "747": "萨克拉门托移民镇的历史区",
+  "1464": "弗赖本托斯文化工业景区",
+  "1612": "工程师埃拉迪奥·迭斯特的作品：阿特兰蒂达教堂"
+ }
+}

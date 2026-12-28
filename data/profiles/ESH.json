@@ -1,0 +1,557 @@
+{
+ "iso3": "ESH",
+ "intro": [
+  "Western Sahara is a thinly populated desert territory on Africa's Atlantic coast, between Morocco, Algeria and Mauritania. It is on the UN list of Non-Self-Governing Territories. Morocco controls most of it, while the Polisario Front, which seeks independence, holds areas in the east. Its Sahrawi people share the Hassaniya Arabic language, nomadic roots and a rich tradition of poetry.",
+  "西撒哈拉是非洲大西洋沿岸人口稀少的沙漠地区，位于摩洛哥、阿尔及利亚和毛里塔尼亚之间，被联合国列入非自治领土名单。摩洛哥控制大部分地区，寻求独立的波利萨里奥阵线则控制东部部分地区。撒哈拉威人共享哈桑尼亚阿拉伯语、游牧传统和丰富的诗歌文化。"
+ ],
+ "history": [
+  [
+   "Prehistory",
+   "Rock art of a greener Sahara",
+   "绿色撒哈拉的岩画",
+   "Engravings and paintings in the interior show giraffes, elephants and cattle from wetter times.",
+   "内陆的岩刻与岩画描绘了长颈鹿、大象和牛群，反映了当时较湿润的气候。"
+  ],
+  [
+   "11th century",
+   "Sanhaja and the Almoravids",
+   "桑哈贾人与穆拉比特王朝",
+   "Sanhaja Berber nomads of the western Sahara formed the core of the Almoravid movement, which built an empire reaching Spain.",
+   "撒哈拉西部的桑哈贾柏柏尔游牧民是穆拉比特运动的核心，该运动建立了延伸至西班牙的帝国。"
+  ],
+  [
+   "13th–17th century",
+   "Arrival of the Beni Hassan",
+   "贝尼哈桑部落到来",
+   "Arab Beni Hassan groups moved in and mixed with Berber tribes, and Hassaniya Arabic spread.",
+   "阿拉伯贝尼哈桑部落迁入并与柏柏尔部落融合，哈桑尼亚阿拉伯语随之传播。"
+  ],
+  [
+   "1884",
+   "Spanish protectorate",
+   "西班牙保护地",
+   "Spain claimed the coast around Villa Cisneros, today's Dakhla, and later extended its rule inland.",
+   "西班牙宣布对西斯内罗斯镇（今达赫拉）一带海岸拥有权利，后来将统治扩展到内陆。"
+  ],
+  [
+   "1898",
+   "Smara",
+   "斯马拉",
+   "The religious leader Ma al-Aynayn began building Smara as a town and centre of learning.",
+   "宗教领袖马·艾南开始兴建斯马拉，使其成为城镇和学术中心。"
+  ],
+  [
+   "1973",
+   "Polisario Front founded",
+   "波利萨里奥阵线成立",
+   "Sahrawi activists formed the Polisario Front to end Spanish rule.",
+   "撒哈拉威活动人士成立波利萨里奥阵线，以结束西班牙统治。"
+  ],
+  [
+   "1975–76",
+   "Court opinion, Green March and Spanish exit",
+   "国际法院意见、绿色行军与西班牙撤离",
+   "The International Court of Justice found some historic ties with Morocco and Mauritania but none of territorial sovereignty that would set aside self-determination. Morocco organised the Green March, Spain withdrew, and Polisario proclaimed the Sahrawi Arab Democratic Republic (SADR) in February 1976.",
+   "国际法院认为该地与摩洛哥和毛里塔尼亚存在某些历史联系，但不构成足以影响自决原则的领土主权关系。摩洛哥组织“绿色行军”，西班牙撤出，波利萨里奥阵线于1976年2月宣布成立阿拉伯撒哈拉民主共和国。"
+  ],
+  [
+   "1979",
+   "Mauritania withdraws",
+   "毛里塔尼亚退出",
+   "Mauritania gave up its claim to the south, which Morocco then took over. Fighting with Polisario continued and Morocco built a long sand wall, the berm.",
+   "毛里塔尼亚放弃对南部的主张，摩洛哥随后接管。与波利萨里奥阵线的战事持续，摩洛哥修建了漫长的沙墙。"
+  ],
+  [
+   "1991",
+   "Ceasefire and MINURSO",
+   "停火与联合国特派团",
+   "A UN mission was set up to monitor a ceasefire and prepare a referendum, which has not been held because of disagreement over voters and options.",
+   "联合国设立特派团监督停火并筹备公投，但因选民资格和选项存在分歧，公投至今未举行。"
+  ],
+  [
+   "2020–2025",
+   "Ceasefire breaks down, diplomacy shifts",
+   "停火破裂与外交变化",
+   "Polisario declared the ceasefire over in November 2020 after an incident at Guerguerat. In October 2025 the UN Security Council renewed MINURSO and called for talks taking Morocco's autonomy proposal as a basis.",
+   "2020年11月盖尔盖拉特事件后，波利萨里奥阵线宣布停火终止。2025年10月，联合国安理会延长特派团任期，并呼吁以摩洛哥自治方案为基础开展谈判。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "The legal status is unresolved. Morocco administers the area west of the berm as part of its southern regions; the SADR, declared by Polisario, runs refugee camps near Tindouf in Algeria and controls land east of the berm.",
+   "该地法律地位尚未解决。摩洛哥将沙墙以西地区作为其南部大区管理；波利萨里奥阵线宣布成立的阿拉伯撒哈拉民主共和国管理阿尔及利亚廷杜夫附近的难民营，并控制沙墙以东地区。"
+  ],
+  "relations": [
+   "The SADR is a member of the African Union and recognised by a number of states. Morocco, which rejoined the AU in 2017, has won backing for its sovereignty or autonomy plan from countries including the United States, France and Spain; Algeria supports Polisario.",
+   "阿拉伯撒哈拉民主共和国是非洲联盟成员，并获一些国家承认。摩洛哥于2017年重返非盟，其主权主张或自治方案得到美国、法国、西班牙等国支持；阿尔及利亚支持波利萨里奥阵线。"
+  ],
+  "challenges": [
+   "The core dispute is between Morocco's autonomy plan and Polisario's call for a referendum including independence. Long-term displacement, landmines, limits on access for observers and rights to fish and phosphates are related issues.",
+   "核心分歧在于摩洛哥的自治方案与波利萨里奥阵线要求举行包含独立选项的公投。长期流离失所、地雷、观察人员准入受限以及渔业和磷酸盐资源权益也是相关问题。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Tea is served in three rounds, and refusing it early may seem impolite. Tents were traditionally open to any traveller, and elders are greeted first.",
+   "茶一般敬三道，过早推辞可能显得失礼。传统上帐篷向所有旅人开放，问候时长者优先。"
+  ],
+  "education": [
+   "Children in Moroccan-run towns follow the Moroccan curriculum. In the camps near Tindouf, Polisario runs schools and many older students have studied abroad, for example in Algeria and Cuba.",
+   "摩洛哥管理的城镇采用摩洛哥课程。廷杜夫附近的难民营由波利萨里奥阵线办学，许多高年级学生曾赴阿尔及利亚、古巴等国深造。"
+  ],
+  "health": [
+   "Laayoune and Dakhla have hospitals within the Moroccan system. Refugee camps depend on clinics supported by aid agencies, and anaemia and malnutrition are concerns.",
+   "阿尤恩和达赫拉有摩洛哥体系内的医院。难民营依靠援助机构支持的诊所，贫血和营养不良是主要问题。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Women wear the melhfa, a single long colourful cloth wrapped around the body. Men wear the daraa, a wide blue or white robe, with a turban.",
+   "女性穿“梅尔法”，以一整幅彩色长布裹身。男性穿蓝色或白色的宽大长袍“达拉阿”，并缠头巾。"
+  ],
+  "architecture": [
+   "The khaima, a goat- or camel-hair tent, is the traditional home. Towns mix Spanish-era domed houses with newer Moroccan buildings.",
+   "以山羊毛或骆驼毛织成的帐篷“海马”是传统住所。城镇中既有西班牙时期的圆顶房屋，也有较新的摩洛哥式建筑。"
+  ],
+  "music": [
+   "Hassani music uses the tidinit lute, the ardin harp and the tbal drum, often played by women, with sung poetry.",
+   "哈桑尼音乐使用“提迪尼特”琴、“阿尔丁”竖琴和常由女性演奏的“特巴勒”鼓，并伴以诗歌吟唱。"
+  ],
+  "arts": [
+   "Oral poetry in Hassaniya records routes, wells, love and politics. Leather cushions, silverwork and wooden bowls are typical crafts.",
+   "哈桑尼亚口传诗歌记录路线、水井、爱情与政治。皮靠垫、银器和木碗是典型手工艺品。"
+  ],
+  "lifestyle": [
+   "Most people now live in towns such as Laayoune and Dakhla, working in services, fishing and phosphates, but many families still keep camels and enjoy time in the desert.",
+   "如今多数人住在阿尤恩、达赫拉等城镇，从事服务业、渔业和磷酸盐业，但许多家庭仍饲养骆驼，并喜欢到沙漠中度日。"
+  ]
+ },
+ "festivals": [
+  [
+   "Sahrawi Republic Day",
+   "撒哈拉共和国日",
+   2,
+   "27 February is marked in the refugee camps for the 1976 proclamation of the SADR.",
+   "2月27日，难民营庆祝1976年阿拉伯撒哈拉民主共和国宣布成立。",
+   "Sahrawi Arab Democratic Republic"
+  ],
+  [
+   "Green March Day",
+   "绿色行军日",
+   11,
+   "6 November is a Moroccan public holiday recalling the 1975 march, observed in Moroccan-run areas.",
+   "11月6日是摩洛哥公共假日，纪念1975年的行军，在摩方管理地区庆祝。",
+   "Green March"
+  ],
+  [
+   "Sahara International Film Festival (FiSahara)",
+   "撒哈拉国际电影节",
+   0,
+   "Films are screened in the desert at the Sahrawi refugee camps in Algeria.",
+   "在阿尔及利亚的撒哈拉威难民营举行的沙漠电影节。",
+   "Sahara International Film Festival"
+  ],
+  [
+   "Eid al-Fitr",
+   "开斋节",
+   0,
+   "Families gather for prayer, tea and visits at the end of Ramadan.",
+   "斋月结束时，家人相聚礼拜、饮茶和拜访。",
+   "Eid al-Fitr"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Camel meat",
+    "骆驼肉"
+   ],
+   "wiki": "Camel",
+   "type": "dish",
+   "d": [
+    "Grilled or stewed, often with the hump fat, at family feasts.",
+    "烤制或炖煮，常配驼峰脂肪，用于家庭宴席。"
+   ]
+  },
+  {
+   "n": [
+    "Couscous",
+    "古斯古斯"
+   ],
+   "wiki": "Couscous",
+   "type": "dish",
+   "d": [
+    "Steamed grain served with vegetables and camel or goat meat.",
+    "蒸粗麦粉，配蔬菜和骆驼肉或山羊肉。"
+   ]
+  },
+  {
+   "n": [
+    "Mreifisa",
+    "姆雷菲萨"
+   ],
+   "wiki": "Western Saharan cuisine",
+   "type": "dish",
+   "d": [
+    "A stew of meat, onion and garlic ladled over unleavened bread baked in sand.",
+    "用肉、洋葱和大蒜炖煮，浇在沙中烤制的无酵饼上。"
+   ]
+  },
+  {
+   "n": [
+    "Grilled fish and octopus",
+    "烤鱼与章鱼"
+   ],
+   "wiki": "Dakhla, Western Sahara",
+   "type": "street",
+   "d": [
+    "Fresh Atlantic catch is grilled simply in Dakhla and Laayoune port.",
+    "达赫拉和阿尤恩港以简单的方式烧烤新鲜的大西洋海产。"
+   ]
+  },
+  {
+   "n": [
+    "Oysters of Dakhla",
+    "达赫拉牡蛎"
+   ],
+   "wiki": "Dakhla, Western Sahara",
+   "type": "dish",
+   "d": [
+    "Farmed in the bay's clean, cool water and eaten raw or grilled.",
+    "在海湾清凉洁净的水中养殖，可生食或烤食。"
+   ]
+  },
+  {
+   "n": [
+    "Sahrawi tea",
+    "撒哈拉威茶"
+   ],
+   "wiki": "Maghrebi mint tea",
+   "type": "drink",
+   "d": [
+    "Strong green tea poured from high up in three small rounds.",
+    "浓绿茶，高高倾倒，分三小杯饮用。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Camel, goat, Atlantic fish, barley, rice, lentils, dates, camel milk, green tea and sugar.",
+  "骆驼肉、山羊肉、大西洋鱼类、大麦、大米、小扁豆、椰枣、骆驼奶、绿茶和糖。"
+ ],
+ "cuisines": [
+  "Nomad cooking centres on meat, milk and bread; coastal towns add seafood and Moroccan tagines; in the camps, meals are based on rations with Algerian and Spanish influences.",
+  "游牧饮食以肉、奶和面饼为主；沿海城镇加入海鲜和摩洛哥塔吉锅；难民营以配给食品为基础，兼有阿尔及利亚和西班牙影响。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Laayoune (El Aaiún)",
+    "阿尤恩"
+   ],
+   "wiki": "Laayoune",
+   "lat": 27.153,
+   "lon": -13.203,
+   "d": [
+    "The largest city, founded in the Spanish period beside the Saguia el-Hamra river bed.",
+    "最大城市，始建于西班牙统治时期，临近萨基亚阿姆拉河床。"
+   ]
+  },
+  {
+   "n": [
+    "Dakhla",
+    "达赫拉"
+   ],
+   "wiki": "Dakhla, Western Sahara",
+   "lat": 23.685,
+   "lon": -15.958,
+   "d": [
+    "A town on a long peninsula with a shallow lagoon famous for kitesurfing.",
+    "位于狭长半岛上的城镇，浅水潟湖以风筝冲浪闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Smara",
+    "斯马拉"
+   ],
+   "wiki": "Smara",
+   "lat": 26.739,
+   "lon": -11.67,
+   "d": [
+    "An inland town with the remains of Ma al-Aynayn's stone kasbah and mosque.",
+    "内陆城镇，保留马·艾南所建石堡和清真寺遗存。"
+   ]
+  },
+  {
+   "n": [
+    "Cathedral of Laayoune",
+    "阿尤恩天主教堂"
+   ],
+   "wiki": "St. Francis of Assisi Cathedral, Laayoune",
+   "lat": 27.156,
+   "lon": -13.204,
+   "d": [
+    "A Spanish-built Catholic church with a curved concrete roof, still in use.",
+    "西班牙人修建的天主教堂，有弧形混凝土屋顶，至今仍在使用。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Dragon Island, Dakhla Bay",
+    "达赫拉湾龙岛"
+   ],
+   "wiki": "Dakhla, Western Sahara",
+   "lat": 23.86,
+   "lon": -15.8,
+   "d": [
+    "A small island in the lagoon whose ridge resembles a sleeping dragon.",
+    "潟湖中的小岛，山脊形似沉睡的巨龙。"
+   ]
+  },
+  {
+   "n": [
+    "Rock art of Tifariti",
+    "提法里提岩画"
+   ],
+   "wiki": "Tifariti",
+   "lat": 26.158,
+   "lon": -10.567,
+   "d": [
+    "Painted rock shelters near Tifariti, east of the berm. Access is not safe because of conflict and landmines.",
+    "位于沙墙以东提法里提附近的彩绘岩棚。因冲突和地雷，目前不宜前往。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "March to October brings wind for kitesurfing; November to April is mild. Many governments advise against travel, especially near the berm, where there are landmines.",
+   "3月至10月多风，适合风筝冲浪；11月至次年4月气候温和。许多国家建议不要前往，尤其是有地雷的沙墙附近。"
+  ],
+  "transport": [
+   "Flights and long-distance buses from Morocco reach Laayoune and Dakhla under Moroccan entry rules. The Guerguerat road leads to Mauritania.",
+   "从摩洛哥可乘飞机或长途客车前往阿尤恩和达赫拉，适用摩洛哥入境规定。经盖尔盖拉特的公路通往毛里塔尼亚。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Laayoune and nearby dunes",
+    "阿尤恩及附近沙丘"
+   ],
+   [
+    "3",
+    "Coast road south via Boujdour",
+    "沿海岸公路南下，经布支杜尔"
+   ],
+   [
+    "4-7",
+    "Dakhla: lagoon, oysters and kitesurfing",
+    "达赫拉：潟湖、牡蛎与风筝冲浪"
+   ]
+  ],
+  "budget": [
+   35,
+   90,
+   200
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Mediterranean monk seal",
+    "地中海僧海豹"
+   ],
+   "wiki": "Mediterranean monk seal",
+   "d": [
+    "One of the world's largest surviving colonies breeds in caves near Cabo Blanco.",
+    "世界上现存最大的种群之一在布朗角附近的洞穴中繁殖。"
+   ]
+  },
+  {
+   "n": [
+    "Dorcas gazelle",
+    "小鹿瞪羚"
+   ],
+   "wiki": "Dorcas gazelle",
+   "d": [
+    "A light desert gazelle that can live with very little water.",
+    "体态轻盈的沙漠瞪羚，饮水需求极少。"
+   ]
+  },
+  {
+   "n": [
+    "Atlantic humpback dolphin",
+    "大西洋驼海豚"
+   ],
+   "wiki": "Atlantic humpback dolphin",
+   "d": [
+    "A rare coastal dolphin seen in Dakhla Bay.",
+    "可在达赫拉湾见到的稀有近岸海豚。"
+   ]
+  },
+  {
+   "n": [
+    "Fennec fox",
+    "耳廓狐"
+   ],
+   "wiki": "Fennec fox",
+   "d": [
+    "A night-active desert fox with very large ears.",
+    "夜间活动的沙漠狐，耳朵极大。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Dakhla Bay",
+    "达赫拉湾"
+   ],
+   "wiki": "Dakhla, Western Sahara",
+   "lat": 23.8,
+   "lon": -15.85,
+   "d": [
+    "A shallow bay with seagrass beds that shelters waders, flamingos and dolphins; listed by Morocco as a Ramsar wetland.",
+    "拥有海草床的浅湾，栖息着涉禽、火烈鸟和海豚；由摩洛哥列入拉姆萨尔湿地名录。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Stony desert and acacia-dotted wadis meet a cool, plankton-rich upwelling that feeds some of the Atlantic's best fishing grounds.",
+   "石质荒漠和点缀着金合欢的干河谷，与浮游生物丰富的冷水上升流相遇，形成大西洋最富饶的渔场之一。"
+  ],
+  "challenges": [
+   "Fresh water is very scarce. Overfishing, drought, overgrazing and landmines affect land and sea.",
+   "淡水极为稀缺。过度捕捞、干旱、过度放牧和地雷影响着陆地与海洋。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Ma al-Aynayn",
+    "马·艾南"
+   ],
+   "wiki": "Ma al-'Aynayn",
+   "cat": "leader",
+   "life": "c. 1830-1910",
+   "d": [
+    "Religious scholar who founded Smara and resisted French expansion.",
+    "宗教学者，兴建斯马拉并抵抗法国扩张。"
+   ]
+  },
+  {
+   "n": [
+    "Mohamed Sidi Brahim Bassiri",
+    "穆罕默德·西迪·卜拉欣·巴西里"
+   ],
+   "wiki": "Muhammad Bassiri",
+   "cat": "leader",
+   "life": "b. 1940s, disappeared 1970",
+   "d": [
+    "Journalist and nationalist who disappeared in Spanish custody after protests at Zemla.",
+    "记者、民族主义者，泽姆拉抗议后在西班牙当局羁押期间失踪。"
+   ]
+  },
+  {
+   "n": [
+    "El-Ouali Mustapha Sayed",
+    "瓦利·穆斯塔法·赛义德"
+   ],
+   "wiki": "El-Ouali Mustapha Sayed",
+   "cat": "leader",
+   "life": "c. 1948-1976",
+   "d": [
+    "Co-founder of the Polisario Front.",
+    "波利萨里奥阵线联合创始人。"
+   ]
+  },
+  {
+   "n": [
+    "Mohamed Abdelaziz",
+    "穆罕默德·阿卜杜勒-阿齐兹"
+   ],
+   "wiki": "Mohamed Abdelaziz (Sahrawi politician)",
+   "cat": "leader",
+   "life": "1947-2016",
+   "d": [
+    "Polisario secretary-general and SADR president for four decades.",
+    "担任波利萨里奥阵线总书记和阿拉伯撒哈拉民主共和国总统约四十年。"
+   ]
+  },
+  {
+   "n": [
+    "Khalihenna Ould Errachid",
+    "哈利亨纳·乌尔德·拉希德"
+   ],
+   "wiki": "Khalihenna Ould Errachid",
+   "cat": "other",
+   "life": "b. 1951",
+   "d": [
+    "Sahrawi politician who chaired Morocco's Royal Advisory Council for Saharan Affairs.",
+    "撒哈拉威政治人物，曾主持摩洛哥撒哈拉事务皇家咨询委员会。"
+   ]
+  },
+  {
+   "n": [
+    "Mariem Hassan",
+    "玛丽亚姆·哈桑"
+   ],
+   "wiki": "Mariem Hassan",
+   "cat": "arts",
+   "life": "1958-2015",
+   "d": [
+    "Singer who brought Sahrawi haul music to world stages.",
+    "将撒哈拉威“豪尔”音乐带上世界舞台的歌手。"
+   ]
+  },
+  {
+   "n": [
+    "Aziza Brahim",
+    "阿齐扎·卜拉欣"
+   ],
+   "wiki": "Aziza Brahim",
+   "cat": "arts",
+   "life": "b. 1976",
+   "d": [
+    "Singer raised in the refugee camps who mixes desert blues with Spanish sounds.",
+    "在难民营长大的歌手，融合沙漠蓝调与西班牙音乐。"
+   ]
+  },
+  {
+   "n": [
+    "Aminatou Haidar",
+    "阿米纳图·海达尔"
+   ],
+   "wiki": "Aminatou Haidar",
+   "cat": "other",
+   "life": "b. 1966",
+   "d": [
+    "Human rights campaigner who received the Right Livelihood Award in 2019.",
+    "人权活动人士，2019年获“正确生活方式奖”。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "炎热干燥的沙漠；降雨罕见；离岸冷气流带来雾和浓重露水",
+  "terrain": "大部分为低平沙漠，有大片岩石或沙质地表，在南部和东北部升为小型山地",
+  "highest": "无名高地 805米",
+  "lowest": "塔赫盐沼 -55米",
+  "resources": "磷酸盐、铁矿石",
+  "hazards": "冬春季可能出现炎热、干燥、夹带沙尘的西洛可风；全年约60%的时间有大范围哈马丹霾，常严重影响能见度",
+  "ethnic": "阿拉伯人、柏柏尔人",
+  "languages": "标准阿拉伯语、哈桑尼亚阿拉伯语、摩洛哥阿拉伯语、柏柏尔语、西班牙语、法语",
+  "religions": "穆斯林",
+  "govType": "领土法律地位和主权问题尚未解决；摩洛哥与波利萨里奥阵线（萨基亚阿姆拉和里奥德奥罗人民解放阵线）对该领土存在争议。该阵线于1976年2月在阿尔及利亚廷杜夫附近正式宣布成立阿拉伯撒哈拉民主共和国流亡政府，由穆罕默德·阿卜杜勒-阿齐兹总统领导至其2016年5月去世；卜拉欣·加利于2016年7月当选总统；1976年4月西班牙撤出时，该领土由摩洛哥和毛里塔尼亚瓜分，摩洛哥取得北部三分之二；毛里塔尼亚在波利萨里奥游击队压力下，于1979年8月放弃对其部分的全部主张；摩洛哥随后不久占领该地段，此后一直主张行政控制权；波利萨里奥的流亡政府于1984年取得非洲统一组织成员席位；1980年至1987年间，摩洛哥修筑设防沙墙，沙墙以西约75%的西撒哈拉目前由摩洛哥控制；游击活动零星持续，直至1991年9月6日由联合国西撒哈拉全民投票特派团监督的停火生效（安理会第690号决议）",
+  "industries": "磷酸盐开采、手工艺品",
+  "expGoods": "磷酸盐 62%（2012年估计）",
+  "impGoods": "渔船队燃料、食品",
+  "overview": "西撒哈拉拥有规模较小的市场经济，主要产业为渔业、磷酸盐开采、旅游和游牧。干旱的沙漠气候使定居农业十分困难，大部分粮食依靠进口。摩洛哥政府管理西撒哈拉的经济，是当地就业、基础设施建设和社会支出的重要来源。西撒哈拉未决的法律地位使其自然资源开发成为摩洛哥与波利萨里奥阵线之间的争议问题。2013年12月，摩洛哥与欧盟达成为期四年的协议，允许欧洲渔船在摩洛哥沿海（包括西撒哈拉近海争议水域）捕鱼；截至2018年4月，双方正就续约修正案进行谈判。西撒哈拉从未发现具有商业规模的石油，但双方就石油勘探的授权和受益权存在争执。该地区的主要长期经济挑战是发展更多元的产业，以提供更多就业和收入。国王穆罕默德六世2015年11月访问西撒哈拉后，摩洛哥政府宣布了一系列旨在刺激当地经济的投资；摩洛哥企业总联合会则于2015年3月宣布了6.09亿美元的地区投资计划。"
+ },
+ "unescoZh": {},
+ "video": {
+  "id": "xu63y-BaXmY",
+  "title": "Dakhla, Western Sahara: The Desert Meets the Ocean in 4K - Cinematic Video - YouTube"
+ }
+}

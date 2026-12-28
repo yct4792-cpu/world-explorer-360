@@ -1,0 +1,120 @@
+{
+ "iso3": "LAO",
+ "intro": ["Laos is the only landlocked country in Southeast Asia, a land of forested mountains threaded by the Mekong River. Home to dozens of ethnic groups and a strong Theravada Buddhist tradition, it is known for Luang Prabang's temples, the mysterious Plain of Jars, sticky rice and an unhurried pace of life. Hydropower, mining and a new railway to China are reshaping its economy.", "老挝是东南亚唯一的内陆国，森林覆盖的群山之间有湄公河蜿蜒流过。这里居住着数十个民族，上座部佛教传统深厚，以琅勃拉邦的寺庙、神秘的查尔平原石缸、糯米饭和悠闲的生活节奏闻名。水电、矿业和通往中国的新铁路正在改变它的经济。"],
+ "history": [
+  ["c. 500 BC-AD 500", "Megalithic jar culture", "石缸文化", "People on the Xiangkhoang plateau carved and placed huge stone jars, which archaeologists link to burial practices of the Iron Age.", "川圹高原的居民雕凿并安放巨大的石缸，考古学家认为它们与铁器时代的丧葬习俗有关。"],
+  ["5th-13th centuries", "Vat Phou and Khmer influence", "瓦普寺与高棉影响", "The temple complex of Vat Phou in Champasak grew into an important Hindu shrine within the Khmer world, later becoming Buddhist.", "占巴塞的瓦普寺建筑群发展为高棉世界中重要的印度教圣地，后来转为佛教寺院。"],
+  ["1353", "Kingdom of Lan Xang", "澜沧王国", "Fa Ngum united Lao territories as Lan Xang, the 'Million Elephants' kingdom, with its capital at what is now Luang Prabang.", "法昂统一老挝各地，建立澜沧王国，意为“百万大象之国”，都城在今琅勃拉邦。"],
+  ["1560s", "Capital moves to Vientiane", "迁都万象", "King Setthathirath moved the capital to Vientiane and built the great stupa of Pha That Luang.", "国王塞塔提拉迁都万象，并兴建塔銮大佛塔。"],
+  ["1707", "Lan Xang divides", "澜沧分裂", "After a succession struggle the kingdom split into Luang Prabang and Vientiane, with Champasak separating soon after. All later came under Siamese influence.", "王位之争后，王国分裂为琅勃拉邦和万象，占巴塞不久也分立出去，后来都处于暹罗影响之下。"],
+  ["1893", "French protectorate", "法国保护领地", "Siam ceded lands east of the Mekong to France, and Laos became part of French Indochina.", "暹罗将湄公河以东土地割让给法国，老挝成为法属印度支那的一部分。"],
+  ["1953", "Full independence", "完全独立", "A treaty with France recognised the full independence of the Kingdom of Laos, confirmed at the Geneva Conference in 1954.", "法老条约承认老挝王国完全独立，1954年日内瓦会议予以确认。"],
+  ["1964-1973", "War and bombing", "战争与轰炸", "During the civil war and the wider Vietnam War, the United States carried out an intense bombing campaign over Laos. Unexploded bombs still endanger rural communities.", "在内战和越南战争期间，美国对老挝进行了密集轰炸，遗留的未爆弹药至今仍威胁农村居民。"],
+  ["1975", "Lao People's Democratic Republic", "老挝人民民主共和国成立", "The Pathet Lao took power, the monarchy ended, and a one-party socialist republic was proclaimed on 2 December.", "巴特寮掌权，君主制结束，12月2日宣布成立一党执政的社会主义共和国。"],
+  ["1997", "Joins ASEAN", "加入东盟", "After market-oriented reforms began in 1986, Laos joined the Association of Southeast Asian Nations.", "继1986年开始市场化改革后，老挝加入东南亚国家联盟。"],
+  ["2021", "Laos-China railway opens", "中老铁路通车", "A railway linking Vientiane with the Chinese border and Kunming began service in December, cutting travel times through the mountains.", "连接万象、中老边境和昆明的铁路于12月通车，大大缩短了山区旅行时间。"]
+ ],
+ "politics": {
+  "system": ["Laos is a one-party socialist republic led by the Lao People's Revolutionary Party. The National Assembly is elected every five years from candidates approved through the party-led system, and it elects the president and approves the prime minister.", "老挝是由老挝人民革命党领导的一党制社会主义共和国。国会每五年选举一次，候选人须经党领导的程序审核；国会选举国家主席并批准总理人选。"],
+  "relations": ["Laos belongs to the UN, ASEAN, the WTO and the Mekong River Commission. It keeps especially close ties with Vietnam, China and Thailand, and has chaired ASEAN several times, most recently in 2024.", "老挝是联合国、东盟、世贸组织和湄公河委员会成员，与越南、中国和泰国关系尤为密切，并多次担任东盟轮值主席国，最近一次是2024年。"],
+  "challenges": ["High public debt, inflation and labour migration weigh on development. Clearing unexploded ordnance and managing the effects of Mekong dams are long-running tasks, and human rights groups raise concerns about limits on expression.", "高额公共债务、通货膨胀和劳动力外流制约发展。清除未爆弹药、应对湄公河水坝的影响是长期任务，人权组织也对言论空间受限表示关切。"]
+ },
+ "society": {
+  "customs": ["People greet with the nop, palms pressed together. Shoes come off before entering homes and temples, the head is treated with respect, and feet should not point at people or Buddha images.", "人们以双手合十的“诺普”礼问候。进屋和进寺庙要脱鞋；头部受到尊重，不可用脚指向他人或佛像。"],
+  "education": ["Primary schooling is compulsory and access has widened greatly, though rural and highland children are more likely to leave early. The National University of Laos in Vientiane is the main university.", "小学为义务教育，入学机会已大为改善，但农村和高地儿童更容易辍学。位于万象的老挝国立大学是主要大学。"],
+  "health": ["Public health centres and provincial hospitals are backed by a national insurance scheme, but services are thin in remote areas. Some people cross into Thailand for specialised treatment.", "公共卫生站和省级医院有国家医疗保险支持，但偏远地区服务薄弱，部分民众会前往泰国接受专科治疗。"]
+ },
+ "culture": {
+  "dress": ["Women wear the sinh, a tubular woven skirt with a decorated hem, often with a sash called a pha biang for temples and ceremonies. Hmong, Akha and other groups have their own embroidered dress.", "女性穿筒裙“辛”，裙边织有花纹，进寺庙或参加仪式时常配披肩“帕比昂”。苗族、阿卡族等民族各有绣花服饰。"],
+  "architecture": ["Luang Prabang temples have sweeping, low multi-tiered roofs and gilded stencil work. In towns they stand beside French colonial villas, while many villages keep wooden stilt houses.", "琅勃拉邦的寺庙有低垂舒展的多层屋顶和描金图案，城镇中与法式殖民别墅相邻，许多村庄仍保留木制高脚屋。"],
+  "music": ["The khaen, a bamboo mouth organ, is the national sound; khaen music of the Lao people is on UNESCO's intangible heritage list. The lamvong is a graceful circle dance performed at celebrations.", "竹制笙“肯”是老挝的代表乐器，老挝肯乐已列入联合国教科文组织非遗名录。“南旺”是节庆时跳的优雅圆圈舞。"],
+  "arts": ["Handwoven silk and cotton, silverwork and saa mulberry paper are leading crafts. The Lao version of the Ramayana, Phra Lak Phra Lam, inspires dance, murals and storytelling.", "手织丝绸与棉布、银器和构树皮纸是主要工艺。老挝版《罗摩衍那》《帕拉帕兰》是舞蹈、壁画和说唱的灵感来源。"],
+  "lifestyle": ["Much of life centres on the village, the temple and the rice harvest. The baci ceremony, in which white threads are tied around the wrist, marks births, weddings, journeys and welcomes.", "生活多围绕村庄、寺庙和稻作。“巴西”拴线仪式将白线系在手腕上，用于出生、婚礼、远行和迎客。"]
+ },
+ "festivals": [
+  ["Pi Mai Lao (Lao New Year)", "老挝新年（宋干）", 4, "Three days of water splashing, washing Buddha images and family visits, with a famous procession in Luang Prabang.", "为期三天的泼水、浴佛和探亲活动，琅勃拉邦的游行尤为著名。", "Lao New Year"],
+  ["Boun Bang Fai (Rocket Festival)", "火箭节", 5, "Villages launch home-made bamboo rockets to call for rain before the planting season.", "各村在播种季前发射自制竹火箭祈雨。", "Rocket Festival"],
+  ["Boun Ok Phansa and boat races", "出夏节与龙舟赛", 10, "The end of the Buddhist rains retreat is marked with candlelit offerings floated on rivers and longboat races.", "佛教雨安居结束时，人们在河上放烛光供品，并举行长舟竞赛。", "Boun Suang Huea"],
+  ["That Luang Festival", "塔銮节", 11, "Pilgrims from across the country gather at the golden stupa in Vientiane for alms-giving, a procession and a fair.", "全国信众聚集在万象金色大塔，布施、游行并参加集市。", "Pha That Luang"]
+ ],
+ "food": [
+  {"n": ["Larb", "拉帕（凉拌肉碎）"], "wiki": "Larb", "type": "dish", "d": ["Minced meat or fish tossed with lime, fish sauce, herbs and toasted rice powder. It is widely regarded as a national dish.", "肉末或鱼末拌青柠汁、鱼露、香草和炒米粉，被普遍视为国菜。"]},
+  {"n": ["Sticky rice", "糯米饭"], "wiki": "Glutinous rice", "type": "dish", "d": ["Steamed glutinous rice served in a small bamboo basket, rolled by hand and dipped in sauces. It is the staple of most Lao meals.", "蒸熟的糯米盛在小竹篓里，用手捏成团蘸酱吃，是老挝餐桌的主食。"]},
+  {"n": ["Tam mak hoong", "老挝青木瓜沙拉"], "wiki": "Green papaya salad", "type": "street", "d": ["Green papaya pounded in a mortar with chilli, lime and fermented fish sauce, giving a stronger taste than the sweeter Thai version.", "青木瓜丝在石臼中与辣椒、青柠和发酵鱼露捣拌，味道比偏甜的泰式更浓烈。"]},
+  {"n": ["Khao jee", "老挝法棍三明治"], "wiki": "Khao jee", "type": "street", "d": ["A baguette, a legacy of the French period, filled with pâté, meats, vegetables and chilli sauce.", "源自法国时期的法棍面包，夹肝酱、肉类、蔬菜和辣酱。"]},
+  {"n": ["Khao soi (Lao style)", "老挝考索面"], "wiki": "Khao soi", "type": "dish", "d": ["In Luang Prabang this is a clear broth with wide rice noodles topped by a sauce of minced pork, tomato and fermented soybean.", "琅勃拉邦做法是清汤宽米粉，上浇猪肉末、番茄和发酵豆酱。"]},
+  {"n": ["Beerlao", "老挝啤酒"], "wiki": "Beerlao", "type": "drink", "d": ["A light lager brewed in Vientiane using local jasmine rice, found almost everywhere in the country.", "在万象酿造的清爽拉格啤酒，使用本地香米，几乎随处可见。"]}
+ ],
+ "ingredients": ["Glutinous rice, padaek (fermented fish), galangal, lemongrass, chillies, dill, mint, river fish, bamboo shoots, river weed and banana flowers.", "糯米、发酵鱼酱“巴戴”、南姜、香茅、辣椒、莳萝、薄荷、河鱼、竹笋、河苔和香蕉花。"],
+ "cuisines": ["Northern cooking, especially in Luang Prabang, features the herbal stew or lam and crisp river weed. Vientiane adds French and Vietnamese influences, while the south shares spicy salads and grilled fish with neighbouring Isan and Cambodia.", "北部尤其是琅勃拉邦以香草炖菜“奥兰”和脆河苔见长；万象受法国和越南影响；南部的辣味凉拌菜和烤鱼与邻近的泰国东北及柬埔寨相通。"],
+ "landmarks": [
+  {"n": ["Luang Prabang", "琅勃拉邦"], "wiki": "Luang Prabang", "lat": 19.89, "lon": 102.14, "d": ["Former royal capital between the Mekong and Nam Khan rivers, with dozens of temples and a daily dawn alms round.", "昔日王都，位于湄公河与南康河之间，寺庙林立，每日清晨有僧侣布施。"]},
+  {"n": ["Pha That Luang", "塔銮"], "wiki": "Pha That Luang", "lat": 17.976, "lon": 102.637, "d": ["The golden stupa in Vientiane is the most important national monument and appears on the national emblem.", "万象的金色大塔是最重要的国家象征，图案见于国徽。"]},
+  {"n": ["Kuang Si Falls", "光西瀑布"], "wiki": "Kuang Si Falls", "lat": 19.749, "lon": 101.992, "d": ["Turquoise pools stepped below a forest waterfall south of Luang Prabang.", "琅勃拉邦以南的森林瀑布，下方有层层碧绿水潭。"]},
+  {"n": ["Plain of Jars", "查尔平原（石缸平原）"], "wiki": "Plain of Jars", "lat": 19.43, "lon": 103.15, "d": ["Thousands of ancient stone jars scattered in groups over the Xiangkhoang plateau. Visitors should stay on cleared, marked paths.", "数以千计的古代石缸成群散布在川圹高原。游客应只走已清理并有标记的路线。"]},
+  {"n": ["Vat Phou", "瓦普寺"], "wiki": "Vat Phou", "lat": 14.848, "lon": 105.822, "d": ["A Khmer temple complex climbing the slope of a sacred mountain above the Mekong plain.", "沿圣山山坡而建的高棉寺庙群，俯瞰湄公河平原。"]},
+  {"n": ["Patuxai", "凯旋门（巴杜塞）"], "wiki": "Patuxai", "lat": 17.971, "lon": 102.619, "d": ["A victory arch in central Vientiane decorated with Lao mythological figures; its top gives a view over the city.", "万象市中心的胜利拱门，饰有老挝神话形象，登顶可俯瞰全城。"]}
+ ],
+ "gems": [
+  {"n": ["Nong Khiaw", "农桥"], "wiki": "Nong Khiaw", "lat": 20.57, "lon": 102.61, "d": ["A riverside town on the Nam Ou beneath limestone peaks, good for viewpoint hikes and boat trips.", "南乌江畔的小镇，石灰岩山峰环抱，适合登高观景和乘船游览。"]},
+  {"n": ["Tham Kong Lor", "空洛溶洞"], "wiki": "Tham Kong Lo", "lat": 17.96, "lon": 104.75, "d": ["A river cave about 7 km long that boats pass right through under a limestone mountain.", "约7公里长的地下河溶洞，小船可从石灰岩山下穿行而过。"]},
+  {"n": ["Si Phan Don (4000 Islands)", "四千美岛"], "wiki": "Si Phan Don", "lat": 13.95, "lon": 105.92, "d": ["A quiet maze of Mekong islands in the far south, near the powerful Khone Phapheng Falls.", "最南端湄公河上宁静的群岛，靠近水势汹涌的孔帕萍瀑布。"]}
+ ],
+ "travel": {
+  "season": ["November to February is dry and cooler and suits most trips. March and April are hot and often hazy in the north from burning, while the rains from May to October turn the country green.", "11月至2月干燥凉爽，最适合旅行。3月至4月炎热，北部常因烧荒而有烟霾；5月至10月雨季，山野一片翠绿。"],
+  "transport": ["Fly to Vientiane, Luang Prabang or Pakse, or cross by land from Thailand, Vietnam, China or Cambodia. Trains link Vientiane, Vang Vieng and Luang Prabang quickly; buses and boats serve the rest.", "可飞往万象、琅勃拉邦或巴色，或由泰国、越南、中国、柬埔寨陆路入境。火车快速连接万象、万荣和琅勃拉邦，其他地方靠巴士和船。"],
+  "itinerary": [["1-2", "Vientiane: Pha That Luang, Patuxai and the Mekong riverfront", "万象：塔銮、凯旋门和湄公河畔"], ["3-4", "Vang Vieng by train: caves, lagoons and karst scenery", "乘火车到万荣：溶洞、潟湖和喀斯特风光"], ["5-7", "Luang Prabang: temples, night market and Kuang Si Falls", "琅勃拉邦：寺庙、夜市和光西瀑布"], ["8-9", "Phonsavan and the Plain of Jars", "丰沙湾与查尔平原"], ["10-13", "Pakse, Vat Phou and the 4000 Islands", "巴色、瓦普寺和四千美岛"]],
+  "budget": [30, 70, 170]
+ },
+ "wildlife": [
+  {"n": ["Asian elephant", "亚洲象"], "wiki": "Asian elephant", "d": ["The national animal, now reduced to small wild herds and a population in human care.", "国家象征动物，如今只剩小群野象和人工照料的种群。"]},
+  {"n": ["Saola", "中南大羚（剑角牛）"], "wiki": "Saola", "d": ["One of the rarest large mammals on Earth, found only in the Annamite Mountains of Laos and Vietnam.", "地球上最稀有的大型哺乳动物之一，只见于老挝和越南的长山山脉。"]},
+  {"n": ["Laotian rock rat", "老挝岩鼠"], "wiki": "Laotian rock rat", "d": ["Described by scientists in 2005 from limestone areas, it belongs to a family once known only from fossils.", "2005年由科学家在石灰岩地区描述命名，所属科此前只见于化石。"]},
+  {"n": ["Northern white-cheeked gibbon", "北白颊长臂猿"], "wiki": "Northern white-cheeked gibbon", "d": ["A critically endangered ape whose duets carry across the northern forests at dawn.", "极度濒危的猿类，清晨的二重唱回荡在北部森林。"]}
+ ],
+ "parks": [
+  {"n": ["Hin Nam No National Park", "欣南诺国家公园"], "wiki": "Hin Namno National Park", "lat": 17.5, "lon": 105.95, "d": ["Vast karst landscape and river caves, joined in 2025 with Vietnam's Phong Nha-Ke Bang as one World Heritage site.", "广阔的喀斯特地貌和地下河溶洞，2025年与越南丰芽-格邦合为一处世界遗产。"]},
+  {"n": ["Nam Et-Phou Louey National Park", "南艾-普雷国家公园"], "wiki": "Nam Et-Phou Louey National Park", "lat": 20.2, "lon": 103.2, "d": ["Mountain forest in the north known for community-run night wildlife trips by boat.", "北部山地森林，以社区经营的夜间乘船观兽活动闻名。"]},
+  {"n": ["Nam Ha National Protected Area", "南哈国家保护区"], "wiki": "Nam Ha National Protected Area", "lat": 20.9, "lon": 101.35, "d": ["Forest in Luang Namtha where trekking is organised with Khmu, Akha and other villages.", "位于琅南塔的森林，与克木、阿卡等村寨合作开展徒步。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Laos has mixed deciduous and evergreen monsoon forest, limestone karst, the wet Annamite range along Vietnam and the rich freshwater life of the Mekong.", "老挝有混交落叶与常绿季风林、石灰岩喀斯特、与越南接壤的湿润长山山脉，以及湄公河丰富的淡水生物。"],
+  "challenges": ["Forest loss, wildlife trade and snaring threaten rare species. Hydropower dams change river flows and fisheries, and seasonal burning causes haze.", "森林减少、野生动物贸易和下套捕猎威胁珍稀物种；水电大坝改变河流水量和渔业；季节性焚烧造成烟霾。"]
+ },
+ "people": [
+  {"n": ["Fa Ngum", "法昂"], "wiki": "Fa Ngum", "cat": "leader", "life": "c. 1316-1393", "d": ["Founder of the Lan Xang kingdom in 1353, traditionally credited with establishing Theravada Buddhism as the state faith.", "1353年建立澜沧王国，传统上认为他确立了上座部佛教的国教地位。"]},
+  {"n": ["Setthathirath", "塞塔提拉"], "wiki": "Setthathirath", "cat": "leader", "life": "1534-1571", "d": ["King of Lan Xang who moved the capital to Vientiane and resisted Burmese invasions.", "澜沧国王，迁都万象并抵抗缅甸入侵。"]},
+  {"n": ["Anouvong", "昭阿努"], "wiki": "Anouvong", "cat": "leader", "life": "1767-1829", "d": ["Last king of Vientiane, who led a war against Siam in 1826-1828.", "万象王国末代国王，1826至1828年领导对暹罗的战争。"]},
+  {"n": ["Souvanna Phouma", "梭发那·富马"], "wiki": "Souvanna Phouma", "cat": "leader", "life": "1901-1984", "d": ["Prince and several times prime minister, associated with efforts to keep Laos neutral.", "亲王，多次出任首相，以推动老挝中立著称。"]},
+  {"n": ["Souphanouvong", "苏发努冯"], "wiki": "Souphanouvong", "cat": "leader", "life": "1909-1995", "d": ["A leading figure of the Pathet Lao and first president of the Lao People's Democratic Republic.", "巴特寮重要领导人，老挝人民民主共和国首任国家主席。"]},
+  {"n": ["Kaysone Phomvihane", "凯山·丰威汉"], "wiki": "Kaysone Phomvihane", "cat": "leader", "life": "1920-1992", "d": ["Long-time party leader and prime minister who launched market reforms in 1986.", "长期担任党的领导人和总理，1986年启动市场化改革。"]},
+  {"n": ["Bounleua Souliluat", "本勒·苏里拉"], "wiki": "Bunleua Sulilat", "cat": "arts", "life": "1932-1996", "d": ["Mystic and sculptor who created the Buddha Park near Vientiane and Sala Keoku in Thailand.", "神秘主义者兼雕塑家，建造了万象附近的佛像公园和泰国的萨拉高古。"]},
+  {"n": ["Outhine Bounyavong", "乌廷·本雅冯"], "wiki": "Outhine Bounyavong", "cat": "arts", "life": "1942-2000", "d": ["Short-story writer whose collection Mother's Beloved brought Lao fiction to English readers.", "短篇小说家，作品集《母亲的宠儿》把老挝小说带给英语读者。"]}
+ ],
+ "zh": {
+  "climate": "热带季风气候；雨季（5月至11月）；旱季（12月至4月）",
+  "terrain": "大部分为崎岖山地；有一些平原和高原",
+  "resources": "木材、水力、石膏、锡、黄金、宝石",
+  "hazards": "洪水、干旱",
+  "ethnic": "老族53.2%，克木族11%，苗族9.2%，普泰族3.4%，傣族3.1%，芒公族2.5%，卡东族2.2%，泐族2%，阿卡族1.8%，其他11.6%（2015年估计）",
+  "languages": "老挝语（官方）、法语、英语、各民族语言",
+  "religions": "佛教64.7%，基督教1.7%，无宗教31.4%，其他/未说明2.1%（2015年估计）",
+  "govType": "共产党领导的国家",
+  "independence": "1949年7月19日（脱离法国）；1953年10月22日（法老条约承认完全独立）",
+  "holiday": "共和国日（国庆日），12月2日（1975年）",
+  "symbols": "大象",
+  "colors": "红、白、蓝",
+  "industries": "采矿（铜、锡、金、石膏）；木材、电力、农产品加工、橡胶、建筑、服装、水泥、旅游",
+  "agri": "木薯、根茎类蔬菜、稻米、甘蔗、蔬菜、香蕉、玉米、橡胶、咖啡、西瓜（2023年）",
+  "expGoods": "电力、化肥、黄金、服装、纸张（2023年）",
+  "impGoods": "成品油、汽车、原糖、塑料制品、卡车（2023年）",
+  "expPartners": "中国39%，泰国34%，澳大利亚4%，美国4%，柬埔寨2%（2023年）",
+  "impPartners": "泰国58%，中国36%，日本1%，新加坡1%，德国1%（2023年）",
+  "envIssues": "未爆弹药；森林砍伐；土壤侵蚀；生物多样性丧失；水污染；饮用水供应有限",
+  "overview": "中等偏下收入的东南亚工业型经济体；债务长期居高导致2022年货币贬值并引发高通胀；新建中老铁路和陆港；不平等加剧；劳动力持续短缺",
+  "highest": "普比亚山2,817米",
+  "lowest": "湄公河70米"
+ },
+ "unescoZh": {"479": "琅勃拉邦古城", "481": "占巴塞文化景观内的瓦普寺和相关古民居", "951": "丰芽-格邦国家公园与欣南诺国家公园", "1587": "川圹巨石缸遗址—石缸平原"},
+ "video": {"id": "RtqMRSeiX04", "title": "LAOS: Land of Serene Spirituality and Untouched Nature"}
+}

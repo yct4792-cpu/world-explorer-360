@@ -1,0 +1,121 @@
+{
+ "iso3": "PHL",
+ "intro": ["The Philippines is an archipelago of more than 7,600 islands between the Pacific Ocean and the South China Sea. Austronesian roots, trade with Asia, three centuries of Spanish rule and a period of American administration have shaped a mostly Christian, multilingual society. It is known for coral reefs, rice terraces, volcanoes, lively fiestas and strong family ties.", "菲律宾是位于太平洋与南海之间、由7600多个岛屿组成的群岛国家。南岛语族的根源、亚洲贸易、三个世纪的西班牙统治和美国管治时期，共同塑造了这个以基督徒为主、多语言的社会。它以珊瑚礁、水稻梯田、火山、热闹的节庆和紧密的家庭关系闻名。"],
+ "history": [
+  ["c. 2000 BC", "Austronesian settlement", "南岛语族定居", "Seafaring Austronesian peoples spread through the islands, joining far older communities whose traces go back tens of thousands of years.", "擅长航海的南岛语族在群岛扩散，与数万年前就已存在的更早居民相融合。"],
+  ["900", "Laguna Copperplate Inscription", "内湖铜版铭文", "The earliest known dated document found in the country records a debt cleared and shows links with Java and the Malay world.", "国内已知最早有纪年的文献，记录一笔债务的免除，显示与爪哇和马来世界的联系。"],
+  ["15th century", "Sultanate of Sulu", "苏禄苏丹国", "Islam spread in the south, where the sultanates of Sulu and later Maguindanao became important powers.", "伊斯兰教在南部传播，苏禄苏丹国及后来的马京达瑙苏丹国成为重要势力。"],
+  ["1521", "Magellan arrives", "麦哲伦抵达", "Ferdinand Magellan reached the islands for Spain and was killed at Mactan in a battle with forces led by Lapulapu.", "麦哲伦代表西班牙抵达群岛，在麦克坦岛与拉普拉普率领的队伍交战中身亡。"],
+  ["1565-1571", "Spanish colony", "西班牙殖民地", "Miguel López de Legazpi began Spanish rule in Cebu and made Manila the capital in 1571. The galleon trade soon linked Asia with Mexico.", "黎牙实比在宿务开启西班牙统治，1571年定都马尼拉。大帆船贸易随即连接亚洲与墨西哥。"],
+  ["1896-1898", "Philippine Revolution", "菲律宾革命", "The Katipunan rose against Spain. Emilio Aguinaldo declared independence on 12 June 1898, but Spain ceded the islands to the United States.", "卡蒂普南起义反抗西班牙。1898年6月12日阿奎纳多宣布独立，但西班牙将群岛割让给美国。"],
+  ["1899-1902", "Philippine-American War", "菲美战争", "Filipino forces fought American rule in a costly war. The Commonwealth of 1935 later prepared the way for independence.", "菲律宾军队抗击美国统治，战争代价惨重。1935年成立的自治邦为独立铺路。"],
+  ["1941-1945", "Japanese occupation", "日本占领", "Japan occupied the islands during the Second World War, and the Battle of Manila in 1945 devastated the capital.", "二战期间日本占领群岛，1945年马尼拉战役使首都满目疮痍。"],
+  ["4 July 1946", "Independence", "独立", "The United States recognised the independence of the Republic of the Philippines.", "美国承认菲律宾共和国独立。"],
+  ["1972-1986", "Martial law and People Power", "戒严与人民力量", "Ferdinand Marcos declared martial law in 1972. The largely peaceful People Power Revolution of February 1986 ended his rule.", "1972年费迪南德·马科斯宣布戒严。1986年2月大体和平的人民力量革命结束其统治。"],
+  ["2016-2019", "Arbitration and Bangsamoro", "仲裁与邦萨摩洛", "An arbitral tribunal ruled in favour of the Philippines on many South China Sea points in 2016; China does not accept the ruling. The Bangsamoro autonomous region was created in 2019.", "2016年仲裁庭就南海多项问题作出有利于菲律宾的裁决，中国不接受该裁决。2019年设立邦萨摩洛自治区。"]
+ ],
+ "politics": {
+  "system": ["The Philippines is a unitary presidential republic under the 1987 constitution. The president is directly elected for a single six-year term and the vice president separately; Congress has a Senate and a House of Representatives.", "菲律宾依1987年宪法实行单一制总统共和制。总统由直接选举产生，任期六年且不得连任，副总统另行选举；国会由参议院和众议院组成。"],
+  "relations": ["A founding member of the UN and ASEAN, it has a mutual defence treaty with the United States and wide trade links with China and Japan. Millions of Filipinos work abroad, making labour diplomacy important.", "联合国和东盟创始成员国，与美国签有共同防御条约，与中国和日本贸易广泛。数百万菲律宾人在海外工作，劳务外交因此十分重要。"],
+  "challenges": ["Issues include poverty, corruption, political dynasties, disaster risk and the peace process in Mindanao. Overlapping claims with China and others in the South China Sea, which Manila calls the West Philippine Sea in part, cause recurring incidents.", "面临贫困、腐败、政治家族、灾害风险和棉兰老和平进程等问题。与中国等方在南海的主张重叠（马尼拉将部分海域称为西菲律宾海），摩擦时有发生。"]
+ },
+ "society": {
+  "customs": ["Young people greet elders with mano, touching the elder's hand to their forehead. Using po and opo shows respect, and guests are nearly always offered food.", "晚辈以“玛诺”礼问候长辈，将长辈的手背轻触自己额头。说话加“po”“opo”表示尊敬，待客几乎总会招呼吃饭。"],
+  "education": ["Basic education runs from kindergarten to Grade 12. English and Filipino are both used in teaching, and the University of Santo Tomas, founded in 1611, is among Asia's oldest universities.", "基础教育从幼儿园至十二年级，教学使用英语和菲律宾语。创办于1611年的圣托马斯大学是亚洲最古老的大学之一。"],
+  "health": ["PhilHealth provides national health insurance, with public hospitals and a large private sector. Care is concentrated in cities, and many nurses work overseas.", "菲律宾健康保险公司提供全民医保，公立医院与庞大的私营体系并存。医疗资源集中于城市，许多护士赴海外工作。"]
+ },
+ "culture": {
+  "dress": ["Men wear the barong Tagalog, a light embroidered shirt often made of piña (pineapple fibre), and women the terno or baro't saya. Indigenous groups weave textiles such as T'boli t'nalak.", "男性穿巴隆他加禄，是常以菠萝纤维织成的轻薄刺绣衬衫；女性穿特尔诺或巴罗萨亚裙装。原住民织有特博利族的蒂纳拉克布等。"],
+  "architecture": ["The bahay kubo is a raised bamboo house suited to heat and floods. Spanish-era stone churches were built thick and low to resist earthquakes, while bahay na bato town houses mix stone and wood.", "“巴海库博”是适应炎热和洪水的高脚竹屋。西班牙时期的石造教堂厚实低矮以抗震，“石屋”民居则石木结合。"],
+  "music": ["Kundiman love songs, rondalla string bands and kulintang gongs in the south sit beside a passion for karaoke. Tinikling dancers step between moving bamboo poles.", "有昆迪曼情歌、朗达利亚弦乐队和南部的库林当锣乐，人们也酷爱卡拉OK。竹竿舞者在开合的竹竿间跳跃。"],
+  "arts": ["Epic chants such as the Hudhud of the Ifugao, wood carving, weaving and jeepney decoration are well known. José Rizal's novels are central to modern literature.", "伊富高族的《呼德呼德》史诗吟唱、木雕、纺织和吉普尼彩绘颇为知名。黎刹的小说是现代文学的核心。"],
+  "lifestyle": ["Family networks are close and extend overseas. Basketball courts, malls, church and a Christmas season that starts in September are part of daily life.", "家庭关系紧密，并延伸到海外。篮球场、购物中心、教堂以及从9月就开始的圣诞季，都是日常生活的一部分。"]
+ },
+ "festivals": [
+  ["Sinulog", "圣婴节（西努洛）", 1, "Cebu honours the Santo Niño with processions and a grand street dance on the third Sunday of January.", "宿务于1月第三个星期日以游行和盛大街舞敬奉圣婴。", "Sinulog"],
+  ["Ati-Atihan", "阿替阿替汗节", 1, "Kalibo in Aklan fills with drums, painted dancers and devotion to the Santo Niño.", "阿克兰省卡利博鼓声震天，彩绘舞者尽情舞动，敬奉圣婴。", "Ati-Atihan festival"],
+  ["Pahiyas", "丰收装饰节（帕希亚斯）", 5, "Houses in Lucban are covered in colourful rice wafers, vegetables and fruit in thanks for the harvest.", "卢克班的房屋挂满彩色米片、蔬菜和水果，感谢丰收。", "Pahiyas Festival"],
+  ["Simbang Gabi and Christmas", "黎明弥撒与圣诞节", 12, "Nine dawn Masses lead to Christmas, with star-shaped parol lanterns glowing on every street.", "连续九天黎明弥撒迎接圣诞，街头挂满星形“帕罗”灯笼。", "Simbang Gabi"]
+ ],
+ "food": [
+  {"n": ["Adobo", "阿多波"], "wiki": "Philippine adobo", "type": "dish", "d": ["Chicken or pork braised in vinegar, soy sauce, garlic, bay leaf and pepper; every family has its own version.", "鸡肉或猪肉以醋、酱油、大蒜、月桂叶和胡椒炖煮，家家有自己的做法。"]},
+  {"n": ["Sinigang", "酸汤"], "wiki": "Sinigang", "type": "dish", "d": ["A sour soup, often with tamarind, of pork, prawns or fish and vegetables.", "酸味汤，多用罗望子调味，配猪肉、虾或鱼和蔬菜。"]},
+  {"n": ["Lechon", "烤乳猪"], "wiki": "Lechon", "type": "dish", "d": ["Whole pig roasted over charcoal until the skin is crisp, the centrepiece of fiestas; Cebu's is famous.", "整猪炭火慢烤至皮脆，是节庆主角，宿务所产最为有名。"]},
+  {"n": ["Isaw", "烤鸡肠"], "wiki": "Isaw", "type": "street", "d": ["Skewered chicken or pork intestines grilled over coals and dipped in spiced vinegar.", "鸡肠或猪肠串炭烤，蘸香料醋食用。"]},
+  {"n": ["Balut", "鸭仔蛋"], "wiki": "Balut (food)", "type": "street", "d": ["A boiled fertilised duck egg sold by evening vendors, eaten with salt or vinegar.", "煮熟的受精鸭蛋，由夜间小贩叫卖，配盐或醋吃。"]},
+  {"n": ["Halo-halo", "哈罗哈罗（什锦冰）"], "wiki": "Halo-halo", "type": "sweet", "d": ["Shaved ice and milk over sweet beans, jellies, fruit and purple yam, all mixed together.", "刨冰加牛奶，配甜豆、果冻、水果和紫薯，拌匀食用。"]}
+ ],
+ "ingredients": ["Rice, vinegar, soy sauce, fish sauce (patis), shrimp paste (bagoong), calamansi, coconut milk, garlic, tamarind, purple yam and milkfish.", "大米、醋、酱油、鱼露、虾酱、小青柠、椰奶、大蒜、罗望子、紫薯和虱目鱼。"],
+ "cuisines": ["Pampanga is praised for rich dishes and sisig, Bicol for coconut and chilli, Ilocos for bagnet and vegetable stew, the Visayas for grilled seafood, and Mindanao for Muslim dishes such as beef rendang and piaparan.", "邦板牙以浓郁菜肴和铁板猪杂闻名；比科尔多用椰奶和辣椒；伊罗戈有脆皮五花和蔬菜炖；米沙鄢擅长烤海鲜；棉兰老有仁当牛肉、皮亚帕兰等穆斯林菜。"],
+ "landmarks": [
+  {"n": ["Banaue and Batad rice terraces", "巴拿威与巴塔德梯田"], "wiki": "Banaue Rice Terraces", "lat": 16.93, "lon": 121.06, "d": ["Ifugao farmers carved these terraces into steep mountains. Batad and four other clusters are World Heritage sites.", "伊富高农民在陡峭山坡上开凿梯田，巴塔德等五处梯田群列入世界遗产。"]},
+  {"n": ["Intramuros, Manila", "马尼拉王城"], "wiki": "Intramuros", "lat": 14.59, "lon": 120.975, "d": ["The walled Spanish city includes Fort Santiago and San Agustin Church, completed in the early 1600s.", "西班牙时期的城墙古城，内有圣地亚哥堡和17世纪初落成的圣奥古斯丁教堂。"]},
+  {"n": ["Chocolate Hills", "巧克力山"], "wiki": "Chocolate Hills", "lat": 9.83, "lon": 124.14, "d": ["More than a thousand cone-shaped limestone hills in Bohol that turn brown in the dry season.", "薄荷岛上千余座圆锥形石灰岩小丘，旱季变成棕色。"]},
+  {"n": ["El Nido", "爱妮岛"], "wiki": "El Nido, Palawan", "lat": 11.18, "lon": 119.39, "d": ["Limestone islands, lagoons and beaches in northern Palawan, best seen by boat.", "巴拉望北部的石灰岩岛屿、潟湖和海滩，最宜乘船游览。"]},
+  {"n": ["Mayon Volcano", "马荣火山"], "wiki": "Mayon", "lat": 13.257, "lon": 123.685, "d": ["An active volcano in Albay celebrated for its nearly perfect cone.", "阿尔拜省的活火山，以近乎完美的圆锥形闻名。"]},
+  {"n": ["Vigan", "维甘古城"], "wiki": "Vigan", "lat": 17.575, "lon": 120.387, "d": ["A well-preserved planned Spanish colonial town where Asian and European styles meet.", "保存完好的西班牙殖民规划城镇，融合亚洲与欧洲风格。"]}
+ ],
+ "gems": [
+  {"n": ["Batanes", "巴丹群岛"], "wiki": "Batanes", "lat": 20.45, "lon": 121.97, "d": ["Windswept northern islands with rolling hills and thick-walled Ivatan stone houses.", "北部多风的群岛，有起伏草坡和伊巴坦族厚墙石屋。"]},
+  {"n": ["Siquijor", "锡基霍尔岛"], "wiki": "Siquijor", "lat": 9.18, "lon": 123.58, "d": ["A small island of waterfalls and quiet beaches, known in folklore for traditional healers.", "有瀑布和宁静海滩的小岛，在民间传说中以传统治疗师闻名。"]},
+  {"n": ["Lake Sebu", "塞布湖"], "wiki": "Lake Sebu", "lat": 6.22, "lon": 124.71, "d": ["Highland lakes in South Cotabato, home of the T'boli people and their dream-inspired t'nalak cloth.", "南哥打巴托的高原湖泊，特博利族家园，出产以梦境为灵感的蒂纳拉克布。"]}
+ ],
+ "travel": {
+  "season": ["December to May is driest in most areas, with cooler weather until February. June to November is the main typhoon season; the eastern coast gets rain at other times too.", "多数地区12月至5月较干燥，2月前较凉爽。6月至11月是台风高发期；东海岸其他月份也多雨。"],
+  "transport": ["Manila, Cebu and Clark are the main gateways. Domestic flights and ferries connect the islands, with jeepneys, buses, vans and tricycles for local trips.", "马尼拉、宿务和克拉克是主要门户。国内航班和渡轮连接各岛，当地出行有吉普尼、巴士、面包车和三轮车。"],
+  "itinerary": [["1-2", "Manila: Intramuros and the National Museum", "马尼拉：王城和国家博物馆"], ["3-5", "Banaue, Batad and Sagada", "巴拿威、巴塔德和萨加达"], ["6-9", "Palawan: Puerto Princesa underground river and El Nido", "巴拉望：公主港地下河和爱妮岛"], ["10-13", "Cebu and Bohol: reefs, Chocolate Hills and tarsiers", "宿务和薄荷岛：珊瑚礁、巧克力山和眼镜猴"]],
+  "budget": [35, 85, 220]
+ },
+ "wildlife": [
+  {"n": ["Philippine eagle", "菲律宾鹰"], "wiki": "Philippine eagle", "d": ["The national bird and one of the world's largest eagles, critically endangered and found only here.", "国鸟，世界最大的鹰类之一，极度濒危，仅产于菲律宾。"]},
+  {"n": ["Philippine tarsier", "菲律宾眼镜猴"], "wiki": "Philippine tarsier", "d": ["A tiny nocturnal primate with huge eyes, seen in sanctuaries on Bohol.", "眼睛巨大的小型夜行灵长类，可在薄荷岛保护区见到。"]},
+  {"n": ["Tamaraw", "民都洛水牛"], "wiki": "Tamaraw", "d": ["A small wild buffalo living only on the island of Mindoro.", "只生活在民都洛岛的小型野水牛。"]},
+  {"n": ["Whale shark", "鲸鲨"], "wiki": "Whale shark", "d": ["The world's largest fish gathers off Donsol in the early months of the year, where visits follow set rules.", "世界最大的鱼类，每年年初聚集在东索尔海域，观赏须遵守规定。"]}
+ ],
+ "parks": [
+  {"n": ["Tubbataha Reefs Natural Park", "图巴塔哈群礁自然公园"], "wiki": "Tubbataha Reef", "lat": 8.95, "lon": 119.87, "d": ["Remote atolls in the Sulu Sea with some of the world's richest coral reefs, reached by dive boat from March to June.", "苏禄海中的偏远环礁，珊瑚礁物种极为丰富，3月至6月乘潜水船前往。"]},
+  {"n": ["Puerto Princesa Subterranean River National Park", "公主港地下河国家公园"], "wiki": "Puerto Princesa Subterranean River National Park", "lat": 10.17, "lon": 118.92, "d": ["Boats enter a karst cave where an underground river flows straight to the sea.", "乘船进入喀斯特洞穴，地下河直接流入大海。"]},
+  {"n": ["Mount Apo Natural Park", "阿波山自然公园"], "wiki": "Mount Apo", "lat": 6.99, "lon": 125.27, "d": ["Forest and volcanic slopes around the country's highest peak, a habitat of the Philippine eagle.", "环绕全国最高峰的森林与火山坡，是菲律宾鹰栖息地。"]}
+ ],
+ "nature": {
+  "ecosystems": ["One of the world's megadiverse countries, with rainforest, mossy mountain forest, mangroves and reefs at the heart of the Coral Triangle. A very high share of its land mammals live nowhere else.", "世界生物多样性最丰富的国家之一，拥有雨林、山地苔藓林、红树林和珊瑚三角区核心的珊瑚礁。陆生哺乳动物中特有种比例极高。"],
+  "challenges": ["Typhoons, floods, coastal erosion and rising seas threaten millions. Forest loss, reef damage, mining and plastic pollution add pressure.", "台风、洪水、海岸侵蚀和海平面上升威胁数百万人；森林减少、珊瑚礁受损、采矿和塑料污染加重压力。"]
+ },
+ "people": [
+  {"n": ["Lapulapu", "拉普拉普"], "wiki": "Lapulapu", "cat": "leader", "life": "active 1521", "d": ["Chief of Mactan whose warriors defeated Magellan's force in 1521.", "麦克坦酋长，1521年率战士击败麦哲伦的队伍。"]},
+  {"n": ["José Rizal", "何塞·黎刹"], "wiki": "José Rizal", "cat": "thought", "life": "1861-1896", "d": ["Doctor, novelist and national hero whose books criticised colonial abuses; he was executed in Manila.", "医生、小说家和民族英雄，著作批评殖民弊政，在马尼拉被处决。"]},
+  {"n": ["Andrés Bonifacio", "安德烈斯·博尼法西奥"], "wiki": "Andrés Bonifacio", "cat": "leader", "life": "1863-1897", "d": ["Co-founder of the Katipunan and leader of the 1896 uprising against Spain.", "卡蒂普南共同创始人，1896年反西班牙起义领袖。"]},
+  {"n": ["Corazon Aquino", "科拉松·阿基诺"], "wiki": "Corazon Aquino", "cat": "leader", "life": "1933-2009", "d": ["President from 1986 to 1992 after the People Power Revolution, and the first woman to hold the office.", "人民力量革命后于1986至1992年任总统，是首位女总统。"]},
+  {"n": ["Fe del Mundo", "费·德尔·蒙多"], "wiki": "Fe del Mundo", "cat": "science", "life": "1911-2011", "d": ["Paediatrician who founded the country's first children's hospital and designed a bamboo incubator.", "儿科医生，创办全国首家儿童医院，并设计了竹制保育箱。"]},
+  {"n": ["Fernando Amorsolo", "费尔南多·阿莫索洛"], "wiki": "Fernando Amorsolo", "cat": "arts", "life": "1892-1972", "d": ["Painter famed for luminous rural scenes, the first to be named National Artist.", "以光影明媚的乡村画闻名的画家，首位“国家艺术家”。"]},
+  {"n": ["Lea Salonga", "莉亚·萨隆加"], "wiki": "Lea Salonga", "cat": "arts", "life": "b. 1971", "d": ["Singer and actor who won a Tony Award for Miss Saigon and voiced the songs of two Disney princesses.", "歌手、演员，凭《西贡小姐》获托尼奖，并为两位迪士尼公主献唱。"]},
+  {"n": ["Manny Pacquiao", "曼尼·帕奎奥"], "wiki": "Manny Pacquiao", "cat": "sport", "life": "b. 1978", "d": ["Boxer who won world titles in eight weight divisions and later served as a senator.", "拳击手，夺得八个级别的世界冠军，后来担任参议员。"]},
+  {"n": ["Hidilyn Diaz", "海迪林·迪亚兹"], "wiki": "Hidilyn Diaz", "cat": "sport", "life": "b. 1991", "d": ["Weightlifter who won the country's first Olympic gold medal, at the Tokyo Games held in 2021.", "举重运动员，在2021年举行的东京奥运会上夺得菲律宾首枚奥运金牌。"]}
+ ],
+ "zh": {
+  "climate": "热带海洋性气候；东北季风（11月至4月）；西南季风（5月至10月）",
+  "terrain": "大部分为山地，沿海有宽窄不一的低地",
+  "resources": "木材、石油、镍、钴、银、金、盐、铜",
+  "hazards": "地处台风带，每年通常受数次气旋风暴影响；山体滑坡；活火山；破坏性地震；海啸。火山活动显著：塔阿尔火山（311米）因爆发历史剧烈且靠近人口密集区，被国际火山学与地球内部化学协会列为值得研究的“十年火山”；马荣火山（2,462米）是全国最活跃的火山",
+  "ethnic": "他加禄人26%，比萨亚人14.3%，伊洛卡诺人8%，宿务人8%，伊隆戈人7.9%，比科尔人6.5%，瓦赖人3.8%，邦板牙人3%，马京达瑙人1.9%，邦阿西楠人1.9%，其他本地民族18.5%，外来民族0.2%（2020年估计）",
+  "languages": "他加禄语39.9%，比萨亚语16%，希利盖农语/伊隆戈语7.3%，伊洛卡诺语7.1%，宿务语6.5%，比科尔语3.9%，瓦赖语2.6%，邦板牙语2.4%，马京达瑙语1.4%，邦阿西楠语1.3%，其他语言/方言11.2%，未说明0.4%（2020年估计）",
+  "religions": "罗马天主教78.8%，伊斯兰教6.4%，基督堂教会2.6%，其他基督教3.9%，其他8.2%，无宗教/未说明<0.1（2020年估计）",
+  "govType": "总统制共和国",
+  "independence": "1946年7月4日（脱离美国）",
+  "holiday": "独立日，6月12日（1898年）",
+  "symbols": "三星与太阳、菲律宾鹰",
+  "colors": "红、白、蓝、黄",
+  "industries": "半导体和电子组装、业务流程外包、食品饮料制造、建筑、电力/燃气/供水、化工产品、广播/电视/通信设备、石油和燃料、纺织和服装、非金属矿物、基本金属工业、运输设备",
+  "agri": "甘蔗、稻米、椰子、玉米、香蕉、蔬菜、热带水果、大蕉、菠萝、木薯（2023年）",
+  "expGoods": "集成电路、机械零件、黄金、绝缘电线、半导体（2023年）",
+  "impGoods": "集成电路、成品油、汽车、原油、煤炭（2023年）",
+  "expPartners": "中国19%，美国13%，香港12%，日本11%，德国5%（2023年）",
+  "impPartners": "中国25%，印度尼西亚8%，日本8%，韩国6%，美国6%（2023年）",
+  "envIssues": "森林砍伐，尤其在流域地区；非法采矿和伐木；土壤侵蚀；主要城市的空气和水污染；珊瑚礁退化；沿海红树林沼泽污染加重；海岸侵蚀；炸鱼；野生动物灭绝",
+  "overview": "增长中的东南亚经济体；交通、建筑和金融服务带动商业反弹；电子产品出口正从行业放缓中恢复；侨汇可观；通胀升高后加息；与中国的地区紧张局势加剧带来不确定性",
+  "highest": "阿波山2,954米",
+  "lowest": "菲律宾海0米"
+ },
+ "unescoZh": {"677": "菲律宾的巴洛克教堂", "653": "图巴塔哈群礁自然公园", "722": "菲律宾科迪勒拉山的水稻梯田", "502": "维甘历史古城", "652": "普林塞萨港地下河国家公园", "1403": "汉密吉伊坦山野生动物保护区"},
+ "video": {"id": "Tt_P8QhjwAk", "title": "Explore - Philippines - Manila to Mindanao 1 of 4 - BBC Travel Documentary - YouTube"}
+}

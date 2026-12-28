@@ -1,0 +1,687 @@
+{
+ "iso3": "BRA",
+ "video": {
+  "id": "vMIn-OmijdE",
+  "title": "BRAZIL: The Wildest Natural Wonders Hidden Deep in South America"
+ },
+ "history": [
+  [
+   "before 1500",
+   "Indigenous Brazil",
+   "原住民时代",
+   "Millions of people from many nations lived here, including Tupi-speaking groups on the coast and settled societies along the Amazon.",
+   "数百万人口分属众多民族，包括沿海的图皮语族群和亚马孙河沿岸的定居社会。"
+  ],
+  [
+   "1500",
+   "Portuguese landing",
+   "葡萄牙人登陆",
+   "Pedro Álvares Cabral's fleet reached the coast of Bahia and claimed the land for Portugal.",
+   "佩德罗·阿尔瓦雷斯·卡布拉尔的船队抵达巴伊亚海岸，宣布该地归葡萄牙所有。"
+  ],
+  [
+   "16th-19th centuries",
+   "Sugar, gold and slavery",
+   "蔗糖、黄金与奴隶制",
+   "Plantations and mines relied on enslaved labour. Brazil received more enslaved Africans than any other place in the Americas, nearly five million people.",
+   "种植园和矿山依赖奴隶劳动。巴西接收的被奴役非洲人居美洲之首，近五百万人。"
+  ],
+  [
+   "1808",
+   "The royal court arrives",
+   "王室迁来",
+   "Fleeing Napoleon, the Portuguese court moved to Rio de Janeiro, which became the seat of the empire.",
+   "葡萄牙王室为躲避拿破仑迁至里约热内卢，该城成为帝国中心。"
+  ],
+  [
+   "1822",
+   "Independence",
+   "独立",
+   "Prince Pedro declared independence on 7 September and became Emperor Pedro I.",
+   "佩德罗王子于9月7日宣布独立，成为皇帝佩德罗一世。"
+  ],
+  [
+   "1888-1889",
+   "Abolition and republic",
+   "废奴与共和",
+   "The Golden Law of 1888 ended slavery, the last country in the Americas to do so. The monarchy was overthrown a year later.",
+   "1888年《黄金法》废除奴隶制，巴西是美洲最后一个废奴的国家。次年君主制被推翻。"
+  ],
+  [
+   "1930-1945",
+   "Vargas era",
+   "瓦加斯时代",
+   "Getúlio Vargas took power, centralised the state, introduced labour laws and, from 1937, ruled as a dictator.",
+   "热图利奥·瓦加斯掌权，加强中央集权并推行劳工法，1937年起实行独裁统治。"
+  ],
+  [
+   "1960",
+   "Brasília inaugurated",
+   "巴西利亚落成",
+   "A new planned capital opened in the interior, designed by Lúcio Costa and Oscar Niemeyer.",
+   "由卢西奥·科斯塔和奥斯卡·尼迈耶设计的新规划首都在内陆落成。"
+  ],
+  [
+   "1964-1985",
+   "Military rule",
+   "军政府统治",
+   "The armed forces governed after a coup, with censorship and political repression as well as rapid industrial growth.",
+   "军方政变后执政，实行审查和政治压制，同时工业快速发展。"
+  ],
+  [
+   "1988-1994",
+   "New constitution and the real",
+   "新宪法与雷亚尔",
+   "A democratic constitution was adopted in 1988, and the Real Plan of 1994 ended years of very high inflation.",
+   "1988年通过民主宪法，1994年的雷亚尔计划结束了多年的恶性通胀。"
+  ],
+  [
+   "2014-2023",
+   "Global stage and tensions",
+   "世界舞台与政治紧张",
+   "Brazil hosted the 2014 World Cup and 2016 Olympics. A president was impeached in 2016, and in January 2023 protesters stormed government buildings in Brasília after a close election.",
+   "巴西先后举办2014年世界杯和2016年奥运会。2016年一位总统遭弹劾；2023年1月，在一场势均力敌的选举之后，抗议者冲击了巴西利亚的政府大楼。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Rio Carnival",
+   "里约狂欢节",
+   2,
+   "Samba schools parade through the Sambadrome while street parties fill the city in the days before Lent.",
+   "大斋期前数日，桑巴学校在桑巴大道游行，街头派对遍布全城。",
+   "Rio Carnival"
+  ],
+  [
+   "Festa Junina",
+   "六月节",
+   6,
+   "Bonfires, square dances and maize dishes honour Saint John and rural life, above all in the Northeast.",
+   "以篝火、方块舞和玉米美食纪念圣约翰和乡村生活，东北部最为热闹。",
+   "Festa Junina"
+  ],
+  [
+   "Círio de Nazaré",
+   "纳扎雷圣烛节",
+   10,
+   "A vast Catholic procession in Belém follows an image of Our Lady of Nazareth.",
+   "贝伦的盛大天主教游行，信众追随纳扎雷圣母像前行。",
+   "Círio de Nazaré"
+  ],
+  [
+   "Parintins Folklore Festival",
+   "帕林廷斯民俗节",
+   6,
+   "Two teams, the red and blue oxen, compete with giant floats and music in the Amazon.",
+   "在亚马孙地区，红牛与蓝牛两队以巨型花车和音乐一较高下。",
+   "Parintins Folklore Festival"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Feijoada",
+    "黑豆炖肉"
+   ],
+   "wiki": "Feijoada",
+   "type": "dish",
+   "d": [
+    "Black beans stewed with pork and beef, served with rice, greens, orange and toasted cassava flour.",
+    "黑豆与猪肉、牛肉同炖，配米饭、青菜、橙子和炒木薯粉。"
+   ]
+  },
+  {
+   "n": [
+    "Pão de queijo",
+    "奶酪面包球"
+   ],
+   "wiki": "Pão de queijo",
+   "type": "street",
+   "d": [
+    "Small chewy rolls of cassava starch and cheese from Minas Gerais.",
+    "来自米纳斯吉拉斯州，以木薯淀粉和奶酪制成的小面包，口感有嚼劲。"
+   ]
+  },
+  {
+   "n": [
+    "Acarajé",
+    "阿卡拉杰"
+   ],
+   "wiki": "Acarajé",
+   "type": "street",
+   "d": [
+    "Black-eyed pea fritters fried in palm oil and filled with shrimp and spicy sauces, a Bahian speciality of West African origin.",
+    "用棕榈油炸的眉豆饼，夹虾和辣酱，是源自西非的巴伊亚特色小吃。"
+   ]
+  },
+  {
+   "n": [
+    "Moqueca",
+    "巴西海鲜炖锅"
+   ],
+   "wiki": "Moqueca",
+   "type": "dish",
+   "d": [
+    "A fish or seafood stew; Bahia adds coconut milk and palm oil, Espírito Santo does not.",
+    "鱼或海鲜炖菜；巴伊亚做法加椰奶和棕榈油，圣埃斯皮里图做法则不加。"
+   ]
+  },
+  {
+   "n": [
+    "Brigadeiro",
+    "巧克力软糖球"
+   ],
+   "wiki": "Brigadeiro",
+   "type": "sweet",
+   "d": [
+    "Balls of condensed milk and cocoa rolled in chocolate sprinkles, served at birthdays.",
+    "用炼乳和可可粉搓成的小球，外裹巧克力粒，生日聚会必备。"
+   ]
+  },
+  {
+   "n": [
+    "Caipirinha",
+    "凯匹林纳"
+   ],
+   "wiki": "Caipirinha",
+   "type": "drink",
+   "d": [
+    "The national cocktail of cachaça, lime, sugar and ice.",
+    "国民鸡尾酒，以甘蔗酒、青柠、糖和冰调制。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Christ the Redeemer",
+    "救世基督像"
+   ],
+   "wiki": "Christ the Redeemer (statue)",
+   "lat": -22.952,
+   "lon": -43.21,
+   "d": [
+    "The 30 m Art Deco statue has looked over Rio from Corcovado since 1931.",
+    "高30米的装饰艺术风格雕像，自1931年起矗立在科科瓦多山顶俯瞰里约。"
+   ]
+  },
+  {
+   "n": [
+    "Sugarloaf Mountain",
+    "糖面包山"
+   ],
+   "wiki": "Sugarloaf Mountain",
+   "lat": -22.949,
+   "lon": -43.157,
+   "d": [
+    "A granite peak reached by cable car at the entrance to Guanabara Bay.",
+    "瓜纳巴拉湾入口处的花岗岩山峰，可乘缆车登顶。"
+   ]
+  },
+  {
+   "n": [
+    "Pelourinho, Salvador",
+    "萨尔瓦多老城佩洛里尼奥"
+   ],
+   "wiki": "Historic Center of Salvador",
+   "lat": -12.971,
+   "lon": -38.508,
+   "d": [
+    "The colourful colonial centre of Brazil's first capital and a home of Afro-Brazilian culture.",
+    "巴西首个首都的彩色殖民老城，是非裔巴西文化的中心。"
+   ]
+  },
+  {
+   "n": [
+    "Brasília",
+    "巴西利亚"
+   ],
+   "wiki": "Brasília",
+   "lat": -15.8,
+   "lon": -47.864,
+   "d": [
+    "Modernist landmarks include the cathedral, Congress and wide ceremonial avenue.",
+    "现代主义地标包括大教堂、国会大厦和宽阔的纪念大道。"
+   ]
+  },
+  {
+   "n": [
+    "Ouro Preto",
+    "欧鲁普雷图"
+   ],
+   "wiki": "Ouro Preto",
+   "lat": -20.385,
+   "lon": -43.504,
+   "d": [
+    "A gold-rush town with baroque churches decorated by Aleijadinho.",
+    "淘金热时期的小镇，有亚历昂德里诺装饰的巴洛克教堂。"
+   ]
+  },
+  {
+   "n": [
+    "Amazon Theatre",
+    "亚马孙剧院"
+   ],
+   "wiki": "Amazon Theatre",
+   "lat": -3.13,
+   "lon": -60.023,
+   "d": [
+    "A grand opera house in Manaus, opened in 1896 during the rubber boom.",
+    "玛瑙斯的宏伟歌剧院，1896年在橡胶繁荣时期开幕。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Jalapão State Park",
+    "雅拉庞州立公园"
+   ],
+   "wiki": "Jalapão State Park",
+   "lat": -10.55,
+   "lon": -46.45,
+   "d": [
+    "Golden dunes, waterfalls and springs in the savanna of Tocantins.",
+    "位于托坎廷斯州稀树草原，有金色沙丘、瀑布和涌泉。"
+   ]
+  },
+  {
+   "n": [
+    "São Luís",
+    "圣路易斯"
+   ],
+   "wiki": "São Luís, Maranhão",
+   "lat": -2.53,
+   "lon": -44.303,
+   "d": [
+    "A tiled colonial port founded by the French in 1612, with strong reggae and Bumba Meu Boi traditions.",
+    "1612年由法国人建立的港城，建筑贴满瓷砖，雷鬼音乐和“牛舞”传统浓厚。"
+   ]
+  },
+  {
+   "n": [
+    "Alter do Chão",
+    "阿尔特杜尚"
+   ],
+   "wiki": "Alter do Chão, Pará",
+   "lat": -2.504,
+   "lon": -54.955,
+   "d": [
+    "River beaches of white sand on the Tapajós in the Amazon.",
+    "亚马孙地区塔帕若斯河畔的白沙河滩。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Pantanal Matogrossense National Park",
+    "马托格罗索潘塔纳尔国家公园"
+   ],
+   "wiki": "Pantanal Matogrossense National Park",
+   "lat": -17.65,
+   "lon": -57.45,
+   "d": [
+    "Protects part of the world's largest tropical wetland.",
+    "保护世界最大热带湿地的一部分。"
+   ]
+  },
+  {
+   "n": [
+    "Iguaçu National Park",
+    "伊瓜苏国家公园"
+   ],
+   "wiki": "Iguaçu National Park",
+   "lat": -25.62,
+   "lon": -54.15,
+   "d": [
+    "Offers the broadest view of the falls and a large block of Atlantic Forest.",
+    "可欣赏瀑布全景，并保存大片大西洋森林。"
+   ]
+  },
+  {
+   "n": [
+    "Lençóis Maranhenses National Park",
+    "拉克依斯·马拉赫塞斯国家公园"
+   ],
+   "wiki": "Lençóis Maranhenses National Park",
+   "lat": -2.53,
+   "lon": -43.12,
+   "d": [
+    "White dunes filled with blue rain-fed lagoons, best from about June to September.",
+    "白色沙丘间散布着雨水形成的蓝色潟湖，约6月至9月最美。"
+   ]
+  },
+  {
+   "n": [
+    "Chapada Diamantina National Park",
+    "迪亚曼蒂纳高原国家公园"
+   ],
+   "wiki": "Chapada Diamantina National Park",
+   "lat": -12.88,
+   "lon": -41.37,
+   "d": [
+    "Table mountains, caves and waterfalls in Bahia.",
+    "巴伊亚州的平顶山、洞穴和瀑布。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Jaguar",
+    "美洲豹"
+   ],
+   "wiki": "Jaguar",
+   "d": [
+    "The largest cat of the Americas, most easily seen along rivers in the Pantanal.",
+    "美洲最大的猫科动物，在潘塔纳尔河岸最易见到。"
+   ]
+  },
+  {
+   "n": [
+    "Golden lion tamarin",
+    "金狮面狨"
+   ],
+   "wiki": "Golden lion tamarin",
+   "d": [
+    "A tiny orange monkey of the Atlantic Forest, saved by breeding and reintroduction.",
+    "大西洋森林中的橙色小猴，靠人工繁育和放归得以保存。"
+   ]
+  },
+  {
+   "n": [
+    "Hyacinth macaw",
+    "紫蓝金刚鹦鹉"
+   ],
+   "wiki": "Hyacinth macaw",
+   "d": [
+    "The longest parrot species, bright cobalt blue.",
+    "体长最长的鹦鹉，羽色钴蓝。"
+   ]
+  },
+  {
+   "n": [
+    "Amazon river dolphin",
+    "亚马孙河豚"
+   ],
+   "wiki": "Amazon river dolphin",
+   "d": [
+    "A pink freshwater dolphin that swims through flooded forest.",
+    "粉红色淡水豚，雨季在被淹没的森林中游弋。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "Zumbi dos Palmares",
+    "尊比"
+   ],
+   "wiki": "Zumbi",
+   "cat": "leader",
+   "life": "c. 1655-1695",
+   "d": [
+    "Leader of Palmares, a large community of people who had escaped slavery.",
+    "逃离奴役者所建大型聚落帕尔马雷斯的领袖。"
+   ]
+  },
+  {
+   "n": [
+    "Pedro II",
+    "佩德罗二世"
+   ],
+   "wiki": "Pedro II of Brazil",
+   "cat": "leader",
+   "life": "1825-1891",
+   "d": [
+    "Emperor for almost six decades and patron of science and learning.",
+    "在位近六十年的皇帝，热心资助科学与学术。"
+   ]
+  },
+  {
+   "n": [
+    "Machado de Assis",
+    "马沙多·德阿西斯"
+   ],
+   "wiki": "Machado de Assis",
+   "cat": "arts",
+   "life": "1839-1908",
+   "d": [
+    "Novelist regarded as one of the greatest writers in Portuguese.",
+    "小说家，被视为葡萄牙语最伟大的作家之一。"
+   ]
+  },
+  {
+   "n": [
+    "Santos-Dumont",
+    "桑托斯-杜蒙"
+   ],
+   "wiki": "Alberto Santos-Dumont",
+   "cat": "science",
+   "life": "1873-1932",
+   "d": [
+    "Aviation pioneer who flew the 14-bis in Paris in 1906.",
+    "航空先驱，1906年在巴黎驾驶“14-bis”飞机飞行。"
+   ]
+  },
+  {
+   "n": [
+    "Carlos Chagas",
+    "卡洛斯·查加斯"
+   ],
+   "wiki": "Carlos Chagas",
+   "cat": "science",
+   "life": "1879-1934",
+   "d": [
+    "Physician who discovered Chagas disease and its cause.",
+    "医生，发现查加斯病及其病因。"
+   ]
+  },
+  {
+   "n": [
+    "Oscar Niemeyer",
+    "奥斯卡·尼迈耶"
+   ],
+   "wiki": "Oscar Niemeyer",
+   "cat": "arts",
+   "life": "1907-2012",
+   "d": [
+    "Architect of Brasília's main buildings and winner of the 1988 Pritzker Prize.",
+    "巴西利亚主要建筑的设计者，1988年普利兹克奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Pelé",
+    "贝利"
+   ],
+   "wiki": "Pelé",
+   "cat": "sport",
+   "life": "1940-2022",
+   "d": [
+    "The only footballer to have won three World Cups.",
+    "唯一三夺世界杯的足球运动员。"
+   ]
+  },
+  {
+   "n": [
+    "Marta",
+    "玛塔"
+   ],
+   "wiki": "Marta (footballer)",
+   "cat": "sport",
+   "life": "b. 1986",
+   "d": [
+    "Record scorer at the Women's World Cup and six-time FIFA world player of the year.",
+    "女足世界杯进球纪录保持者，六度当选国际足联年度最佳球员。"
+   ]
+  }
+ ],
+ "intro": [
+  "Brazil covers nearly half of South America and is the world's largest Portuguese-speaking country. It holds most of the Amazon rainforest, the Pantanal wetland and more than 7,000 km of Atlantic coast. Indigenous, African, European and Asian roots have shaped a lively culture of samba, football, carnival and regional cooking, alongside a major farming and industrial economy.",
+  "巴西国土几乎占南美洲的一半，是世界最大的葡萄牙语国家。它拥有亚马孙雨林的大部分、潘塔纳尔湿地以及7000多公里长的大西洋海岸。原住民、非洲、欧洲和亚洲渊源共同塑造了以桑巴、足球、狂欢节和各地美食为代表的活力文化，农业和工业实力也十分雄厚。"
+ ],
+ "politics": {
+  "system": [
+   "A federal republic of 26 states and the Federal District. The president serves four years and may be re-elected once in a row. The National Congress has a Chamber of Deputies and a Federal Senate with many parties, so governments rely on coalitions; voting is compulsory for most adults.",
+   "联邦共和国，由26个州和联邦区组成。总统任期四年，可连任一次。国会由众议院和联邦参议院组成，党派众多，政府通常依靠联盟执政；多数成年人必须投票。"
+  ],
+  "relations": [
+   "A founding member of the UN, Mercosur and BRICS and a member of the G20. It keeps ties with both Western and developing countries, seeks a permanent seat on the UN Security Council and hosted the COP30 climate summit in Belém in 2025.",
+   "联合国、南方共同市场和金砖国家的创始成员，也是二十国集团成员。巴西与西方国家和发展中国家均保持联系，争取成为安理会常任理事国，并于2025年在贝伦主办联合国气候大会（COP30）。"
+  ],
+  "challenges": [
+   "Main debates concern inequality, violent crime, corruption, public finances and political polarisation. Balancing farm and mining growth with protection of the Amazon and Indigenous lands draws attention at home and abroad.",
+   "主要议题包括不平等、暴力犯罪、腐败、公共财政和政治极化。如何在农业、矿业发展与保护亚马孙及原住民土地之间取得平衡，受到国内外关注。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "People are warm and tactile; handshakes, hugs and cheek kisses are usual, with the number of kisses varying by city. Social events often start late, and the thumbs-up is a friendly sign.",
+   "人们热情、肢体接触较多，常握手、拥抱和贴面吻，次数因城市而异。社交活动往往晚开始，竖起大拇指表示友好。"
+  ],
+  "education": [
+   "Education is compulsory from age 4 to 17 and free in public schools and public universities. Access has widened greatly, but quality gaps between regions remain.",
+   "4岁至17岁实行义务教育，公立学校和公立大学免费。入学机会大幅扩大，但地区间教育质量仍有差距。"
+  ],
+  "health": [
+   "The Unified Health System (SUS), one of the largest public systems in the world, gives free care to all. Many people also buy private insurance, and remote areas face shortages.",
+   "统一医疗体系（SUS）是世界最大的公共医疗体系之一，向所有人免费提供服务。许多人另购私人保险，偏远地区医疗资源短缺。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Dress is mostly relaxed. Traditional outfits include the white lace of Baiana women in Bahia, the bombachas and boots of southern gauchos, and the feather and body art of Indigenous peoples.",
+   "日常着装轻松。传统服饰有巴伊亚妇女的白色蕾丝裙装、南部高乔人的灯笼裤和马靴，以及原住民的羽饰和身体彩绘。"
+  ],
+  "architecture": [
+   "Colonial baroque churches in Ouro Preto and Salvador contrast with the modernist curves of Oscar Niemeyer in Brasília.",
+   "欧鲁普雷图和萨尔瓦多的殖民时期巴洛克教堂，与巴西利亚尼迈耶设计的现代主义曲线建筑相映成趣。"
+  ],
+  "music": [
+   "Samba, choro, bossa nova, forró, frevo and funk carioca are among many native styles. Capoeira combines martial art, dance and music created by enslaved Africans.",
+   "桑巴、肖罗、波萨诺瓦、福霍、弗雷沃和里约放克都是本土音乐。卡波耶拉融合武术、舞蹈和音乐，由被奴役的非洲人创造。"
+  ],
+  "arts": [
+   "Writers such as Machado de Assis and Clarice Lispector are widely admired, and modernist art flourished after São Paulo's Modern Art Week of 1922. Crafts include lace, clay figures and woodcut prints for cordel booklets.",
+   "马沙多·德阿西斯和克拉丽丝·李斯佩克朵等作家备受推崇；1922年圣保罗现代艺术周之后，现代主义艺术蓬勃发展。手工艺有蕾丝、泥偶和绳子文学木版画。"
+  ],
+  "lifestyle": [
+   "Family gatherings, beaches, football and weekend barbecues are important. Most people live in cities, while rural traditions stay strong in the interior.",
+   "家庭聚会、海滩、足球和周末烤肉十分重要。大多数人住在城市，内陆则保留着浓厚的乡村传统。"
+  ]
+ },
+ "ingredients": [
+  "Rice, beans, cassava, maize, beef, pork, coconut, palm oil, okra, cheese, coffee, açaí, guava, cashew and river fish.",
+  "米、豆类、木薯、玉米、牛肉、猪肉、椰子、棕榈油、秋葵、奶酪、咖啡、巴西莓、番石榴、腰果和河鱼。"
+ ],
+ "cuisines": [
+  "Bahia's food has strong African roots; the Amazon uses cassava broth, jambu leaves and river fish; Minas Gerais is known for cheese and pork; the South for gaucho barbecue and European baking; São Paulo for Italian and Japanese influences.",
+  "巴伊亚菜深受非洲影响；亚马孙地区多用木薯汁、金纽扣叶和河鱼；米纳斯吉拉斯以奶酪和猪肉闻名；南部盛行高乔烤肉和欧式糕点；圣保罗则融入意大利和日本风味。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Six main biomes: Amazon, Atlantic Forest, Cerrado savanna, dry Caatinga, Pantanal wetland and southern Pampa. Together they make Brazil one of the most biodiverse countries.",
+   "六大生物群区：亚马孙、大西洋森林、塞拉多稀树草原、干旱的卡廷加、潘塔纳尔湿地和南部潘帕。它们使巴西成为生物多样性最丰富的国家之一。"
+  ],
+  "challenges": [
+   "Clearing for cattle and crops, fires, illegal gold mining and mercury pollution threaten forests and rivers. Severe drought hit the Amazon in 2023-2024.",
+   "放牧和种植毁林、火灾、非法采金和汞污染威胁森林与河流。2023至2024年亚马孙遭遇严重干旱。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "Weather varies by region: May to September is good for the Amazon and Pantanal, December to March is hot beach season, and April to June or September to November are pleasant in Rio.",
+   "各地气候不同：5月至9月适合亚马孙和潘塔纳尔，12月至次年3月是炎热的海滩季，4月至6月或9月至11月里约较为舒适。"
+  ],
+  "transport": [
+   "São Paulo-Guarulhos and Rio de Janeiro-Galeão are the main gateways. Domestic flights are essential for long distances, buses link most cities, and boats are key in the Amazon.",
+   "主要门户为圣保罗瓜鲁柳斯机场和里约加利昂机场。长途出行多靠国内航班，巴士连接多数城市，亚马孙地区则离不开船只。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Rio de Janeiro: Christ the Redeemer, Sugarloaf and beaches",
+    "里约热内卢：救世基督像、糖面包山和海滩"
+   ],
+   [
+    "4-5",
+    "Iguaçu Falls",
+    "伊瓜苏瀑布"
+   ],
+   [
+    "6-8",
+    "Salvador and the Bahia coast",
+    "萨尔瓦多与巴伊亚海岸"
+   ],
+   [
+    "9-12",
+    "Manaus and an Amazon jungle lodge",
+    "玛瑙斯与亚马孙丛林营地"
+   ],
+   [
+    "13-14",
+    "São Paulo museums and food",
+    "圣保罗博物馆与美食"
+   ]
+  ],
+  "budget": [
+   40,
+   110,
+   260
+  ]
+ },
+ "zh": {
+  "climate": "大部分为热带气候，南部为温带气候",
+  "terrain": "北部大多为平坦至起伏的低地；有部分平原、丘陵、山脉和狭窄的沿海地带",
+  "highest": "内布利纳峰 2,994米",
+  "lowest": "大西洋 0米",
+  "resources": "氧化铝、铝土矿、铍、金、铁矿石、锰、镍、铌、磷酸盐、铂、钽、锡、稀土元素、铀、石油、水电、木材",
+  "hazards": "东北部反复干旱；南部有洪水和偶发霜冻",
+  "ethnic": "混血45.3%，白人43.5%，黑人10.2%，原住民0.6%，亚裔0.4%（2022年估计）",
+  "languages": "葡萄牙语（官方语言，使用最广）；较少使用的语言包括西班牙语（边境地区和学校）、德语、意大利语、日语、英语以及众多小型美洲原住民语言",
+  "religions": "罗马天主教56.8%，福音派26.9%，无宗教9.3%，其他4%，通灵论1.8%，未说明1.4%，乌班达教和坎东布雷教1.1%，原住民宗教0.06%，未申报0.2%（2022年）",
+  "govType": "联邦总统制共和国",
+  "independence": "1822年9月7日（脱离葡萄牙）",
+  "holiday": "独立日，9月7日（1822年）",
+  "symbols": "南十字座",
+  "colors": "绿、黄、蓝",
+  "industries": "纺织、制鞋、化工、水泥、木材、铁矿石、锡、钢铁、飞机、汽车及零部件、其他机械设备",
+  "agri": "甘蔗、大豆、玉米、牛奶、木薯、橙子、鸡肉、牛肉、水稻、小麦（2023年）",
+  "expGoods": "大豆、原油、铁矿石、原糖、玉米（2023年）",
+  "impGoods": "成品油、化肥、原油、汽车零部件、燃气轮机（2023年）",
+  "expPartners": "中国30%，美国10%，阿根廷5%，荷兰3%，智利2%（2023年）",
+  "impPartners": "中国23%，美国16%，德国5%，阿根廷5%，俄罗斯4%（2023年）",
+  "envIssues": "亚马孙盆地森林砍伐；非法野生动物贸易；非法偷猎；里约热内卢、圣保罗等大城市的空气和水污染；采矿造成的土地退化和水污染；湿地退化；石油泄漏",
+  "overview": "中高收入国家，拉丁美洲最大经济体；南方共同市场、金砖国家、二十国集团成员及经合组织加入候选国；增长由强劲的国内消费推动；货币紧缩有助于抑制通胀；收入以及医疗和教育获取方面高度不平等"
+ },
+ "unescoZh": {
+  "124": "欧鲁普雷图历史名镇",
+  "189": "奥林达历史中心",
+  "275": "瓜拉尼人聚居地的耶稣会传教区：阿根廷的圣伊格纳西奥米尼、圣安娜、罗雷托和圣母玛利亚艾尔马约尔村遗迹以及巴西的圣米格尔杜斯米索纳斯遗迹",
+  "309": "巴伊亚州的萨尔瓦多历史中心",
+  "334": "孔戈尼亚斯的仁慈耶稣圣殿",
+  "355": "伊瓜苏国家公园",
+  "445": "巴西利亚",
+  "606": "卡皮瓦拉山国家公园",
+  "821": "圣路易斯历史中心",
+  "893": "大西洋东南热带雨林保护区",
+  "892": "大西洋沿岸森林保护区（发现海岸）",
+  "890": "迪亚曼蒂纳城历史中心",
+  "998": "亚马孙河中心综合保护区",
+  "999": "潘塔奈尔保护区",
+  "1000": "巴西大西洋群岛：费尔南多·迪诺罗尼亚群岛和罗卡斯环礁保护区",
+  "1035": "塞拉多保护区：查帕达-多斯-维阿迪罗斯和艾玛斯国家公园",
+  "993": "戈亚斯城历史中心",
+  "1272": "圣克里斯托旺城的圣弗朗西斯科广场",
+  "1100": "里约热内卢：山海之间的卡里奥克景观",
+  "1493": "潘普利亚现代建筑群",
+  "1548": "瓦隆古码头考古遗址",
+  "1308": "帕拉蒂和格兰德岛——文化与生物多样性",
+  "1620": "罗伯托·布勒·马克思庄园",
+  "1611": "拉克依斯·马拉赫塞斯国家公园",
+  "1747": "佩鲁阿苏河峡谷",
+  "1774": "亚马孙地区剧院"
+ }
+}

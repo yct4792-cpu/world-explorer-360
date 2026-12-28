@@ -1,0 +1,629 @@
+{
+ "iso3": "PRY",
+ "video": {
+  "id": "5JVDXRlefBs",
+  "title": "PARAGUAY: The Land Beyond the Headlines You Never Knew"
+ },
+ "history": [
+  [
+   "before 1537",
+   "Guarani lands",
+   "瓜拉尼人的土地",
+   "Guarani farmers lived in the east, and many hunter-gatherer peoples in the Chaco.",
+   "东部居住着从事农耕的瓜拉尼人，查科地区则有众多狩猎采集民族。"
+  ],
+  [
+   "1537",
+   "Asunción founded",
+   "亚松森建城",
+   "Spanish explorers founded Asunción, which became a base for settling the region, including the second founding of Buenos Aires.",
+   "西班牙探险者建立亚松森，该城成为开拓该地区的基地，布宜诺斯艾利斯的重建也由此出发。"
+  ],
+  [
+   "1609-1767",
+   "Jesuit missions",
+   "耶稣会传教区",
+   "Jesuits gathered Guarani people into self-supporting mission towns known for music and craft, until Spain expelled the order.",
+   "耶稣会士将瓜拉尼人聚集到自给自足的传教村镇，以音乐和手工艺闻名，直至西班牙驱逐该修会。"
+  ],
+  [
+   "1811",
+   "Independence",
+   "独立",
+   "On 14-15 May local leaders removed the Spanish governor peacefully.",
+   "5月14至15日，当地领袖以和平方式罢免西班牙总督。"
+  ],
+  [
+   "1814-1840",
+   "Francia's rule",
+   "弗朗西亚统治",
+   "José Gaspar Rodríguez de Francia ruled as dictator, keeping the country largely closed to the outside world.",
+   "何塞·加斯帕尔·罗德里格斯·德·弗朗西亚实行独裁，使国家基本与外界隔绝。"
+  ],
+  [
+   "1864-1870",
+   "War of the Triple Alliance",
+   "三国同盟战争",
+   "Paraguay fought Brazil, Argentina and Uruguay. It lost land and a very large part of its population, including most adult men.",
+   "巴拉圭与巴西、阿根廷和乌拉圭交战，丧失领土和很大一部分人口，成年男性大多罹难。"
+  ],
+  [
+   "1932-1935",
+   "Chaco War",
+   "查科战争",
+   "Paraguay defeated Bolivia in a harsh desert war and kept most of the disputed Chaco.",
+   "巴拉圭在艰苦的旱地战争中击败玻利维亚，保住有争议的查科大部分地区。"
+  ],
+  [
+   "1954-1989",
+   "Stroessner era",
+   "斯特罗斯纳时代",
+   "General Alfredo Stroessner ruled for 35 years with repression of opponents. A coup removed him in 1989.",
+   "阿尔弗雷多·斯特罗斯纳将军执政35年，压制反对者，1989年被政变推翻。"
+  ],
+  [
+   "1984",
+   "Itaipu Dam starts up",
+   "伊泰普水电站发电",
+   "The dam shared with Brazil began generating power and became one of the world's largest producers of hydroelectricity.",
+   "与巴西共建的大坝开始发电，成为世界上发电量最大的水电站之一。"
+  ],
+  [
+   "1992 onwards",
+   "Democratic constitution",
+   "民主宪法",
+   "A new constitution limited presidents to one five-year term and made Guarani an official language beside Spanish.",
+   "新宪法规定总统只能任一届五年，并确立瓜拉尼语与西班牙语同为官方语言。"
+  ]
+ ],
+ "festivals": [
+  [
+   "San Juan Ara",
+   "圣胡安节",
+   6,
+   "Around 24 June people play fire games and eat traditional maize and cassava foods.",
+   "6月24日前后，人们玩火焰游戏，品尝传统玉米和木薯食品。",
+   "Saint John's Eve"
+  ],
+  [
+   "Virgin of Caacupé",
+   "卡库佩圣母节",
+   12,
+   "Hundreds of thousands of pilgrims walk to Caacupé for 8 December.",
+   "12月8日，数十万朝圣者步行前往卡库佩。",
+   "Caacupé"
+  ],
+  [
+   "Encarnación Carnival",
+   "恩卡纳西翁狂欢节",
+   2,
+   "Costumed troupes dance on summer weekends in the country's carnival capital.",
+   "夏季周末，盛装舞队在这座“狂欢节之都”起舞。",
+   "Encarnación, Paraguay"
+  ],
+  [
+   "Kurusu Ára",
+   "十字架节",
+   5,
+   "On 3 May crosses are decorated with ka'a vove'i leaves and strings of chipa bread.",
+   "5月3日，人们用枝叶和成串的奇帕面包装饰十字架。",
+   "Feast of the Cross"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Sopa paraguaya",
+    "巴拉圭玉米糕"
+   ],
+   "wiki": "Sopa paraguaya",
+   "type": "dish",
+   "d": [
+    "Not a soup but a firm cornbread with cheese, onion and milk.",
+    "名为“汤”，实为加奶酪、洋葱和牛奶的扎实玉米糕。"
+   ]
+  },
+  {
+   "n": [
+    "Chipa",
+    "奇帕面包"
+   ],
+   "wiki": "Chipa",
+   "type": "street",
+   "d": [
+    "Chewy rolls of cassava starch and cheese, sold warm by roadside vendors.",
+    "用木薯淀粉和奶酪制成的有嚼劲面包，路边小贩趁热叫卖。"
+   ]
+  },
+  {
+   "n": [
+    "Mbejú",
+    "木薯煎饼"
+   ],
+   "wiki": "Mbeju",
+   "type": "street",
+   "d": [
+    "A flat cake of cassava starch and cheese cooked in a pan.",
+    "木薯淀粉与奶酪在平底锅中煎成的薄饼。"
+   ]
+  },
+  {
+   "n": [
+    "Vori vori",
+    "玉米丸子汤"
+   ],
+   "wiki": "Bori-bori",
+   "type": "dish",
+   "d": [
+    "Chicken broth with little balls of maize flour and cheese.",
+    "鸡汤中加入玉米粉与奶酪搓成的小丸子。"
+   ]
+  },
+  {
+   "n": [
+    "Dulce de mamón",
+    "糖渍木瓜"
+   ],
+   "wiki": "Dulce de mamón",
+   "type": "sweet",
+   "d": [
+    "Green papaya cooked slowly in syrup.",
+    "用糖浆慢煮的青木瓜。"
+   ]
+  },
+  {
+   "n": [
+    "Tereré",
+    "冷泡马黛茶"
+   ],
+   "wiki": "Tereré",
+   "type": "drink",
+   "d": [
+    "Yerba mate drunk with ice-cold water and herbs; its culture is on UNESCO's intangible heritage list.",
+    "以冰水和草药冲泡的马黛茶，相关文化已列入联合国教科文组织非物质文化遗产名录。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "La Santísima Trinidad de Paraná",
+    "巴拉那的桑蒂西莫-特立尼达"
+   ],
+   "wiki": "La Santísima Trinidad de Paraná",
+   "lat": -27.133,
+   "lon": -55.703,
+   "d": [
+    "The largest Jesuit mission ruins in the country, with carved angels playing instruments.",
+    "该国最大的耶稣会传教区遗址，有奏乐天使石雕。"
+   ]
+  },
+  {
+   "n": [
+    "Itaipu Dam",
+    "伊泰普水坝"
+   ],
+   "wiki": "Itaipu Dam",
+   "lat": -25.408,
+   "lon": -54.589,
+   "d": [
+    "A giant dam on the Paraná River, nearly 8 km long.",
+    "巴拉那河上的巨型大坝，全长近8公里。"
+   ]
+  },
+  {
+   "n": [
+    "Palacio de los López",
+    "洛佩斯宫"
+   ],
+   "wiki": "Palacio de los López",
+   "lat": -25.278,
+   "lon": -57.638,
+   "d": [
+    "The presidential palace overlooks the bay of Asunción.",
+    "俯瞰亚松森湾的总统府。"
+   ]
+  },
+  {
+   "n": [
+    "Panteón Nacional de los Héroes",
+    "国家英雄祠"
+   ],
+   "wiki": "National Pantheon of the Heroes",
+   "lat": -25.282,
+   "lon": -57.635,
+   "d": [
+    "A domed memorial to national heroes in central Asunción.",
+    "亚松森市中心的穹顶纪念堂，安葬民族英雄。"
+   ]
+  },
+  {
+   "n": [
+    "Saltos del Monday",
+    "蒙代瀑布"
+   ],
+   "wiki": "Saltos del Monday",
+   "lat": -25.56,
+   "lon": -54.64,
+   "d": [
+    "A powerful waterfall about 40 m high near Ciudad del Este.",
+    "东方市附近高约40米的壮观瀑布。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Jesús de Tavarangue",
+    "赫苏斯-德塔瓦兰格"
+   ],
+   "wiki": "Jesús de Tavarangue",
+   "lat": -27.054,
+   "lon": -55.752,
+   "d": [
+    "An unfinished mission church with rare Moorish-style arches.",
+    "未完工的传教区教堂，有罕见的摩尔式拱门。"
+   ]
+  },
+  {
+   "n": [
+    "Areguá",
+    "阿雷瓜"
+   ],
+   "wiki": "Areguá",
+   "lat": -25.31,
+   "lon": -57.38,
+   "d": [
+    "A lakeside town of potters, strawberries and old villas.",
+    "湖畔小镇，以陶艺、草莓和老别墅闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Filadelfia",
+    "菲拉德尔菲亚"
+   ],
+   "wiki": "Filadelfia, Paraguay",
+   "lat": -22.35,
+   "lon": -60.03,
+   "d": [
+    "A Mennonite town in the Chaco with museums and access to dry forest.",
+    "查科地区的门诺派城镇，设有博物馆，可前往旱林。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Defensores del Chaco National Park",
+    "查科卫士国家公园"
+   ],
+   "wiki": "Defensores del Chaco National Park",
+   "lat": -20.3,
+   "lon": -60.3,
+   "d": [
+    "A vast dry-forest reserve and refuge for jaguars and peccaries.",
+    "广阔的旱林保护区，美洲豹和西猯的庇护所。"
+   ]
+  },
+  {
+   "n": [
+    "Ybycuí National Park",
+    "伊比奎国家公园"
+   ],
+   "wiki": "Ybycuí National Park",
+   "lat": -26.08,
+   "lon": -56.83,
+   "d": [
+    "Streams, waterfalls and forest, with remains of a 19th-century iron foundry.",
+    "溪流、瀑布与森林，并保存19世纪炼铁厂遗址。"
+   ]
+  },
+  {
+   "n": [
+    "Cerro Corá National Park",
+    "塞罗科拉国家公园"
+   ],
+   "wiki": "Cerro Corá National Park",
+   "lat": -22.65,
+   "lon": -56.03,
+   "d": [
+    "Site of the last battle of the War of the Triple Alliance, among sandstone hills.",
+    "砂岩山丘间，三国同盟战争最后一战的发生地。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Chacoan peccary",
+    "查科西猯"
+   ],
+   "wiki": "Chacoan peccary",
+   "d": [
+    "Known only from fossils until living animals were confirmed to science in the 1970s.",
+    "原本仅见于化石，20世纪70年代才被科学界确认仍有活体。"
+   ]
+  },
+  {
+   "n": [
+    "Giant anteater",
+    "大食蚁兽"
+   ],
+   "wiki": "Giant anteater",
+   "d": [
+    "Uses its long tongue to eat thousands of ants and termites a day.",
+    "用长舌每天捕食成千上万只蚂蚁和白蚁。"
+   ]
+  },
+  {
+   "n": [
+    "Bare-throated bellbird",
+    "裸喉钟雀"
+   ],
+   "wiki": "Bare-throated bellbird",
+   "d": [
+    "The national bird, with a loud metallic call.",
+    "国鸟，叫声响亮如金属敲击。"
+   ]
+  },
+  {
+   "n": [
+    "Maned wolf",
+    "鬃狼"
+   ],
+   "wiki": "Maned wolf",
+   "d": [
+    "A long-legged red canid of the grasslands.",
+    "草原上的长腿红毛犬科动物。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "José Gaspar Rodríguez de Francia",
+    "何塞·加斯帕尔·罗德里格斯·德·弗朗西亚"
+   ],
+   "wiki": "José Gaspar Rodríguez de Francia",
+   "cat": "leader",
+   "life": "1766-1840",
+   "d": [
+    "Lawyer who ruled as Supreme Dictator after independence.",
+    "律师出身，独立后任“最高独裁者”。"
+   ]
+  },
+  {
+   "n": [
+    "Francisco Solano López",
+    "弗朗西斯科·索拉诺·洛佩斯"
+   ],
+   "wiki": "Francisco Solano López",
+   "cat": "leader",
+   "life": "1827-1870",
+   "d": [
+    "President during the War of the Triple Alliance, killed in its final battle.",
+    "三国同盟战争时期的总统，在最后一战中阵亡。"
+   ]
+  },
+  {
+   "n": [
+    "Augusto Roa Bastos",
+    "奥古斯托·罗亚·巴斯托斯"
+   ],
+   "wiki": "Augusto Roa Bastos",
+   "cat": "arts",
+   "life": "1917-2005",
+   "d": [
+    "Novelist of I, the Supreme and winner of the 1989 Cervantes Prize.",
+    "小说《我，至高无上者》作者，1989年塞万提斯奖得主。"
+   ]
+  },
+  {
+   "n": [
+    "Agustín Barrios",
+    "奥古斯丁·巴里奥斯"
+   ],
+   "wiki": "Agustín Barrios",
+   "cat": "arts",
+   "life": "1885-1944",
+   "d": [
+    "Virtuoso guitarist and composer of La Catedral.",
+    "吉他大师，创作《大教堂》。"
+   ]
+  },
+  {
+   "n": [
+    "José Asunción Flores",
+    "何塞·阿松森·弗洛雷斯"
+   ],
+   "wiki": "José Asunción Flores",
+   "cat": "arts",
+   "life": "1904-1972",
+   "d": [
+    "Composer who invented the guarania.",
+    "作曲家，“瓜拉尼亚”曲风的创始人。"
+   ]
+  },
+  {
+   "n": [
+    "Moisés Bertoni",
+    "莫伊塞斯·贝尔托尼"
+   ],
+   "wiki": "Moisés Santiago Bertoni",
+   "cat": "science",
+   "life": "1857-1929",
+   "d": [
+    "Swiss-born botanist who gave stevia its scientific description.",
+    "瑞士出生的植物学家，首次对甜叶菊作出科学描述。"
+   ]
+  },
+  {
+   "n": [
+    "Serafina Dávalos",
+    "塞拉菲娜·达瓦洛斯"
+   ],
+   "wiki": "Serafina Dávalos",
+   "cat": "thought",
+   "life": "1883-1957",
+   "d": [
+    "The country's first woman lawyer and a pioneer of feminism.",
+    "该国首位女律师，女权运动先驱。"
+   ]
+  },
+  {
+   "n": [
+    "José Luis Chilavert",
+    "何塞·路易斯·奇拉维特"
+   ],
+   "wiki": "José Luis Chilavert",
+   "cat": "sport",
+   "life": "b. 1965",
+   "d": [
+    "Goalkeeper famous for scoring free kicks and penalties.",
+    "以主罚任意球和点球进球闻名的门将。"
+   ]
+  }
+ ],
+ "intro": [
+  "Paraguay is a landlocked, river-laced country at the heart of South America. Unusually for the region, an Indigenous language, Guarani, is spoken by most people beside Spanish. The green east holds farms, Jesuit ruins and the huge Itaipu dam, while the dry, thinly peopled Chaco stretches west. Tereré tea, harp music and fine lace are part of everyday culture.",
+  "巴拉圭是南美洲中心的内陆国，河流纵横。与该地区其他国家不同，大多数国民除西班牙语外还会说原住民的瓜拉尼语。东部绿意盎然，有农场、耶稣会遗址和巨大的伊泰普水坝；西部则是干燥而人烟稀少的查科。冷泡马黛茶、竖琴音乐和精美蕾丝是日常文化的一部分。"
+ ],
+ "politics": {
+  "system": [
+   "A presidential republic. The president is elected for a single five-year term, and Congress has a Chamber of Deputies and a Senate. The Colorado Party has governed for most of the period since the late 1940s.",
+   "总统制共和国。总统任期五年，仅限一届，国会由众议院和参议院组成。自20世纪40年代末以来，多数时期由红党执政。"
+  ],
+  "relations": [
+   "A founding member of Mercosur and a member of the UN and OAS. It is the only South American state with full diplomatic relations with Taiwan rather than Beijing. Terms of the Itaipu treaty with Brazil are an important topic.",
+   "南方共同市场创始成员，联合国和美洲国家组织成员。它是南美洲唯一与台湾而非北京保持正式外交关系的国家。与巴西的伊泰普条约条款是重要议题。"
+  ],
+  "challenges": [
+   "Concerns include corruption, smuggling and organised crime, unequal land ownership and low tax income. Low water on the rivers can also slow trade.",
+   "关注问题包括腐败、走私和有组织犯罪、土地分配不均以及税收偏低。河流水位过低也会影响贸易。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Two kisses on the cheeks are usual between women and between men and women; men shake hands. Being offered tereré from a shared cup is a sign of welcome, and saying gracias means you have had enough.",
+   "女性之间及男女之间常贴面吻两次，男性之间握手。请你共饮冷泡马黛茶表示欢迎，说“gracias”则意味着不再续杯。"
+  ],
+  "education": [
+   "Basic schooling is free, and teaching uses both Spanish and Guarani. Rural pupils often leave school earlier.",
+   "基础教育免费，以西班牙语和瓜拉尼语授课。农村学生往往较早离校。"
+  ],
+  "health": [
+   "Public services are officially free, with social insurance for formal workers and private clinics in cities. Medicinal herbs called yuyos are widely used.",
+   "公共医疗名义上免费，正式就业者有社会保险，城市有私人诊所。名为“尤约斯”的草药使用广泛。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Festive dress features ñandutí, a spider-web lace, and ao po'i embroidered cotton, with long layered skirts for women and white shirts for men.",
+   "节庆服饰以蛛网状蕾丝“尼安杜蒂”和绣花棉布“奥波伊”为特色，女性穿多层长裙，男性穿白衬衫。"
+  ],
+  "architecture": [
+   "Red-stone Jesuit missions at Trinidad and Jesús are the great monuments. Asunción mixes 19th-century palaces with modern towers, and Yaguarón has a richly painted Franciscan church.",
+   "特立尼达和赫苏斯的红石耶稣会遗址是最重要的古迹。亚松森有19世纪宫殿和现代高楼，亚瓜龙则有彩绘华丽的方济各会教堂。"
+  ],
+  "music": [
+   "The Paraguayan harp and guitar carry the polca and the slower guarania, created by José Asunción Flores. In the bottle dance, women balance bottles on their heads.",
+   "巴拉圭竖琴和吉他演奏波尔卡以及何塞·阿松森·弗洛雷斯创立的舒缓“瓜拉尼亚”。瓶舞中，女子头顶瓶子起舞。"
+  ],
+  "arts": [
+   "Augusto Roa Bastos is the best-known writer. Craft towns include Itauguá for lace, Luque for silver filigree and harps, and Areguá for pottery.",
+   "奥古斯托·罗亚·巴斯托斯是最著名的作家。手工艺名镇有以蕾丝闻名的伊陶瓜、以银丝和竖琴闻名的卢克，以及陶器之乡阿雷瓜。"
+  ],
+  "lifestyle": [
+   "Extended families gather for Sunday asado, and people carry flasks of iced water for tereré all day. Football and river beaches are favourite pastimes.",
+   "大家庭常在周日聚餐烤肉，人们整天随身携带冰水壶冲泡冷马黛茶。足球和河滩是最受欢迎的消遣。"
+  ]
+ },
+ "ingredients": [
+  "Maize, cassava, fresh Paraguay cheese, beef, milk, eggs, squash, peanuts, river fish and yerba mate.",
+  "玉米、木薯、巴拉圭鲜奶酪、牛肉、牛奶、鸡蛋、南瓜、花生、河鱼和马黛茶叶。"
+ ],
+ "cuisines": [
+  "The food blends Guarani maize and cassava with Spanish cheese and beef. River towns add surubí catfish, and Mennonite communities in the Chaco are known for dairy foods and German baking.",
+  "饮食将瓜拉尼人的玉米和木薯与西班牙的奶酪、牛肉融为一体。河畔城镇有苏鲁比鲶鱼，查科的门诺派社区以乳制品和德式烘焙闻名。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "The Paraguay River divides humid Atlantic Forest and grassland in the east from the dry Chaco forest in the west. The far north touches the Pantanal wetland.",
+   "巴拉圭河将东部湿润的大西洋森林和草地与西部干旱的查科森林分开，最北部延伸到潘塔纳尔湿地。"
+  ],
+  "challenges": [
+   "Most of the eastern Atlantic Forest has been cleared, and the Chaco is losing trees quickly to cattle ranching. Fires, drought and pesticide use add pressure.",
+   "东部大西洋森林大部分已被清除，查科森林也因养牛业迅速减少。火灾、干旱和农药使用加剧了压力。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "May to September is cooler and drier, best for the Chaco. December to February is very hot, though it is the time for carnival and river beaches.",
+   "5月至9月凉爽干燥，最适合游查科。12月至次年2月非常炎热，但正值狂欢节和河滩季。"
+  ],
+  "transport": [
+   "Asunción's Silvio Pettirossi airport has regional flights. Buses link the main towns and neighbouring countries; a car, preferably four-wheel drive, is needed in the Chaco.",
+   "亚松森的西尔维奥·佩蒂罗西机场有区域航班。巴士连接主要城镇和邻国，游查科需要自驾，最好是四驱车。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Asunción: historic centre and museums",
+    "亚松森：老城与博物馆"
+   ],
+   [
+    "3",
+    "Lace, harp and pottery towns: Itauguá, Luque and Areguá",
+    "手工艺小镇：伊陶瓜、卢克和阿雷瓜"
+   ],
+   [
+    "4-5",
+    "Encarnación and the Jesuit missions",
+    "恩卡纳西翁与耶稣会传教区"
+   ],
+   [
+    "6-7",
+    "Ciudad del Este, Itaipu and Saltos del Monday",
+    "东方市、伊泰普水坝与蒙代瀑布"
+   ],
+   [
+    "8-10",
+    "Filadelfia and the Chaco",
+    "菲拉德尔菲亚与查科"
+   ]
+  ],
+  "budget": [
+   35,
+   80,
+   180
+  ]
+ },
+ "zh": {
+  "climate": "亚热带至温带气候；东部降雨充沛，远西部渐变为半干旱",
+  "terrain": "巴拉圭河以东为草原平原和林木丘陵；巴拉圭河以西的大查科地区在河流附近多为低洼沼泽平原，其他地区为旱林和多刺灌丛",
+  "highest": "佩罗山 842米",
+  "lowest": "巴拉圭河与巴拉那河交汇处 46米",
+  "resources": "水电、木材、铁矿石、锰、石灰石",
+  "hazards": "东南部局部洪水（9月初至6月）；排水不良的平原可能变为沼泽（10月初至6月）",
+  "ethnic": "梅斯蒂索人（西班牙与原住民混血）95%，其他5%",
+  "languages": "西班牙语（官方）和瓜拉尼语（官方）46.3%，仅说瓜拉尼语34%，仅说西班牙语15.2%，其他（包括葡萄牙语、德语、其他原住民语言）4.1%，未回答0.4%（2012年估计）",
+  "religions": "罗马天主教80.4%，新教7%（福音派（未具体说明）6.7%，福音五旬节派<0.1%，复临派<0.1%，新教（未具体说明）<0.1%），信徒（不属于任何教会）5.7%，其他0.6%，不可知论<0.1%，无宗教0.2%，未说明6.2%（2023年估计）",
+  "govType": "总统制共和国",
+  "independence": "1811年5月14日至15日（脱离西班牙）",
+  "holiday": "独立日，5月14日至15日（1811年）（5月15日庆祝）；5月14日为国旗日",
+  "symbols": "狮子",
+  "colors": "红、白、蓝",
+  "industries": "制糖、水泥、纺织、饮料、木制品、钢铁、贱金属、电力",
+  "agri": "大豆、甘蔗、玉米、木薯、小麦、水稻、牛奶、牛肉、橙子、香蕉（2023年）",
+  "expGoods": "大豆、牛肉、电力、玉米、豆粕（2023年）",
+  "impGoods": "广播设备、成品油、化肥、汽车、农药（2023年）",
+  "expPartners": "阿根廷33%，巴西25%，智利10%，美国2%，乌拉圭2%（2023年）",
+  "impPartners": "中国33%，巴西24%，美国8%，阿根廷7%，德国2%（2023年）",
+  "envIssues": "森林砍伐；水污染；向河流和溪流倾倒有毒物质；湿地丧失；城市地区垃圾处理手段不足",
+  "overview": "中高收入的南美经济体；在尚未从2019年阿根廷引发的衰退中恢复时遭受新冠疫情冲击；全球水电领先国；腐败和洗钱问题严重；经济高度依赖农业；收入严重不平等"
+ },
+ "unescoZh": {
+  "648": "巴拉那的桑蒂西莫-特立尼达和塔瓦兰格的赫苏斯耶稣会传教区"
+ }
+}

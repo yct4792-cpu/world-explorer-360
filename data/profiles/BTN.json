@@ -1,0 +1,119 @@
+{
+ "iso3": "BTN",
+ "intro": ["Bhutan is a small Himalayan kingdom between India and China, called Druk Yul, 'Land of the Thunder Dragon', by its people. Fortress-monasteries, prayer flags and Vajrayana Buddhist festivals are part of everyday life. The country is known for measuring Gross National Happiness, keeping most of its land under forest and welcoming visitors through a daily sustainable development fee.", "不丹是位于印度与中国之间的喜马拉雅小王国，国人称之为“竺域”，意为“雷龙之国”。宗堡、经幡和金刚乘佛教节庆融入日常生活。该国以衡量国民幸福总值、保持大部分国土为森林覆盖以及按日收取可持续发展费的旅游方式闻名。"],
+ "history": [
+  ["c. 7th century", "First temples", "最早的寺庙", "Kyichu Lhakhang in Paro and Jambay Lhakhang in Bumthang are traditionally linked with the Tibetan king Songtsen Gampo.", "帕罗的祈楚寺和布姆唐的强巴寺，传统上与吐蕃赞普松赞干布相关联。"],
+  ["8th century", "Guru Rinpoche", "莲花生大士", "Padmasambhava is believed to have brought Vajrayana Buddhism and meditated at Taktsang.", "相传莲花生大士传入金刚乘佛教，并在虎穴修行。"],
+  ["1616", "Zhabdrung unifies Bhutan", "夏仲统一不丹", "Ngawang Namgyal arrived from Tibet, united the valleys, built great dzongs and set up a dual system of religious and civil rule.", "阿旺朗杰从西藏到来，统一各河谷，兴建宗堡，建立政教并行的双元制度。"],
+  ["1774", "First treaty with the British", "首次与英国订约", "Bhutan signed a peace treaty with the East India Company after conflict over Cooch Behar.", "因库奇比哈尔发生冲突后，不丹与东印度公司签订和约。"],
+  ["1864-1865", "Duar War", "杜瓦尔战争", "Bhutan lost the fertile Duars foothills to British India and received a yearly payment.", "不丹将肥沃的杜瓦尔山麓地带割让给英属印度，换取年度补偿。"],
+  ["17 December 1907", "Monarchy founded", "君主制建立", "Ugyen Wangchuck was unanimously chosen as the first hereditary king.", "乌颜·旺楚克被一致推举为首位世袭国王。"],
+  ["1949", "Treaty with India", "与印度签约", "Newly independent India and Bhutan signed a friendship treaty, which was updated in 2007.", "独立后的印度与不丹签订友好条约，2007年重新修订。"],
+  ["1950s-1971", "Opening to the world", "走向世界", "The third king ended serfdom, created a National Assembly and built roads. Bhutan joined the UN in 1971.", "第三任国王废除农奴制、设立国民议会并修筑道路。不丹1971年加入联合国。"],
+  ["1990s", "Lhotshampa refugee crisis", "洛沙姆帕难民问题", "Citizenship and cultural policies led more than 100,000 Nepali-speaking people to leave or be expelled to camps in Nepal; most were later resettled abroad.", "公民身份和文化政策使十多万讲尼泊尔语的居民离开或被驱逐，进入尼泊尔难民营，后来大多移居第三国。"],
+  ["2008", "Constitutional monarchy", "君主立宪", "The first parliamentary elections were held and a constitution adopted, in a change led by the monarchy itself.", "在王室主动推动下，举行首次议会选举并通过宪法。"],
+  ["2023", "Leaves least-developed status", "脱离最不发达国家行列", "Bhutan graduated from the UN's group of least developed countries in December. A plan for a new city at Gelephu was announced the same month.", "12月不丹脱离联合国最不发达国家行列，同月宣布在盖莱普建设新城的计划。"]
+ ],
+ "politics": {
+  "system": ["Bhutan is a constitutional monarchy. The king is head of state, and an elected National Assembly and National Council form parliament. The prime minister leads the government, and the constitution requires at least 60% forest cover.", "不丹是君主立宪国。国王为国家元首，议会由国民议会和国家委员会组成，总理领导政府。宪法规定森林覆盖率不得低于60%。"],
+  "relations": ["Ties with India are especially close in trade, hydropower and security. Bhutan is a member of the UN, SAARC and BIMSTEC. It has no formal diplomatic relations with China, but the two hold talks on their undemarcated border.", "不丹在贸易、水电和安全方面与印度关系尤为密切，是联合国、南亚区域合作联盟和环孟加拉湾合作倡议成员。与中国没有正式外交关系，但双方就未划定的边界举行谈判。"],
+  "challenges": ["Young people leaving for work abroad, unemployment, public debt linked to hydropower and exposure to climate change are key issues. Families of refugees from the 1990s still seek a settlement.", "青年外流、失业、与水电相关的公共债务和气候变化风险是主要问题。1990年代的难民家庭仍在寻求解决方案。"]
+ },
+ "society": {
+  "customs": ["Walk clockwise around stupas and temples, take off shoes and hats inside, and do not point at sacred things. Formal dress is required at dzongs, where Bhutanese wear a ceremonial scarf.", "绕佛塔和寺庙须顺时针行走，入内脱鞋脱帽，不可用手指指向圣物。进入宗堡须着正装，不丹人佩戴礼仪绶带。"],
+  "education": ["State schooling is free up to a set level and English is the main teaching language, with Dzongkha as a core subject. The Royal University of Bhutan was founded in 2003.", "公立学校在一定阶段内免费，主要以英语授课，宗卡语为核心科目。不丹皇家大学创办于2003年。"],
+  "health": ["Basic health care is free, and Western and traditional medicine, called sowa rigpa, work side by side. Patients who need complex treatment are often sent to India.", "基本医疗免费，西医与传统医学“索瓦日巴”并行。需复杂治疗的患者常送往印度。"]
+ },
+ "culture": {
+  "dress": ["Men wear the gho, a knee-length robe tied with a belt, and women the ankle-length kira with a jacket. National dress is worn at work, in schools and at official places.", "男性穿及膝长袍“帼”，以腰带束起；女性穿及踝的“旗拉”配短上衣。工作、上学和官方场合须着民族服装。"],
+  "architecture": ["Dzongs are massive white-walled fortress-monasteries with tapering walls, wooden windows and red bands, traditionally built without nails or drawn plans. Houses follow a similar painted style.", "宗堡是白墙巍峨的堡垒寺院，墙体向上收分，木窗红带，传统上不用钉子和图纸建造。民居也延续相似的彩绘风格。"],
+  "music": ["Masked cham dances at tshechu festivals teach Buddhist stories; the Mask Dance of the Drums from Drametse is on UNESCO's list. The dramyen lute accompanies folk songs.", "策秋节上的面具“羌姆”舞传授佛教故事；德拉米茨鼓乐面具舞列入联合国教科文组织名录。“扎年”琴伴奏民歌。"],
+  "arts": ["The thirteen traditional crafts, zorig chusum, include painting, weaving, carving, casting and papermaking. Handwoven textiles are the best-known export of Bhutanese art.", "“十三种传统工艺”包括绘画、纺织、雕刻、铸造和造纸。手织布是不丹艺术最负盛名的代表。"],
+  "lifestyle": ["Farming, monasteries and close villages shape life, though towns are growing. Archery is the national sport, played with loud songs and cheerful teasing.", "农耕、寺院和紧密的村落塑造生活，城镇也在成长。射箭是国民运动，比赛时歌声嘹亮、笑谑不断。"]
+ },
+ "festivals": [
+  ["Paro Tshechu", "帕罗策秋节", 3, "Days of masked dances end with the unrolling of a giant sacred thongdrel banner before dawn. It falls in March or April.", "连日面具舞后，黎明前展开巨幅圣像唐卡“通德尔”，时间在3月或4月。", "Tshechu"],
+  ["Thimphu Tshechu", "廷布策秋节", 9, "One of the biggest festivals fills the courtyard of Tashichho Dzong, in September or October.", "最盛大的节庆之一，9月或10月在扎西曲宗举行。", "Tshechu"],
+  ["Black-necked Crane Festival", "黑颈鹤节", 11, "Children dance in crane costumes at Gangtey monastery on 11 November to welcome the wintering birds.", "11月11日，孩子们在岗提寺身着鹤装起舞，迎接越冬的黑颈鹤。", "Phobjikha Valley"],
+  ["National Day", "国庆日", 12, "17 December marks the crowning of the first king in 1907 with parades and dances.", "12月17日以游行和舞蹈纪念1907年首位国王加冕。", "National Day (Bhutan)"]
+ ],
+ "food": [
+  {"n": ["Ema datshi", "辣椒奶酪"], "wiki": "Ema datshi", "type": "dish", "d": ["The national dish: chillies cooked as a vegetable in cheese sauce.", "国菜：以辣椒为蔬菜，在奶酪汁中烹煮。"]},
+  {"n": ["Red rice", "不丹红米"], "wiki": "Bhutanese red rice", "type": "dish", "d": ["Nutty, slightly sticky rice grown in high valleys such as Paro.", "产于帕罗等高谷，带坚果香、略有黏性。"]},
+  {"n": ["Phaksha paa", "辣椒萝卜猪肉"], "wiki": "Phaksha paa", "type": "dish", "d": ["Pork stewed with dried red chillies and radish or greens.", "猪肉与干红辣椒、萝卜或青菜同炖。"]},
+  {"n": ["Momo", "不丹饺子"], "wiki": "Momo (food)", "type": "street", "d": ["Steamed dumplings with meat or cheese and cabbage, eaten with chilli sauce called ezay.", "肉馅或奶酪卷心菜馅蒸饺，配辣酱“埃泽”。"]},
+  {"n": ["Hoentay", "哈阿荞麦饺"], "wiki": "Hoentay", "type": "dish", "d": ["Buckwheat dumplings with turnip greens and cheese from the Haa valley.", "哈阿谷特产，以芜菁叶和奶酪为馅的荞麦饺。"]},
+  {"n": ["Suja", "酥油茶"], "wiki": "Butter tea", "type": "drink", "d": ["Salted tea churned with butter, offered to guests in cold weather.", "加盐和酥油搅打的茶，寒冷时节用以待客。"]}
+ ],
+ "ingredients": ["Chillies, red rice, buckwheat, cheese made from cow or yak milk, potatoes, radish, mushrooms, dried beef and pork, butter and Sichuan pepper.", "辣椒、红米、荞麦、牛奶或牦牛奶酪、土豆、萝卜、蘑菇、风干牛肉和猪肉、酥油和花椒。"],
+ "cuisines": ["Western valleys eat rice with chilli and cheese stews. Bumthang is known for buckwheat noodles called puta and local cheese, and the south cooks lentils, curries and vegetables shaped by Nepali and Indian tastes.", "西部河谷以米饭配辣椒奶酪炖菜；布姆唐以荞麦面“普塔”和当地奶酪闻名；南部受尼泊尔和印度口味影响，多扁豆、咖喱和蔬菜。"],
+ "landmarks": [
+  {"n": ["Paro Taktsang (Tiger's Nest)", "帕罗虎穴寺"], "wiki": "Paro Taktsang", "lat": 27.492, "lon": 89.363, "d": ["A monastery clinging to a cliff about 900 m above the Paro valley, first built in 1692.", "悬于帕罗谷地上方约900米峭壁的寺院，始建于1692年。"]},
+  {"n": ["Punakha Dzong", "普那卡宗"], "wiki": "Punakha Dzong", "lat": 27.582, "lon": 89.863, "d": ["Grand fortress at the meeting of two rivers, the old seat of government and winter home of the head abbot.", "两河交汇处的宏伟宗堡，昔日政府所在地，也是大堪布的冬季驻地。"]},
+  {"n": ["Tashichho Dzong, Thimphu", "廷布扎西曲宗"], "wiki": "Tashichho Dzong", "lat": 27.49, "lon": 89.635, "d": ["Seat of government and of the central monastic body.", "政府与中央僧团所在地。"]},
+  {"n": ["Buddha Dordenma", "金刚座释迦牟尼大佛"], "wiki": "Buddha Dordenma statue", "lat": 27.444, "lon": 89.646, "d": ["A gilded bronze Buddha of about 50 m overlooking Thimphu.", "高约50米的镀金铜佛，俯瞰廷布。"]},
+  {"n": ["Dochula Pass", "多楚拉山口"], "wiki": "Dochula Pass", "lat": 27.49, "lon": 89.75, "d": ["A pass at about 3,100 m with 108 memorial chortens and wide Himalayan views on clear days.", "海拔约3100米的山口，有108座纪念佛塔，晴天可远眺喜马拉雅群峰。"]}
+ ],
+ "gems": [
+  {"n": ["Phobjikha Valley", "富毕卡谷"], "wiki": "Phobjikha Valley", "lat": 27.45, "lon": 90.18, "d": ["A wide glacial valley where black-necked cranes spend the winter, watched over by Gangtey monastery.", "宽阔的冰川谷，黑颈鹤在此越冬，岗提寺俯瞰谷地。"]},
+  {"n": ["Bumthang", "布姆唐"], "wiki": "Bumthang District", "lat": 27.55, "lon": 90.73, "d": ["The spiritual heartland, with some of the oldest temples and quiet walking trails.", "精神中心地带，有最古老的寺庙和宁静步道。"]},
+  {"n": ["Haa Valley", "哈阿谷"], "wiki": "Haa District", "lat": 27.387, "lon": 89.281, "d": ["A little-visited western valley opened to foreign visitors in 2002.", "少有人至的西部河谷，2002年才对外国游客开放。"]}
+ ],
+ "travel": {
+  "season": ["March to May brings rhododendrons and October to November the clearest mountain views. June to September is wet; winter is cold but sunny in the valleys.", "3月至5月杜鹃盛开，10月至11月山景最为清澈。6月至9月多雨；冬季寒冷，但河谷阳光充足。"],
+  "transport": ["Paro is the international airport, reached mainly by Bhutanese carriers from India, Nepal, Bangkok and other cities. Most visitors pay a Sustainable Development Fee per night (US$100 for adults as of 2025) and travel by car with a guide; Indian nationals pay a lower rate.", "帕罗是国际机场，主要由不丹航空公司从印度、尼泊尔、曼谷等地飞抵。多数游客须按晚缴纳可持续发展费（截至2025年成人为100美元），由导游陪同乘车游览；印度公民费率较低。"],
+  "itinerary": [["1-2", "Paro and Thimphu: dzongs, markets and Buddha Dordenma", "帕罗和廷布：宗堡、市集和大佛"], ["3-4", "Dochula Pass and Punakha", "多楚拉山口和普那卡"], ["5-6", "Phobjikha Valley walks", "富毕卡谷徒步"], ["7-9", "Bumthang temples", "布姆唐寺庙"], ["10", "Return to Paro and hike to Tiger's Nest", "返回帕罗，徒步虎穴寺"]],
+  "budget": [170, 280, 600]
+ },
+ "wildlife": [
+  {"n": ["Takin", "羚牛"], "wiki": "Takin", "d": ["The national animal, a sturdy mountain goat-antelope tied to the legend of the saint Drukpa Kunley.", "国家象征动物，壮实的山地羚牛，与圣僧竹巴衮列的传说相关。"]},
+  {"n": ["Black-necked crane", "黑颈鹤"], "wiki": "Black-necked crane", "d": ["Arrives from the Tibetan Plateau each autumn to winter in Phobjikha and Bumdeling.", "每年秋季从青藏高原飞来，在富毕卡和邦德林越冬。"]},
+  {"n": ["Snow leopard", "雪豹"], "wiki": "Snow leopard", "d": ["Lives in the high northern parks; a national survey reported in 2023 counted more than 130.", "生活在北部高山公园，2023年公布的全国调查统计逾130只。"]},
+  {"n": ["Golden langur", "金叶猴"], "wiki": "Gee's golden langur", "d": ["An endangered cream-gold monkey found only in Bhutan and nearby Assam in India.", "濒危的奶金色猴类，仅见于不丹及邻近的印度阿萨姆。"]}
+ ],
+ "parks": [
+  {"n": ["Royal Manas National Park", "皇家马纳斯国家公园"], "wiki": "Royal Manas National Park", "lat": 26.83, "lon": 90.95, "d": ["Subtropical forest with tigers, elephants and hornbills beside India's Manas reserve.", "亚热带森林，有老虎、大象和犀鸟，与印度马纳斯保护区相连。"]},
+  {"n": ["Jigme Dorji National Park", "吉格梅·多尔吉国家公园"], "wiki": "Jigme Dorji National Park", "lat": 27.95, "lon": 89.6, "d": ["High mountains, glaciers and hot springs in the north-west.", "西北部的高山、冰川和温泉。"]},
+  {"n": ["Jigme Singye Wangchuck National Park", "吉格梅·辛格·旺楚克国家公园"], "wiki": "Jigme Singye Wangchuck National Park", "lat": 27.2, "lon": 90.4, "d": ["The central park covers the Black Mountains and links northern and southern habitats.", "中部公园，覆盖黑山山脉，连接南北栖息地。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Subtropical jungle rises through broadleaf, conifer and rhododendron forest to alpine meadow and ice within a short distance. Protected areas and biological corridors cover about half the country.", "短距离内由亚热带丛林递升为阔叶林、针叶林和杜鹃林，直至高山草甸与冰雪。保护区和生物廊道约占国土一半。"],
+  "challenges": ["Bhutan absorbs more carbon than it emits, yet melting glaciers raise the danger of lake-outburst floods. Landslides, forest fires and crop damage by wildlife also affect communities.", "不丹吸收的碳多于排放，但冰川融化增加了冰湖溃决洪水的危险。山体滑坡、森林火灾和野生动物损害庄稼也影响着社区。"]
+ },
+ "people": [
+  {"n": ["Ngawang Namgyal", "阿旺朗杰（夏仲）"], "wiki": "Ngawang Namgyal", "cat": "leader", "life": "1594-1651", "d": ["Lama who unified Bhutan and built many of its dzongs.", "统一不丹并兴建众多宗堡的喇嘛。"]},
+  {"n": ["Pema Lingpa", "贝玛林巴"], "wiki": "Pema Lingpa", "cat": "thought", "life": "1450-1521", "d": ["Bumthang-born saint and treasure revealer, also remembered for sacred dances.", "布姆唐出生的圣者和伏藏师，也以创编神圣舞蹈著称。"]},
+  {"n": ["Drukpa Kunley", "竹巴衮列"], "wiki": "Drukpa Kunley", "cat": "thought", "life": "1455-1529", "d": ["The 'Divine Madman', a Tibetan-born teacher whose humorous stories are told all over Bhutan.", "“疯圣”，生于西藏的上师，其幽默故事传遍不丹。"]},
+  {"n": ["Ugyen Wangchuck", "乌颜·旺楚克"], "wiki": "Ugyen Wangchuck", "cat": "leader", "life": "1862-1926", "d": ["First king of Bhutan, from 1907.", "不丹首任国王，1907年即位。"]},
+  {"n": ["Jigme Dorji Wangchuck", "吉格梅·多尔吉·旺楚克"], "wiki": "Jigme Dorji Wangchuck", "cat": "leader", "life": "1928-1972", "d": ["Third king, who ended serfdom and began planned modernisation.", "第三任国王，废除农奴制并开始有计划的现代化。"]},
+  {"n": ["Jigme Singye Wangchuck", "吉格梅·辛格·旺楚克"], "wiki": "Jigme Singye Wangchuck", "cat": "leader", "life": "b. 1955", "d": ["Fourth king, who introduced the idea of Gross National Happiness and prepared the move to democracy before stepping down in 2006.", "第四任国王，提出国民幸福总值理念，筹备民主转型，2006年退位。"]},
+  {"n": ["Kunzang Choden", "昆藏·却登"], "wiki": "Kunzang Choden", "cat": "arts", "life": "b. 1952", "d": ["Writer of The Circle of Karma, known as the first novel in English by a Bhutanese woman.", "作家，著有《业之轮回》，被称为首部由不丹女性以英语写作的小说。"]},
+  {"n": ["Khyentse Norbu", "宗萨钦哲仁波切（钦哲诺布）"], "wiki": "Dzongsar Jamyang Khyentse Rinpoche", "cat": "arts", "life": "b. 1961", "d": ["Lama and film director of The Cup and Travellers and Magicians.", "喇嘛兼电影导演，作品有《高山上的世界杯》和《旅行者与魔术师》。"]}
+ ],
+ "zh": {
+  "climate": "各地不同；南部平原为热带气候；中部河谷冬季凉爽、夏季炎热；喜马拉雅山区冬季严寒、夏季凉爽",
+  "terrain": "大部分为山地，有一些肥沃河谷和稀树草原",
+  "resources": "木材、水力、石膏、碳酸钙",
+  "hazards": "来自喜马拉雅山的猛烈风暴是该国不丹语国名“雷龙之国”的由来；雨季山体滑坡频繁",
+  "ethnic": "噶洛族（又称布特人）50%，尼泊尔族裔35%（以洛沙姆帕人为主），原住民或迁徙部落15%",
+  "languages": "沙尔乔普卡语28%，宗卡语（官方）24%，洛沙姆卡语22%，其他26%（包括外语）（2005年估计）",
+  "religions": "藏传佛教75.3%，受印度和尼泊尔影响的印度教22.1%，其他2.6%（2005年估计）",
+  "govType": "君主立宪制",
+  "independence": "1907年12月17日（在首位世袭国王治下成为统一王国）；1949年8月8日（与印度的友好条约维持不丹独立）",
+  "holiday": "国庆日（乌颜·旺楚克成为首位世袭国王），12月17日（1907年）",
+  "symbols": "神话中的雷龙（竺）",
+  "colors": "橙、黄",
+  "industries": "水泥、木制品、加工水果、酒精饮料、电石、旅游",
+  "agri": "稻米、牛奶、土豆、根茎类蔬菜、玉米、橙子、槟榔、辣椒、南瓜、胡萝卜/芜菁（2023年）",
+  "expGoods": "铁合金、飞机、白云石、半成品铁、水泥（2023年）",
+  "impGoods": "成品油、黄金、塑料、广播设备、铁还原物（2023年）",
+  "expPartners": "印度92%，意大利4%，印度尼西亚1%，中国1%，新加坡0%（2023年）",
+  "impPartners": "印度82%，新加坡8%，中国5%，泰国2%，印度尼西亚1%（2023年）",
+  "envIssues": "土壤侵蚀；饮用水供应有限；野生动物保护；工业污染；废物处理",
+  "overview": "水电投资推动经济发展；国民幸福总值经济；贫困率大幅下降；低通胀；货币和财政政策稳健；货币稳定；较好应对新冠疫情；与印度保持关键经济和战略关系；易受气候影响",
+  "highest": "岗卡彭森峰7,570米",
+  "lowest": "德朗梅曲河97米"
+ },
+ "unescoZh": {},
+ "video": {"id": "SfAAPZLScz0", "title": "Bhutan Travel Documentary 2026 🇧🇹"}
+}

@@ -1,0 +1,122 @@
+{
+ "iso3": "THA",
+ "intro": ["Thailand lies at the heart of mainland Southeast Asia, reaching from northern mountains to island-studded southern seas. The successor to the kingdoms of Sukhothai and Ayutthaya, it was never formally colonised by a European power. Theravada Buddhism, the monarchy, celebrated food, classical arts and warm hospitality shape its image, alongside major car and electronics industries.", "泰国地处中南半岛中心，从北部山区延伸到岛屿星罗的南部海域。它承袭素可泰和阿瑜陀耶王国，从未正式沦为欧洲列强的殖民地。上座部佛教、王室、闻名世界的美食、古典艺术和热情好客塑造了它的形象，汽车和电子工业也十分重要。"],
+ "history": [
+  ["c. 1500 BC onwards", "Ban Chiang", "班清文化", "Farming villages in the north-east made fine painted pottery and later bronze and iron.", "东北部的农耕村落制作精美彩陶，后来出现青铜器和铁器。"],
+  ["6th-11th centuries", "Dvaravati towns", "堕罗钵底城邦", "Mon-speaking communities in the central plains adopted Buddhism and built moated towns such as Si Thep.", "中部平原讲孟语的居民信奉佛教，建起西贴等有护城河的城镇。"],
+  ["1238", "Sukhothai", "素可泰王国", "Local Tai leaders broke from Khmer authority. Sukhothai is traditionally seen as the cradle of Thai art and writing.", "当地泰族首领脱离高棉统治，素可泰传统上被视为泰国艺术和文字的摇篮。"],
+  ["1351", "Ayutthaya founded", "阿瑜陀耶建城", "Ayutthaya became a wealthy international trading kingdom that lasted more than 400 years.", "阿瑜陀耶发展为富庶的国际贸易王国，延续400多年。"],
+  ["1767", "Fall of Ayutthaya", "阿瑜陀耶陷落", "A Burmese army destroyed the capital. King Taksin reunited the country from Thonburi.", "缅甸军队摧毁都城，郑信（达信王）以吞武里为都重新统一国家。"],
+  ["1782", "Bangkok and the Chakri dynasty", "曼谷与却克里王朝", "King Rama I founded the present dynasty and moved the capital across the river to Bangkok.", "拉玛一世建立现今王朝，将都城迁至河对岸的曼谷。"],
+  ["1868-1910", "Reforms of King Chulalongkorn", "朱拉隆功改革", "Rama V ended slavery and modernised government while giving up some territory to France and Britain.", "拉玛五世废除奴隶制、推行政府现代化，同时向法国和英国割让部分领土。"],
+  ["1932", "End of absolute monarchy", "君主专制结束", "A largely bloodless revolution introduced constitutional monarchy. The country's name changed from Siam to Thailand in 1939.", "一场基本不流血的革命确立君主立宪制。1939年国名由暹罗改为泰国。"],
+  ["1973-1992", "Democracy movements", "民主运动", "Student-led and public protests in 1973, 1976 and 1992, some met with deadly force, reshaped politics.", "1973年、1976年和1992年的学生和民众抗议（部分遭到致命镇压）改变了政治格局。"],
+  ["1997", "Asian financial crisis", "亚洲金融危机", "The collapse of the baht set off a regional crisis, and a new constitution was adopted the same year.", "泰铢崩跌引发区域危机，同年通过新宪法。"],
+  ["2006-2014", "Coups and division", "政变与社会分裂", "Military coups in 2006 and 2014 followed periods of street protest between rival political camps.", "对立政治阵营的街头抗议之后，2006年和2014年相继发生军事政变。"],
+  ["2025", "Border fighting with Cambodia", "泰柬边境冲突", "Clashes in disputed border areas in July and December displaced many people on both sides; a ceasefire was signed on 27 December.", "7月和12月争议边境地区发生交火，双方大量民众流离失所，12月27日签署停火协议。"]
+ ],
+ "politics": {
+  "system": ["Thailand is a constitutional monarchy with a prime minister chosen by the elected House of Representatives. The 2017 constitution gives notable roles to the Senate, the courts and independent agencies.", "泰国为君主立宪制，总理由民选的众议院推选。2017年宪法赋予参议院、法院和独立机构重要职能。"],
+  "relations": ["A founding member of ASEAN, whose founding declaration was signed in Bangkok in 1967. It is a long-standing treaty partner of the United States, has close trade with China and Japan, and became a BRICS partner country in 2025.", "东盟创始成员国，1967年创始宣言即在曼谷签署。它是美国的长期条约伙伴，与中国、日本贸易密切，2025年成为金砖国家伙伴国。"],
+  "challenges": ["Governments have changed often through elections, court rulings and coups. Other issues include the strict lèse-majesté law, a long insurgency in the Malay-Muslim far south, an ageing population and the border dispute with Cambodia.", "政府因选举、法院裁决和政变频繁更迭。其他问题包括严格的冒犯君主法、南部马来穆斯林地区长期的武装冲突、人口老龄化以及与柬埔寨的边界争端。"]
+ },
+ "society": {
+  "customs": ["The wai, palms together with a slight bow, is the usual greeting. Show respect to the royal family and monks, do not touch heads or point feet, and dress modestly in temples.", "常用问候是双手合十微微鞠躬的“怀”礼。对王室和僧侣须尊重，不可摸他人头部或以脚指人，进寺庙应衣着端庄。"],
+  "education": ["Schooling is free for 12 years or more, with nine years compulsory. Chulalongkorn, founded in 1917, is the oldest university.", "免费教育12年以上，其中九年为义务教育。创办于1917年的朱拉隆功大学是最古老的大学。"],
+  "health": ["Universal health coverage, introduced in 2002, is widely studied as a model. Village health volunteers support local clinics, and private hospitals serve many foreign patients.", "2002年推行的全民健康保障被广泛视为典范。乡村卫生志愿者协助基层诊所，私立医院接待大量外国患者。"]
+ },
+ "culture": {
+  "dress": ["Chut thai is formal national dress, with a silk sash and wrapped skirt for women and a high-collared jacket for men. Hill communities wear distinctive embroidered clothing.", "“泰服”为正式民族服装，女性披丝绸肩巾、着筒裙，男性穿立领上衣。山地民族有独特的刺绣服饰。"],
+  "architecture": ["Temples have steep tiered roofs, gilded gables and tall spires. Lanna buildings in the north use dark teak, Khmer-style prang towers stand in the north-east, and old houses are raised on stilts.", "寺庙有陡峭的多层屋顶、镀金山墙和高耸尖塔。北部兰纳建筑多用深色柚木，东北部有高棉式塔，传统民居则为高脚屋。"],
+  "music": ["Piphat ensembles accompany classical dance and drama. Luk thung and mor lam are popular songs from the countryside and the Isan region.", "“皮帕特”乐队为古典舞和戏剧伴奏。“乡村歌”和东北部的“摩兰”广受欢迎。"],
+  "arts": ["Khon masked dance tells the Ramakien, the Thai Ramayana. Silk weaving, celadon, lacquer, mural painting and Muay Thai boxing are also celebrated.", "孔剧面具舞演绎泰版《罗摩衍那》《拉玛坚》。丝织、青瓷、漆器、壁画和泰拳也享有盛名。"],
+  "lifestyle": ["Street food, markets and temple fairs fill daily life. Sanuk, finding enjoyment in what you do, is a much-quoted value, and many men still ordain briefly as monks.", "街头美食、市集和庙会充实日常。“沙努克”（凡事求乐趣）是常被提及的价值观，许多男子仍会短期出家。"]
+ },
+ "festivals": [
+  ["Songkran", "宋干节（泼水节）", 4, "Thai New Year, 13-15 April, combines temple visits and respect to elders with nationwide water fights. It is on UNESCO's intangible heritage list.", "4月13日至15日的泰历新年，既有礼佛敬老，也有全国泼水狂欢，已列入联合国教科文组织非遗名录。", "Songkran (Thailand)"],
+  ["Loy Krathong and Yi Peng", "水灯节与天灯节", 11, "Small candlelit floats are set on water at the full moon; Chiang Mai also releases sky lanterns.", "月圆之夜在水上放漂烛光小水灯，清迈还会放飞天灯。", "Loy Krathong"],
+  ["Phi Ta Khon", "鬼脸面具节", 6, "Dan Sai in Loei fills with dancers in bright ghost masks; the date is set each year, usually June or July.", "黎府丹赛街头满是戴彩色鬼面具的舞者，日期每年另定，多在6月或7月。", "Phi Ta Khon"],
+  ["Vegetarian Festival", "九皇斋节", 10, "Phuket's Chinese-Thai community follows a vegetarian diet for nine days, with processions and firecrackers.", "普吉华裔社群素食九天，并举行游行和燃放鞭炮。", "Nine Emperor Gods Festival"]
+ ],
+ "food": [
+  {"n": ["Tom yum goong", "冬阴功汤"], "wiki": "Tom yum", "type": "dish", "d": ["Hot and sour prawn soup with lemongrass, galangal, lime leaf and chilli, added to UNESCO's intangible heritage list in 2024.", "以香茅、南姜、柠檬叶和辣椒煮成的酸辣虾汤，2024年列入联合国教科文组织非遗名录。"]},
+  {"n": ["Pad thai", "泰式炒河粉"], "wiki": "Pad thai", "type": "street", "d": ["Stir-fried rice noodles with tamarind, egg, tofu, prawns, bean sprouts and peanuts.", "米粉以罗望子汁与鸡蛋、豆腐、虾、豆芽和花生同炒。"]},
+  {"n": ["Som tam", "青木瓜沙拉"], "wiki": "Green papaya salad", "type": "street", "d": ["Shredded green papaya pounded with chilli, lime, fish sauce and palm sugar.", "青木瓜丝与辣椒、青柠、鱼露和棕榈糖捣拌而成。"]},
+  {"n": ["Green curry", "绿咖喱"], "wiki": "Green curry", "type": "dish", "d": ["Coconut curry coloured by fresh green chillies and scented with basil.", "以新鲜青辣椒着色、罗勒增香的椰奶咖喱。"]},
+  {"n": ["Khao soi", "泰北咖喱面"], "wiki": "Khao soi", "type": "dish", "d": ["Chiang Mai's egg noodles in curry broth, topped with crisp noodles.", "清迈名吃，鸡蛋面配咖喱汤，上撒酥脆面条。"]},
+  {"n": ["Mango sticky rice", "芒果糯米饭"], "wiki": "Mango sticky rice", "type": "sweet", "d": ["Sweet mango with glutinous rice soaked in coconut milk, best in the hot season.", "香甜芒果配椰浆糯米饭，热季时最为美味。"]}
+ ],
+ "ingredients": ["Jasmine and sticky rice, fish sauce, lime, chillies, lemongrass, galangal, kaffir lime leaf, Thai basil, coconut milk, palm sugar and shrimp paste.", "茉莉香米与糯米、鱼露、青柠、辣椒、香茅、南姜、柠檬叶、泰国罗勒、椰奶、棕榈糖和虾酱。"],
+ "cuisines": ["Central food balances sweet, sour, salty and hot with coconut curries. Northern dishes are milder and use pork and herbs; Isan in the north-east favours sticky rice, grilled meat and salads; the south is hottest, with turmeric and seafood.", "中部菜以椰奶咖喱平衡甜酸咸辣；北部较温和，多用猪肉和香草；东北部伊善偏爱糯米、烤肉和凉拌菜；南部最辣，多用姜黄和海鲜。"],
+ "landmarks": [
+  {"n": ["Grand Palace and Wat Phra Kaew", "大皇宫与玉佛寺"], "wiki": "Grand Palace", "lat": 13.75, "lon": 100.491, "d": ["Bangkok's royal complex, begun in 1782, houses the revered Emerald Buddha.", "曼谷王宫建筑群，始建于1782年，供奉备受尊崇的玉佛。"]},
+  {"n": ["Wat Arun", "黎明寺（郑王庙）"], "wiki": "Wat Arun", "lat": 13.744, "lon": 100.489, "d": ["A riverside temple whose central tower is covered with porcelain pieces.", "河畔寺庙，主塔镶满瓷片。"]},
+  {"n": ["Ayutthaya Historical Park", "大城历史公园"], "wiki": "Ayutthaya Historical Park", "lat": 14.356, "lon": 100.558, "d": ["Brick towers and temples of the old capital, an easy trip north of Bangkok.", "旧都的砖塔与寺庙遗迹，从曼谷北上即可轻松到达。"]},
+  {"n": ["Sukhothai Historical Park", "素可泰历史公园"], "wiki": "Sukhothai Historical Park", "lat": 17.017, "lon": 99.703, "d": ["Lotus ponds, walking Buddhas and lotus-bud stupas of an early Thai kingdom.", "早期泰族王国的荷塘、行走佛像和莲苞形佛塔。"]},
+  {"n": ["Wat Phra That Doi Suthep", "素贴山双龙寺"], "wiki": "Wat Phra That Doi Suthep", "lat": 18.805, "lon": 98.922, "d": ["Golden hilltop temple overlooking Chiang Mai, reached by a naga staircase.", "俯瞰清迈的山顶金色寺庙，由那伽阶梯登上。"]},
+  {"n": ["Phang Nga Bay", "攀牙湾"], "wiki": "Phang Nga Bay", "lat": 8.28, "lon": 98.5, "d": ["Sheer limestone islands and sea caves between Phuket and Krabi.", "普吉与甲米之间的陡峭石灰岩岛屿和海蚀洞。"]}
+ ],
+ "gems": [
+  {"n": ["Nan", "难府"], "wiki": "Nan, Thailand", "lat": 18.78, "lon": 100.77, "d": ["A quiet northern valley town known for the murals of Wat Phumin.", "北部谷地宁静小城，以普明寺壁画闻名。"]},
+  {"n": ["Phanom Rung", "帕侬蓝石宫"], "wiki": "Phanom Rung Historical Park", "lat": 14.532, "lon": 102.94, "d": ["A restored Khmer temple on an extinct volcano in Buriram. Check travel advice for border districts.", "武里南死火山上修复的高棉神庙。前往边境地区请先查询旅行提示。"]},
+  {"n": ["Trang and Ko Muk", "董里与木岛"], "wiki": "Trang province", "lat": 7.37, "lon": 99.3, "d": ["Low-key southern coast with the Emerald Cave, reached by swimming through a sea tunnel.", "低调的南部海岸，翡翠洞须游过海蚀隧道才能进入。"]}
+ ],
+ "travel": {
+  "season": ["November to February is cooler and drier across most of the country. The Andaman coast is best from November to April, while the Gulf islands around Ko Samui are often good from January to August.", "11月至2月大部分地区凉爽干燥。安达曼海岸以11月至4月为佳，苏梅岛一带暹罗湾岛屿1月至8月通常适宜。"],
+  "transport": ["Bangkok has two main airports, with others at Phuket and Chiang Mai. Trains, sleeper buses and cheap flights cover the country; in Bangkok use the BTS and MRT.", "曼谷有两座主要机场，普吉和清迈也有国际机场。火车、卧铺巴士和廉价航班覆盖全国；曼谷市内可乘轻轨和地铁。"],
+  "itinerary": [["1-3", "Bangkok: palaces, temples and canals", "曼谷：王宫、寺庙和运河"], ["4", "Ayutthaya", "大城"], ["5-6", "Sukhothai", "素可泰"], ["7-9", "Chiang Mai: old city, Doi Suthep and markets", "清迈：古城、素贴山和市集"], ["10-14", "Krabi or Phuket beaches and Phang Nga Bay", "甲米或普吉海滩与攀牙湾"]],
+  "budget": [35, 95, 250]
+ },
+ "wildlife": [
+  {"n": ["Asian elephant", "亚洲象"], "wiki": "Asian elephant", "d": ["The national animal, with wild herds in Khao Yai, Kaeng Krachan and Kui Buri.", "国家象征动物，考艾、岗卡章和桂武里有野生象群。"]},
+  {"n": ["Indochinese tiger", "印支虎"], "wiki": "Indochinese tiger", "d": ["Thailand's western forests hold the most important surviving population in mainland Southeast Asia.", "泰国西部森林保有中南半岛现存最重要的种群。"]},
+  {"n": ["Great hornbill", "双角犀鸟"], "wiki": "Great hornbill", "d": ["A huge fruit-eating bird often seen and heard in Khao Yai.", "大型食果鸟类，在考艾常可见其身影、闻其声。"]},
+  {"n": ["Kitti's hog-nosed bat", "凹脸蝠（大黄蜂蝠）"], "wiki": "Kitti's hog-nosed bat", "d": ["Also called the bumblebee bat, one of the smallest mammals in the world, found in western caves.", "又称大黄蜂蝙蝠，世界最小的哺乳动物之一，栖息于西部洞穴。"]}
+ ],
+ "parks": [
+  {"n": ["Khao Yai National Park", "考艾国家公园"], "wiki": "Khao Yai National Park", "lat": 14.44, "lon": 101.37, "d": ["The country's first national park, set up in 1962, with waterfalls, gibbons and elephants.", "1962年设立的全国首个国家公园，有瀑布、长臂猿和大象。"]},
+  {"n": ["Khao Sok National Park", "考索国家公园"], "wiki": "Khao Sok National Park", "lat": 8.94, "lon": 98.53, "d": ["Ancient rainforest and karst towers around Cheow Lan Lake.", "古老雨林和环绕朝兰湖的喀斯特峰林。"]},
+  {"n": ["Doi Inthanon National Park", "因他农山国家公园"], "wiki": "Doi Inthanon National Park", "lat": 18.588, "lon": 98.487, "d": ["Cloud forest, waterfalls and birdlife around the highest summit.", "全国最高峰周围的云雾林、瀑布和丰富鸟类。"]},
+  {"n": ["Mu Ko Similan National Park", "斯米兰群岛国家公园"], "wiki": "Similan Islands", "lat": 8.65, "lon": 97.65, "d": ["Granite islands in the Andaman Sea with clear diving waters, closed during the monsoon.", "安达曼海的花岗岩群岛，水质清澈适合潜水，雨季关闭。"]}
+ ],
+ "nature": {
+  "ecosystems": ["Northern hill forest, dry dipterocarp woodland, wet southern rainforest, mangroves and coral reefs on two coasts.", "北部山地森林、干燥龙脑香林、湿润的南部雨林，以及两侧海岸的红树林和珊瑚礁。"],
+  "challenges": ["Seasonal smoke and fine-particle pollution, reef bleaching, coastal erosion, plastic waste, flooding and conflict between people and elephants.", "季节性烟霾和细颗粒物污染、珊瑚白化、海岸侵蚀、塑料垃圾、洪水和人象冲突。"]
+ },
+ "people": [
+  {"n": ["Ram Khamhaeng", "兰甘亨"], "wiki": "Ram Khamhaeng", "cat": "leader", "life": "c. 1239-1298", "d": ["King of Sukhothai, traditionally credited with creating the Thai script.", "素可泰国王，传统上认为他创制了泰文字母。"]},
+  {"n": ["Taksin", "郑信（达信王）"], "wiki": "Taksin", "cat": "leader", "life": "1734-1782", "d": ["King who reunited the country after the fall of Ayutthaya.", "阿瑜陀耶陷落后重新统一国家的国王。"]},
+  {"n": ["Chulalongkorn (Rama V)", "朱拉隆功（拉玛五世）"], "wiki": "Chulalongkorn", "cat": "leader", "life": "1853-1910", "d": ["Reforming king who abolished slavery and built railways, schools and ministries.", "改革君主，废除奴隶制，兴建铁路、学校和政府各部。"]},
+  {"n": ["Bhumibol Adulyadej (Rama IX)", "普密蓬·阿杜德（拉玛九世）"], "wiki": "Bhumibol Adulyadej", "cat": "leader", "life": "1927-2016", "d": ["Reigned for 70 years from 1946 and was known for rural development projects and jazz music.", "自1946年起在位70年，以乡村发展项目和爵士乐著称。"]},
+  {"n": ["Sunthorn Phu", "顺通蒲"], "wiki": "Sunthorn Phu", "cat": "arts", "life": "1786-1855", "d": ["The best-loved Thai poet, author of the epic Phra Aphai Mani.", "最受喜爱的泰国诗人，著有史诗《帕阿派玛尼》。"]},
+  {"n": ["Krisana Kraisintu", "吉莎娜·盖信图"], "wiki": "Krisana Kraisintu", "cat": "science", "life": "b. 1952", "d": ["Pharmacist who developed affordable generic HIV medicine and helped African countries produce medicines.", "药学家，研发平价艾滋病仿制药，并协助非洲国家生产药品。"]},
+  {"n": ["Apichatpong Weerasethakul", "阿彼察邦·韦拉斯哈古"], "wiki": "Apichatpong Weerasethakul", "cat": "arts", "life": "b. 1970", "d": ["Film director who won the Palme d'Or at Cannes in 2010.", "电影导演，2010年获戛纳金棕榈奖。"]},
+  {"n": ["Panipak Wongpattanakit", "帕尼帕·翁帕塔纳吉"], "wiki": "Panipak Wongpattanakit", "cat": "sport", "life": "b. 1997", "d": ["Taekwondo champion who won Olympic gold at both the Tokyo and Paris Games.", "跆拳道选手，在东京和巴黎奥运会连夺金牌。"]}
+ ],
+ "zh": {
+  "climate": "热带气候；多雨、温暖、多云的西南季风期（5月中旬至9月）；干燥凉爽的东北季风期（11月至3月中旬）；南部地峡全年湿热",
+  "terrain": "中部平原；东部呵叻高原；其他地区为山地",
+  "resources": "锡、橡胶、天然气、钨、钽、木材、铅、鱼类、石膏、褐煤、萤石、耕地",
+  "hazards": "地下水位下降导致曼谷地区地面沉降；干旱",
+  "ethnic": "泰族97.5%，缅甸人1.3%，其他1.1%，未说明<0.1%（2015年估计）",
+  "languages": "仅说泰语（官方）90.7%，泰语及其他语言6.4%，仅说其他语言2.9%（包括马来语、缅甸语）；英语为精英阶层的第二语言（2010年估计）",
+  "religions": "佛教92.5%，伊斯兰教5.4%，基督教1.2%，其他0.9%（包括万物有灵、儒教、印度教、犹太教、锡克教和道教）（2021年估计）",
+  "govType": "君主立宪制",
+  "independence": "1238年（传统建国日期；从未被殖民）",
+  "holiday": "哇集拉隆功国王诞辰，7月28日（1952年）",
+  "symbols": "迦楼罗（神话中的半人半鸟）、大象",
+  "colors": "红、白、蓝",
+  "industries": "旅游、纺织服装、农产品加工、饮料、烟草、水泥、珠宝和家电等轻工制造、计算机及零件、集成电路、家具、塑料、汽车及汽车零件、农业机械、空调制冷、陶瓷、铝、化工、环境管理、玻璃、花岗岩和大理石、皮革、机械和金属加工、石化、炼油、制药、印刷、纸浆和造纸、橡胶、制糖、稻米、渔业、木薯；世界第二大钨生产国和第三大锡生产国",
+  "agri": "甘蔗、稻米、木薯、油棕果、玉米、橡胶、热带水果、鸡肉、芒果/番石榴、水果（2023年）",
+  "expGoods": "机械零件、集成电路、卡车、汽车、广播设备（2023年）",
+  "impGoods": "原油、集成电路、天然气、黄金、车辆零件/配件（2023年）",
+  "expPartners": "美国18%，中国13%，日本7%，澳大利亚4%，新加坡4%（2023年）",
+  "impPartners": "中国26%，日本11%，美国7%，阿联酋6%，台湾5%（2023年）",
+  "envIssues": "车辆排放造成的空气污染；有机物和工厂废物造成的水污染；水资源短缺；森林砍伐；土壤侵蚀；非法狩猎；危险废物处理",
+  "overview": "中等偏上收入的东南亚经济体；基础设施完善；主要的电子、食品和汽车零件出口国；货币在全球使用；失业率极低；持续推进“泰国4.0”经济发展",
+  "highest": "因他农山2,565米",
+  "lowest": "泰国湾0米"
+ },
+ "unescoZh": {"576": "阿瑜陀耶（大城）历史城市", "574": "素可泰历史城镇及相关历史城镇", "591": "童·艾·纳雷松野生生物保护区", "575": "班清考古遗址", "590": "东巴耶延山－考爱山森林保护区", "1461": "岗卡章森林保护区", "1662": "西贴古镇及其相关的堕罗钵底遗迹", "1507": "普普拉巴特，见证陀罗钵地时期的塞玛石传统", "1761": "那空是贪玛叻玛哈泰寺"},
+ "video": {"id": "FtwC8NhYmOY", "title": "Wonders of Thailand"}
+}

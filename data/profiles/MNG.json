@@ -1,0 +1,670 @@
+{
+ "iso3": "MNG",
+ "intro": [
+  "Mongolia is a vast land of grassland, desert and mountains between Russia and China, with one of the lowest population densities on Earth. It was the heart of the 13th-century Mongol Empire. About half its people now live in Ulaanbaatar, while many others still herd horses, sheep, goats, camels and cattle across the open steppe.",
+  "蒙古国位于俄罗斯与中国之间，草原、荒漠和山地辽阔，是世界人口密度最低的国家之一。这里曾是13世纪蒙古帝国的核心。如今约半数人口居住在乌兰巴托，仍有许多人在广袤草原上放牧马、绵羊、山羊、骆驼和牛。"
+ ],
+ "history": [
+  [
+   "c. 1200-700 BC",
+   "Deer stones",
+   "鹿石时代",
+   "Bronze Age herders raised carved standing stones decorated with stylised deer across the steppe.",
+   "青铜时代牧民在草原上竖立刻有风格化鹿纹的石碑。"
+  ],
+  [
+   "3rd century BC",
+   "Xiongnu confederation",
+   "匈奴联盟",
+   "The Xiongnu created the first great steppe empire and rivalled Han China.",
+   "匈奴建立首个大型草原帝国，与中国汉朝抗衡。"
+  ],
+  [
+   "6th-9th centuries",
+   "Turkic and Uyghur khaganates",
+   "突厥与回鹘汗国",
+   "Successive empires ruled from the Orkhon Valley and left early Turkic inscriptions.",
+   "历代汗国以鄂尔浑河谷为中心，留下早期突厥文碑铭。"
+  ],
+  [
+   "1206",
+   "Genghis Khan",
+   "成吉思汗",
+   "Temüjin united the Mongol tribes and took the title Genghis Khan, beginning an era of conquest across Eurasia.",
+   "铁木真统一蒙古各部，号成吉思汗，开启横跨欧亚的征服时代。"
+  ],
+  [
+   "1271-1368",
+   "Yuan dynasty",
+   "元朝",
+   "Kublai Khan founded the Yuan dynasty in China; after its fall the court withdrew to the Mongolian plateau.",
+   "忽必烈在中国建立元朝；元朝灭亡后，朝廷退回蒙古高原。"
+  ],
+  [
+   "1586",
+   "Erdene Zuu founded",
+   "额尔德尼召建立",
+   "Khalkha leader Abtai Khan founded Erdene Zuu Monastery as Tibetan Buddhism spread widely.",
+   "随着藏传佛教广泛传播，喀尔喀首领阿巴岱汗建立额尔德尼召。"
+  ],
+  [
+   "1691",
+   "Qing rule",
+   "清朝统治",
+   "Khalkha nobles accepted Qing overlordship at Dolon Nor.",
+   "喀尔喀贵族在多伦诺尔会盟，归附清朝。"
+  ],
+  [
+   "1911-1924",
+   "Independence and revolution",
+   "独立与革命",
+   "Mongolia declared independence from the Qing in 1911. A 1921 revolution backed by Soviet forces led to the Mongolian People's Republic in 1924.",
+   "1911年蒙古宣布脱离清朝独立。1921年在苏俄军队支持下发生革命，1924年成立蒙古人民共和国。"
+  ],
+  [
+   "1937-1939",
+   "Purges and Khalkhin Gol",
+   "大清洗与哈拉哈河战役",
+   "Political purges killed tens of thousands, many of them Buddhist monks. In 1939 Soviet and Mongolian troops defeated Japanese forces at Khalkhin Gol.",
+   "政治清洗造成数万人死亡，其中许多是僧侣。1939年，苏蒙军队在哈拉哈河击败日军。"
+  ],
+  [
+   "1961",
+   "UN membership",
+   "加入联合国",
+   "Mongolia joined the United Nations.",
+   "蒙古加入联合国。"
+  ],
+  [
+   "1990-1992",
+   "Democratic transition",
+   "民主转型",
+   "Peaceful protests ended one-party rule, and a new constitution took effect in 1992.",
+   "和平示威结束一党执政，新宪法于1992年生效。"
+  ],
+  [
+   "2020s",
+   "Mining growth and public debate",
+   "矿业增长与公众讨论",
+   "Underground production began at the Oyu Tolgoi copper mine in 2023, while protests over corruption and living costs brought political change.",
+   "2023年奥尤陶勒盖铜矿开始地下开采，与此同时，围绕腐败和生活成本的抗议引发政局变动。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Mongolia is a semi-presidential republic. The State Great Khural, a single-chamber parliament enlarged to 126 seats in 2024, forms the government led by a prime minister. The directly elected president serves one six-year term and has veto powers.",
+   "蒙古为半总统制共和国。一院制议会“国家大呼拉尔”于2024年扩至126席，由其产生总理领导的政府。总统直接选举产生，只任一届六年，拥有否决权。"
+  ],
+  "relations": [
+   "Placed between two large neighbours, it follows a 'third neighbour' policy of ties with other democracies and declares itself nuclear-weapon-free. It is an active UN peacekeeping contributor.",
+   "蒙古地处两大邻国之间，奉行发展与其他民主国家关系的“第三邻国”政策，并宣布为无核武器区。该国积极参与联合国维和行动。"
+  ],
+  "challenges": [
+   "Reliance on coal and copper sold mainly to China, frequent changes of government, corruption and urban air pollution are leading concerns. Energy ties with Russia also shape policy.",
+   "对主要销往中国的煤和铜的依赖、政府更替频繁、腐败和城市空气污染是主要问题。对俄能源联系也影响其政策。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Enter a ger without stepping on the threshold and move clockwise. Accept offered food with the right hand or both hands, and never point feet at the hearth.",
+   "进蒙古包勿踩门槛，并按顺时针方向走动。接受食物时用右手或双手，脚不可朝向炉灶。"
+  ],
+  "education": [
+   "Twelve years of schooling are offered, with dormitories for herders' children. Literacy is high, women outnumber men at university, and the traditional script is being promoted beside Cyrillic.",
+   "实行十二年学制，并为牧民子女提供寄宿。识字率高，大学女生多于男生，传统蒙古文正与西里尔字母并行推广。"
+  ],
+  "health": [
+   "Social health insurance covers most people. Specialist hospitals cluster in Ulaanbaatar, while small soum clinics and mobile services reach herders.",
+   "社会医疗保险覆盖大多数人。专科医院集中在乌兰巴托，县级小型诊所和流动服务面向牧民。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The deel, a long robe fastened at the shoulder and tied with a sash, is worn with leather boots and hats that vary by ethnic group.",
+   "蒙古袍“德勒”在肩部系扣、腰间束带，配皮靴，帽饰因部族而异。"
+  ],
+  "architecture": [
+   "The round felt ger is easily moved and still widely lived in. Monasteries blend Tibetan, Chinese and Mongolian styles, while cities have many Soviet-era blocks.",
+   "圆形毡制蒙古包便于迁徙，至今仍广泛居住。寺院融合藏、汉、蒙风格，城市则多苏联时期楼房。"
+  ],
+  "music": [
+   "Khoomii throat singing, the horse-head fiddle morin khuur and urtiin duu long songs are recognised by UNESCO.",
+   "呼麦、马头琴和长调均获联合国教科文组织认定为非物质文化遗产。"
+  ],
+  "arts": [
+   "The Secret History of the Mongols is a founding literary work. Arts include Buddhist thangka and bronze sculpture, calligraphy, felt and leatherwork.",
+   "《蒙古秘史》是奠基性文学作品。艺术形式包括佛教唐卡和铜像、书法、毛毡与皮革工艺。"
+  ],
+  "lifestyle": [
+   "Herding families move several times a year with their animals. In the capital, apartment life exists beside large ger districts, and summer weekends are spent in the countryside.",
+   "牧民家庭每年随牲畜迁移数次。首都既有公寓生活，也有大片蒙古包区，夏季周末人们常去乡间。"
+  ]
+ },
+ "festivals": [
+  [
+   "Naadam",
+   "那达慕",
+   7,
+   "The 'three games' of wrestling, horse racing and archery fill 11-15 July nationwide.",
+   "7月11至15日，全国举行摔跤、赛马和射箭“男儿三艺”。",
+   "Naadam"
+  ],
+  [
+   "Tsagaan Sar",
+   "白月节",
+   2,
+   "The lunar new year is marked by family visits, dumplings and stacked ceremonial biscuits.",
+   "农历新年，家人互访，吃蒸饺，摆放层叠的礼仪糕点。",
+   "Tsagaan Sar"
+  ],
+  [
+   "Golden Eagle Festival",
+   "金雕节",
+   10,
+   "Kazakh eagle hunters compete in Bayan-Ölgii in early October.",
+   "10月初，哈萨克驯鹰人在巴彦乌列盖省竞技。",
+   "Golden Eagle Festival"
+  ],
+  [
+   "Thousand Camel Festival",
+   "千驼节",
+   3,
+   "Gobi herders hold camel races, polo and music to celebrate the Bactrian camel.",
+   "戈壁牧民举办骆驼赛跑、驼球和音乐活动，颂扬双峰驼。",
+   "Bactrian camel"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Buuz",
+    "布兹（蒙古包子）"
+   ],
+   "wiki": "Buuz",
+   "type": "dish",
+   "d": [
+    "Steamed dumplings of minced mutton or beef, made in large numbers for the lunar new year.",
+    "以羊肉或牛肉馅制成的蒸包子，农历新年时大量制作。"
+   ]
+  },
+  {
+   "n": [
+    "Khuushuur",
+    "呼舒尔（炸肉饼）"
+   ],
+   "wiki": "Khuushuur",
+   "type": "street",
+   "d": [
+    "Flat deep-fried meat pastries, the classic snack at Naadam.",
+    "扁平的油炸肉馅饼，是那达慕上的经典小吃。"
+   ]
+  },
+  {
+   "n": [
+    "Khorkhog",
+    "石头烤肉"
+   ],
+   "wiki": "Khorkhog",
+   "type": "dish",
+   "d": [
+    "Mutton cooked with vegetables and hot stones in a sealed metal can.",
+    "将羊肉、蔬菜与烧热的石头封入金属罐中焖熟。"
+   ]
+  },
+  {
+   "n": [
+    "Tsuivan",
+    "炒面（崔万）"
+   ],
+   "wiki": "Tsuivan",
+   "type": "street",
+   "d": [
+    "Hand-cut noodles steamed and fried with meat and vegetables, common in canteens.",
+    "手切面条与肉和蔬菜焖炒而成，常见于小饭馆。"
+   ]
+  },
+  {
+   "n": [
+    "Aaruul",
+    "阿如勒（奶干）"
+   ],
+   "wiki": "Qurut",
+   "type": "sweet",
+   "d": [
+    "Hard dried curds, sour or sweetened, carried as a travel snack.",
+    "晒干的硬质奶块，酸味或加糖，适合旅途携带。"
+   ]
+  },
+  {
+   "n": [
+    "Airag",
+    "马奶酒"
+   ],
+   "wiki": "Kumis",
+   "type": "drink",
+   "d": [
+    "Fermented mare's milk offered to summer guests in a shared bowl.",
+    "发酵马奶，夏季以大碗招待客人共饮。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Mutton, beef, goat, horse and camel meat, milk and curds, wheat flour, potatoes, carrots, onions and wild berries.",
+  "羊肉、牛肉、山羊肉、马肉和骆驼肉，奶与奶干，小麦粉、土豆、胡萝卜、洋葱和野浆果。"
+ ],
+ "cuisines": [
+  "Dairy 'white foods' dominate in summer and meat in winter. Gobi families use camel milk, Kazakhs in the west make horse sausage (kazy), and lake regions add fish.",
+  "夏季以“白食”乳制品为主，冬季以肉为主。戈壁人家饮用骆驼奶，西部哈萨克人制作马肉肠，湖区则有鱼。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Erdene Zuu Monastery",
+    "额尔德尼召"
+   ],
+   "wiki": "Erdene Zuu Monastery",
+   "lat": 47.2015,
+   "lon": 102.843,
+   "d": [
+    "A 16th-century monastery ringed by 108 stupas beside the ruins of Karakorum.",
+    "16世纪寺院，围墙上有108座佛塔，毗邻哈拉和林遗址。"
+   ]
+  },
+  {
+   "n": [
+    "Gandantegchinlen Monastery",
+    "甘丹寺"
+   ],
+   "wiki": "Gandantegchinlen Monastery",
+   "lat": 47.923,
+   "lon": 106.895,
+   "d": [
+    "Ulaanbaatar's main monastery, housing a towering statue of Avalokiteshvara.",
+    "乌兰巴托的主要寺院，供奉高大的观音立像。"
+   ]
+  },
+  {
+   "n": [
+    "Equestrian statue of Genghis Khan",
+    "成吉思汗骑马像"
+   ],
+   "wiki": "Equestrian statue of Genghis Khan",
+   "lat": 47.808,
+   "lon": 107.53,
+   "d": [
+    "A 40-metre steel statue on the steppe east of the capital.",
+    "首都以东草原上的40米高钢制雕像。"
+   ]
+  },
+  {
+   "n": [
+    "Flaming Cliffs",
+    "火焰崖（巴彦扎格）"
+   ],
+   "wiki": "Flaming Cliffs",
+   "lat": 44.138,
+   "lon": 103.728,
+   "d": [
+    "Red Gobi sandstone where some of the first recognised dinosaur eggs were found in the 1920s.",
+    "戈壁红色砂岩，20世纪20年代在此发现最早被确认的恐龙蛋之一。"
+   ]
+  },
+  {
+   "n": [
+    "Khongoryn Els",
+    "洪戈尔沙丘"
+   ],
+   "wiki": "Khongoryn Els",
+   "lat": 43.77,
+   "lon": 102.2,
+   "d": [
+    "Great 'singing' dunes running along the edge of Gobi Gurvansaikhan National Park.",
+    "戈壁古尔班赛汗国家公园内绵延的大型“鸣沙”沙丘。"
+   ]
+  },
+  {
+   "n": [
+    "Sükhbaatar Square",
+    "苏赫巴托尔广场"
+   ],
+   "wiki": "Sükhbaatar Square",
+   "lat": 47.9187,
+   "lon": 106.9176,
+   "d": [
+    "The capital's central square in front of the State Palace.",
+    "首都中心广场，位于国家宫前。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Amarbayasgalant Monastery",
+    "庆宁寺（阿玛尔巴雅斯加朗特）"
+   ],
+   "wiki": "Amarbayasgalant Monastery",
+   "lat": 49.478,
+   "lon": 105.085,
+   "d": [
+    "An 18th-century Qing-period monastery in a quiet northern valley.",
+    "坐落于北部幽静山谷的18世纪清代寺院。"
+   ]
+  },
+  {
+   "n": [
+    "Tsagaan Suvarga",
+    "白塔崖"
+   ],
+   "wiki": "Tsagaan Suvarga",
+   "lat": 44.57,
+   "lon": 105.75,
+   "d": [
+    "Striped limestone cliffs resembling a ruined white city.",
+    "层纹石灰岩峭壁，宛如白色古城废墟。"
+   ]
+  },
+  {
+   "n": [
+    "Khorgo",
+    "霍尔戈火山"
+   ],
+   "wiki": "Khorgo",
+   "lat": 48.187,
+   "lon": 99.855,
+   "d": [
+    "An extinct volcano beside Terkhiin Tsagaan Lake with walkable lava fields.",
+    "特尔金白湖旁的死火山，可漫步熔岩地。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "June to early September has mild weather and green steppe, with Naadam in July; October suits eagle festivals, while winter is extremely cold.",
+   "6月至9月初气候宜人、草原青翠，7月有那达慕；10月适合观看猎鹰节，冬季严寒。"
+  ],
+  "transport": [
+   "Fly to Chinggis Khaan International Airport or take the Trans-Mongolian Railway. Outside main roads, hire a 4x4 with driver.",
+   "可飞抵成吉思汗国际机场，或乘蒙古纵贯铁路。离开主干道后，宜包租带司机的越野车。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Ulaanbaatar, Gandan and the horse statue",
+    "乌兰巴托、甘丹寺与骑马像"
+   ],
+   [
+    "3-6",
+    "South Gobi: Yolyn Am, dunes, Flaming Cliffs",
+    "南戈壁：鹰谷、沙丘、火焰崖"
+   ],
+   [
+    "7-9",
+    "Orkhon Valley and Erdene Zuu",
+    "鄂尔浑河谷与额尔德尼召"
+   ],
+   [
+    "10-12",
+    "Khövsgöl Lake, then return",
+    "库苏古尔湖，随后返回"
+   ]
+  ],
+  "budget": [
+   45,
+   110,
+   230
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Przewalski's horse",
+    "普氏野马"
+   ],
+   "wiki": "Przewalski's horse",
+   "d": [
+    "The takhi was extinct in the wild and has been reintroduced at Hustai and other sites.",
+    "当地称“塔希”，曾在野外灭绝，现已重引入呼斯台等地。"
+   ]
+  },
+  {
+   "n": [
+    "Snow leopard",
+    "雪豹"
+   ],
+   "wiki": "Snow leopard",
+   "d": [
+    "Lives in the Altai and Gobi mountains.",
+    "栖息于阿尔泰山和戈壁山地。"
+   ]
+  },
+  {
+   "n": [
+    "Wild Bactrian camel",
+    "野骆驼"
+   ],
+   "wiki": "Wild Bactrian camel",
+   "d": [
+    "A critically endangered camel of the remote Great Gobi.",
+    "生活在大戈壁偏远地区的极危物种。"
+   ]
+  },
+  {
+   "n": [
+    "Gobi bear",
+    "戈壁熊"
+   ],
+   "wiki": "Gobi bear",
+   "d": [
+    "The mazaalai, a tiny desert population of brown bears found only here.",
+    "当地称“马扎莱”，仅分布于此的极小荒漠棕熊种群。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Gorkhi-Terelj National Park",
+    "特日勒吉国家公园"
+   ],
+   "wiki": "Gorkhi-Terelj National Park",
+   "lat": 47.98,
+   "lon": 107.45,
+   "d": [
+    "Granite outcrops, river valleys and ger camps near the capital.",
+    "首都附近的花岗岩奇石、河谷和蒙古包营地。"
+   ]
+  },
+  {
+   "n": [
+    "Hustai National Park",
+    "呼斯台国家公园"
+   ],
+   "wiki": "Khustain Nuruu National Park",
+   "lat": 47.7,
+   "lon": 105.9,
+   "d": [
+    "Best-known place to see reintroduced wild horses.",
+    "观看重引入野马最知名的地点。"
+   ]
+  },
+  {
+   "n": [
+    "Gobi Gurvansaikhan National Park",
+    "戈壁古尔班赛汗国家公园"
+   ],
+   "wiki": "Gobi Gurvansaikhan National Park",
+   "lat": 43.6,
+   "lon": 103.0,
+   "d": [
+    "Ice-filled gorge, dunes and mountains in the southern Gobi.",
+    "南戈壁的冰谷、沙丘与山地。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Khövsgöl National Park",
+    "库苏古尔湖国家公园"
+   ],
+   "wiki": "Lake Khövsgöl",
+   "lat": 51.1,
+   "lon": 100.5,
+   "d": [
+    "A deep, clear lake bordered by taiga and home to reindeer-herding Tsaatan nearby.",
+    "湖水深邃清澈，环绕泰加林，附近生活着驯鹿的查坦人。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Siberian taiga in the north gives way to forest-steppe, one of the largest intact grasslands on Earth, and finally the Gobi Desert.",
+   "从北部的西伯利亚泰加林过渡到森林草原，再到地球上最大的完整草原之一，最终是戈壁荒漠。"
+  ],
+  "challenges": [
+   "Overgrazing linked to large cashmere goat herds, warming, severe dzud winters and mining impacts strain land and herders. Coal smoke affects Ulaanbaatar in winter.",
+   "与大量绒山羊有关的过度放牧、气候变暖、严酷的“白灾”冬季和采矿影响，使土地和牧民承受压力。冬季乌兰巴托受燃煤烟雾困扰。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Genghis Khan",
+    "成吉思汗"
+   ],
+   "wiki": "Genghis Khan",
+   "cat": "leader",
+   "life": "c. 1162-1227",
+   "d": [
+    "Founder of the Mongol Empire, honoured in Mongolia as a nation-builder; his conquests also caused vast loss of life.",
+    "蒙古帝国创建者，在蒙古被尊为建国者；其征服也造成大量人员死亡。"
+   ]
+  },
+  {
+   "n": [
+    "Mandukhai Khatun",
+    "满都海彻辰夫人"
+   ],
+   "wiki": "Mandukhai",
+   "cat": "leader",
+   "life": "15th century",
+   "d": [
+    "Queen who reunited many Mongol tribes on behalf of Dayan Khan.",
+    "辅佐达延汗、重新统一多数蒙古部落的王后。"
+   ]
+  },
+  {
+   "n": [
+    "Zanabazar",
+    "札那巴札尔"
+   ],
+   "wiki": "Zanabazar",
+   "cat": "arts",
+   "life": "1635-1723",
+   "d": [
+    "First Jebtsundamba Khutuktu, a master sculptor and creator of the Soyombo script.",
+    "第一世哲布尊丹巴呼图克图，雕塑大师，创制索永布文字。"
+   ]
+  },
+  {
+   "n": [
+    "Damdin Sükhbaatar",
+    "达木丁·苏赫巴托尔"
+   ],
+   "wiki": "Damdin Sükhbaatar",
+   "cat": "leader",
+   "life": "1893-1923",
+   "d": [
+    "Military leader of the 1921 revolution.",
+    "1921年革命的军事领导人。"
+   ]
+  },
+  {
+   "n": [
+    "Dashdorjiin Natsagdorj",
+    "达西道尔吉·纳楚克道尔吉"
+   ],
+   "wiki": "Dashdorjiin Natsagdorj",
+   "cat": "arts",
+   "life": "1906-1937",
+   "d": [
+    "Founder of modern Mongolian literature, author of the poem My Native Land.",
+    "现代蒙古文学奠基人，著有诗作《我的故乡》。"
+   ]
+  },
+  {
+   "n": [
+    "Byambyn Rinchen",
+    "宾巴·仁钦"
+   ],
+   "wiki": "Byambyn Rinchen",
+   "cat": "science",
+   "life": "1905-1977",
+   "d": [
+    "Linguist and writer who defended Mongolian language and heritage.",
+    "语言学家、作家，致力维护蒙古语言与文化遗产。"
+   ]
+  },
+  {
+   "n": [
+    "Jügderdemidiin Gurragchaa",
+    "朱格德尔德米德·古尔拉格查"
+   ],
+   "wiki": "Jügderdemidiin Gurragchaa",
+   "cat": "science",
+   "life": "b. 1947",
+   "d": [
+    "First Mongolian in space, in 1981.",
+    "1981年成为首位进入太空的蒙古人。"
+   ]
+  },
+  {
+   "n": [
+    "Naidangiin Tüvshinbayar",
+    "奈丹·图布辛巴亚尔"
+   ],
+   "wiki": "Naidangiin Tüvshinbayar",
+   "cat": "sport",
+   "life": "b. 1984",
+   "d": [
+    "Judoka who won Mongolia's first Olympic gold medal, in 2008.",
+    "柔道运动员，2008年为蒙古赢得首枚奥运金牌。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "沙漠气候；大陆性气候（昼夜和季节温差大）",
+  "terrain": "广阔的半荒漠和荒漠平原、草原，西部和西南部为山地；中南部为戈壁沙漠",
+  "resources": "石油、煤炭、铜、钼、钨、磷酸盐、锡、镍、锌、萤石、黄金、白银、铁",
+  "hazards": "沙尘暴；草原和森林火灾；干旱；“白灾”（zud，严酷的冬季条件）",
+  "ethnic": "喀尔喀族83.8%，哈萨克族3.8%，杜尔伯特族2.6%，巴雅特族2%，布里亚特族1.4%，扎哈沁族1.2%，达里甘嘎族1.1%，其他4.1%（2020年估计）",
+  "languages": "蒙古语90%（官方语言，以喀尔喀方言为主），突厥语族语言，俄语（1999年）",
+  "religions": "佛教徒51.8%，无宗教信仰40.6%，穆斯林3.2%，萨满教2.5%，基督徒1.3%，其他0.6%（2020年估计）",
+  "govType": "半总统制共和国",
+  "independence": "1911年12月29日（宣布脱离中国独立；实际取得自治）；1921年7月11日（脱离中国）",
+  "holiday": "那达慕节，7月11日至15日；宪法日，11月26日（1924年）",
+  "symbols": "索永布符号（源自索永布文字）",
+  "colors": "红色、蓝色、黄色",
+  "industries": "建筑和建材；采矿（煤、铜、钼、萤石、锡、钨、黄金）；石油；食品和饮料；畜产品加工、羊绒和天然纤维制造",
+  "agri": "牛奶、小麦、羊肉、土豆、牛肉、胡萝卜/萝卜、山羊奶、山羊肉、野牛奶、马肉（2023年）",
+  "expGoods": "煤炭、铜矿石、黄金、铁矿石、原油（2023年）",
+  "impGoods": "汽车、卡车、拖车、拖拉机、工程车辆（2023年）",
+  "expPartners": "中国92%、瑞士6%、意大利1%、泰国0%、日本0%（2023年）",
+  "impPartners": "中国57%、日本13%、德国3%、新加坡3%、美国3%（2023年）",
+  "envIssues": "部分地区天然淡水资源有限；燃煤电厂和乌兰巴托监管宽松造成空气污染；毁林和过度放牧导致水土流失；水污染；荒漠化；采矿影响",
+  "overview": "东亚中低收入经济体；过去三十年人力资本显著改善；农业和自然资源丰富；由出口和消费拉动增长；供应瓶颈以及食品和能源价格上涨导致高通胀；货币贬值",
+  "highest": "乃拉姆达勒峰（友谊峰/奎屯峰，Khuiten）4,374米",
+  "lowest": "呼赫湖 560米"
+ },
+ "unescoZh": {
+  "769": "乌布苏湖盆地",
+  "1081": "鄂尔浑峡谷文化景观",
+  "1382": "蒙古阿尔泰山脉岩画群",
+  "1440": "大不儿罕合勒敦山及其周围的神圣景观",
+  "1448": "达乌里亚景观",
+  "1621": "鹿石及相关青铜时代遗址",
+  "1759": "匈奴贵族墓葬群"
+ },
+ "video": {
+  "id": "Pk2wu7xq2NQ",
+  "title": "MONGOLIA: Beautiful Horizons & Remote Corners"
+ }
+}

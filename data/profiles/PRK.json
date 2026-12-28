@@ -1,0 +1,633 @@
+{
+ "iso3": "PRK",
+ "intro": [
+  "North Korea, officially the Democratic People's Republic of Korea, occupies the northern half of the Korean Peninsula. Most of the country is mountainous, rising to the crater lake of Mount Paektu, a site sacred to Koreans. It shares more than a millennium of common history with the South, but has followed a separate, tightly controlled socialist path since 1948.",
+  "朝鲜，全称朝鲜民主主义人民共和国，位于朝鲜半岛北部。国土多山，最高处为拥有火口湖、被朝鲜民族视为圣山的白头山。它与南方拥有逾千年的共同历史，但自1948年以来走上一条严格管控的社会主义道路。"
+ ],
+ "history": [
+  [
+   "By 2nd century BC",
+   "Gojoseon",
+   "古朝鲜",
+   "Gojoseon, the earliest recorded Korean state, was conquered by Han China in 108 BC. Legend places its founding by Dangun in 2333 BC.",
+   "古朝鲜是有记载的最早朝鲜民族国家，公元前108年被汉朝征服。传说檀君于公元前2333年建国。"
+  ],
+  [
+   "37 BC-668 AD",
+   "Goguryeo",
+   "高句丽",
+   "The kingdom of Goguryeo, by tradition founded in 37 BC, controlled much of the north and Manchuria and later ruled from Pyongyang.",
+   "传统认为高句丽建于公元前37年，曾控制半岛北部和中国东北大片地区，后定都平壤。"
+  ],
+  [
+   "918-1392",
+   "Goryeo",
+   "高丽",
+   "Wang Geon founded Goryeo with its capital at Kaesong; the name 'Korea' derives from it.",
+   "王建创立高丽，定都开城，“Korea”一名即源于此。"
+  ],
+  [
+   "1392-1897",
+   "Joseon",
+   "朝鲜王朝",
+   "The Confucian Joseon dynasty governed the whole peninsula from Seoul.",
+   "崇尚儒学的朝鲜王朝以汉城（今首尔）为都统治整个半岛。"
+  ],
+  [
+   "1910-1945",
+   "Japanese colonial rule",
+   "日本殖民统治",
+   "Japan annexed Korea in 1910; resistance continued at home and abroad until 1945.",
+   "日本于1910年吞并朝鲜半岛，国内外抵抗持续至1945年。"
+  ],
+  [
+   "1945-1948",
+   "Division",
+   "南北分治",
+   "Soviet and US forces occupied north and south of the 38th parallel. The DPRK was proclaimed on 9 September 1948.",
+   "苏军与美军以北纬38度线为界分别进驻南北。1948年9月9日，朝鲜民主主义人民共和国宣告成立。"
+  ],
+  [
+   "1950-1953",
+   "Korean War",
+   "朝鲜战争",
+   "War began in June 1950 when northern forces crossed into the South, drawing in UN and Chinese troops. An armistice, not a peace treaty, ended the fighting.",
+   "1950年6月北方军队越过分界线南进，战争爆发，联合国军和中国军队相继参战。最终签署的是停战协定而非和平条约。"
+  ],
+  [
+   "1994-late 1990s",
+   "Leadership succession and famine",
+   "领导人更替与饥荒",
+   "Kim Il Sung died in 1994 and Kim Jong Il succeeded him. Floods, economic collapse and lost aid contributed to a deadly famine.",
+   "1994年金日成去世，金正日继任。洪灾、经济崩溃和外援中断造成严重饥荒。"
+  ],
+  [
+   "2006-2017",
+   "Nuclear tests",
+   "核试验",
+   "North Korea carried out six nuclear tests, leading to widening UN sanctions.",
+   "朝鲜进行了六次核试验，联合国制裁不断扩大。"
+  ],
+  [
+   "2018-2019",
+   "Summits",
+   "峰会外交",
+   "Leaders of the two Koreas met in 2018, and US-DPRK summits followed without a lasting agreement.",
+   "2018年南北领导人会晤，随后举行朝美峰会，但未达成持久协议。"
+  ],
+  [
+   "2020s",
+   "Border closure and Russia pact",
+   "边境关闭与对俄条约",
+   "Borders shut during COVID-19. In 2024 the country signed a strategic partnership treaty with Russia, and it has defined South Korea as a hostile state.",
+   "新冠疫情期间边境关闭。2024年与俄罗斯签署战略伙伴条约，并将韩国定位为敌对国家。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "The Workers' Party of Korea leads the state, and leadership has passed within the Kim family for three generations. The Supreme People's Assembly is the formal legislature. Juche, or self-reliance, is the guiding ideology; elections are not competitive.",
+   "朝鲜劳动党领导国家，最高领导权在金氏家族中延续三代。最高人民会议为名义上的立法机关。“主体思想”为指导思想，选举不具竞争性。"
+  ],
+  "relations": [
+   "A UN member since 1991, it has treaty ties with China and Russia. It has no formal relations with the United States, South Korea or Japan, and both Korean states claim the whole peninsula in their traditional constitutional positions, though Pyongyang has recently moved away from reunification.",
+   "朝鲜于1991年加入联合国，与中国和俄罗斯有条约关系，与美国、韩国和日本没有正式外交关系。南北双方传统上均主张代表整个半岛，但平壤近年已放弃统一目标。"
+  ],
+  "challenges": [
+   "Nuclear and missile programmes, sanctions, food insecurity and isolation are central issues. UN human-rights bodies have reported grave abuses, which the government rejects.",
+   "核与导弹计划、制裁、粮食不足和对外隔绝是核心问题。联合国人权机构曾报告严重侵权情况，朝鲜政府予以否认。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Bowing and respect for age are customary. Visitors are expected to behave solemnly at monuments to the leaders, keep to guided routes and ask before photographing.",
+   "鞠躬和敬老是惯例。游客须在领袖纪念场所保持庄重，遵循导游路线，拍照前先征得同意。"
+  ],
+  "education": [
+   "Twelve years of free compulsory education are provided by law, combining general subjects with political instruction. Kim Il Sung University is the leading institution.",
+   "法律规定实行十二年免费义务教育，兼授普通科目与政治课程。金日成综合大学为最高学府。"
+  ],
+  "health": [
+   "Healthcare is officially free, with household doctors serving neighbourhoods. Outside agencies report shortages of medicines, equipment and power, especially outside Pyongyang.",
+   "医疗名义上免费，由户担当医生负责居民区。外部机构报告药品、设备和电力短缺，平壤以外地区尤甚。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The high-waisted choson-ot (called hanbok in the South) is worn by women at holidays and ceremonies, while men often wear suits or plain jackets.",
+   "妇女在节日和仪式上穿高腰的“朝鲜服”（韩国称韩服），男子多穿西装或素色上衣。"
+  ],
+  "architecture": [
+   "Kaesong preserves tiled traditional houses and Goryeo gates. Pyongyang was rebuilt after the war with monumental avenues, towers and pastel apartment blocks.",
+   "开城保存着瓦顶传统民居和高丽城门。平壤在战后重建，有宏伟大道、高塔和浅色公寓楼。"
+  ],
+  "music": [
+   "The folk song Arirang is shared by both Koreas. State orchestras, choirs, dance troupes and mass gymnastics are prominent.",
+   "民歌《阿里郎》为南北共有。国家乐团、合唱团、舞蹈团和大型团体操十分突出。"
+  ],
+  "arts": [
+   "Chosonhwa ink painting, embroidery, celadon-style ceramics and socialist-realist posters are taught in state studios. Koguryo tomb murals are the great ancient treasure.",
+   "国家创作机构传授朝鲜画（水墨）、刺绣、高丽青瓷风格陶瓷和社会主义现实主义宣传画。高句丽古墓壁画是重要古代瑰宝。"
+  ],
+  "lifestyle": [
+   "Daily routines revolve around work units, schools and neighbourhood groups. Local markets have become important, and parks fill with picnics and dancing on holidays.",
+   "日常生活围绕工作单位、学校和人民班展开。地方市场日益重要，节日里公园中常见野餐和舞蹈。"
+  ]
+ },
+ "festivals": [
+  [
+   "Day of the Sun",
+   "太阳节",
+   4,
+   "15 April marks the birth of Kim Il Sung with mass events and flower shows.",
+   "4月15日为金日成诞辰，举行大型活动和花展。",
+   "Day of the Sun"
+  ],
+  [
+   "Day of the Foundation of the Republic",
+   "国庆日",
+   9,
+   "9 September features parades and evening galas.",
+   "9月9日举行游行和晚会。",
+   "Day of the Foundation of the Republic"
+  ],
+  [
+   "Chuseok",
+   "中秋（秋夕）",
+   0,
+   "Families visit ancestral graves at the autumn full moon.",
+   "秋季满月之日，家人祭扫祖坟。",
+   "Chuseok"
+  ],
+  [
+   "Korean New Year",
+   "春节（旧正）",
+   0,
+   "The lunar new year brings traditional games, rice-cake soup and greetings to elders.",
+   "农历新年有传统游戏、年糕汤和向长辈拜年。",
+   "Korean New Year"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Pyongyang naengmyeon",
+    "平壤冷面"
+   ],
+   "wiki": "Naengmyeon",
+   "type": "dish",
+   "d": [
+    "Buckwheat noodles in cool, delicate broth with meat, pear and egg.",
+    "荞麦面配清淡冰凉的肉汤，佐以肉片、梨和鸡蛋。"
+   ]
+  },
+  {
+   "n": [
+    "Kimchi",
+    "泡菜"
+   ],
+   "wiki": "Kimchi",
+   "type": "dish",
+   "d": [
+    "Fermented cabbage; northern versions are typically milder and more watery.",
+    "发酵白菜，北方风味通常较清淡、汤汁较多。"
+   ]
+  },
+  {
+   "n": [
+    "Onban",
+    "平壤温饭"
+   ],
+   "wiki": "Onban",
+   "type": "dish",
+   "d": [
+    "Rice in warm chicken broth topped with shredded meat and mushrooms.",
+    "热鸡汤泡饭，配肉丝和蘑菇。"
+   ]
+  },
+  {
+   "n": [
+    "Injo-gogi-bap",
+    "人造肉饭"
+   ],
+   "wiki": "Injo-gogi-bap",
+   "type": "street",
+   "d": [
+    "Rice wrapped in a soya-protein sheet and covered in spicy sauce, sold at local markets.",
+    "用大豆蛋白皮包米饭并淋辣酱，在地方市场出售。"
+   ]
+  },
+  {
+   "n": [
+    "Sundae",
+    "米肠（血肠）"
+   ],
+   "wiki": "Sundae (sausage)",
+   "type": "street",
+   "d": [
+    "Stuffed sausage; Hamgyong and Pyongan styles are well known.",
+    "灌制肠，以咸镜道和平安道风味著称。"
+   ]
+  },
+  {
+   "n": [
+    "Taedonggang Beer",
+    "大同江啤酒"
+   ],
+   "wiki": "Taedonggang Brewing Company",
+   "type": "drink",
+   "d": [
+    "A widely known domestic lager named after Pyongyang's river.",
+    "以平壤大同江命名的知名国产啤酒。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, maize, potatoes, buckwheat, cabbage, soybeans, pollock, clams, mushrooms, chilli and ginseng.",
+  "大米、玉米、土豆、荞麦、白菜、大豆、明太鱼、蛤蜊、蘑菇、辣椒和人参。"
+ ],
+ "cuisines": [
+  "Pyongan cooking is mild and known for cold noodles and large dumplings. Hamgyong uses potatoes, seafood and spicier starch noodles, while Kaesong keeps the refined dishes of the old Goryeo capital.",
+  "平安道菜清淡，以冷面和大饺子闻名；咸镜道多用土豆、海鲜和较辣的淀粉面；开城保留高丽故都的精致菜式。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Paektu Mountain",
+    "白头山（中国称长白山）"
+   ],
+   "wiki": "Paektu Mountain",
+   "lat": 41.993,
+   "lon": 128.077,
+   "d": [
+    "A volcano with crater lake on the Chinese border, central to Korean founding myths.",
+    "位于朝中边境、拥有火口湖的火山，是朝鲜民族建国神话的核心。"
+   ]
+  },
+  {
+   "n": [
+    "Kim Il Sung Square",
+    "金日成广场"
+   ],
+   "wiki": "Kim Il Sung Square",
+   "lat": 39.0195,
+   "lon": 125.7527,
+   "d": [
+    "Pyongyang's parade ground facing the Juche Tower across the Taedong River.",
+    "平壤的阅兵广场，与大同江对岸的主体思想塔相望。"
+   ]
+  },
+  {
+   "n": [
+    "Juche Tower",
+    "主体思想塔"
+   ],
+   "wiki": "Juche Tower",
+   "lat": 39.0176,
+   "lon": 125.7635,
+   "d": [
+    "A 170-metre stone tower with a viewing platform.",
+    "高170米的石塔，设有观景台。"
+   ]
+  },
+  {
+   "n": [
+    "Kaesong",
+    "开城"
+   ],
+   "wiki": "Kaesong",
+   "lat": 37.97,
+   "lon": 126.554,
+   "d": [
+    "The former Goryeo capital with city gates, an academy and royal tombs.",
+    "高丽故都，有城门、成均馆和王陵。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Kumgang",
+    "金刚山"
+   ],
+   "wiki": "Mount Kumgang",
+   "lat": 38.655,
+   "lon": 128.107,
+   "d": [
+    "Granite peaks, waterfalls and temple sites celebrated in Korean art.",
+    "花岗岩群峰、瀑布与寺庙遗址，常见于朝鲜半岛艺术。"
+   ]
+  },
+  {
+   "n": [
+    "Joint Security Area",
+    "板门店共同警备区"
+   ],
+   "wiki": "Joint Security Area",
+   "lat": 37.956,
+   "lon": 126.677,
+   "d": [
+    "The meeting place on the Military Demarcation Line within the DMZ.",
+    "非军事区内军事分界线上的会谈场所。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Mount Myohyang",
+    "妙香山"
+   ],
+   "wiki": "Myohyangsan",
+   "lat": 40.02,
+   "lon": 126.33,
+   "d": [
+    "Forested mountains around the historic Pohyon Temple.",
+    "环抱古刹普贤寺的森林山地。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Chilbo",
+    "七宝山"
+   ],
+   "wiki": "Chilbosan",
+   "lat": 41.02,
+   "lon": 129.6,
+   "d": [
+    "Rock formations and sea cliffs on the northeast coast.",
+    "东北海岸的奇岩与海崖。"
+   ]
+  },
+  {
+   "n": [
+    "Complex of Goguryeo Tombs",
+    "高句丽古墓群"
+   ],
+   "wiki": "Complex of Goguryeo Tombs",
+   "lat": 38.863,
+   "lon": 125.415,
+   "d": [
+    "Tombs with vivid murals of daily life and guardian spirits.",
+    "墓室壁画生动描绘日常生活和守护神。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "April-June and September-October are the most comfortable. Several governments advise against travel, and the United States restricts the use of its passports there.",
+   "4至6月和9至10月最舒适。多国政府建议勿前往，美国限制持本国护照入境。"
+  ],
+  "transport": [
+   "Independent travel is not possible; visits must be arranged through approved operators with guides. Access since the pandemic has been very limited and changes often. Flights and trains run from China and Russia.",
+   "不允许自由行，须由获准旅行社安排并有导游陪同。疫情后开放非常有限且时有变化。中国和俄罗斯有航班和火车往来。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Pyongyang monuments, metro and museums",
+    "平壤纪念建筑、地铁与博物馆"
+   ],
+   [
+    "4",
+    "Kaesong and Panmunjom, if open",
+    "开城与板门店（若开放）"
+   ],
+   [
+    "5-6",
+    "Mount Myohyang",
+    "妙香山"
+   ],
+   [
+    "7",
+    "Return via Pyongyang",
+    "经平壤返回"
+   ]
+  ],
+  "budget": [
+   130,
+   200,
+   320
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Red-crowned crane",
+    "丹顶鹤"
+   ],
+   "wiki": "Red-crowned crane",
+   "d": [
+    "Winters in and near the Demilitarized Zone and Cheorwon plain.",
+    "在非军事区及铁原平原一带越冬。"
+   ]
+  },
+  {
+   "n": [
+    "Asian black bear",
+    "亚洲黑熊"
+   ],
+   "wiki": "Asian black bear",
+   "d": [
+    "Lives in remote northern forests.",
+    "生活在北部偏远森林。"
+   ]
+  },
+  {
+   "n": [
+    "Long-tailed goral",
+    "长尾斑羚"
+   ],
+   "wiki": "Long-tailed goral",
+   "d": [
+    "A rare goat-antelope of rocky mountains.",
+    "栖息于岩石山地的稀有羚羊。"
+   ]
+  },
+  {
+   "n": [
+    "Black-faced spoonbill",
+    "黑脸琵鹭"
+   ],
+   "wiki": "Black-faced spoonbill",
+   "d": [
+    "Nests on small islands off the west coast.",
+    "在西海岸外小岛上筑巢。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Mount Paektu Biosphere Reserve",
+    "白头山生物圈保护区"
+   ],
+   "wiki": "Paektu Mountain",
+   "lat": 41.8,
+   "lon": 128.3,
+   "d": [
+    "Volcanic highland forest, a UNESCO biosphere reserve since 1989.",
+    "火山高原森林，1989年起为联合国教科文组织生物圈保护区。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Kumgang",
+    "金刚山"
+   ],
+   "wiki": "Mount Kumgang",
+   "lat": 38.655,
+   "lon": 128.107,
+   "d": [
+    "Protected scenic area and World Heritage site noted for biodiversity.",
+    "以生物多样性著称的保护区和世界遗产。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Conifer and mixed forests clothe the northern highlands, with farmland in the west and tidal flats on the Yellow Sea that feed migrating birds.",
+   "北部高地覆盖针叶林和混交林，西部为农田，黄海沿岸滩涂为候鸟提供食物。"
+  ],
+  "challenges": [
+   "Hillside clearing for fuel and crops has increased erosion and flood damage. Reforestation campaigns are under way, but environmental data are limited.",
+   "为取柴和耕种而开垦山坡，加剧了水土流失和洪灾。植树造林运动正在开展，但环境数据有限。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Gwanggaeto the Great",
+    "广开土大王"
+   ],
+   "wiki": "Gwanggaeto the Great",
+   "cat": "leader",
+   "life": "374-413",
+   "d": [
+    "Goguryeo king who greatly expanded the kingdom.",
+    "大幅扩张疆域的高句丽国王。"
+   ]
+  },
+  {
+   "n": [
+    "Taejo of Goryeo",
+    "高丽太祖王建"
+   ],
+   "wiki": "Taejo of Goryeo",
+   "cat": "leader",
+   "life": "877-943",
+   "d": [
+    "Founder of Goryeo from the Kaesong region.",
+    "出身开城地区的高丽开国君主。"
+   ]
+  },
+  {
+   "n": [
+    "Hwang Jini",
+    "黄真伊"
+   ],
+   "wiki": "Hwang Jini",
+   "cat": "arts",
+   "life": "c. 1506-1560",
+   "d": [
+    "Kaesong poet and gisaeng famed for her sijo verse.",
+    "开城女诗人、艺妓，以时调闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Kim Il Sung",
+    "金日成"
+   ],
+   "wiki": "Kim Il Sung",
+   "cat": "leader",
+   "life": "1912-1994",
+   "d": [
+    "Founding leader who headed the state from 1948 to 1994.",
+    "建国领导人，1948年至1994年执掌国家。"
+   ]
+  },
+  {
+   "n": [
+    "Kim Jong Il",
+    "金正日"
+   ],
+   "wiki": "Kim Jong Il",
+   "cat": "leader",
+   "life": "1941/42-2011",
+   "d": [
+    "Leader from 1994 to 2011; official and Soviet records differ on his birth.",
+    "1994年至2011年的领导人；官方与苏联档案对其出生记载不同。"
+   ]
+  },
+  {
+   "n": [
+    "Kim So-wol",
+    "金素月"
+   ],
+   "wiki": "Kim Sowol",
+   "cat": "arts",
+   "life": "1902-1934",
+   "d": [
+    "Lyric poet from Pyongan, author of Azaleas, admired in both Koreas.",
+    "平安道抒情诗人，著有《金达莱花》，南北皆推崇。"
+   ]
+  },
+  {
+   "n": [
+    "Pak Doo-ik",
+    "朴斗翼"
+   ],
+   "wiki": "Pak Doo-ik",
+   "cat": "sport",
+   "life": "b. 1942",
+   "d": [
+    "Footballer whose goal beat Italy at the 1966 World Cup.",
+    "足球运动员，在1966年世界杯上攻入击败意大利的一球。"
+   ]
+  },
+  {
+   "n": [
+    "Ri Se-gwang",
+    "李世光"
+   ],
+   "wiki": "Ri Se-gwang",
+   "cat": "sport",
+   "life": "b. 1985",
+   "d": [
+    "Gymnast who won Olympic vault gold in 2016.",
+    "体操运动员，2016年奥运会跳马金牌得主。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "温带气候，降雨集中于夏季；冬季漫长严寒",
+  "terrain": "大部分为丘陵和山地，间有深窄谷地；西部有宽阔沿海平原，东部沿海平原不连续",
+  "resources": "煤炭、铁矿石、石灰石、菱镁矿、石墨、铜、锌、铅、贵金属、水力资源",
+  "hazards": "春末干旱后常有严重洪水；初秋偶有台风；火山活动：位于中国边境的白头山（2,744米，又称长白山）被认为是历史上的活火山",
+  "ethnic": "种族单一；有小规模华人社群和少数日本裔",
+  "languages": "朝鲜语",
+  "religions": "传统上信奉佛教和儒教，有部分基督教徒和融合性的天道教徒",
+  "govType": "独裁体制，一党制共产主义国家",
+  "independence": "1945年8月15日（脱离日本）",
+  "holiday": "朝鲜民主主义人民共和国成立日，9月9日（1948年）",
+  "symbols": "红星、千里马（飞马）",
+  "colors": "红色、白色、蓝色",
+  "industries": "军工产品；机械制造、电力、化工；采矿（煤、铁矿石、石灰石、菱镁矿、石墨、铜、锌、铅和贵金属）、冶金；纺织、食品加工；旅游",
+  "agri": "玉米、蔬菜、大米、苹果、卷心菜、水果、红薯、土豆、豆类、大豆（2023年）",
+  "expGoods": "假发、铁合金、钨矿石、电力、汽车（2023年）",
+  "impGoods": "加工毛发、塑料制品、服装、织物、大豆油（2023年）",
+  "expPartners": "中国74%、波兰3%、塞内加尔3%、安哥拉3%、奥地利3%（2023年）",
+  "impPartners": "中国97%、多哥1%、秘鲁1%、加蓬1%、印度0%（2023年）",
+  "envIssues": "水污染；饮用水供应不足；森林砍伐；水土流失和退化",
+  "overview": "世界上仅存的中央计划经济体之一；受新冠疫情、农作物歉收、国际制裁和孤立主义政策重创；经济和贸易下滑，严重依赖中国；汇率稳定性差；经济数据可靠性存疑",
+  "highest": "白头山 2,744米",
+  "lowest": "日本海 0米"
+ },
+ "unescoZh": {
+  "1091": "高句丽古墓群",
+  "1278": "开城历史建筑与遗迹",
+  "1642": "金刚山——海上金刚"
+ },
+ "video": {
+  "id": "858ku1et6j4",
+  "title": "Travel to North Korea"
+ }
+}

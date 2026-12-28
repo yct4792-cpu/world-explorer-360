@@ -1,0 +1,96 @@
+{
+ "BGR": {
+  "currencies": [
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "symbol": "€"
+   }
+  ],
+  "note": "Bulgaria adopted the euro on 1 January 2026; the economic overview below predates that.",
+  "noteZh": "保加利亚已于2026年1月1日启用欧元；下方经济概况写于此前。"
+ },
+ "BRB": {
+  "fb": {
+   "govType": "parliamentary republic (since 30 November 2021); member of the Commonwealth"
+  },
+  "zhfb": {
+   "govType": "议会制共和国（2021年11月30日起）；英联邦成员"
+  }
+ },
+ "TGO": {
+  "fb": {
+   "govType": "parliamentary republic (constitution of 2024)"
+  },
+  "zhfb": {
+   "govType": "议会制共和国（2024年宪法）"
+  }
+ },
+ "MNE": {
+  "replace": [
+   [
+    "highest",
+    "Zia Kolata",
+    "Zla Kolata"
+   ]
+  ]
+ },
+ "PAN": {
+  "note": "The source's religion figures for Panama are identical to those for Honduras, so they may be a source error.",
+  "noteZh": "来源中巴拿马的宗教比例与洪都拉斯完全相同，可能是来源错误。"
+ },
+ "VCT": {
+  "note": "La Soufrière erupted again in 2021, after the 1979 date in the source text.",
+  "noteZh": "来源文字提到1979年喷发；苏弗里耶尔火山在2021年再次喷发。"
+ },
+ "CPV": {
+  "note": "Fogo volcano erupted in 2014–15, after the 1995 date in the source text.",
+  "noteZh": "来源文字提到1995年喷发；福戈火山在2014至2015年再次喷发。"
+ },
+ "KIR": {
+  "note": "Kiribati rejoined the Pacific Islands Forum in 2023; the source overview still says it left.",
+  "noteZh": "基里巴斯已于2023年重返太平洋岛国论坛；来源概况仍称其退出。"
+ },
+ "MMR": {
+  "note": "A parliament chose Min Aung Hlaing as president in April 2026; the government type below is the earlier source wording.",
+  "noteZh": "议会于2026年4月选举敏昂莱为总统；下方政体为来源此前的表述。"
+ },
+ "PSE": {
+  "note": "Economic and social figures from this source cover the West Bank only.",
+  "noteZh": "本来源的经济与社会数据仅涵盖西岸地区。"
+ },
+ "TWN": {
+  "fb": {
+   "overview": "high-income East Asian economy; most technologically advanced computer microchip manufacturing; tensions across the Taiwan Strait are a risk to markets; minimum wages rising; longstanding regional socioeconomic inequality"
+  },
+  "zhfb": {
+   "overview": "东亚高收入经济体；拥有最先进的计算机芯片制造业；台海紧张局势是市场风险；最低工资上涨；长期存在的区域社会经济不平等"
+  }
+ },
+ "KOR": {
+  "fb": {
+   "lowest": "East Sea (Sea of Japan) 0 m"
+  },
+  "zhfb": {
+   "lowest": "日本海（韩国称“东海”）0米"
+  }
+ },
+ "PRK": {
+  "fb": {
+   "lowest": "East Sea (Sea of Japan) 0 m",
+   "govType": "single-party communist state (the source also calls it a dictatorship)"
+  },
+  "zhfb": {
+   "lowest": "日本海（朝鲜称“朝鲜东海”）0米",
+   "govType": "一党制共产主义国家（来源称其为独裁体制）"
+  }
+ },
+ "BLR": {
+  "fb": {
+   "govType": "presidential republic in name (the source calls it a dictatorship in practice)"
+  },
+  "zhfb": {
+   "govType": "名义上为总统制共和国（来源称实际上为独裁政体）"
+  }
+ }
+}

@@ -1,0 +1,637 @@
+{
+ "iso3": "DOM",
+ "intro": [
+  "The Dominican Republic shares Hispaniola with Haiti and has the Caribbean's highest mountain and its lowest lake. Santo Domingo is the oldest continuously inhabited city founded by Europeans in the Americas. Taíno, African and Spanish roots shape its food, faith and music. Merengue, bachata, baseball and beaches are its best-known exports, and tourism is a main source of income.",
+  "多米尼加共和国与海地共处伊斯帕尼奥拉岛，拥有加勒比最高的山峰和最低的湖泊。圣多明各是欧洲人在美洲建立的、至今持续有人居住的最古老城市。泰诺、非洲和西班牙渊源塑造了其饮食、信仰和音乐。梅伦格、巴恰塔、棒球和海滩最负盛名，旅游业是主要收入来源。"
+ ],
+ "history": [
+  [
+   "Before 1492",
+   "Taíno chiefdoms",
+   "泰诺酋长国",
+   "The Taíno called the island Quisqueya or Ayiti and lived in several chiefdoms, farming cassava and maize.",
+   "泰诺人称该岛为基斯克亚或阿伊蒂，分属数个酋长国，种植木薯和玉米。"
+  ],
+  [
+   "1492-1496",
+   "Spanish settlement",
+   "西班牙殖民",
+   "Columbus landed in December 1492, and Santo Domingo was founded in 1496. Forced labour and disease destroyed most of the Taíno population.",
+   "哥伦布于1492年12月登陆，圣多明各建于1496年。强迫劳动和疾病使大部分泰诺人口消亡。"
+  ],
+  [
+   "1511-1522",
+   "Voices and revolts",
+   "呼声与反抗",
+   "Friar Antonio de Montesinos denounced abuse of the Taíno in 1511. One of the first recorded revolts of enslaved Africans in the Americas followed in 1521.",
+   "1511年修士安东尼奥·德·蒙特西诺斯谴责对泰诺人的虐待。1521年发生了美洲最早有记载的非洲奴隶起义之一。"
+  ],
+  [
+   "1697-1795",
+   "A divided island",
+   "岛屿分治",
+   "Spain recognised French control of the west, later Haiti. In 1795 it ceded the east to France as well, and regained it in 1809.",
+   "西班牙承认法国控制西部，即后来的海地。1795年又将东部割让给法国，1809年收回。"
+  ],
+  [
+   "1822-1844",
+   "Haitian rule and independence",
+   "海地统治与独立",
+   "Haiti governed the whole island and ended slavery in the east. On 27 February 1844 the Trinitarios, inspired by Juan Pablo Duarte, declared the Dominican Republic.",
+   "海地统治全岛，并在东部废除奴隶制。1844年2月27日，受胡安·巴勃罗·杜阿尔特感召的“三位一体社”宣布成立多米尼加共和国。"
+  ],
+  [
+   "1861-1865",
+   "Return to Spain and Restoration",
+   "重归西班牙与复国战争",
+   "The country was annexed again by Spain until the War of Restoration brought back independence.",
+   "该国再度并入西班牙，直至复国战争恢复独立。"
+  ],
+  [
+   "1916-1924",
+   "US occupation",
+   "美国占领",
+   "United States marines governed the country, building roads and a national guard amid resistance.",
+   "美国海军陆战队管治该国，在反抗声中修筑道路并组建国民警卫队。"
+  ],
+  [
+   "1930-1961",
+   "The Trujillo dictatorship",
+   "特鲁希略独裁",
+   "Rafael Trujillo ruled by terror. In 1937 his forces killed thousands of Haitians and Dominicans of Haitian descent. He was assassinated in 1961.",
+   "拉斐尔·特鲁希略实行恐怖统治。1937年其部队杀害数以千计的海地人和海地裔多米尼加人。他于1961年遇刺。"
+  ],
+  [
+   "1965",
+   "Civil war and intervention",
+   "内战与干预",
+   "Supporters of the deposed president Juan Bosch rose up, and US troops landed. Elections in 1966 brought Joaquín Balaguer to power.",
+   "被推翻的总统胡安·博什的支持者起义，美军登陆。1966年选举使华金·巴拉格尔上台。"
+  ],
+  [
+   "1996-2020s",
+   "Democratic alternation and growth",
+   "民主轮替与增长",
+   "Regular elections brought changes of party in power, and tourism and services expanded quickly. A 2013 court ruling on citizenship affected many people of Haitian descent and drew international concern.",
+   "定期选举实现政党轮替，旅游和服务业迅速发展。2013年法院有关国籍的裁决影响许多海地裔人士，引发国际关切。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "The country is a presidential republic. The president is elected for four years and may serve no more than two terms. Congress has a Senate and a Chamber of Deputies.",
+   "该国实行总统制共和制。总统任期四年，最多两届。国会由参议院和众议院组成。"
+  ],
+  "relations": [
+   "It is a member of the UN, the OAS and the Central American Integration System and trades freely with the United States under CAFTA-DR. Relations with Haiti involve trade, migration, a border wall and a dispute over a canal on the Massacre River.",
+   "该国是联合国、美洲国家组织和中美洲一体化体系成员，依据《美国-中美洲-多米尼加自由贸易协定》与美国开展自由贸易。与海地的关系涉及贸易、移民、边境墙以及屠杀河运河争端。"
+  ],
+  "challenges": [
+   "The crisis in Haiti and mass deportations of migrants raise security and human rights questions. Power cuts, inequality, road deaths and corruption are continuing domestic issues.",
+   "海地危机和大规模遣返移民引发安全与人权问题。停电、不平等、道路交通死亡和腐败是持续的国内问题。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Handshakes and cheek kisses are warm and frequent. Neat dress is valued, and shorts are not welcome in government offices and some churches.",
+   "握手和贴面吻热情而频繁。人们重视衣着整洁，政府机关和部分教堂不欢迎穿短裤。"
+  ],
+  "education": [
+   "Public schooling is free, and spending has been set at 4 percent of GDP by law since 2013. Learning results remain a concern. The Autonomous University of Santo Domingo traces its origin to 1538.",
+   "公立教育免费，自2013年起教育支出依法按国内生产总值的4%执行。学习成绩仍令人关切。圣多明各自治大学可追溯至1538年。"
+  ],
+  "health": [
+   "A social insurance system called SENASA and private insurers cover most residents. Public hospitals are often crowded, and dengue occurs regularly.",
+   "国家医保机构SENASA和私营保险覆盖大多数居民。公立医院常常拥挤，登革热时有发生。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Folk dancers wear wide, ruffled skirts in bright colours. The formal chacabana shirt resembles the guayabera. Carnival brings horned devil masks and mirrored capes.",
+   "民间舞者穿色彩鲜艳的荷叶边宽裙。正式的“查卡巴纳”衬衫类似瓜亚贝拉。狂欢节上可见带角魔鬼面具和镶镜披风。"
+  ],
+  "architecture": [
+   "Santo Domingo's Colonial City has the first cathedral, hospital and paved street built by Europeans in the Americas. Puerto Plata is known for Victorian timber houses.",
+   "圣多明各殖民城区拥有欧洲人在美洲建造的首座大教堂、首座医院和首条铺砌街道。普拉塔港以维多利亚式木屋闻名。"
+  ],
+  "music": [
+   "Merengue, with accordion, güira and tambora, and guitar-based bachata are both on UNESCO's intangible heritage list. Afro-Dominican palos drumming is played at religious feasts.",
+   "以手风琴、金属刮筒和坦博拉鼓演奏的梅伦格，以及以吉他为主的巴恰塔，均列入联合国教科文组织非物质文化遗产。非裔多米尼加的“帕洛斯”鼓乐用于宗教节庆。"
+  ],
+  "arts": [
+   "Artisans carve larimar, a blue stone found only here, and amber with fossils. Faceless clay dolls stand for the country's mixed heritage.",
+   "工匠雕琢仅产于此的蓝色拉利玛石和含化石的琥珀。无面陶偶象征该国的多元血统。"
+  ],
+  "lifestyle": [
+   "The colmado corner shop doubles as a bar with loud music and dominoes. Baseball season from October to January is followed with passion.",
+   "街角小店“科尔马多”兼作酒吧，音乐喧闹、多米诺声不断。10月至次年1月的棒球季牵动人心。"
+  ]
+ },
+ "festivals": [
+  [
+   "Dominican Carnival",
+   "多米尼加狂欢节",
+   2,
+   "Every Sunday of February, La Vega, Santiago and other towns parade their own devil characters.",
+   "2月每个星期日，拉贝加、圣地亚哥等城镇展示各自的魔鬼角色巡游。",
+   "Dominican Carnival"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   2,
+   "27 February closes Carnival season with a military parade in Santo Domingo.",
+   "2月27日，圣多明各举行阅兵，也为狂欢季画上句号。",
+   "Independence Day (Dominican Republic)"
+  ],
+  [
+   "Our Lady of Altagracia",
+   "阿尔塔格拉西亚圣母日",
+   1,
+   "On 21 January pilgrims travel to the basilica in Higüey to honour the country's spiritual protector.",
+   "1月21日，朝圣者前往伊圭圣殿，敬奉该国的精神守护者。",
+   "Our Lady of Altagracia"
+  ],
+  [
+   "Restoration Day",
+   "复国日",
+   8,
+   "16 August recalls the start of the war that ended Spanish rule in 1865.",
+   "8月16日纪念复国战争打响，该战争于1865年结束西班牙统治。",
+   "Dominican Restoration War"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "La bandera",
+    "国旗饭"
+   ],
+   "wiki": "Dominican Republic cuisine",
+   "type": "dish",
+   "d": [
+    "The everyday lunch of rice, stewed beans and meat with salad, named after the flag.",
+    "以国旗命名的日常午餐：米饭、炖豆、肉和沙拉。"
+   ]
+  },
+  {
+   "n": [
+    "Mangú",
+    "芒古大蕉泥"
+   ],
+   "wiki": "Mangú",
+   "type": "dish",
+   "d": [
+    "Mashed green plantain with pickled onions, eaten with fried cheese, salami and eggs.",
+    "青大蕉泥配腌洋葱，与煎奶酪、萨拉米和鸡蛋同食。"
+   ]
+  },
+  {
+   "n": [
+    "Sancocho",
+    "桑科乔炖汤"
+   ],
+   "wiki": "Sancocho",
+   "type": "dish",
+   "d": [
+    "Thick stew of several meats, cassava, yam, plantain and corn for family gatherings.",
+    "多种肉类加木薯、山药、大蕉和玉米炖成的浓汤，适合家庭聚会。"
+   ]
+  },
+  {
+   "n": [
+    "Chimi",
+    "奇米汉堡"
+   ],
+   "wiki": "Chimichurris",
+   "type": "street",
+   "d": [
+    "Spiced beef or pork burger with cabbage and pink sauce from late-night trucks.",
+    "深夜餐车出售的香料牛肉或猪肉汉堡，配卷心菜和粉色酱。"
+   ]
+  },
+  {
+   "n": [
+    "Yaniqueque",
+    "雅尼凯克炸饼"
+   ],
+   "wiki": "Johnnycake",
+   "type": "street",
+   "d": [
+    "Large crisp fried flatbread, a beach snack at Boca Chica.",
+    "大而酥脆的油炸薄饼，是博卡奇卡海滩小吃。"
+   ]
+  },
+  {
+   "n": [
+    "Habichuelas con dulce",
+    "甜豆羹"
+   ],
+   "wiki": "Habichuelas con dulce",
+   "type": "sweet",
+   "d": [
+    "Creamy sweet bean dessert with coconut milk and spices, made during Lent.",
+    "以椰奶和香料制成的香浓甜豆甜品，大斋期制作。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Plantain, rice, red beans, cassava, pork, chicken, oregano, sour orange, coconut, avocado, cacao and coffee.",
+  "大蕉、大米、红豆、木薯、猪肉、鸡肉、牛至、酸橙、椰子、牛油果、可可和咖啡。"
+ ],
+ "cuisines": [
+  "Samaná cooks fish in coconut, a style linked with descendants of African Americans who arrived in the 1820s. The dry north-west and south-west favour goat with oregano. The Cibao valley is plantain and tobacco country.",
+  "萨马纳以椰汁煮鱼，这一风味与19世纪20年代到来的非裔美国人后裔有关。干旱的西北和西南部偏爱牛至山羊肉。锡瓦奥谷地盛产大蕉和烟草。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Colonial City of Santo Domingo",
+    "圣多明各殖民城区"
+   ],
+   "wiki": "Ciudad Colonial (Santo Domingo)",
+   "lat": 18.473,
+   "lon": -69.884,
+   "d": [
+    "Cobbled quarter with the first cathedral in the Americas and Diego Columbus's palace.",
+    "铺石街区，有美洲首座大教堂和迭戈·哥伦布的宫殿。"
+   ]
+  },
+  {
+   "n": [
+    "Pico Duarte",
+    "杜阿尔特峰"
+   ],
+   "wiki": "Pico Duarte",
+   "lat": 19.023,
+   "lon": -70.998,
+   "d": [
+    "Highest peak in the Caribbean, usually climbed in two or three days.",
+    "加勒比最高峰，通常需两至三天登顶。"
+   ]
+  },
+  {
+   "n": [
+    "Samaná Bay",
+    "萨马纳湾"
+   ],
+   "wiki": "Samaná Bay",
+   "lat": 19.17,
+   "lon": -69.4,
+   "d": [
+    "Humpback whales gather here from January to March.",
+    "1月至3月座头鲸聚集于此。"
+   ]
+  },
+  {
+   "n": [
+    "27 Waterfalls of Damajagua",
+    "达马哈瓜二十七瀑布"
+   ],
+   "wiki": "Damajagua",
+   "lat": 19.73,
+   "lon": -70.82,
+   "d": [
+    "Climb, slide and swim through a chain of falls near Puerto Plata.",
+    "在普拉塔港附近的连串瀑布中攀爬、滑降和游泳。"
+   ]
+  },
+  {
+   "n": [
+    "Altos de Chavón",
+    "查翁之巅"
+   ],
+   "wiki": "Altos de Chavón",
+   "lat": 18.422,
+   "lon": -68.889,
+   "d": [
+    "A 1970s re-creation of a Mediterranean village with an amphitheatre above the Chavón River.",
+    "20世纪70年代仿建的地中海村庄，圆形剧场俯瞰查翁河。"
+   ]
+  },
+  {
+   "n": [
+    "Punta Cana",
+    "蓬塔卡纳"
+   ],
+   "wiki": "Punta Cana",
+   "lat": 18.58,
+   "lon": -68.4,
+   "d": [
+    "The country's largest resort area on long palm-lined beaches.",
+    "绵长椰林海滩上的全国最大度假区。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Bahía de las Águilas",
+    "老鹰湾"
+   ],
+   "wiki": "Bahía de las Águilas",
+   "lat": 17.85,
+   "lon": -71.64,
+   "d": [
+    "Long undeveloped beach in Jaragua National Park near Pedernales.",
+    "佩德纳莱斯附近哈拉瓜国家公园内的绵长原始海滩。"
+   ]
+  },
+  {
+   "n": [
+    "Constanza",
+    "康斯坦萨"
+   ],
+   "wiki": "Constanza, Dominican Republic",
+   "lat": 18.91,
+   "lon": -70.745,
+   "d": [
+    "Cool mountain valley of strawberries, flowers and pine forest.",
+    "凉爽的山间谷地，盛产草莓和花卉，松林环绕。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Enriquillo",
+    "恩里基约湖"
+   ],
+   "wiki": "Lake Enriquillo",
+   "lat": 18.5,
+   "lon": -71.6,
+   "d": [
+    "Salt lake below sea level with crocodiles, iguanas and Taíno carvings nearby.",
+    "低于海平面的咸水湖，有鳄鱼、鬣蜥，附近有泰诺岩刻。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "December to April is dry and pleasant, and January to March is best for whales. August to October has the highest storm risk.",
+   "12月至次年4月干燥宜人，1月至3月最适合观鲸。8月至10月风暴风险最高。"
+  ],
+  "transport": [
+   "Punta Cana and Santo Domingo are the main airports. Comfortable coaches link the cities, shared guaguas go everywhere else, and Santo Domingo has a metro.",
+   "蓬塔卡纳和圣多明各为主要机场。舒适的长途巴士连接各城市，小巴“瓜瓜”通达其他地方，圣多明各有地铁。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Santo Domingo's Colonial City and Los Tres Ojos caves",
+    "圣多明各殖民城区与三眼洞"
+   ],
+   [
+    "4-6",
+    "Jarabacoa or Constanza in the mountains",
+    "山区的哈拉瓦科阿或康斯坦萨"
+   ],
+   [
+    "7-9",
+    "Samaná: whales, waterfalls and Los Haitises",
+    "萨马纳：鲸鱼、瀑布与洛斯海蒂塞斯"
+   ],
+   [
+    "10-12",
+    "Beach time at Punta Cana or Bayahibe",
+    "蓬塔卡纳或巴亚伊韦海滩休闲"
+   ]
+  ],
+  "budget": [
+   50,
+   130,
+   350
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Palmchat",
+    "棕榈鵖"
+   ],
+   "wiki": "Palmchat",
+   "d": [
+    "National bird that builds large shared stick nests in royal palms.",
+    "国鸟，在大王椰子上筑大型公共枝巢。"
+   ]
+  },
+  {
+   "n": [
+    "Hispaniolan solenodon",
+    "海地沟齿鼩"
+   ],
+   "wiki": "Hispaniolan solenodon",
+   "d": [
+    "Ancient, insect-eating mammal with venomous saliva.",
+    "古老的食虫哺乳动物，唾液有毒。"
+   ]
+  },
+  {
+   "n": [
+    "Humpback whale",
+    "座头鲸"
+   ],
+   "wiki": "Humpback whale",
+   "d": [
+    "Mates and calves in the waters off Samaná and the Silver Bank.",
+    "在萨马纳和银滩海域交配产仔。"
+   ]
+  },
+  {
+   "n": [
+    "Rhinoceros iguana",
+    "犀牛鬣蜥"
+   ],
+   "wiki": "Rhinoceros iguana",
+   "d": [
+    "Heavy grey lizard with horn-like scales on its snout.",
+    "体型粗壮的灰色蜥蜴，吻部有角状鳞片。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Los Haitises National Park",
+    "洛斯海蒂塞斯国家公园"
+   ],
+   "wiki": "Los Haitises National Park",
+   "lat": 19.05,
+   "lon": -69.6,
+   "d": [
+    "Karst islets, mangroves and caves with Taíno art, home of the rare Ridgway's hawk.",
+    "喀斯特小岛、红树林和泰诺岩画洞穴，栖息着稀有的里氏鵟。"
+   ]
+  },
+  {
+   "n": [
+    "Jaragua National Park",
+    "哈拉瓜国家公园"
+   ],
+   "wiki": "Jaragua National Park",
+   "lat": 17.8,
+   "lon": -71.5,
+   "d": [
+    "Dry forest, lagoons and beaches in the far south-west.",
+    "最西南端的干旱林、潟湖与海滩。"
+   ]
+  },
+  {
+   "n": [
+    "Armando Bermúdez National Park",
+    "阿曼多·贝穆德斯国家公园"
+   ],
+   "wiki": "Armando Bermúdez National Park",
+   "lat": 19.1,
+   "lon": -71.05,
+   "d": [
+    "Pine and cloud forest on the slopes of Pico Duarte.",
+    "杜阿尔特峰山坡上的松林与云雾林。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Four mountain ranges create sharp contrasts, from cloud forest above 2,000 m to cactus scrub around Lake Enriquillo. Reefs and seagrass line the south-east.",
+   "四列山脉造就鲜明对比，从海拔2000米以上的云雾林到恩里基约湖畔的仙人掌灌丛。东南沿海有珊瑚礁和海草床。"
+  ],
+  "challenges": [
+   "Beach erosion, sargassum, coral disease and fast resort building strain the coast. Mining, farm clearance in parks and waste disposal are debated inland.",
+   "海滩侵蚀、马尾藻、珊瑚病害和度假区快速建设给海岸带来压力。内陆则围绕采矿、公园内垦殖和垃圾处理展开争论。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Juan Pablo Duarte",
+    "胡安·巴勃罗·杜阿尔特"
+   ],
+   "wiki": "Juan Pablo Duarte",
+   "cat": "leader",
+   "life": "1813-1876",
+   "d": [
+    "Founding father who created the secret society La Trinitaria.",
+    "国父，创立秘密组织“三位一体社”。"
+   ]
+  },
+  {
+   "n": [
+    "Salomé Ureña",
+    "萨洛梅·乌雷尼亚"
+   ],
+   "wiki": "Salomé Ureña",
+   "cat": "arts",
+   "life": "1850-1897",
+   "d": [
+    "Poet and pioneer of higher education for women.",
+    "诗人，女性高等教育先驱。"
+   ]
+  },
+  {
+   "n": [
+    "Mirabal sisters",
+    "米拉瓦尔姐妹"
+   ],
+   "wiki": "Mirabal sisters",
+   "cat": "other",
+   "life": "d. 1960",
+   "d": [
+    "Patria, Minerva and María Teresa were killed for opposing Trujillo. The UN day against violence towards women marks the date.",
+    "帕特里亚、米内尔瓦和玛丽亚·特雷莎因反对特鲁希略遇害，联合国消除对妇女暴力日即定于这一天。"
+   ]
+  },
+  {
+   "n": [
+    "Juan Bosch",
+    "胡安·博什"
+   ],
+   "wiki": "Juan Bosch (politician)",
+   "cat": "leader",
+   "life": "1909-2001",
+   "d": [
+    "Short-story writer and briefly president in 1963, before a coup.",
+    "短篇小说家，1963年短暂任总统，后被政变推翻。"
+   ]
+  },
+  {
+   "n": [
+    "Oscar de la Renta",
+    "奥斯卡·德拉伦塔"
+   ],
+   "wiki": "Oscar de la Renta",
+   "cat": "arts",
+   "life": "1932-2014",
+   "d": [
+    "Fashion designer born in Santo Domingo who dressed first ladies and film stars.",
+    "生于圣多明各的时装设计师，曾为第一夫人和影星设计服装。"
+   ]
+  },
+  {
+   "n": [
+    "Juan Luis Guerra",
+    "胡安·路易斯·盖拉"
+   ],
+   "wiki": "Juan Luis Guerra",
+   "cat": "arts",
+   "life": "b. 1957",
+   "d": [
+    "Songwriter who took bachata and merengue to the world.",
+    "将巴恰塔和梅伦格带向世界的词曲作家。"
+   ]
+  },
+  {
+   "n": [
+    "Pedro Martínez",
+    "佩德罗·马丁内斯"
+   ],
+   "wiki": "Pedro Martínez",
+   "cat": "sport",
+   "life": "b. 1971",
+   "d": [
+    "Baseball pitcher, three times Cy Young winner and Hall of Fame member.",
+    "棒球投手，三获赛扬奖，入选名人堂。"
+   ]
+  },
+  {
+   "n": [
+    "Marileidy Paulino",
+    "玛丽莱迪·保利诺"
+   ],
+   "wiki": "Marileidy Paulino",
+   "cat": "sport",
+   "life": "b. 1996",
+   "d": [
+    "Sprinter who won Olympic gold in the 400 m at Paris 2024.",
+    "短跑运动员，2024年巴黎奥运会400米金牌得主。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带海洋性气候；季节温差很小；降雨有季节变化",
+  "terrain": "崎岖高地和山脉，其间散布肥沃河谷",
+  "resources": "镍、铝土矿、黄金、白银、耕地",
+  "hazards": "地处飓风带中部，6月至10月易受强风暴侵袭；偶有洪水；周期性干旱",
+  "ethnic": "混血70.4%（梅斯蒂索/印第奥58%，穆拉托12.4%），黑人15.8%，白人13.5%，其他0.3%（2014年估计）",
+  "languages": "西班牙语（官方语言）",
+  "religions": "福音派50.2%，罗马天主教30.1%，无宗教18.5%，未说明1.2%（2023年估计）",
+  "govType": "总统制共和制",
+  "independence": "1844年2月27日（脱离海地）",
+  "holiday": "独立日，2月27日（1844年）",
+  "symbols": "棕榈鵖（鸟）",
+  "colors": "红、白、蓝",
+  "industries": "旅游、制糖、黄金开采、纺织、水泥、烟草、电气元件、医疗器械",
+  "agri": "甘蔗、香蕉、木瓜、大蕉、牛油果、水稻、牛奶、西瓜、蔬菜、菠萝（2023年）",
+  "expGoods": "医疗器械、烟草、黄金、服装、电力设备（2023年）",
+  "impGoods": "成品油、汽车、天然气、塑料制品、原油（2023年）",
+  "expPartners": "美国52%，瑞士7%，海地6%，中国5%，印度3%（2023年）",
+  "impPartners": "美国40%，中国18%，巴西4%，西班牙4%，墨西哥3%（2023年）",
+  "envIssues": "泥土流入海中损害珊瑚礁；森林砍伐",
+  "overview": "旅游、建筑、采矿和电信业迅速发展的中等收入经济体（原资料列为东加勒比国家组织经济体）；美国直接投资和自由贸易区规模大；本地金融市场发展中；债务管理改善；贫困下降",
+  "highest": "杜阿尔特峰 3,098米",
+  "lowest": "恩里基约湖 -46米"
+ },
+ "unescoZh": {
+  "526": "圣多明各殖民城市"
+ },
+ "video": {
+  "id": "wPbHrknluxE",
+  "title": "Caribbean Treasure: Picturesque Scenery of Dominican Republic"
+ }
+}

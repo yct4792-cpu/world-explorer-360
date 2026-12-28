@@ -1,0 +1,658 @@
+{
+ "iso3": "UZB",
+ "intro": [
+  "Uzbekistan sits at the heart of Central Asia, one of only two countries in the world bordered entirely by landlocked states. Its oasis cities of Samarkand, Bukhara and Khiva preserve some of the Silk Road's finest tiled architecture. Independent since 1991, the country combines cotton farming, mining and growing industry with strong traditions of crafts, tea houses and shared plov.",
+  "乌兹别克斯坦位于中亚腹地，是世界上仅有的两个双重内陆国之一。撒马尔罕、布哈拉和希瓦等绿洲古城保存着丝绸之路上最精美的瓷砖建筑。1991年独立以来，该国兼有棉花种植、采矿业和成长中的工业，并保持着手工艺、茶馆和共享抓饭的深厚传统。"
+ ],
+ "history": [
+  [
+   "c. 6th century BC",
+   "Sogdiana, Bactria and Khwarazm",
+   "粟特、巴克特里亚与花剌子模",
+   "Settled oasis societies formed along the Zarafshan and Amu Darya and came under the Achaemenid Persians.",
+   "泽拉夫尚河与阿姆河沿岸形成绿洲定居社会，并归入波斯阿契美尼德帝国。"
+  ],
+  [
+   "329-327 BC",
+   "Alexander the Great",
+   "亚历山大东征",
+   "Alexander took Marakanda (Samarkand) and married Roxana, a noblewoman of the region.",
+   "亚历山大攻占马拉坎达（撒马尔罕），并娶当地贵族女子罗克珊娜为妻。"
+  ],
+  [
+   "8th century",
+   "Arrival of Islam",
+   "伊斯兰教传入",
+   "Arab armies led by Qutayba ibn Muslim took Bukhara and Samarkand, and Islam spread gradually.",
+   "屈底波率阿拉伯军队占领布哈拉和撒马尔罕，伊斯兰教逐渐传播。"
+  ],
+  [
+   "9th-11th centuries",
+   "Age of scholars",
+   "学术黄金时代",
+   "Under Samanids and Khwarazmian rulers, scholars from this region such as al-Khwarizmi, Ibn Sina and al-Biruni transformed science.",
+   "在萨曼王朝和花剌子模统治时期，来自该地区的花拉子米、伊本·西那和比鲁尼等学者推动了科学发展。"
+  ],
+  [
+   "1220",
+   "Mongol conquest",
+   "蒙古征服",
+   "Genghis Khan's armies captured Bukhara and Samarkand, causing great destruction.",
+   "成吉思汗军队攻陷布哈拉和撒马尔罕，造成严重破坏。"
+  ],
+  [
+   "1370-1507",
+   "Timurid Empire",
+   "帖木儿帝国",
+   "Timur made Samarkand his capital. His grandson Ulugh Beg built an observatory there around 1420.",
+   "帖木儿定都撒马尔罕，其孙兀鲁伯约于1420年在此修建天文台。"
+  ],
+  [
+   "16th-19th centuries",
+   "Khanates",
+   "三汗国时期",
+   "Uzbek dynasties ruled, later as the states of Bukhara, Khiva and Kokand.",
+   "乌兹别克诸王朝相继统治，后形成布哈拉、希瓦和浩罕三个国家。"
+  ],
+  [
+   "1865-1876",
+   "Russian conquest",
+   "俄国征服",
+   "Russia seized Tashkent in 1865, made Bukhara and Khiva protectorates and annexed Kokand.",
+   "俄国于1865年占领塔什干，将布哈拉和希瓦变为保护国，并吞并浩罕。"
+  ],
+  [
+   "1924",
+   "Uzbek SSR",
+   "乌兹别克苏维埃社会主义共和国",
+   "The Uzbek Soviet republic was created; large-scale cotton irrigation later led to the shrinking of the Aral Sea.",
+   "乌兹别克苏维埃共和国成立；此后大规模棉田灌溉导致咸海萎缩。"
+  ],
+  [
+   "1966",
+   "Tashkent earthquake",
+   "塔什干大地震",
+   "An earthquake destroyed much of old Tashkent, which was rebuilt in modernist style.",
+   "地震摧毁塔什干大片老城，城市随后以现代主义风格重建。"
+  ],
+  [
+   "1991",
+   "Independence",
+   "独立",
+   "Independence was declared on 31 August and is celebrated on 1 September.",
+   "8月31日宣布独立，9月1日为独立日。"
+  ],
+  [
+   "2016-2023",
+   "Reforms and constitutional change",
+   "改革与修宪",
+   "A new leadership eased currency and visa rules. A revised constitution was approved by referendum in 2023, after deadly unrest in Karakalpakstan in 2022.",
+   "新一届领导层放宽了货币和签证规定。2022年卡拉卡尔帕克斯坦发生造成人员死亡的骚乱，2023年公投通过新修订的宪法。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Uzbekistan is a presidential republic with a two-chamber parliament, the Oliy Majlis. The president holds dominant executive power. Karakalpakstan in the west is an autonomous republic within the country.",
+   "乌兹别克斯坦为总统制共和国，议会“最高会议”由两院组成，总统掌握主要行政权。西部的卡拉卡尔帕克斯坦是国内的自治共和国。"
+  ],
+  "relations": [
+   "It belongs to the UN, Shanghai Cooperation Organisation, CIS and Organization of Turkic States, and is an observer in the Eurasian Economic Union. It seeks balanced ties with Russia, China, the West and its neighbours and is pursuing WTO entry.",
+   "该国是联合国、上海合作组织、独联体和突厥语国家组织成员，也是欧亚经济联盟观察员国，力求与俄罗斯、中国、西方及邻国保持平衡关系，并争取加入世贸组织。"
+  ],
+  "challenges": [
+   "Creating jobs for a young population, managing scarce water, reducing the state's role in business and widening political participation are recurring themes. The Aral Sea crisis has regional effects.",
+   "为年轻人口创造就业、管理稀缺水资源、减少国家对企业的干预以及扩大政治参与是常见议题。咸海危机影响整个地区。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Bread is broken, not cut, and never placed upside down. The host pours tea in small amounts as a sign of attention, and a hand on the heart accompanies greetings.",
+   "面包用手掰开而不切，也不可倒放。主人每次只斟少量茶以示殷勤，问候时手抚胸口。"
+  ],
+  "education": [
+   "Eleven years of general schooling are the norm and literacy is almost universal. The number of universities, including foreign branches, has grown quickly.",
+   "普通教育一般为十一年，识字率接近普及。包括外国分校在内的大学数量增长迅速。"
+  ],
+  "health": [
+   "Public clinics provide basic and emergency care, private practice is expanding and a state health-insurance system is being introduced in stages.",
+   "公立诊所提供基本和急救服务，私营医疗不断扩展，国家医疗保险制度正分阶段推行。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Women wear bright atlas and adras ikat dresses; men wear a striped chapan robe and a doppi skullcap whose pattern can reveal its region.",
+   "妇女穿艳丽的艾特莱斯和阿德拉斯绸裙；男子穿条纹长袍“恰潘”，戴花纹可显示地域的小花帽“多皮”。"
+  ],
+  "architecture": [
+   "Turquoise domes, tall iwan portals and glazed-tile mosaics define Timurid monuments. Tashkent adds bold Soviet modernism and a richly decorated metro.",
+   "绿松石色穹顶、高大的伊万门廊和釉面瓷砖镶嵌是帖木儿时代建筑的标志。塔什干则有大胆的苏联现代主义建筑和装饰华丽的地铁。"
+  ],
+  "music": [
+   "Shashmaqom is the classical vocal and instrumental tradition. Dance schools of Fergana, Bukhara and Khorezm differ in style, with lazgi the famous dance of Khorezm.",
+   "“沙什木卡姆”是古典声乐与器乐传统。费尔干纳、布哈拉和花剌子模舞蹈风格各异，“拉兹吉”是花剌子模的著名舞蹈。"
+  ],
+  "arts": [
+   "Crafts include suzani embroidery, Rishtan ceramics, Margilan silk, Samarkand paper and miniature painting. Alisher Navoi is the central figure of classical literature.",
+   "手工艺包括苏扎尼刺绣、里什坦陶瓷、马尔吉兰丝绸、撒马尔罕纸和细密画。纳沃伊是古典文学的核心人物。"
+  ],
+  "lifestyle": [
+   "The mahalla neighbourhood organises mutual help, weddings and feasts. Bazaars, chaykhana tea houses and courtyard homes shape everyday life.",
+   "社区“马哈拉”组织互助、婚礼和宴会。集市、茶馆和庭院住宅构成日常生活。"
+  ]
+ },
+ "festivals": [
+  [
+   "Nowruz",
+   "纳乌鲁孜节",
+   3,
+   "On 21 March families cook sumalak overnight, and towns hold concerts and games.",
+   "3月21日，家家通宵熬制麦芽糊“苏马拉克”，城镇举办音乐会和游艺活动。",
+   "Nowruz"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   9,
+   "Concerts and fireworks mark 1 September.",
+   "9月1日以音乐会和烟火庆祝。",
+   "Public holidays in Uzbekistan"
+  ],
+  [
+   "Silk and Spices Festival",
+   "丝绸与香料节",
+   5,
+   "Bukhara's old town fills with crafts, food and folk music, usually in late spring.",
+   "布哈拉老城汇聚手工艺、美食和民间音乐，通常在春末举行。",
+   "Bukhara"
+  ],
+  [
+   "Sharq Taronalari",
+   "东方旋律音乐节",
+   8,
+   "An international traditional-music festival held every two years in Samarkand's Registan.",
+   "每两年在撒马尔罕列吉斯坦广场举办的国际传统音乐节。",
+   "Sharq Taronalari"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Plov",
+    "抓饭"
+   ],
+   "wiki": "Pilaf",
+   "type": "dish",
+   "d": [
+    "The national dish of rice, meat, carrots and onions, cooked in a cauldron with many regional versions.",
+    "国菜，以大米、肉、胡萝卜和洋葱在大锅中烹制，各地做法不同。"
+   ]
+  },
+  {
+   "n": [
+    "Somsa",
+    "烤包子"
+   ],
+   "wiki": "Samsa (food)",
+   "type": "street",
+   "d": [
+    "Tandoor-baked parcels of meat, onion or pumpkin.",
+    "馕坑烤制的包子，馅料有肉、洋葱或南瓜。"
+   ]
+  },
+  {
+   "n": [
+    "Shashlik",
+    "烤肉串"
+   ],
+   "wiki": "Shashlik",
+   "type": "street",
+   "d": [
+    "Charcoal-grilled skewers of lamb, beef or liver served with raw onion.",
+    "炭烤羊肉、牛肉或肝串，配生洋葱。"
+   ]
+  },
+  {
+   "n": [
+    "Lagman",
+    "拉格曼（拉面）"
+   ],
+   "wiki": "Lagman (dish)",
+   "type": "dish",
+   "d": [
+    "Hand-pulled noodles in a spiced meat and vegetable sauce or broth.",
+    "手拉面配香料肉菜浇头或汤。"
+   ]
+  },
+  {
+   "n": [
+    "Manti",
+    "曼蒂蒸饺"
+   ],
+   "wiki": "Manti (food)",
+   "type": "dish",
+   "d": [
+    "Large steamed dumplings with chopped meat and onion, topped with yoghurt.",
+    "大个蒸饺，包切碎的肉和洋葱，佐以酸奶。"
+   ]
+  },
+  {
+   "n": [
+    "Halva",
+    "哈尔瓦酥糖"
+   ],
+   "wiki": "Halva",
+   "type": "sweet",
+   "d": [
+    "Sweets of nuts, sesame, flour and sugar sold in bazaars, notably in Samarkand.",
+    "以坚果、芝麻、面粉和糖制成的甜品，集市有售，以撒马尔罕最有名。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, mutton and beef, yellow and orange carrots, onions, cumin, chickpeas, quince, melons, grapes, dried apricots and round non bread.",
+  "大米、牛羊肉、黄色和橙色胡萝卜、洋葱、孜然、鹰嘴豆、榅桲、甜瓜、葡萄、杏干和圆馕。"
+ ],
+ "cuisines": [
+  "Plov varies most: Fergana browns and mixes it, while Samarkand layers it. Khorezm is known for green dill noodles (shivit oshi) and egg-filled tukhum barak.",
+  "抓饭最能体现地域差异：费尔干纳式颜色较深、混合翻拌，撒马尔罕式分层盛放。花剌子模以莳萝绿面和鸡蛋馅饺子闻名。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Registan",
+    "列吉斯坦广场"
+   ],
+   "wiki": "Registan",
+   "lat": 39.6548,
+   "lon": 66.9757,
+   "d": [
+    "Samarkand's grand square framed by three madrasas of the 15th and 17th centuries.",
+    "撒马尔罕宏伟的广场，三面环绕15和17世纪的经学院。"
+   ]
+  },
+  {
+   "n": [
+    "Itchan Kala",
+    "伊钦·卡拉古城"
+   ],
+   "wiki": "Itchan Kala",
+   "lat": 41.378,
+   "lon": 60.36,
+   "d": [
+    "Khiva's walled inner town of mosques, palaces and the stubby Kalta Minor minaret.",
+    "希瓦的城墙内城，有清真寺、宫殿和粗矮的卡尔塔小宣礼塔。"
+   ]
+  },
+  {
+   "n": [
+    "Po-i-Kalyan",
+    "卡扬建筑群"
+   ],
+   "wiki": "Po-i-Kalyan",
+   "lat": 39.7758,
+   "lon": 64.4147,
+   "d": [
+    "Bukhara's ensemble of a 12th-century minaret, great mosque and Mir-i-Arab Madrasa.",
+    "布哈拉建筑群，包括12世纪宣礼塔、大清真寺和米尔阿拉布经学院。"
+   ]
+  },
+  {
+   "n": [
+    "Shah-i-Zinda",
+    "沙赫静达陵墓群"
+   ],
+   "wiki": "Shah-i-Zinda",
+   "lat": 39.6628,
+   "lon": 66.9878,
+   "d": [
+    "A lane of dazzling tiled mausoleums on a Samarkand hillside.",
+    "撒马尔罕山坡上瓷砖绚丽的陵墓长巷。"
+   ]
+  },
+  {
+   "n": [
+    "Gur-e-Amir",
+    "古尔-埃米尔陵"
+   ],
+   "wiki": "Gur-e-Amir",
+   "lat": 39.6484,
+   "lon": 66.9691,
+   "d": [
+    "The ribbed blue-domed tomb of Timur and his heirs.",
+    "帖木儿及其后裔的陵墓，有瓜棱形蓝色穹顶。"
+   ]
+  },
+  {
+   "n": [
+    "Chorsu Bazaar",
+    "乔尔苏集市"
+   ],
+   "wiki": "Chorsu Bazaar",
+   "lat": 41.3265,
+   "lon": 69.2352,
+   "d": [
+    "Tashkent's great domed market for bread, spices and produce.",
+    "塔什干著名的穹顶大集市，售卖馕、香料和农产品。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Moynaq",
+    "木伊纳克"
+   ],
+   "wiki": "Moynaq",
+   "lat": 43.768,
+   "lon": 59.021,
+   "d": [
+    "A former Aral Sea port where rusting boats now rest on desert sand.",
+    "昔日咸海港口，如今锈蚀的渔船搁浅于沙地。"
+   ]
+  },
+  {
+   "n": [
+    "Nukus Museum of Art",
+    "努库斯艺术博物馆"
+   ],
+   "wiki": "Nukus Museum of Art",
+   "lat": 42.465,
+   "lon": 59.613,
+   "d": [
+    "The Savitsky collection of Soviet avant-garde and Karakalpak folk art.",
+    "萨维茨基收藏的苏联前卫艺术与卡拉卡尔帕克民间艺术。"
+   ]
+  },
+  {
+   "n": [
+    "Ayaz-Kala",
+    "阿亚兹卡拉"
+   ],
+   "wiki": "Ayaz-Kala",
+   "lat": 42.013,
+   "lon": 61.03,
+   "d": [
+    "Mud-brick desert fortresses of ancient Khwarazm.",
+    "古花剌子模的沙漠土坯城堡群。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "April to early June and September-October are warm and dry; July is extremely hot and winters can be cold.",
+   "4月至6月初和9至10月温暖干燥；7月酷热，冬季可能较冷。"
+  ],
+  "transport": [
+   "Fly to Tashkent or Samarkand. The Afrosiyob high-speed train links Tashkent, Samarkand and Bukhara; other trains and shared taxis cover the rest.",
+   "可飞抵塔什干或撒马尔罕。“阿夫罗西约布”高铁连接塔什干、撒马尔罕和布哈拉，其他地区可乘火车或拼车。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Tashkent: metro, Chorsu and museums",
+    "塔什干：地铁、乔尔苏集市和博物馆"
+   ],
+   [
+    "3-5",
+    "Samarkand and a trip to Shakhrisabz",
+    "撒马尔罕与沙赫里萨布兹"
+   ],
+   [
+    "6-7",
+    "Bukhara old town",
+    "布哈拉老城"
+   ],
+   [
+    "8-10",
+    "Khiva and the desert fortresses",
+    "希瓦与沙漠古堡"
+   ]
+  ],
+  "budget": [
+   30,
+   75,
+   180
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Saiga antelope",
+    "高鼻羚羊"
+   ],
+   "wiki": "Saiga antelope",
+   "d": [
+    "A steppe antelope with a bulbous nose, found on the Ustyurt Plateau.",
+    "鼻部膨大的草原羚羊，见于乌斯秋尔特高原。"
+   ]
+  },
+  {
+   "n": [
+    "Bukhara deer",
+    "布哈拉鹿"
+   ],
+   "wiki": "Bukhara deer",
+   "d": [
+    "Survives in riverside forests of the Amu Darya and Zarafshan.",
+    "残存于阿姆河与泽拉夫尚河的河岸林。"
+   ]
+  },
+  {
+   "n": [
+    "Snow leopard",
+    "雪豹"
+   ],
+   "wiki": "Snow leopard",
+   "d": [
+    "Occurs in small numbers in the Gissar and western Tien Shan mountains.",
+    "在吉萨尔山和西天山有少量分布。"
+   ]
+  },
+  {
+   "n": [
+    "Asian houbara",
+    "亚洲波斑鸨"
+   ],
+   "wiki": "MacQueen's bustard",
+   "d": [
+    "A desert bustard known for the male's running display.",
+    "荒漠鸨类，以雄鸟奔跑求偶炫耀著称。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Ugam-Chatkal National Park",
+    "乌加姆-恰特卡尔国家公园"
+   ],
+   "wiki": "Ugam-Chatkal National Park",
+   "lat": 41.7,
+   "lon": 70.1,
+   "d": [
+    "Mountain valleys, walnut woods and Charvak reservoir near Tashkent.",
+    "塔什干附近的山谷、核桃林和恰尔瓦克水库。"
+   ]
+  },
+  {
+   "n": [
+    "Zaamin National Park",
+    "扎阿明国家公园"
+   ],
+   "wiki": "Zaamin National Park",
+   "lat": 39.65,
+   "lon": 68.4,
+   "d": [
+    "Juniper-covered mountains with cool summer air.",
+    "覆盖刺柏林的山地，夏季凉爽。"
+   ]
+  },
+  {
+   "n": [
+    "Chatkal Nature Reserve",
+    "恰特卡尔自然保护区"
+   ],
+   "wiki": "Chatkal State Nature Reserve",
+   "lat": 41.2,
+   "lon": 69.95,
+   "d": [
+    "Strictly protected part of the Western Tien-Shan World Heritage site.",
+    "西天山世界遗产中受严格保护的部分。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "The Kyzylkum Desert and Ustyurt Plateau cover the west, with irrigated oases, tugay woodland and eastern mountain forests.",
+   "西部为克孜勒库姆沙漠和乌斯秋尔特高原，另有灌溉绿洲、吐加依林和东部山地森林。"
+  ],
+  "challenges": [
+   "The loss of most of the Aral Sea created the Aralkum salt desert and health problems from dust. Saxaul planting, water saving and cleaner air are current priorities.",
+   "咸海大部分干涸，形成阿拉尔库姆盐漠，沙尘危害健康。种植梭梭、节水和改善空气质量是当前重点。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Al-Khwarizmi",
+    "花拉子米"
+   ],
+   "wiki": "Al-Khwarizmi",
+   "cat": "science",
+   "life": "c. 780-850",
+   "d": [
+    "Mathematician whose name gave us 'algorithm' and whose book gave us 'algebra'.",
+    "数学家，“算法”一词源自其名，“代数”源自其著作。"
+   ]
+  },
+  {
+   "n": [
+    "Avicenna",
+    "伊本·西那（阿维森纳）"
+   ],
+   "wiki": "Avicenna",
+   "cat": "science",
+   "life": "980-1037",
+   "d": [
+    "Physician and philosopher born near Bukhara, author of The Canon of Medicine.",
+    "生于布哈拉附近的医学家、哲学家，著有《医典》。"
+   ]
+  },
+  {
+   "n": [
+    "Al-Biruni",
+    "比鲁尼"
+   ],
+   "wiki": "Al-Biruni",
+   "cat": "science",
+   "life": "973-c. 1050",
+   "d": [
+    "Khwarazm-born scholar who estimated the Earth's radius.",
+    "生于花剌子模的学者，曾估算地球半径。"
+   ]
+  },
+  {
+   "n": [
+    "Timur",
+    "帖木儿"
+   ],
+   "wiki": "Timur",
+   "cat": "leader",
+   "life": "1336-1405",
+   "d": [
+    "Conqueror who built an empire from Samarkand; remembered for both monuments and devastating campaigns.",
+    "以撒马尔罕为中心建立帝国的征服者，既留下宏伟建筑，也发动过毁灭性征战。"
+   ]
+  },
+  {
+   "n": [
+    "Ulugh Beg",
+    "兀鲁伯"
+   ],
+   "wiki": "Ulugh Beg",
+   "cat": "science",
+   "life": "1394-1449",
+   "d": [
+    "Timurid ruler and astronomer who produced an outstanding star catalogue.",
+    "帖木儿王朝君主、天文学家，编制了杰出的星表。"
+   ]
+  },
+  {
+   "n": [
+    "Ali-Shir Nava'i",
+    "阿里希尔·纳沃伊"
+   ],
+   "wiki": "Ali-Shir Nava'i",
+   "cat": "arts",
+   "life": "1441-1501",
+   "d": [
+    "Poet and statesman who raised Chagatai Turkic to a great literary language.",
+    "诗人、政治家，使察合台突厥语成为重要文学语言。"
+   ]
+  },
+  {
+   "n": [
+    "Abdulla Qodiriy",
+    "阿卜杜拉·卡迪里"
+   ],
+   "wiki": "Abdulla Qodiriy",
+   "cat": "arts",
+   "life": "1894-1938",
+   "d": [
+    "Author of Bygone Days, widely considered the first Uzbek novel.",
+    "《往日》的作者，该书被普遍视为第一部乌兹别克长篇小说。"
+   ]
+  },
+  {
+   "n": [
+    "Rustam Kasimdzhanov",
+    "鲁斯塔姆·卡西姆贾诺夫"
+   ],
+   "wiki": "Rustam Kasimdzhanov",
+   "cat": "sport",
+   "life": "b. 1979",
+   "d": [
+    "Chess grandmaster who won the FIDE World Championship in 2004.",
+    "国际象棋特级大师，2004年国际棋联世界冠军。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "大部分为中纬度沙漠气候，夏季漫长炎热，冬季温和；东部为半干旱草原",
+  "terrain": "大部分为平坦至起伏的沙漠和沙丘；阿姆河、锡尔河和泽拉夫尚河沿岸为宽阔平坦、灌溉密集的河谷；东部费尔干纳盆地被多山的塔吉克斯坦和吉尔吉斯斯坦环绕；西部为不断萎缩的咸海",
+  "resources": "天然气、石油、煤炭、黄金、铀、银、铜、铅锌、钨、钼",
+  "hazards": "地震；洪水；滑坡或泥石流；雪崩；干旱",
+  "ethnic": "乌兹别克族83.8%，塔吉克族4.8%，哈萨克族2.5%，俄罗斯族2.3%，卡拉卡尔帕克族2.2%，鞑靼族1.5%，其他2.9%（2017年估计）",
+  "languages": "乌兹别克语（官方语言）74.3%，俄语14.2%，塔吉克语4.4%，其他7.1%",
+  "religions": "穆斯林88%（多数为逊尼派），东正教徒9%，其他3%",
+  "govType": "总统制共和国；高度威权",
+  "independence": "1991年9月1日（脱离苏联）",
+  "holiday": "独立日，9月1日（1991年）",
+  "symbols": "胡莫（神话中的鸟）",
+  "colors": "蓝色、白色、红色、绿色",
+  "industries": "纺织、食品加工、机械制造、冶金、采矿、油气开采、化工",
+  "agri": "牛奶、小麦、棉花、土豆、胡萝卜/萝卜、番茄、葡萄、西瓜、蔬菜、苹果（2023年）",
+  "expGoods": "黄金、棉纱、服装、化肥、织物（2023年）",
+  "impGoods": "汽车、汽车零部件、包装药品、成品油、飞机（2023年）",
+  "expPartners": "瑞士34%、俄罗斯12%、英国11%、中国7%、土耳其6%（2023年）",
+  "impPartners": "中国32%、俄罗斯17%、哈萨克斯坦8%、韩国6%、土耳其5%（2023年）",
+  "envIssues": "萎缩中的咸海化学农药和天然盐分浓度不断上升；荒漠化；工业废物以及大量使用化肥和农药造成水污染和土壤盐碱化；掩埋的核加工废料和农用化学品造成土壤污染",
+  "overview": "中亚中低收入经济体；天然气、棉花和黄金的重要出口国；持续改革以降低国有部门主导地位、吸引外资并提高棉花生产的可持续性",
+  "highest": "哈兹拉特苏丹峰 4,643米",
+  "lowest": "萨雷卡梅什湖 -12米"
+ },
+ "unescoZh": {
+  "543": "伊钦·卡拉内城",
+  "602": "布哈拉历史中心",
+  "885": "沙赫里夏勃兹历史中心",
+  "603": "处在文化十字路口的撒马尔罕城",
+  "1490": "西部天山",
+  "1693": "图兰寒冷冬季沙漠",
+  "1675": "丝绸之路：泽拉夫尚-卡拉库姆廊道",
+  "1766": "塔什干现代主义建筑：中亚的现代性与传统"
+ },
+ "video": {
+  "id": "ijssIvYy-dg",
+  "title": "Uzbekistan by Train: Exploring the Legendary Silk Road's Most Beautiful Cities"
+ }
+}

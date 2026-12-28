@@ -1,0 +1,647 @@
+{
+ "iso3": "COD",
+ "history": [
+  [
+   "c. 14th–17th century",
+   "Kongo, Luba and Lunda states",
+   "刚果、卢巴与隆达王国",
+   "Powerful kingdoms grew in the lower Congo and the southern savanna, linked by trade in copper, salt, cloth and ivory.",
+   "刚果河下游和南部草原上兴起强大王国，通过铜、盐、布匹和象牙贸易相互联系。"
+  ],
+  [
+   "1885",
+   "Congo Free State",
+   "刚果自由邦",
+   "King Leopold II of Belgium gained the territory as his personal possession. Forced rubber and ivory collection caused mass death and suffering.",
+   "比利时国王利奥波德二世将该地据为私人领地。强制采集橡胶和象牙造成大量死亡与苦难。"
+  ],
+  [
+   "1908",
+   "Belgian Congo",
+   "比属刚果",
+   "After an international outcry, the Belgian state took over the colony.",
+   "在国际舆论谴责下，比利时政府接管该殖民地。"
+  ],
+  [
+   "1960",
+   "Independence and crisis",
+   "独立与危机",
+   "Independence came on 30 June with Patrice Lumumba as prime minister. Katanga soon tried to secede, and Lumumba was killed in January 1961.",
+   "6月30日独立，帕特里斯·卢蒙巴出任总理。加丹加随即图谋分离，卢蒙巴于1961年1月遇害。"
+  ],
+  [
+   "1965–1997",
+   "Mobutu era",
+   "蒙博托时期",
+   "Joseph-Désiré Mobutu seized power in 1965 and renamed the country Zaire in 1971, ruling through a one-party state for decades.",
+   "约瑟夫-德西雷·蒙博托1965年夺权，1971年改国名为扎伊尔，长期实行一党统治。"
+  ],
+  [
+   "1996–2003",
+   "Two Congo wars",
+   "两次刚果战争",
+   "Conflict that followed the Rwandan genocide drew in many neighbouring states. War, hunger and disease caused enormous loss of life.",
+   "卢旺达大屠杀之后的冲突将多个邻国卷入其中。战争、饥饿和疾病造成巨大的生命损失。"
+  ],
+  [
+   "2006",
+   "New constitution and elections",
+   "新宪法与选举",
+   "A new constitution took effect, and the country held its first multiparty elections in over 40 years.",
+   "新宪法生效，国家举行了40多年来首次多党选举。"
+  ],
+  [
+   "2019",
+   "Peaceful transfer of power",
+   "权力和平交接",
+   "Joseph Kabila handed the presidency to an opposition candidate, the first peaceful transfer since independence, though the results were disputed.",
+   "约瑟夫·卡比拉将总统职位移交给反对派候选人，这是独立以来首次和平交接，但选举结果存在争议。"
+  ],
+  [
+   "2025",
+   "M23 advance and peace talks",
+   "M23推进与和平谈判",
+   "M23 rebels captured Goma and Bukavu. The DR Congo and Rwanda signed a US-brokered agreement in June, while separate talks with M23 were held in Doha.",
+   "M23反叛武装攻占戈马和布卡武。刚果（金）与卢旺达6月签署美国斡旋的协议，与M23的谈判则在多哈另行举行。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "The country is a semi-presidential republic. The president is elected directly for five years, a prime minister leads the government, and parliament has a National Assembly and a Senate. There are 26 provinces including Kinshasa.",
+   "该国为半总统制共和国。总统由直选产生，任期五年，总理领导政府，议会由国民议会和参议院组成。全国含金沙萨共26个省级单位。"
+  ],
+  "relations": [
+   "It is a member of the UN, African Union, SADC, the East African Community and La Francophonie. The government, UN experts and several states say Rwanda supports M23, which Rwanda denies; Rwanda says it faces a threat from the FDLR militia in eastern Congo.",
+   "该国是联合国、非洲联盟、南部非洲发展共同体、东非共同体和法语国家组织成员。刚果（金）政府、联合国专家和一些国家称卢旺达支持M23，卢旺达予以否认，并称自身面临刚果东部“卢民主力量”武装的威胁。"
+  ],
+  "challenges": [
+   "Many armed groups operate in the east and millions of people are displaced. Other challenges include poverty, weak infrastructure, disease outbreaks and managing the wealth from cobalt, copper and other minerals.",
+   "东部武装组织众多，数百万人流离失所。其他挑战包括贫困、基础设施薄弱、疫病暴发以及如何管理钴、铜等矿产财富。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Greet each person and ask after the family. Men who are friends may touch foreheads. Elders are addressed respectfully as papa or mama. Photography without permission can cause trouble.",
+   "见面应逐一问候并询问家人近况，男性好友之间可轻触额头。对长者尊称“爸爸”或“妈妈”。未经许可拍照可能惹来麻烦。"
+  ],
+  "education": [
+   "Primary education in state schools was declared free in 2019, sharply raising enrolment. Class sizes, teacher pay and conflict remain difficulties.",
+   "2019年宣布公立小学免费，入学人数大增。班级规模、教师薪酬和冲突仍是难题。"
+  ],
+  "health": [
+   "Churches run a large share of hospitals and clinics. Congolese experts have extensive experience with Ebola, while malaria, measles and mpox also demand attention.",
+   "教会经营着相当大比例的医院和诊所。刚果专家在应对埃博拉方面经验丰富，疟疾、麻疹和猴痘也需重视。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The colourful liputa or pagne is worn by women as a wrap and matching blouse. Kinshasa's sapeurs are famous for elegant designer suits, and Kuba raffia cloth is a treasured textile.",
+   "女性穿着色彩鲜艳的“利普塔”（帕涅）裹裙配上衣。金沙萨的“萨普”绅士以考究名牌西装闻名，库巴拉菲草织物则是珍贵的传统纺织品。"
+  ],
+  "architecture": [
+   "Styles range from forest leaf huts and thatched villages to Art Deco and modernist buildings in Kinshasa and Lubumbashi. Mangbetu houses were known for painted geometric walls.",
+   "建筑从森林树叶小屋、茅草村落到金沙萨和卢本巴希的装饰艺术与现代主义建筑，风格多样。芒贝图房屋曾以几何彩绘墙面著称。"
+  ],
+  "music": [
+   "Congolese rumba and faster soukous swept Africa, and rumba joined UNESCO's intangible heritage list in 2021 for both Congos. Dance bands and gospel dominate city nightlife.",
+   "刚果伦巴和节奏更快的苏库斯风靡非洲，两个刚果的伦巴于2021年共同列入联合国教科文组织非遗名录。舞曲乐队和福音音乐是城市夜生活的主角。"
+  ],
+  "arts": [
+   "Kuba, Luba, Songye and Kongo sculpture is held in major museums. Kinshasa is known for popular painting, and Bodys Isek Kingelez made dazzling model cities.",
+   "库巴、卢巴、松耶和刚果族雕刻为世界各大博物馆收藏。金沙萨以大众绘画闻名，博迪斯·伊塞克·金格雷兹曾创作炫目的城市模型。"
+  ],
+  "lifestyle": [
+   "Kinshasa is lively, musical and crowded, with street trade, minibuses and terrace bars. In rural areas, farming, fishing and river transport shape daily life.",
+   "金沙萨热闹拥挤、乐声不断，满是街头买卖、小巴和露天酒吧。乡村生活则围绕农耕、捕鱼和河运展开。"
+  ]
+ },
+ "festivals": [
+  [
+   "Independence Day",
+   "独立日",
+   6,
+   "30 June recalls independence from Belgium in 1960.",
+   "6月30日，纪念1960年脱离比利时独立。",
+   "Public holidays in the Democratic Republic of the Congo"
+  ],
+  [
+   "Amani Festival",
+   "阿马尼音乐节",
+   2,
+   "A music and dance festival for peace in the Great Lakes region, begun in Goma; dates and place depend on security.",
+   "始于戈马、倡导大湖地区和平的音乐舞蹈节，日期和地点视安全形势而定。",
+   "Goma"
+  ],
+  [
+   "Heroes' Days",
+   "英烈日",
+   1,
+   "16 and 17 January commemorate Laurent-Désiré Kabila and Patrice Lumumba.",
+   "1月16日和17日分别纪念洛朗-德西雷·卡比拉与帕特里斯·卢蒙巴。",
+   "Public holidays in the Democratic Republic of the Congo"
+  ],
+  [
+   "Parents' Day",
+   "父母节",
+   8,
+   "On 1 August families visit and clean graves in the morning, then gather to honour living parents.",
+   "8月1日，人们上午扫墓，随后团聚向在世的父母致敬。",
+   "Parents' Day"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Moambe chicken",
+    "棕榈酱鸡"
+   ],
+   "wiki": "Chicken moamba",
+   "type": "dish",
+   "d": [
+    "Chicken in a rich palm-nut sauce with rice, cassava leaves or fufu; often called the national dish.",
+    "浓郁棕榈果酱炖鸡，配米饭、木薯叶或富富，常被称为国菜。"
+   ]
+  },
+  {
+   "n": [
+    "Fufu",
+    "富富"
+   ],
+   "wiki": "Fufu",
+   "type": "dish",
+   "d": [
+    "A smooth dough of cassava or maize flour used to scoop up sauces.",
+    "用木薯粉或玉米粉做成的光滑面团，用来蘸取酱汁。"
+   ]
+  },
+  {
+   "n": [
+    "Pondu",
+    "木薯叶炖菜"
+   ],
+   "wiki": "Saka saka",
+   "type": "dish",
+   "d": [
+    "Pounded cassava leaves cooked for hours with palm oil, onion and sometimes fish.",
+    "捣碎的木薯叶与棕榈油、洋葱久煮，有时加鱼。"
+   ]
+  },
+  {
+   "n": [
+    "Liboke",
+    "利博凯叶包蒸鱼"
+   ],
+   "wiki": "Liboke",
+   "type": "dish",
+   "d": [
+    "River fish seasoned and cooked in leaf parcels over the coals.",
+    "将调味河鱼用叶子包好，在炭火上焖熟。"
+   ]
+  },
+  {
+   "n": [
+    "Ntaba",
+    "烤羊肉"
+   ],
+   "wiki": "Goat meat",
+   "type": "street",
+   "d": [
+    "Charcoal-grilled goat with onion, chilli and chikwangue, a favourite on Kinshasa's terraces.",
+    "炭烤山羊肉配洋葱、辣椒和木薯棒，是金沙萨露天酒吧的最爱。"
+   ]
+  },
+  {
+   "n": [
+    "Mikate",
+    "米卡特炸面球"
+   ],
+   "wiki": "Puff-puff",
+   "type": "street",
+   "d": [
+    "Sweet fried dough balls eaten for breakfast or as a snack, often with peanuts.",
+    "香甜的炸面球，作早餐或点心，常配花生。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Mount Nyiragongo",
+    "尼拉贡戈火山"
+   ],
+   "wiki": "Mount Nyiragongo",
+   "lat": -1.52,
+   "lon": 29.25,
+   "d": [
+    "An active volcano near Goma known for its lava lake; access depends on security and volcanic activity.",
+    "戈马附近的活火山，以熔岩湖著称；能否前往取决于安全形势与火山活动。"
+   ]
+  },
+  {
+   "n": [
+    "Lola ya Bonobo",
+    "倭黑猩猩天堂"
+   ],
+   "wiki": "Lola ya Bonobo",
+   "lat": -4.49,
+   "lon": 15.27,
+   "d": [
+    "A sanctuary near Kinshasa caring for orphaned bonobos in natural forest.",
+    "金沙萨附近的保护中心，在天然林中照料倭黑猩猩孤儿。"
+   ]
+  },
+  {
+   "n": [
+    "National Museum of the DR Congo",
+    "刚果民主共和国国家博物馆"
+   ],
+   "wiki": "National Museum of the Democratic Republic of the Congo",
+   "lat": -4.34,
+   "lon": 15.31,
+   "d": [
+    "A modern museum in Kinshasa with masks, musical instruments and archaeological finds.",
+    "金沙萨的现代博物馆，收藏面具、乐器和考古文物。"
+   ]
+  },
+  {
+   "n": [
+    "Zongo Falls",
+    "宗戈瀑布"
+   ],
+   "wiki": "Zongo Falls",
+   "lat": -4.78,
+   "lon": 14.9,
+   "d": [
+    "Waterfalls on the Inkisi River, a popular trip from Kinshasa.",
+    "因基西河上的瀑布，是从金沙萨出发的热门短途游地。"
+   ]
+  },
+  {
+   "n": [
+    "Boyoma Falls",
+    "博约马瀑布"
+   ],
+   "wiki": "Boyoma Falls",
+   "lat": 0.49,
+   "lon": 25.21,
+   "d": [
+    "A chain of cataracts near Kisangani where Wagenia fishers use large wooden tripods and baskets.",
+    "基桑加尼附近的一系列急流，瓦格尼亚渔民用大型木架和鱼篓捕鱼。"
+   ]
+  },
+  {
+   "n": [
+    "Lubumbashi",
+    "卢本巴希"
+   ],
+   "wiki": "Lubumbashi",
+   "lat": -11.66,
+   "lon": 27.48,
+   "d": [
+    "The copper-belt city with a national museum, historic theatre and lively arts biennale.",
+    "铜矿带城市，有国家博物馆、历史剧院和活跃的艺术双年展。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Kisantu Botanical Garden",
+    "基桑图植物园"
+   ],
+   "wiki": "Kisantu Botanical Garden",
+   "lat": -5.13,
+   "lon": 15.09,
+   "d": [
+    "A historic garden south-west of Kinshasa with orchids, palms and tropical trees.",
+    "金沙萨西南的历史植物园，有兰花、棕榈和热带树木。"
+   ]
+  },
+  {
+   "n": [
+    "Idjwi Island",
+    "伊吉维岛"
+   ],
+   "wiki": "Idjwi Island",
+   "lat": -2.13,
+   "lon": 29.07,
+   "d": [
+    "A large, green farming island in Lake Kivu; check the regional security situation.",
+    "基伍湖中葱绿的农业大岛；前往前须了解地区安全形势。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Tanganyika shore at Kalemie",
+    "卡莱米坦噶尼喀湖岸"
+   ],
+   "wiki": "Kalemie",
+   "lat": -5.93,
+   "lon": 29.19,
+   "d": [
+    "A quiet port with beaches on one of the world's deepest lakes.",
+    "世界最深湖泊之一岸边的宁静港口，设有沙滩。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-3",
+    "Kinshasa: museum, art studios, music and Lola ya Bonobo",
+    "金沙萨：博物馆、艺术工作室、音乐与倭黑猩猩保护中心"
+   ],
+   [
+    "4-5",
+    "Kisantu Botanical Garden and Zongo Falls",
+    "基桑图植物园与宗戈瀑布"
+   ],
+   [
+    "6-7",
+    "Matadi and the lower Congo",
+    "马塔迪与刚果河下游"
+   ],
+   [
+    "8-10",
+    "Fly to Lubumbashi for the museum and arts scene",
+    "飞往卢本巴希，体验博物馆与艺术氛围"
+   ]
+  ],
+  "season": [
+   "In the south and Kinshasa, June to September is driest. Many governments warn against travel to the east and some other regions, so check current advice.",
+   "南部和金沙萨6月至9月最为干燥。许多政府警告不要前往东部及其他部分地区，请查询最新提示。"
+  ],
+  "transport": [
+   "Fly into Kinshasa or Lubumbashi. Distances are huge and roads poor, so domestic flights and riverboats are essential. A local guide is strongly recommended.",
+   "可飞抵金沙萨或卢本巴希。国土辽阔且道路状况差，国内航班和河船必不可少。强烈建议聘请当地向导。"
+  ],
+  "budget": [
+   60,
+   150,
+   350
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Bonobo",
+    "倭黑猩猩"
+   ],
+   "wiki": "Bonobo",
+   "d": [
+    "This peaceful-living great ape is found in the wild only in the DR Congo.",
+    "以群体关系平和著称的类人猿，野外仅见于刚果（金）。"
+   ]
+  },
+  {
+   "n": [
+    "Okapi",
+    "霍加狓"
+   ],
+   "wiki": "Okapi",
+   "d": [
+    "A striped-legged relative of the giraffe that lives in the Ituri rainforest.",
+    "长颈鹿的近亲，腿部有条纹，栖息于伊图里雨林。"
+   ]
+  },
+  {
+   "n": [
+    "Eastern lowland gorilla",
+    "东部低地大猩猩"
+   ],
+   "wiki": "Eastern lowland gorilla",
+   "d": [
+    "The largest gorilla, found only in eastern Congo.",
+    "体型最大的大猩猩，仅见于刚果（金）东部。"
+   ]
+  },
+  {
+   "n": [
+    "Congo peafowl",
+    "刚果孔雀"
+   ],
+   "wiki": "Congo peafowl",
+   "d": [
+    "A forest bird found only in the DR Congo and described by science in 1936.",
+    "仅见于刚果（金）的森林鸟类，1936年由科学界描述命名。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Virunga National Park",
+    "维龙加国家公园"
+   ],
+   "wiki": "Virunga National Park",
+   "lat": -0.92,
+   "lon": 29.5,
+   "d": [
+    "Africa's oldest national park, founded in 1925, with volcanoes and mountain gorillas; affected by conflict.",
+    "1925年建立的非洲最古老国家公园，有火山和山地大猩猩；受冲突影响。"
+   ]
+  },
+  {
+   "n": [
+    "Salonga National Park",
+    "萨隆加国家公园"
+   ],
+   "wiki": "Salonga National Park",
+   "lat": -2.0,
+   "lon": 21.0,
+   "d": [
+    "Africa's largest tropical rainforest reserve and an important home for bonobos.",
+    "非洲最大的热带雨林保护区，倭黑猩猩的重要家园。"
+   ]
+  },
+  {
+   "n": [
+    "Kahuzi-Biéga National Park",
+    "卡胡齐-别加国家公园"
+   ],
+   "wiki": "Kahuzi-Biéga National Park",
+   "lat": -2.5,
+   "lon": 28.75,
+   "d": [
+    "Mountain and lowland forest known for eastern lowland gorillas.",
+    "山地与低地森林，以东部低地大猩猩闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Garamba National Park",
+    "加兰巴国家公园"
+   ],
+   "wiki": "Garamba National Park",
+   "lat": 4.0,
+   "lon": 29.25,
+   "d": [
+    "North-eastern savanna with elephants and the country's last Kordofan giraffes.",
+    "东北部稀树草原，有大象和全国仅存的科尔多凡长颈鹿。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "The Congo Basin holds the world's second-largest tropical rainforest. Around it lie peat swamps, savanna, miombo woodland, great lakes and snow-capped mountains.",
+   "刚果盆地拥有世界第二大热带雨林，周围有泥炭沼泽、稀树草原、短盖豆林、大湖和雪山。"
+  ],
+  "challenges": [
+   "Forest loss from farming and charcoal, poaching, polluting mines and armed conflict threaten nature. Protecting carbon-rich peatlands is a global concern.",
+   "农耕与烧炭造成的毁林、偷猎、矿业污染和武装冲突威胁自然。保护富含碳的泥炭地受到全球关注。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Simon Kimbangu",
+    "西蒙·金班古"
+   ],
+   "wiki": "Simon Kimbangu",
+   "cat": "thought",
+   "life": "1887-1951",
+   "d": [
+    "Religious leader whose movement became the Kimbanguist Church; he was imprisoned for three decades by the colonial authorities.",
+    "宗教领袖，其运动发展为金班古教会；曾被殖民当局囚禁三十年。"
+   ]
+  },
+  {
+   "n": [
+    "Patrice Lumumba",
+    "帕特里斯·卢蒙巴"
+   ],
+   "wiki": "Patrice Lumumba",
+   "cat": "leader",
+   "life": "1925-1961",
+   "d": [
+    "First prime minister and a symbol of African independence, killed after being removed from office.",
+    "首任总理，非洲独立的象征，被解职后遇害。"
+   ]
+  },
+  {
+   "n": [
+    "Mobutu Sese Seko",
+    "蒙博托·塞塞·塞科"
+   ],
+   "wiki": "Mobutu Sese Seko",
+   "cat": "leader",
+   "life": "1930-1997",
+   "d": [
+    "President from 1965 to 1997, whose long authoritarian rule was marked by large-scale corruption.",
+    "1965年至1997年任总统，其长期威权统治伴随大规模腐败。"
+   ]
+  },
+  {
+   "n": [
+    "Franco Luambo",
+    "弗朗哥·卢安博"
+   ],
+   "wiki": "Franco Luambo",
+   "cat": "arts",
+   "life": "1938-1989",
+   "d": [
+    "Guitarist and leader of the band OK Jazz, a giant of Congolese rumba.",
+    "吉他手、OK Jazz乐队领袖，刚果伦巴巨匠。"
+   ]
+  },
+  {
+   "n": [
+    "Papa Wemba",
+    "帕帕·温巴"
+   ],
+   "wiki": "Papa Wemba",
+   "cat": "arts",
+   "life": "1949-2016",
+   "d": [
+    "Singer and style icon known as the \"king of rumba rock\".",
+    "歌手兼时尚偶像，被称为“伦巴摇滚之王”。"
+   ]
+  },
+  {
+   "n": [
+    "Jean-Jacques Muyembe-Tamfum",
+    "让-雅克·穆延贝"
+   ],
+   "wiki": "Jean-Jacques Muyembe-Tamfum",
+   "cat": "science",
+   "life": "b. 1942",
+   "d": [
+    "Microbiologist who helped investigate the first known Ebola outbreak in 1976 and develop an antibody treatment.",
+    "微生物学家，参与调查1976年首次已知埃博拉疫情，并协助开发抗体疗法。"
+   ]
+  },
+  {
+   "n": [
+    "Denis Mukwege",
+    "德尼·穆奎格"
+   ],
+   "wiki": "Denis Mukwege",
+   "cat": "science",
+   "life": "b. 1955",
+   "d": [
+    "Gynaecologist who shared the 2018 Nobel Peace Prize for treating survivors of sexual violence.",
+    "妇科医生，因救治性暴力幸存者共同获得2018年诺贝尔和平奖。"
+   ]
+  },
+  {
+   "n": [
+    "Dikembe Mutombo",
+    "迪肯贝·穆托姆博"
+   ],
+   "wiki": "Dikembe Mutombo",
+   "cat": "sport",
+   "life": "1966-2024",
+   "d": [
+    "NBA defensive great and humanitarian who built a hospital in Kinshasa.",
+    "NBA防守巨星、慈善家，在金沙萨兴建医院。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带气候；赤道河流盆地炎热潮湿；南部高地较凉爽干燥；东部高地较凉爽湿润；赤道以北——雨季（4月至10月），旱季（12月至次年2月）；赤道以南——雨季（11月至次年3月），旱季（4月至10月）",
+  "terrain": "广阔的中央盆地为低平高原；东部为山地",
+  "highest": "恩加利埃马山（斯坦利山）玛格丽塔峰 5,110米",
+  "lowest": "大西洋 0米",
+  "resources": "钴、铜、铌、钽、石油、工业用和宝石级钻石、黄金、银、锌、锰、锡、铀、煤、水力、木材",
+  "hazards": "南部周期性干旱；刚果河季节性洪水；东部大裂谷沿线有活火山；火山：活火山尼拉贡戈（3,470米）对有约25万人口的戈马市构成重大威胁，其熔岩流动异常迅速，时速可达100公里；被国际火山学与地球内部化学协会列为“十年火山”",
+  "ethnic": "200多个非洲族群，多数为班图人；四个最大族群——蒙戈人、卢巴人、刚果人（均为班图人）和芒贝图-阿赞德人（含米特人）——约占人口的45%",
+  "languages": "法语（官方语言），林加拉语（贸易通用语），金瓜纳语（斯瓦希里语方言），刚果语，奇卢巴语",
+  "religions": "基督教93.1%（罗马天主教29.9%，新教26.7%，其他基督教36.5%），金班古教2.8%，穆斯林1.3%，其他（包括融合教派和本土信仰）1.2%，无宗教1.3%，未说明0.2%（2014年估计）",
+  "govType": "半总统制共和国",
+  "independence": "1960年6月30日（脱离比利时）",
+  "holiday": "独立日，6月30日（1960年）",
+  "symbols": "豹",
+  "colors": "天蓝、红、黄",
+  "industries": "采矿（铜、钴、黄金、钻石、钶钽铁矿、锌、锡、钨）、矿物加工、消费品（纺织品、塑料、鞋类、香烟）、金属制品、加工食品和饮料、木材、水泥、商船修理",
+  "agri": "木薯、大蕉、甘蔗、玉米、油棕果、水稻、块根类蔬菜、香蕉、红薯、花生（2023年）",
+  "expGoods": "精炼铜、钴、铜矿石、粗铜、原油（2023年）",
+  "impGoods": "卡车、成品油、石材加工机械、塑料制品、硫磺（2023年）",
+  "expPartners": "中国69%，阿联酋7%，印度3%，西班牙3%，埃及3%（2023年）",
+  "impPartners": "中国35%，赞比亚12%，南非12%，印度5%，比利时4%（2023年）",
+  "envIssues": "偷猎；水污染；农业和薪柴造成的森林砍伐；水土流失；采矿破坏",
+  "overview": "撒哈拉以南非洲非常贫困、国土辽阔、自然资源丰富的国家；拥有世界第二大雨林；与中国的采掘业贸易不断增加；政府投资大幅减少；经常账户赤字和公共债务上升"
+ },
+ "unescoZh": {
+  "63": "维龙加国家公园",
+  "136": "加兰巴国家公园",
+  "137": "卡胡齐-别加国家公园",
+  "280": "萨隆加国家公园",
+  "718": "霍加狓野生动物保护地"
+ },
+ "video": {
+  "id": "43xTvpxWLW4",
+  "title": "Congo: A journey to the heart of Africa - BBC Africa - YouTube"
+ },
+ "intro": [
+  "The Democratic Republic of the Congo is sub-Saharan Africa's largest country, drained by the mighty Congo River and covered by vast rainforest. It is the only home of bonobos and okapi. Hundreds of languages, Congolese rumba and bold visual art flourish alongside deep hardship caused by colonial exploitation, war and continuing conflict in the east.",
+  "刚果民主共和国是撒哈拉以南非洲面积最大的国家，浩荡的刚果河流贯其间，雨林广袤。这里是倭黑猩猩和霍加狓的唯一故乡。数百种语言、刚果伦巴和大胆的视觉艺术在此繁荣，同时，殖民剥削、战争和东部持续的冲突也带来深重苦难。"
+ ],
+ "ingredients": [
+  "Cassava roots and leaves, plantain, maize, rice, beans, palm oil, peanuts, river fish, goat, caterpillars and pili-pili chilli.",
+  "木薯根与叶、大蕉、玉米、大米、豆类、棕榈油、花生、河鱼、山羊肉、毛虫和“皮里皮里”辣椒。"
+ ],
+ "cuisines": [
+  "The river and forest regions favour fish, plantain and cassava. Katanga eats maize-based bukari, the Kasai mixes maize and cassava, and the eastern highlands use beans, potatoes, milk and Goma cheese.",
+  "河流与森林地区偏爱鱼、大蕉和木薯；加丹加食用玉米面团“布卡里”；开赛将玉米和木薯混用；东部高地多豆类、马铃薯、牛奶以及戈马奶酪。"
+ ]
+}

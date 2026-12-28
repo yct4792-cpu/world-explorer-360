@@ -1,0 +1,611 @@
+{
+ "iso3": "LSO",
+ "intro": [
+  "Lesotho, the 'Kingdom in the Sky', is entirely surrounded by South Africa and is the only independent state lying wholly above 1,400 metres. King Moshoeshoe I founded the Basotho nation in these mountains in the 19th century. Blanket-clad riders on sturdy ponies, dramatic waterfalls and snowy winters set it apart from its neighbours.",
+  "莱索托有“天空王国”之称，四周全被南非环绕，是世界上唯一全境海拔在1400米以上的独立国家。19世纪，国王莫舒舒一世在群山之中缔造了巴索托民族。身披毛毯、骑着健壮矮马的骑手，壮观的瀑布和飘雪的冬季，使它与邻国截然不同。"
+ ],
+ "history": [
+  [
+   "Thousands of years ago",
+   "San rock artists",
+   "桑人岩画",
+   "San hunter-gatherers lived in mountain shelters and left many rock paintings.",
+   "桑人狩猎采集者居住在山间岩棚，留下大量岩画。"
+  ],
+  [
+   "1820s",
+   "Moshoeshoe I unites the Basotho",
+   "莫舒舒一世统一巴索托人",
+   "During regional upheaval Moshoeshoe gathered refugees and clans, moving to the flat-topped fortress of Thaba Bosiu in 1824.",
+   "在地区动荡时期，莫舒舒收容难民和各氏族，并于1824年迁至平顶要塞塔巴博修。"
+  ],
+  [
+   "1833",
+   "French missionaries",
+   "法国传教士",
+   "Missionaries of the Paris Evangelical Mission arrived and founded Morija; they later printed books in Sesotho.",
+   "巴黎福音会传教士到来并建立莫里贾，后来印刷塞索托语书籍。"
+  ],
+  [
+   "1858–1868",
+   "Wars with the Orange Free State",
+   "与奥兰治自由邦的战争",
+   "Several wars over land cost the Basotho much of their fertile territory west of the Caledon River.",
+   "数次土地战争使巴索托人失去卡利登河以西的大片沃土。"
+  ],
+  [
+   "1868",
+   "British protection",
+   "英国保护",
+   "At Moshoeshoe's request Britain annexed Basutoland; it was placed under the Cape Colony in 1871.",
+   "应莫舒舒请求，英国兼并巴苏陀兰；1871年划归开普殖民地管辖。"
+  ],
+  [
+   "1880–1884",
+   "Gun War and direct rule",
+   "枪支战争与直接统治",
+   "The Basotho resisted a Cape order to give up their guns, and Britain took back direct control in 1884.",
+   "巴索托人反抗开普当局的缴枪命令，1884年英国恢复直接管辖。"
+  ],
+  [
+   "1966",
+   "Independence",
+   "独立",
+   "Lesotho became independent on 4 October 1966 under King Moshoeshoe II, with Leabua Jonathan as prime minister.",
+   "莱索托于1966年10月4日独立，国王为莫舒舒二世，首相为莱布阿·乔纳森。"
+  ],
+  [
+   "1986–1993",
+   "Military rule and return to elections",
+   "军人统治与恢复选举",
+   "A coup in 1986 brought military government. The Highlands Water treaty with South Africa was signed that year, and elections returned in 1993.",
+   "1986年政变后建立军政府。同年与南非签署高原调水条约，1993年恢复选举。"
+  ],
+  [
+   "1998",
+   "Unrest after elections",
+   "选举后骚乱",
+   "Protests over election results led to intervention by South African and Botswanan troops and later to a mixed electoral system.",
+   "选举结果引发抗议，南非和博茨瓦纳出兵干预，其后改行混合选举制度。"
+  ],
+  [
+   "2022–2024",
+   "New party and bicentenary",
+   "新政党与建国二百周年",
+   "The Revolution for Prosperity, a party only months old, won most seats in 2022. In 2024 the nation celebrated 200 years since the founding at Thaba Bosiu.",
+   "成立仅数月的“繁荣革命党”在2022年赢得最多席位。2024年，全国庆祝塔巴博修建国二百周年。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Lesotho is a constitutional monarchy in which the king is head of state with mainly ceremonial duties. The prime minister leads the government with the support of the National Assembly; the Senate is made up largely of principal chiefs.",
+   "莱索托是君主立宪制国家，国王为国家元首，主要履行礼仪职责。首相在国民议会支持下领导政府；参议院主要由大酋长组成。"
+  ],
+  "relations": [
+   "As an enclave, Lesotho depends on close ties with South Africa. It belongs to the African Union, SADC, the Commonwealth and the Southern African Customs Union.",
+   "作为国中之国，莱索托依赖与南非的密切关系。它是非洲联盟、南部非洲发展共同体、英联邦和南部非洲关税同盟成员。"
+  ],
+  "challenges": [
+   "Short-lived coalitions have made government unstable, and constitutional reform is still under way. Unemployment, falling textile orders and gang violence are also concerns.",
+   "短命的联合政府使政局不稳，宪法改革仍在推进。失业、纺织订单减少和帮派暴力也是问题。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Elders are addressed as ntate (father) or mme (mother). Blankets mark key stages of life and should be treated with respect.",
+   "对长者称“恩塔泰”（父亲）或“姆梅”（母亲）。毛毯标志人生重要阶段，应予尊重。"
+  ],
+  "education": [
+   "Primary school is free and compulsory. Boys who herd livestock often start late or leave early. The National University is at Roma.",
+   "小学免费且为义务教育。放牧的男孩常晚入学或早辍学。国立大学位于罗马镇。"
+  ],
+  "health": [
+   "HIV and tuberculosis rates are among the highest in the world. Mountain clinics are served by nurses, horseback carriers and at times small aircraft.",
+   "艾滋病和结核病感染率居世界最高之列。山区诊所依靠护士、骑马运送员，有时还需小型飞机支援。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The Basotho blanket, thick wool with bold patterns, is worn year round. The conical woven hat, the mokorotlo, appears on the national flag.",
+   "图案醒目的厚羊毛“巴索托毛毯”全年穿用。圆锥形编织帽“莫科罗特洛”出现在国旗上。"
+  ],
+  "architecture": [
+   "Stone or mud-brick rondavels with thatched roofs stay warm in winter. Women decorate walls with litema, patterns scratched into wet plaster.",
+   "茅草顶的石砌或泥砖圆屋冬季保暖。妇女在湿灰泥上刻画“利泰马”图案装饰墙面。"
+  ],
+  "music": [
+   "Famo, accordion-led music born among migrant miners, is very popular. The mokhibo, danced kneeling by women, and the mohobelo, a men's stamping dance, are traditional.",
+   "“法莫”是源于外出矿工的手风琴音乐，十分流行。传统舞蹈有女性跪姿的“莫希博”和男性跺脚的“莫霍贝洛”。"
+  ],
+  "arts": [
+   "Thomas Mofolo's novel Chaka, written in Sesotho, is a classic of African literature. Mohair tapestries and grass weaving are well-known crafts.",
+   "托马斯·莫福洛用塞索托语写成的小说《沙卡》是非洲文学经典。马海毛挂毯和草编是知名工艺。"
+  ],
+  "lifestyle": [
+   "Village life follows cattle, sheep and maize. Ponies are still practical transport, and many families receive wages from relatives in South Africa.",
+   "乡村生活围绕牛羊和玉米展开。矮马仍是实用交通工具，许多家庭靠在南非工作的亲人汇款。"
+  ]
+ },
+ "festivals": [
+  [
+   "Moshoeshoe's Day",
+   "莫舒舒日",
+   3,
+   "11 March honours the nation's founder with ceremonies at Thaba Bosiu.",
+   "3月11日，在塔巴博修举行仪式，纪念民族缔造者。",
+   "Moshoeshoe I"
+  ],
+  [
+   "Morija Arts & Cultural Festival",
+   "莫里贾艺术文化节",
+   0,
+   "Dance, music, poetry and horse racing in the historic mission town of Morija.",
+   "在历史悠久的传教小镇莫里贾举行，有舞蹈、音乐、诗歌和赛马。",
+   "Morija"
+  ],
+  [
+   "King's Birthday",
+   "国王诞辰日",
+   7,
+   "17 July is marked with parades and cultural shows.",
+   "7月17日，以游行和文化表演庆祝。",
+   "Public holidays in Lesotho"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   10,
+   "4 October celebrations include traditional dress and dance.",
+   "10月4日，人们穿传统服装起舞庆祝。",
+   "Public holidays in Lesotho"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Papa with moroho",
+    "玉米糊配炒青菜"
+   ],
+   "wiki": "Cuisine of Lesotho",
+   "type": "dish",
+   "d": [
+    "Stiff maize porridge served with finely chopped cooked greens.",
+    "浓稠玉米糊，配切碎煮熟的绿叶菜。"
+   ]
+  },
+  {
+   "n": [
+    "Motoho",
+    "莫托霍"
+   ],
+   "wiki": "Cuisine of Lesotho",
+   "type": "drink",
+   "d": [
+    "A sour fermented sorghum porridge, thin enough to drink.",
+    "发酵高粱酸粥，稀到可以饮用。"
+   ]
+  },
+  {
+   "n": [
+    "Likhobe",
+    "煮杂粮豆"
+   ],
+   "wiki": "Samp",
+   "type": "dish",
+   "d": [
+    "Whole maize, sorghum or wheat grains simmered with beans.",
+    "整粒玉米、高粱或小麦与豆类同煮。"
+   ]
+  },
+  {
+   "n": [
+    "Makoenya",
+    "油炸面团"
+   ],
+   "wiki": "Vetkoek",
+   "type": "street",
+   "d": [
+    "Fried dough balls sold at taxi ranks and schools.",
+    "在出租车站和学校旁出售的炸面团。"
+   ]
+  },
+  {
+   "n": [
+    "Grilled maize",
+    "烤玉米"
+   ],
+   "wiki": "Corn on the cob",
+   "type": "street",
+   "d": [
+    "Cobs roasted over coals by the roadside in late summer.",
+    "夏末路边以炭火烤的玉米。"
+   ]
+  },
+  {
+   "n": [
+    "Oxtail stew",
+    "炖牛尾"
+   ],
+   "wiki": "Oxtail",
+   "type": "dish",
+   "d": [
+    "Slow-cooked oxtail with vegetables, welcome on cold evenings.",
+    "牛尾与蔬菜慢炖，寒夜暖身。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Maize, sorghum, wheat, beans, spinach and mustard greens, pumpkin, mutton, trout and sour milk.",
+  "玉米、高粱、小麦、豆类、菠菜和芥菜、南瓜、羊肉、鳟鱼和酸奶。"
+ ],
+ "cuisines": [
+  "Lowland tables have more maize, vegetables and South African dishes; highland homes rely on wheat, sorghum, mutton and dairy, with trout from cold rivers.",
+  "低地餐桌多见玉米、蔬菜和南非菜；高地家庭依靠小麦、高粱、羊肉和奶制品，并有冷水河中的鳟鱼。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Thaba Bosiu",
+    "塔巴博修"
+   ],
+   "wiki": "Thaba Bosiu",
+   "lat": -29.353,
+   "lon": 27.671,
+   "d": [
+    "The flat mountain where Moshoeshoe I built his stronghold and is buried.",
+    "莫舒舒一世建立要塞并安葬于此的平顶山。"
+   ]
+  },
+  {
+   "n": [
+    "Maletsunyane Falls",
+    "马莱楚尼亚内瀑布"
+   ],
+   "wiki": "Maletsunyane Falls",
+   "lat": -29.87,
+   "lon": 28.05,
+   "d": [
+    "A single drop of about 192 m near Semonkong, with a famous abseil.",
+    "塞蒙孔附近落差约192米的单级瀑布，以绳降闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Sani Pass",
+    "萨尼山口"
+   ],
+   "wiki": "Sani Pass",
+   "lat": -29.585,
+   "lon": 29.287,
+   "d": [
+    "A steep zigzag mountain road between South Africa and the Lesotho highlands.",
+    "连接南非与莱索托高原的陡峭之字形山路。"
+   ]
+  },
+  {
+   "n": [
+    "Katse Dam",
+    "卡齐大坝"
+   ],
+   "wiki": "Katse Dam",
+   "lat": -29.335,
+   "lon": 28.506,
+   "d": [
+    "A tall concrete arch dam at the heart of the Lesotho Highlands Water Project.",
+    "高耸的混凝土拱坝，是莱索托高原调水工程的核心。"
+   ]
+  },
+  {
+   "n": [
+    "Afriski",
+    "阿弗里滑雪场"
+   ],
+   "wiki": "Afriski",
+   "lat": -28.823,
+   "lon": 28.727,
+   "d": [
+    "One of southern Africa's few ski resorts, at over 3,000 m.",
+    "南部非洲少有的滑雪场之一，海拔超过3000米。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Kome Caves",
+    "科梅洞屋"
+   ],
+   "wiki": "Kome Caves",
+   "lat": -29.23,
+   "lon": 27.88,
+   "d": [
+    "Mud homes built beneath a rock overhang and still lived in.",
+    "建在岩檐之下的泥屋，至今仍有人居住。"
+   ]
+  },
+  {
+   "n": [
+    "Morija",
+    "莫里贾"
+   ],
+   "wiki": "Morija",
+   "lat": -29.63,
+   "lon": 27.51,
+   "d": [
+    "Mission town with a museum, archives and dinosaur footprints nearby.",
+    "传教小镇，有博物馆、档案馆，附近还有恐龙足迹。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "March to May and September to November are mild. June to August is cold with snow in the mountains; summer storms can damage gravel roads.",
+   "3月至5月和9月至11月气候温和。6月至8月寒冷，山区有雪；夏季暴雨可能损毁砂石路。"
+  ],
+  "transport": [
+   "Most travellers enter by road from South Africa, for example at Maseru Bridge. Moshoeshoe I Airport has flights to Johannesburg. A 4x4 is needed on some highland routes.",
+   "多数旅客从南非经公路入境，如马塞卢桥口岸。莫舒舒一世机场有飞往约翰内斯堡的航班。部分高地路线需四驱车。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Maseru, Thaba Bosiu and Morija",
+    "马塞卢、塔巴博修与莫里贾"
+   ],
+   [
+    "3-4",
+    "Semonkong: Maletsunyane Falls and pony trek",
+    "塞蒙孔：马莱楚尼亚内瀑布与骑马"
+   ],
+   [
+    "5-6",
+    "Katse Dam and Ts'ehlanyane",
+    "卡齐大坝与采赫拉尼亚内"
+   ],
+   [
+    "7-8",
+    "Highland road to Afriski and Sani Pass",
+    "高原公路至滑雪场与萨尼山口"
+   ]
+  ],
+  "budget": [
+   35,
+   85,
+   180
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Bearded vulture",
+    "胡兀鹫"
+   ],
+   "wiki": "Bearded vulture",
+   "d": [
+    "A rare bone-eating vulture that nests on the high cliffs.",
+    "在高崖筑巢的稀有食骨秃鹫。"
+   ]
+  },
+  {
+   "n": [
+    "Maloti minnow",
+    "马洛蒂米诺鱼"
+   ],
+   "wiki": "Maloti minnow",
+   "d": [
+    "An endangered small fish found only in highland streams.",
+    "仅见于高原溪流的濒危小鱼。"
+   ]
+  },
+  {
+   "n": [
+    "Grey rhebok",
+    "灰短角羚"
+   ],
+   "wiki": "Grey rhebok",
+   "d": [
+    "A woolly-coated antelope of mountain slopes.",
+    "栖息于山坡、毛质如羊绒的羚羊。"
+   ]
+  },
+  {
+   "n": [
+    "Sloggett's vlei rat",
+    "冰鼠"
+   ],
+   "wiki": "Sloggett's vlei rat",
+   "d": [
+    "The 'ice rat' that suns itself on rocks in cold high country.",
+    "常在高寒岩石上晒太阳的“冰鼠”。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Sehlabathebe National Park",
+    "塞拉巴泰贝国家公园"
+   ],
+   "wiki": "Sehlabathebe National Park",
+   "lat": -29.88,
+   "lon": 29.12,
+   "d": [
+    "Remote highland plateau with rock arches and paintings, part of a World Heritage site.",
+    "偏远高原，有天然石拱和岩画，属世界遗产。"
+   ]
+  },
+  {
+   "n": [
+    "Ts'ehlanyane National Park",
+    "采赫拉尼亚内国家公园"
+   ],
+   "wiki": "Tsehlanyane National Park",
+   "lat": -28.95,
+   "lon": 28.43,
+   "d": [
+    "Valleys with rare old che-che woodland and clear rivers.",
+    "山谷中有稀有的古老“切切”林和清澈河流。"
+   ]
+  },
+  {
+   "n": [
+    "Bokong Nature Reserve",
+    "博孔自然保护区"
+   ],
+   "wiki": "Bokong Nature Reserve",
+   "lat": -29.07,
+   "lon": 28.42,
+   "d": [
+    "Alpine wetlands and a waterfall that freezes in winter.",
+    "高山湿地和冬季结冰的瀑布。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Montane and alpine grassland dominates, with sponge-like bogs that feed the Orange-Senqu River.",
+   "以山地和高山草甸为主，海绵般的沼泽滋养着奥兰治—森库河。"
+  ],
+  "challenges": [
+   "Overgrazing causes deep erosion gullies called dongas, and large dams have changed river flows and displaced villages.",
+   "过度放牧造成名为“东加”的深沟侵蚀，大型水坝改变了河流并使村庄搬迁。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Moshoeshoe I",
+    "莫舒舒一世"
+   ],
+   "wiki": "Moshoeshoe I",
+   "cat": "leader",
+   "life": "c. 1786-1870",
+   "d": [
+    "Founder of the Basotho nation, known for diplomacy.",
+    "巴索托民族的缔造者，以外交智慧著称。"
+   ]
+  },
+  {
+   "n": [
+    "Mohlomi",
+    "莫洛米"
+   ],
+   "wiki": "Mohlomi",
+   "cat": "thought",
+   "life": "c. 1720-c. 1815",
+   "d": [
+    "Chief, healer and traveller remembered for teaching peace and just rule.",
+    "酋长、治疗师和旅行者，以倡导和平与公正治理而为人铭记。"
+   ]
+  },
+  {
+   "n": [
+    "Thomas Mofolo",
+    "托马斯·莫福洛"
+   ],
+   "wiki": "Thomas Mofolo",
+   "cat": "arts",
+   "life": "1876-1948",
+   "d": [
+    "Author of Chaka, one of the first great African-language novels.",
+    "《沙卡》作者，该书是最早的非洲语言长篇名作之一。"
+   ]
+  },
+  {
+   "n": [
+    "Moshoeshoe II",
+    "莫舒舒二世"
+   ],
+   "wiki": "Moshoeshoe II of Lesotho",
+   "cat": "leader",
+   "life": "1938-1996",
+   "d": [
+    "First king of independent Lesotho.",
+    "独立后的首位国王。"
+   ]
+  },
+  {
+   "n": [
+    "Leabua Jonathan",
+    "莱布阿·乔纳森"
+   ],
+   "wiki": "Leabua Jonathan",
+   "cat": "leader",
+   "life": "1914-1987",
+   "d": [
+    "Prime minister from 1965 to 1986.",
+    "1965年至1986年任首相。"
+   ]
+  },
+  {
+   "n": [
+    "'Masechele Khaketla",
+    "马塞切莱·卡凯特拉"
+   ],
+   "wiki": "'Masechele Caroline Ntseliseng Khaketla",
+   "cat": "arts",
+   "life": "1918-2012",
+   "d": [
+    "Pioneering woman writer and teacher who wrote plays and poetry in Sesotho.",
+    "先驱女作家兼教师，用塞索托语创作戏剧和诗歌。"
+   ]
+  },
+  {
+   "n": [
+    "Lemohang Jeremiah Mosese",
+    "莱莫杭·杰里迈亚·莫塞塞"
+   ],
+   "wiki": "Lemohang Jeremiah Mosese",
+   "cat": "arts",
+   "life": "b. 1980",
+   "d": [
+    "Director of the prize-winning film This Is Not a Burial, It's a Resurrection.",
+    "获奖影片《这不是葬礼，这是复活》的导演。"
+   ]
+  },
+  {
+   "n": [
+    "Eugène Casalis",
+    "欧仁·卡萨利斯"
+   ],
+   "wiki": "Eugène Casalis",
+   "cat": "other",
+   "life": "1812-1891",
+   "d": [
+    "French missionary who became an adviser to Moshoeshoe I and wrote about the Basotho.",
+    "法国传教士，曾任莫舒舒一世的顾问，并撰写有关巴索托人的著作。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "温带；冬季凉爽至寒冷、干燥；夏季炎热多雨",
+  "terrain": "以高地为主，有高原、丘陵和山脉",
+  "highest": "塔巴纳恩特莱尼亚纳山 3,482米",
+  "lowest": "奥兰治河与马卡伦河交汇处 1,400米",
+  "resources": "水、农牧用地、钻石、沙、黏土、建筑石材",
+  "hazards": "周期性干旱",
+  "ethnic": "索托人 99.7%、其他 0.3%（包括奎纳人、恩古尼人（赫卢比人和普蒂人）、祖鲁人）",
+  "languages": "塞索托语（官方语言）、英语（官方语言）、普蒂语、科萨语、祖鲁语",
+  "religions": "新教 47.8%（五旬节派 23.1%、莱索托福音教会 17.3%、圣公会 7.4%）、罗马天主教 39.3%、其他基督徒 9.1%、非基督徒 1.4%、无宗教 2.3%（2014年估计）",
+  "govType": "议会制君主立宪制",
+  "independence": "1966年10月4日（脱离英国）",
+  "holiday": "独立日，10月4日（1966年）",
+  "symbols": "莫科罗特洛（巴索托帽）",
+  "colors": "蓝、白、绿、黑",
+  "industries": "食品、饮料、纺织、服装加工、手工艺品、建筑、旅游",
+  "agri": "牛奶、土豆、玉米、蔬菜、水果、高粱、小麦、野味、豆类、羊毛（2023年）",
+  "expGoods": "钻石、服装、羊毛、电力设备、床上用品（2023年）",
+  "impGoods": "成品油、织物、卡车、服装、棉织物（2023年）",
+  "expPartners": "南非 31%、比利时 26%、美国 20%、阿联酋 8%、印度 8%（2023年）",
+  "impPartners": "南非 78%、中国 10%、台湾 3%、日本 1%、印度 1%（2023年）",
+  "envIssues": "过度放牧；严重土壤侵蚀；地力耗竭；荒漠化；高原调水工程控制、蓄存并将水调往南非",
+  "overview": "被南非环绕的中等偏低收入经济体；环境脆弱、政局不稳；重点投资基础设施和可再生能源；贫困严重；新冠疫情导致城市就业和收入减少；系统性腐败"
+ },
+ "unescoZh": {
+  "985": "马洛蒂—德拉肯斯堡公园"
+ },
+ "video": {
+  "id": "fK4Pg_lBxm4",
+  "title": "Lesotho Travel 2025 & The Untold Beauty Of Basotho Culture"
+ }
+}

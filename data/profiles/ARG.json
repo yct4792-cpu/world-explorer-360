@@ -1,0 +1,660 @@
+{
+ "iso3": "ARG",
+ "video": {
+  "id": "rul_8oxQ8NI",
+  "title": "Explore - Argentina - Patagonia to the Pampas 1 of 4 - BBC Travel Documentary - YouTube"
+ },
+ "history": [
+  [
+   "c. 7000 BC",
+   "Cave of the Hands",
+   "手洞岩画",
+   "Hunter-gatherers in Patagonia began stencilling hands and painting guanaco hunts at Cueva de las Manos.",
+   "巴塔哥尼亚的狩猎采集者开始在“手洞”留下手印和狩猎原驼的岩画。"
+  ],
+  [
+   "1580",
+   "Buenos Aires refounded",
+   "重建布宜诺斯艾利斯",
+   "After an earlier settlement was abandoned, Juan de Garay founded the city again for Spain. In 1776 it became capital of the Viceroyalty of the Río de la Plata.",
+   "早期定居点废弃后，胡安·德·加雷为西班牙重建该城。1776年，它成为拉普拉塔总督辖区首府。"
+  ],
+  [
+   "1810",
+   "May Revolution",
+   "五月革命",
+   "Residents of Buenos Aires removed the Spanish viceroy and set up their own junta.",
+   "布宜诺斯艾利斯居民罢免西班牙总督，成立自己的执政委员会。"
+  ],
+  [
+   "1816",
+   "Independence",
+   "宣布独立",
+   "A congress in Tucumán declared independence on 9 July. José de San Martín then led an army across the Andes to help free Chile and Peru.",
+   "7月9日，图库曼会议宣布独立。何塞·德·圣马丁随后率军翻越安第斯山，协助解放智利和秘鲁。"
+  ],
+  [
+   "1853-1880",
+   "A federal nation",
+   "联邦国家的形成",
+   "The 1853 constitution created a federal republic after decades of civil war. Buenos Aires became the federal capital in 1880, while military campaigns seized Indigenous lands in Patagonia.",
+   "数十年内战之后，1853年宪法确立联邦共和国。1880年布宜诺斯艾利斯成为联邦首都，同期的军事行动夺取了巴塔哥尼亚原住民的土地。"
+  ],
+  [
+   "1880-1914",
+   "Mass immigration",
+   "移民大潮",
+   "Millions arrived, above all from Italy and Spain, as beef and grain exports made the country one of the world's richest.",
+   "数百万移民到来，以意大利人和西班牙人居多；牛肉和谷物出口使阿根廷跻身当时世界最富裕国家之列。"
+  ],
+  [
+   "1946",
+   "Perón elected",
+   "庇隆当选",
+   "Juan Perón won the presidency with labour support. He and Eva Perón expanded workers' rights and welfare, and Peronism has shaped politics ever since.",
+   "胡安·庇隆在劳工支持下当选总统。他与伊娃·庇隆扩大劳工权利和福利，庇隆主义此后长期影响政坛。"
+  ],
+  [
+   "1976-1983",
+   "Military dictatorship",
+   "军事独裁",
+   "A junta seized power and carried out forced disappearances; human rights groups estimate up to 30,000 victims. In 1982 it fought and lost a war with the UK over the Falkland Islands (Malvinas).",
+   "军政府夺权并实施强迫失踪，人权组织估计受害者多达3万人。1982年，军政府与英国就福克兰群岛（马尔维纳斯群岛）开战并战败。"
+  ],
+  [
+   "1983",
+   "Return to democracy",
+   "恢复民主",
+   "Elections ended military rule, and leaders of the junta were put on trial in 1985.",
+   "选举结束了军人统治，军政府领导人于1985年受审。"
+  ],
+  [
+   "2001-2002",
+   "Economic collapse",
+   "经济崩溃",
+   "A banking crisis, unrest and a record debt default ended the fixed link between the peso and the US dollar.",
+   "银行危机、社会动荡和创纪录的债务违约，终结了比索与美元挂钩的制度。"
+  ],
+  [
+   "2022",
+   "Third World Cup",
+   "第三次捧起世界杯",
+   "The men's football team, captained by Lionel Messi, won the World Cup in Qatar, after earlier titles in 1978 and 1986.",
+   "由梅西担任队长的国家男足在卡塔尔夺得世界杯，此前曾于1978年和1986年夺冠。"
+  ]
+ ],
+ "festivals": [
+  [
+   "Mendoza Grape Harvest Festival",
+   "门多萨葡萄丰收节",
+   3,
+   "Parades, a harvest queen and a big open-air show celebrate the wine season.",
+   "以花车游行、葡萄女王评选和大型露天演出庆祝葡萄酒季。",
+   "Fiesta Nacional de la Vendimia"
+  ],
+  [
+   "Cosquín Folk Festival",
+   "科斯金民俗音乐节",
+   1,
+   "Nine nights of folk music and dance in the hills of Córdoba.",
+   "在科尔多瓦山区举行的九夜民间音乐与舞蹈盛会。",
+   "Cosquín Festival"
+  ],
+  [
+   "Buenos Aires Tango Festival",
+   "布宜诺斯艾利斯探戈节",
+   8,
+   "Concerts, free classes and the World Tango Championship.",
+   "举办音乐会、免费课程和世界探戈锦标赛。",
+   "World tango dance tournament"
+  ],
+  [
+   "Gualeguaychú Carnival",
+   "瓜莱瓜伊丘狂欢节",
+   2,
+   "Feathered dance troupes compete through the summer weekends.",
+   "夏季周末，身披羽饰的舞队同场竞技。",
+   "Carnival of Gualeguaychú"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Asado",
+    "阿根廷烤肉"
+   ],
+   "wiki": "Asado",
+   "type": "dish",
+   "d": [
+    "Beef ribs, sausages and offal grilled slowly over embers; as much a gathering as a meal.",
+    "用炭火余烬慢烤牛肋排、香肠和内脏，既是一餐饭，也是一场聚会。"
+   ]
+  },
+  {
+   "n": [
+    "Empanada",
+    "肉馅卷饼（恩帕纳达）"
+   ],
+   "wiki": "Empanada",
+   "type": "street",
+   "d": [
+    "Baked or fried pastry filled with beef, chicken, cheese or maize; each province has its own version.",
+    "烤或炸的半月形馅饼，内馅有牛肉、鸡肉、奶酪或玉米，各省风味不同。"
+   ]
+  },
+  {
+   "n": [
+    "Choripán",
+    "香肠三明治"
+   ],
+   "wiki": "Choripán",
+   "type": "street",
+   "d": [
+    "A grilled chorizo in crusty bread with chimichurri, sold at stalls and football grounds.",
+    "脆皮面包夹烤香肠，配奇米丘里酱，常见于小摊和球场。"
+   ]
+  },
+  {
+   "n": [
+    "Locro",
+    "洛克罗炖菜"
+   ],
+   "wiki": "Locro",
+   "type": "dish",
+   "d": [
+    "A thick stew of maize, beans, squash and meat eaten on 25 May.",
+    "用玉米、豆类、南瓜和肉炖成的浓汤，5月25日常吃。"
+   ]
+  },
+  {
+   "n": [
+    "Alfajor",
+    "夹心饼"
+   ],
+   "wiki": "Alfajor",
+   "type": "sweet",
+   "d": [
+    "Two soft biscuits joined with dulce de leche, often coated in chocolate.",
+    "两片松软饼干夹牛奶焦糖酱，常裹巧克力。"
+   ]
+  },
+  {
+   "n": [
+    "Mate",
+    "马黛茶"
+   ],
+   "wiki": "Mate (drink)",
+   "type": "drink",
+   "d": [
+    "An infusion of yerba mate leaves sipped through a metal straw and shared among friends.",
+    "用巴拉圭冬青叶冲泡，以金属吸管饮用，朋友间轮流分享。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Iguazú Falls",
+    "伊瓜苏瀑布"
+   ],
+   "wiki": "Iguazu Falls",
+   "lat": -25.695,
+   "lon": -54.437,
+   "d": [
+    "About 275 falls along the Brazilian border, reached by walkways above the Devil's Throat.",
+    "位于巴西边境，由约275股瀑布组成，步道直达“魔鬼咽喉”上方。"
+   ]
+  },
+  {
+   "n": [
+    "Perito Moreno Glacier",
+    "佩里托莫雷诺冰川"
+   ],
+   "wiki": "Perito Moreno Glacier",
+   "lat": -50.496,
+   "lon": -73.05,
+   "d": [
+    "A vast glacier whose front breaks off into Lake Argentino with a roar.",
+    "巨大冰川，前缘崩裂坠入阿根廷湖，声势惊人。"
+   ]
+  },
+  {
+   "n": [
+    "Plaza de Mayo",
+    "五月广场"
+   ],
+   "wiki": "Plaza de Mayo",
+   "lat": -34.608,
+   "lon": -58.372,
+   "d": [
+    "The political heart of Buenos Aires, facing the pink presidential palace.",
+    "布宜诺斯艾利斯的政治中心，正对粉红色的总统府。"
+   ]
+  },
+  {
+   "n": [
+    "Teatro Colón",
+    "科隆剧院"
+   ],
+   "wiki": "Teatro Colón",
+   "lat": -34.601,
+   "lon": -58.383,
+   "d": [
+    "An opera house opened in 1908 and famed for its acoustics.",
+    "1908年启用的歌剧院，以音响效果著称。"
+   ]
+  },
+  {
+   "n": [
+    "Quebrada de Humahuaca",
+    "乌玛瓦卡山谷"
+   ],
+   "wiki": "Quebrada de Humahuaca",
+   "lat": -23.2,
+   "lon": -65.35,
+   "d": [
+    "A colourful Andean valley that has been a trade route for some 10,000 years.",
+    "色彩斑斓的安第斯山谷，作为贸易通道已有约一万年历史。"
+   ]
+  },
+  {
+   "n": [
+    "Ushuaia",
+    "乌斯怀亚"
+   ],
+   "wiki": "Ushuaia",
+   "lat": -54.8,
+   "lon": -68.3,
+   "d": [
+    "A port on the Beagle Channel, often called the world's southernmost city and a gateway to Antarctica.",
+    "比格尔海峡畔的港口，常被称为世界最南端的城市，也是前往南极的门户。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Iberá Wetlands",
+    "伊比拉湿地"
+   ],
+   "wiki": "Iberá Wetlands",
+   "lat": -28.5,
+   "lon": -57.2,
+   "d": [
+    "Huge marshes in Corrientes with caimans, capybaras and reintroduced jaguars.",
+    "位于科连特斯省的大片沼泽，有凯门鳄、水豚和重新引入的美洲豹。"
+   ]
+  },
+  {
+   "n": [
+    "Ischigualasto Provincial Park",
+    "伊沙瓜拉斯托省立公园"
+   ],
+   "wiki": "Ischigualasto Provincial Park",
+   "lat": -30.16,
+   "lon": -67.84,
+   "d": [
+    "The moonlike Valley of the Moon, with some of the earliest known dinosaur fossils.",
+    "宛如月球表面的“月亮谷”，出土了已知最早的一批恐龙化石。"
+   ]
+  },
+  {
+   "n": [
+    "Cachi",
+    "卡奇"
+   ],
+   "wiki": "Cachi, Argentina",
+   "lat": -25.12,
+   "lon": -66.16,
+   "d": [
+    "A whitewashed village in the Calchaquí Valleys of Salta.",
+    "萨尔塔省卡尔查基山谷中的白色小镇。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Los Glaciares National Park",
+    "冰川国家公园"
+   ],
+   "wiki": "Los Glaciares National Park",
+   "lat": -50.0,
+   "lon": -73.2,
+   "d": [
+    "Icefields, blue lakes and the granite spires of Mount Fitz Roy.",
+    "有冰原、蓝色湖泊和菲茨罗伊峰的花岗岩尖峰。"
+   ]
+  },
+  {
+   "n": [
+    "Iguazú National Park",
+    "伊瓜苏国家公园"
+   ],
+   "wiki": "Iguazú National Park",
+   "lat": -25.68,
+   "lon": -54.4,
+   "d": [
+    "Atlantic rainforest around the falls, with toucans, coatis and jaguars.",
+    "瀑布周围的大西洋雨林，有巨嘴鸟、长鼻浣熊和美洲豹。"
+   ]
+  },
+  {
+   "n": [
+    "Nahuel Huapi National Park",
+    "纳韦尔瓦皮国家公园"
+   ],
+   "wiki": "Nahuel Huapi National Park",
+   "lat": -41.0,
+   "lon": -71.5,
+   "d": [
+    "Forests, lakes and mountains around Bariloche, created from land donated by explorer Francisco Moreno.",
+    "环绕巴里洛切的森林、湖泊和群山，由探险家弗朗西斯科·莫雷诺捐赠的土地发展而来。"
+   ]
+  }
+ ],
+ "wildlife": [
+  {
+   "n": [
+    "Guanaco",
+    "原驼"
+   ],
+   "wiki": "Guanaco",
+   "d": [
+    "A wild relative of the llama found across Patagonia and the Andes.",
+    "美洲驼的野生近亲，遍布巴塔哥尼亚和安第斯山区。"
+   ]
+  },
+  {
+   "n": [
+    "Southern right whale",
+    "南露脊鲸"
+   ],
+   "wiki": "Southern right whale",
+   "d": [
+    "Gathers to breed off Península Valdés from about June to December.",
+    "约6月至12月聚集在瓦尔德斯半岛附近海域繁殖。"
+   ]
+  },
+  {
+   "n": [
+    "Magellanic penguin",
+    "麦哲伦企鹅"
+   ],
+   "wiki": "Magellanic penguin",
+   "d": [
+    "Nests in big colonies such as Punta Tombo on the Atlantic coast.",
+    "在大西洋沿岸的通博角等地大群筑巢。"
+   ]
+  },
+  {
+   "n": [
+    "Andean condor",
+    "安第斯神鹫"
+   ],
+   "wiki": "Andean condor",
+   "d": [
+    "A giant soaring vulture with a wingspan of about 3 m.",
+    "善于翱翔的巨型鹫类，翼展约3米。"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "n": [
+    "José de San Martín",
+    "何塞·德·圣马丁"
+   ],
+   "wiki": "José de San Martín",
+   "cat": "leader",
+   "life": "1778-1850",
+   "d": [
+    "General who helped free Argentina, Chile and Peru from Spain.",
+    "协助阿根廷、智利和秘鲁摆脱西班牙统治的将军。"
+   ]
+  },
+  {
+   "n": [
+    "Eva Perón",
+    "伊娃·庇隆"
+   ],
+   "wiki": "Eva Perón",
+   "cat": "leader",
+   "life": "1919-1952",
+   "d": [
+    "First Lady who promoted labour causes and votes for women.",
+    "第一夫人，推动劳工事业和妇女选举权。"
+   ]
+  },
+  {
+   "n": [
+    "Jorge Luis Borges",
+    "豪尔赫·路易斯·博尔赫斯"
+   ],
+   "wiki": "Jorge Luis Borges",
+   "cat": "arts",
+   "life": "1899-1986",
+   "d": [
+    "Writer of brilliant short stories full of mirrors, labyrinths and paradox.",
+    "短篇小说大师，作品充满镜子、迷宫与悖论。"
+   ]
+  },
+  {
+   "n": [
+    "Astor Piazzolla",
+    "阿斯托尔·皮亚佐拉"
+   ],
+   "wiki": "Astor Piazzolla",
+   "cat": "arts",
+   "life": "1921-1992",
+   "d": [
+    "Composer and bandoneon player who created nuevo tango.",
+    "作曲家、班多钮手风琴演奏家，开创“新探戈”。"
+   ]
+  },
+  {
+   "n": [
+    "Bernardo Houssay",
+    "贝尔纳多·奥赛"
+   ],
+   "wiki": "Bernardo Houssay",
+   "cat": "science",
+   "life": "1887-1971",
+   "d": [
+    "Physiologist who shared the 1947 Nobel Prize for work on the pituitary gland and sugar metabolism.",
+    "生理学家，因研究脑垂体与糖代谢而分享1947年诺贝尔奖。"
+   ]
+  },
+  {
+   "n": [
+    "César Milstein",
+    "塞萨尔·米尔斯坦"
+   ],
+   "wiki": "César Milstein",
+   "cat": "science",
+   "life": "1927-2002",
+   "d": [
+    "Biochemist who shared the 1984 Nobel Prize for monoclonal antibodies.",
+    "生物化学家，因单克隆抗体研究分享1984年诺贝尔奖。"
+   ]
+  },
+  {
+   "n": [
+    "Diego Maradona",
+    "迭戈·马拉多纳"
+   ],
+   "wiki": "Diego Maradona",
+   "cat": "sport",
+   "life": "1960-2020",
+   "d": [
+    "Football legend and captain of the 1986 World Cup winners.",
+    "足球传奇，1986年世界杯冠军队队长。"
+   ]
+  },
+  {
+   "n": [
+    "Lionel Messi",
+    "利昂内尔·梅西"
+   ],
+   "wiki": "Lionel Messi",
+   "cat": "sport",
+   "life": "b. 1987",
+   "d": [
+    "Forward who captained the 2022 World Cup winners and has won a record number of Ballon d'Or awards.",
+    "前锋，2022年世界杯冠军队队长，金球奖获奖次数居历史首位。"
+   ]
+  }
+ ],
+ "intro": [
+  "Argentina runs from subtropical jungle in the north to the windswept tip of Patagonia, with the high Andes to the west and the fertile Pampas at its heart. The largest Spanish-speaking country by area, it blends Indigenous, Spanish, Italian and many other traditions. Tango, football, grilled beef, wine and a strong literary culture are known around the world.",
+  "阿根廷从北部亚热带丛林延伸到狂风吹拂的巴塔哥尼亚南端，西有高耸的安第斯山脉，中部是肥沃的潘帕斯草原。它是面积最大的西班牙语国家，融合了原住民、西班牙、意大利等多种传统。探戈、足球、烤牛肉、葡萄酒和深厚的文学传统闻名世界。"
+ ],
+ "politics": {
+  "system": [
+   "A federal republic of 23 provinces and the autonomous city of Buenos Aires. The president is elected for four years, with one consecutive re-election allowed, and Congress has a Chamber of Deputies and a Senate. Voting is compulsory for most adults.",
+   "联邦共和国，由23个省和布宜诺斯艾利斯自治市组成。总统任期四年，可连任一次；国会由众议院和参议院组成。多数成年人必须投票。"
+  ],
+  "relations": [
+   "A member of the UN, OAS, G20 and Mercosur, with Brazil, China and the US as major partners. It claims the Falkland Islands (Malvinas), South Georgia and the South Sandwich Islands, which the UK administers and also claims, and part of Antarctica.",
+   "联合国、美洲国家组织、二十国集团和南方共同市场成员，主要伙伴为巴西、中国和美国。阿根廷对福克兰群岛（马尔维纳斯群岛）、南乔治亚岛和南桑威奇群岛提出主权要求，这些岛屿由英国管辖并主张主权；阿根廷还对南极部分地区提出要求。"
+  ],
+  "challenges": [
+   "Recurrent inflation, foreign debt and poverty dominate debate, along with how fast to cut public spending. Relations between the national government and the provinces are often strained.",
+   "反复出现的通胀、外债和贫困是争论焦点，削减公共开支的速度也存在分歧。中央政府与各省的关系时常紧张。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "One kiss on the cheek is a common greeting, even among men who know each other. Sharing mate from one gourd is a sign of friendship, and dinner rarely starts before 9 pm.",
+   "常见的问候是贴面吻一下，熟识的男性之间也是如此。共用一个葫芦杯喝马黛茶表示友谊，晚餐很少在晚上九点前开始。"
+  ],
+  "education": [
+   "Public education is free, including at state universities such as the University of Buenos Aires. Literacy is high, though results differ between provinces.",
+   "公立教育免费，布宜诺斯艾利斯大学等公立大学也不例外。识字率高，但各省教育水平有差异。"
+  ],
+  "health": [
+   "Public hospitals treat everyone free of charge, alongside union-run insurance funds and private care. Services are strongest in the big cities.",
+   "公立医院向所有人免费开放，另有工会医疗保险和私人医疗。大城市的医疗资源最为充足。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Gaucho dress, with loose bombacha trousers, a wide belt, neckerchief, beret or hat and a poncho, is worn at rural festivals.",
+   "高乔人服装包括宽松的灯笼裤、宽腰带、领巾、贝雷帽或宽檐帽以及斗篷，常见于乡村节庆。"
+  ],
+  "architecture": [
+   "Buenos Aires mixes French-style mansions, Italianate houses and Art Deco towers. Córdoba and Salta keep Spanish colonial churches, and Jesuit ruins survive in Misiones.",
+   "布宜诺斯艾利斯融合法式宅邸、意大利风格住宅和装饰艺术风格高楼。科尔多瓦和萨尔塔保留西班牙殖民时期教堂，米西奥内斯省存有耶稣会遗址。"
+  ],
+  "music": [
+   "Tango grew up in the working-class districts of Buenos Aires and Montevideo in the late 1800s. Folk styles include chamamé, zamba and chacarera.",
+   "探戈于19世纪末诞生在布宜诺斯艾利斯和蒙得维的亚的工人街区。民间音乐有查马梅、桑巴舞曲（zamba）和恰卡雷拉等。"
+  ],
+  "arts": [
+   "Argentina has a rich literature, including Jorge Luis Borges and Julio Cortázar, and an award-winning film industry. Crafts include silverwork, leather and Andean weaving; fileteado is a decorative painting style of Buenos Aires.",
+   "阿根廷文学底蕴深厚，代表作家有博尔赫斯和科塔萨尔，电影也屡获国际奖项。手工艺包括银器、皮革和安第斯织物；菲勒特装饰画是布宜诺斯艾利斯特有的艺术。"
+  ],
+  "lifestyle": [
+   "Cafés, long family lunches and the Sunday asado are central to social life. Football loyalties run deep, and city nights go on late.",
+   "咖啡馆、漫长的家庭午餐和周日烤肉是社交生活的核心。人们对足球队忠心耿耿，城市夜生活持续到很晚。"
+  ]
+ },
+ "ingredients": [
+  "Beef, wheat, maize, potatoes, squash, cheese, dulce de leche, parsley, oregano, garlic, yerba mate and Malbec grapes.",
+  "牛肉、小麦、玉米、土豆、南瓜、奶酪、牛奶焦糖酱、欧芹、牛至、大蒜、马黛茶叶和马尔贝克葡萄。"
+ ],
+ "cuisines": [
+  "Buenos Aires favours pizza, pasta and grilled beef. The north-west cooks Andean dishes such as humita and tamales, the north-east uses cassava and river fish, and Patagonia is known for lamb, trout and Welsh teas.",
+  "布宜诺斯艾利斯偏爱比萨、意面和烤牛肉。西北部有玉米糊（乌米塔）和玉米粽等安第斯菜肴，东北部多用木薯和河鱼，巴塔哥尼亚则以羊肉、鳟鱼和威尔士茶点闻名。"
+ ],
+ "nature": {
+  "ecosystems": [
+   "Habitats include Pampas grassland, Patagonian steppe, Andean forest, the dry Chaco, Atlantic rainforest, wetlands and rich South Atlantic seas.",
+   "包括潘帕斯草原、巴塔哥尼亚灌丛草原、安第斯森林、干旱的查科、大西洋雨林、湿地和物产丰富的南大西洋。"
+  ],
+  "challenges": [
+   "Clearing of Chaco forest for farming, soil erosion, shrinking glaciers, wetland fires and river pollution around Buenos Aires are key issues.",
+   "主要问题有为农业砍伐查科森林、水土流失、冰川退缩、湿地火灾以及布宜诺斯艾利斯周边河流污染。"
+  ]
+ },
+ "travel": {
+  "season": [
+   "October to April suits Patagonia; September to November and March to May are pleasant in Buenos Aires, Mendoza and the north. Ski resorts run from about June to September.",
+   "10月至次年4月适合游巴塔哥尼亚；9月至11月和3月至5月，布宜诺斯艾利斯、门多萨和北部气候宜人。滑雪季约为6月至9月。"
+  ],
+  "transport": [
+   "Most flights land at Ezeiza airport near Buenos Aires. Distances are great, so travellers combine domestic flights with comfortable long-distance buses.",
+   "国际航班多抵达布宜诺斯艾利斯附近的埃塞萨机场。国内距离遥远，旅行者常结合国内航班与舒适的长途巴士。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Buenos Aires: historic centre, San Telmo, Teatro Colón and tango",
+    "布宜诺斯艾利斯：老城、圣特尔莫、科隆剧院和探戈"
+   ],
+   [
+    "4-5",
+    "Iguazú Falls",
+    "伊瓜苏瀑布"
+   ],
+   [
+    "6-8",
+    "Mendoza vineyards and views of Aconcagua",
+    "门多萨酒庄与阿空加瓜山景"
+   ],
+   [
+    "9-11",
+    "El Calafate and El Chaltén for glaciers and hiking",
+    "埃尔卡拉法特和埃尔查尔滕：冰川与徒步"
+   ],
+   [
+    "12-14",
+    "Ushuaia and the Beagle Channel",
+    "乌斯怀亚与比格尔海峡"
+   ]
+  ],
+  "budget": [
+   45,
+   120,
+   280
+  ]
+ },
+ "zh": {
+  "climate": "大部分为温带气候；东南部干旱；西南部为亚南极气候",
+  "terrain": "北半部为肥沃的潘帕斯平原，南部为平坦至起伏的巴塔哥尼亚高原，西部边境为崎岖的安第斯山脉",
+  "highest": "阿空加瓜山（位于门多萨省西北角；南美洲最高点）6,962米",
+  "lowest": "卡尔冯湖（位于圣克鲁斯省圣胡利安港与科曼丹特路易斯彼德拉布埃纳之间）-105米",
+  "resources": "潘帕斯肥沃平原、铅、锌、锡、铜、铁矿石、锰、石油、铀、耕地",
+  "hazards": "安第斯山区的圣米格尔-德图库曼和门多萨地区易发生地震；潘佩罗风是可侵袭潘帕斯和东北部的猛烈风暴；部分地区有严重洪水。火山活动：沿智利边境的安第斯山脉有火山活动；科帕韦火山（2,997米）最近一次喷发为2000年；其他历史上活跃的火山包括尤耶亚科、迈波、普兰琼-佩特罗阿、圣何塞、特罗门、图蓬加蒂托和别德马",
+  "ethnic": "欧洲裔（多为西班牙和意大利后裔）及梅斯蒂索人（欧洲与原住民混血）97.2%，原住民2.4%，非洲裔0.4%（2010年估计）",
+  "languages": "西班牙语（官方）、意大利语、英语、德语、法语、原住民语言（克丘亚语、瓜拉尼语、马普切语）",
+  "religions": "罗马天主教62.9%，福音派15.3%（五旬节派13%，其他福音派2.3%），耶和华见证人和耶稣基督教会1.4%，其他1.2%（包括穆斯林、犹太教徒），无宗教18.9%（包括不可知论者和无神论者），未说明0.3%（2019年估计）",
+  "govType": "总统制共和国",
+  "independence": "1816年7月9日（脱离西班牙）",
+  "holiday": "革命日（五月革命纪念日），5月25日（1810年）",
+  "symbols": "五月太阳（带人脸的太阳标志）",
+  "colors": "天蓝、白",
+  "industries": "食品加工、汽车、耐用消费品、纺织、化工和石化、印刷、冶金、钢铁",
+  "agri": "玉米、大豆、甘蔗、小麦、牛奶、葵花籽、大麦、牛肉、土豆、鸡肉（2023年）",
+  "expGoods": "豆粕、玉米、卡车、豆油、原油（2023年）",
+  "impGoods": "大豆、汽车零部件、成品油、天然气、汽车（2023年）",
+  "expPartners": "巴西18%，美国9%，智利8%，中国8%，印度4%（2023年）",
+  "impPartners": "巴西23%，中国20%，美国12%，巴拉圭5%，德国4%（2023年）",
+  "envIssues": "森林砍伐；土壤退化（侵蚀、盐碱化）；荒漠化；空气污染；水污染",
+  "overview": "大型多元化经济体；因债务、快速通胀和投资者意愿下降而存在金融风险；资源丰富、出口导向型增长模式；与中国贸易往来增加；二十国集团和美洲国家组织的重要成员；有将企业国有化和低报通胀的倾向"
+ },
+ "unescoZh": {
+  "145": "冰川国家公园",
+  "275": "瓜拉尼人聚居地的耶稣会传教区：阿根廷的圣伊格纳西奥米尼、圣安娜、罗雷托和圣母玛利亚艾尔马约尔村遗迹以及巴西的圣米格尔杜斯米索纳斯遗迹",
+  "303": "伊瓜苏国家公园",
+  "936": "平图拉斯河手洞",
+  "937": "瓦尔德斯半岛",
+  "966": "伊沙瓜拉斯托-塔拉姆佩雅自然公园",
+  "995": "科尔多瓦耶稣会街区和牧场",
+  "1116": "乌玛瓦卡峡谷",
+  "1459": "印加路网",
+  "1321": "勒·柯布西耶的建筑作品，对现代主义运动的杰出贡献",
+  "1526": "卢斯阿莱尔塞斯国家公园",
+  "1681": "ESMA“记忆博物馆”——前秘密拘留、酷刑和灭绝中心"
+ }
+}

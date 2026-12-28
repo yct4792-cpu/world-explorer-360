@@ -1,0 +1,680 @@
+{
+ "iso3": "IDN",
+ "intro": [
+  "Indonesia is the world's largest archipelago, with more than 17,000 islands strung along the equator between Asia and Oceania. It has the world's largest Muslim population and hundreds of ethnic groups and languages, joined by the motto 'Unity in Diversity'. Volcanoes, rainforests and coral reefs share the map with ancient temples and fast-growing cities.",
+  "印度尼西亚是世界最大的群岛国家，一万七千多个岛屿沿赤道散布于亚洲与大洋洲之间。它拥有世界上最多的穆斯林人口，以及数百个民族和语言，以“殊途同归”（多样性中的统一）为国家格言。火山、雨林、珊瑚礁与古老寺庙和快速发展的城市并存。"
+ ],
+ "history": [
+  [
+   "c. 1.5 million years ago onward",
+   "Java Man",
+   "爪哇人",
+   "Fossils of Homo erectus were found at Trinil and Sangiran in Java.",
+   "爪哇的特里尼尔和桑义兰出土直立人化石。"
+  ],
+  [
+   "7th-13th centuries",
+   "Srivijaya",
+   "三佛齐（室利佛逝）",
+   "The Buddhist maritime power of Srivijaya, centred on Palembang, controlled trade through the Malacca Strait.",
+   "以巨港为中心的佛教海上强国室利佛逝控制马六甲海峡贸易。"
+  ],
+  [
+   "8th-9th centuries",
+   "Borobudur and Prambanan",
+   "婆罗浮屠与普兰巴南",
+   "Dynasties in central Java built the great Buddhist and Hindu monuments.",
+   "中爪哇诸王朝修建了宏伟的佛教与印度教建筑。"
+  ],
+  [
+   "1293-c. 1500",
+   "Majapahit",
+   "满者伯夷",
+   "The Majapahit kingdom of East Java became a dominant power in the islands under Hayam Wuruk and minister Gajah Mada.",
+   "东爪哇的满者伯夷王国在哈奄·武禄和宰相加查·马达时期成为群岛强国。"
+  ],
+  [
+   "13th-16th centuries",
+   "Spread of Islam",
+   "伊斯兰教传播",
+   "Islam spread through trading ports, and sultanates such as Aceh, Demak and later Mataram arose.",
+   "伊斯兰教经贸易港口传播，亚齐、淡目及后来的马打兰等苏丹国兴起。"
+  ],
+  [
+   "1602-1800",
+   "Dutch East India Company",
+   "荷兰东印度公司",
+   "The VOC sought the spice trade and made Batavia (Jakarta) its headquarters in 1619.",
+   "荷兰东印度公司争夺香料贸易，1619年以巴达维亚（雅加达）为总部。"
+  ],
+  [
+   "1825-1830",
+   "Java War",
+   "爪哇战争",
+   "Prince Diponegoro led a major revolt against Dutch rule.",
+   "蒂博尼哥罗王子领导大规模反荷起义。"
+  ],
+  [
+   "1942-1945",
+   "Japanese occupation",
+   "日本占领",
+   "Japan ended Dutch control during the war, with severe forced labour and shortages.",
+   "日本在战争期间终结荷兰统治，强征劳役，物资极度匮乏。"
+  ],
+  [
+   "1945-1949",
+   "Independence struggle",
+   "独立斗争",
+   "Sukarno and Hatta proclaimed independence on 17 August 1945; the Netherlands transferred sovereignty in 1949.",
+   "苏加诺和哈达于1945年8月17日宣布独立，荷兰于1949年移交主权。"
+  ],
+  [
+   "1955",
+   "Bandung Conference",
+   "万隆会议",
+   "Leaders of Asian and African states met in Bandung, a step toward the Non-Aligned Movement.",
+   "亚非国家领导人在万隆集会，推动了不结盟运动的形成。"
+  ],
+  [
+   "1965-1998",
+   "Mass killings and New Order",
+   "大屠杀与新秩序时期",
+   "After an attempted coup in 1965, anti-communist violence killed hundreds of thousands. Suharto then ruled until protests during a financial crisis in 1998.",
+   "1965年未遂政变后，反共暴力造成数十万人死亡。此后苏哈托执政，直至1998年金融危机期间的抗议使其下台。"
+  ],
+  [
+   "1999-2004",
+   "Reform, Timor-Leste and tsunami",
+   "改革、东帝汶与海啸",
+   "Democratic reform began and East Timor voted for independence in 1999. The December 2004 tsunami devastated Aceh, where peace was agreed in 2005.",
+   "民主改革开启，1999年东帝汶公投选择独立。2004年12月海啸重创亚齐，2005年当地达成和平协议。"
+  ],
+  [
+   "2022-2024",
+   "New capital project",
+   "新首都计划",
+   "A law set out moving the capital to Nusantara in Borneo; the first Independence Day ceremony was held there in 2024.",
+   "立法确定将首都迁往婆罗洲的努山塔拉，2024年在当地首次举行独立日庆典。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "Indonesia is a presidential republic. Voters directly elect the president, the House of Representatives and a regional council, and provinces and districts have wide autonomy. The state philosophy, Pancasila, recognises belief in one God alongside unity and social justice.",
+   "印度尼西亚为总统制共和国。选民直接选举总统、国会和地方代表理事会，省县享有广泛自治。建国理念“潘查希拉”强调信仰唯一神明、国家统一与社会公正。"
+  ],
+  "relations": [
+   "It is a founding member of ASEAN and the Non-Aligned Movement, belongs to the G20 and joined BRICS in 2025. Its 'free and active' foreign policy keeps ties with China, the US, Japan and Australia.",
+   "印尼是东盟和不结盟运动创始成员、二十国集团成员，2025年加入金砖国家。其“独立积极”外交与中、美、日、澳均保持联系。"
+  ],
+  "challenges": [
+   "Regional inequality, corruption, deforestation and job creation are ongoing issues. In Papua, separatist groups contest Indonesian rule. China's claimed line in the South China Sea overlaps waters around the Natuna Islands that Indonesia regards as its exclusive economic zone.",
+   "地区差距、腐败、毁林和就业是长期议题。在巴布亚，分离主义团体反对印尼统治。中国在南海主张的线与印尼认定为其专属经济区的纳土纳海域存在重叠。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Use the right hand for eating and giving, greet elders first and dress modestly at mosques and temples. Saving face and calm speech are valued, and customs vary widely by island.",
+   "进食和递物用右手，先向长者致意，进入清真寺和庙宇衣着应端庄。人们重视保全面子和语气平和，各岛习俗差异很大。"
+  ],
+  "education": [
+   "Compulsory basic education covers nine years, with state efforts to extend it. Islamic schools (madrasah and pesantren) work beside general schools, and quality varies between regions.",
+   "基础义务教育为九年，政府正推动延长。伊斯兰学校与普通学校并行，各地质量不一。"
+  ],
+  "health": [
+   "The national insurance scheme JKN, begun in 2014, is among the world's largest. Puskesmas community clinics give basic care, but remote islands lack specialists.",
+   "2014年启动的全民健康保险是世界规模最大的医保之一。社区卫生中心提供基本服务，但偏远岛屿缺乏专科医生。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Batik cloth and the kebaya blouse are national icons. Regional dress ranges from Balinese temple sarongs to Minangkabau horned headdresses and Dayak beadwork.",
+   "蜡染和卡巴雅上衣是国家象征。地方服饰从巴厘寺庙纱笼到米南加保牛角头饰和达雅族珠饰，丰富多样。"
+  ],
+  "architecture": [
+   "Stone temples, tiered mosque roofs, Balinese split gates, Toraja boat-shaped tongkonan houses and Minangkabau rumah gadang show great variety.",
+   "石造寺庙、层叠式清真寺屋顶、巴厘善恶门、托拉查船形屋和米南加保大屋，风格极为多样。"
+  ],
+  "music": [
+   "Gamelan orchestras accompany dance and theatre in Java and Bali. Dangdut is a popular dance music, and Sundanese angklung uses bamboo tubes.",
+   "佳美兰乐队为爪哇和巴厘的舞蹈戏剧伴奏。“当嘟”是流行舞曲，巽他人的“昂格隆”以竹筒奏乐。"
+  ],
+  "arts": [
+   "Wayang puppetry, batik, keris daggers and ikat weaving are recognised traditions. Modern literature is led by writers such as Pramoedya Ananta Toer.",
+   "哇扬戏偶、蜡染、格里斯短剑和扎经织布是公认的传统。现代文学以普拉姆迪亚·阿南达·杜尔等作家为代表。"
+  ],
+  "lifestyle": [
+   "Gotong royong, or mutual help, shapes villages and neighbourhoods. Street food, motorbikes, football and badminton colour everyday life.",
+   "“互助合作”（gotong royong）精神贯穿乡村和社区。街头小吃、摩托车、足球和羽毛球点缀日常生活。"
+  ]
+ },
+ "festivals": [
+  [
+   "Nyepi",
+   "静居日",
+   3,
+   "Bali's Day of Silence, usually in March: no travel, work or lights, after ogoh-ogoh monster parades.",
+   "巴厘岛的静默之日，通常在3月，前夜有“奥戈奥戈”鬼怪游行，当日不出行、不工作、不点灯。",
+   "Nyepi"
+  ],
+  [
+   "Lebaran (Eid al-Fitr)",
+   "开斋节",
+   0,
+   "Millions travel home for family visits and ketupat rice cakes at the end of Ramadan.",
+   "斋月结束后，数以百万计的人返乡团聚，享用米粽“克杜巴”。",
+   "Lebaran"
+  ],
+  [
+   "Waisak",
+   "卫塞节",
+   5,
+   "Buddhists walk in procession to Borobudur, usually in May.",
+   "佛教徒列队前往婆罗浮屠，通常在5月。",
+   "Vesak"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   8,
+   "17 August is celebrated with flag ceremonies and games such as climbing greased poles.",
+   "8月17日举行升旗仪式和爬油杆等游戏。",
+   "Independence Day (Indonesia)"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Rendang",
+    "仁当"
+   ],
+   "wiki": "Rendang",
+   "type": "dish",
+   "d": [
+    "Beef slowly cooked in coconut milk and spices, from the Minangkabau of West Sumatra.",
+    "西苏门答腊米南加保人以椰浆和香料慢炖的牛肉。"
+   ]
+  },
+  {
+   "n": [
+    "Nasi goreng",
+    "印尼炒饭"
+   ],
+   "wiki": "Nasi goreng",
+   "type": "street",
+   "d": [
+    "Fried rice with sweet soy sauce, chilli and egg.",
+    "以甜酱油、辣椒和鸡蛋炒制的米饭。"
+   ]
+  },
+  {
+   "n": [
+    "Satay",
+    "沙爹"
+   ],
+   "wiki": "Satay",
+   "type": "street",
+   "d": [
+    "Grilled skewers with peanut or soy-based sauce.",
+    "烤肉串配花生酱或酱油蘸汁。"
+   ]
+  },
+  {
+   "n": [
+    "Gado-gado",
+    "加多加多（花生酱拌菜）"
+   ],
+   "wiki": "Gado-gado",
+   "type": "dish",
+   "d": [
+    "Vegetables, tofu, tempeh and egg in peanut dressing.",
+    "蔬菜、豆腐、天贝和鸡蛋拌花生酱。"
+   ]
+  },
+  {
+   "n": [
+    "Martabak",
+    "马尔塔巴（煎饼）"
+   ],
+   "wiki": "Martabak",
+   "type": "street",
+   "d": [
+    "Folded pan-fried pancakes, savoury with egg and meat or thick and sweet.",
+    "煎制的折叠饼，咸味夹蛋和肉，甜味则厚软。"
+   ]
+  },
+  {
+   "n": [
+    "Cendol",
+    "煎蕊"
+   ],
+   "wiki": "Cendol",
+   "type": "sweet",
+   "d": [
+    "Green rice-flour jelly with coconut milk and palm sugar.",
+    "绿色米粉冻配椰浆和棕榈糖。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, coconut, chilli, shallots, garlic, turmeric, galangal, candlenut, tamarind, shrimp paste, palm sugar, kecap manis, tempeh and seafood.",
+  "大米、椰子、辣椒、红葱头、大蒜、姜黄、南姜、石栗、罗望子、虾酱、棕榈糖、甜酱油、天贝和海鲜。"
+ ],
+ "cuisines": [
+  "Padang cooking is rich and hot, central Javanese food is sweeter, and Sundanese meals feature raw vegetables. Manado is fiery with fresh fish, Bali cooks pork with spice paste, and Papua and Maluku rely on sago.",
+  "巴东菜浓郁辛辣，中爪哇口味偏甜，巽他菜多生食蔬菜。万鸦老以鲜鱼配猛辣著称，巴厘用香料酱烹猪肉，巴布亚和马鲁古以西谷米为主食。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Borobudur",
+    "婆罗浮屠"
+   ],
+   "wiki": "Borobudur",
+   "lat": -7.6079,
+   "lon": 110.2038,
+   "d": [
+    "The world's largest Buddhist temple, a stone mandala of terraces and stupas.",
+    "世界最大的佛教寺庙，由层台与佛塔构成的石造曼荼罗。"
+   ]
+  },
+  {
+   "n": [
+    "Prambanan",
+    "普兰巴南"
+   ],
+   "wiki": "Prambanan",
+   "lat": -7.752,
+   "lon": 110.4915,
+   "d": [
+    "Soaring 9th-century Hindu temples near Yogyakarta.",
+    "日惹附近高耸的9世纪印度教神庙群。"
+   ]
+  },
+  {
+   "n": [
+    "Mount Bromo",
+    "布罗莫火山"
+   ],
+   "wiki": "Mount Bromo",
+   "lat": -7.942,
+   "lon": 112.953,
+   "d": [
+    "An active cone in a sea of volcanic sand, sacred to the Tenggerese.",
+    "矗立于火山沙海中的活火山，为腾格尔人的圣山。"
+   ]
+  },
+  {
+   "n": [
+    "Tanah Lot",
+    "海神庙"
+   ],
+   "wiki": "Tanah Lot",
+   "lat": -8.6212,
+   "lon": 115.0868,
+   "d": [
+    "A Balinese sea temple on a wave-washed rock.",
+    "建于海浪拍击岩石上的巴厘海神庙。"
+   ]
+  },
+  {
+   "n": [
+    "Lake Toba",
+    "多巴湖"
+   ],
+   "wiki": "Lake Toba",
+   "lat": 2.6,
+   "lon": 98.8,
+   "d": [
+    "A giant volcanic crater lake in Sumatra and heartland of Batak culture.",
+    "苏门答腊巨大的火山口湖，巴塔克文化的中心。"
+   ]
+  },
+  {
+   "n": [
+    "National Monument",
+    "民族独立纪念碑"
+   ],
+   "wiki": "National Monument (Indonesia)",
+   "lat": -6.1754,
+   "lon": 106.8272,
+   "d": [
+    "Jakarta's 132-metre tower with a gold-covered flame.",
+    "雅加达132米高的纪念碑，顶端为镀金火焰。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Tana Toraja",
+    "塔纳托拉查"
+   ],
+   "wiki": "Tana Toraja Regency",
+   "lat": -3.0,
+   "lon": 119.85,
+   "d": [
+    "Highlands of Sulawesi known for boat-shaped houses and elaborate funerals.",
+    "苏拉威西高地，以船形屋和隆重葬礼闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Banda Islands",
+    "班达群岛"
+   ],
+   "wiki": "Banda Islands",
+   "lat": -4.525,
+   "lon": 129.9,
+   "d": [
+    "Once the only source of nutmeg, with forts and clear reefs.",
+    "曾是肉豆蔻的唯一产地，有古堡和清澈珊瑚礁。"
+   ]
+  },
+  {
+   "n": [
+    "Belitung",
+    "勿里洞岛"
+   ],
+   "wiki": "Belitung",
+   "lat": -2.87,
+   "lon": 107.95,
+   "d": [
+    "Granite boulders and white beaches off Sumatra.",
+    "苏门答腊外海岛屿，有花岗岩巨石与白沙滩。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "May to September is dry across Java, Bali and Nusa Tenggara. Maluku and parts of Papua have different rain patterns, with October-April good for Raja Ampat.",
+   "5月至9月爪哇、巴厘和努沙登加拉为旱季。马鲁古和巴布亚部分地区雨季不同，10月至4月适合前往拉贾安帕特。"
+  ],
+  "transport": [
+   "Fly to Jakarta or Bali; domestic flights and ferries link islands. Java has good trains, including the Whoosh high-speed line between Jakarta and Bandung.",
+   "可飞抵雅加达或巴厘岛，岛屿间有国内航班和渡轮。爪哇铁路便利，雅加达至万隆有高铁“Whoosh”。"
+  ],
+  "itinerary": [
+   [
+    "1-3",
+    "Yogyakarta, Borobudur and Prambanan",
+    "日惹、婆罗浮屠与普兰巴南"
+   ],
+   [
+    "4-5",
+    "Mount Bromo and Ijen",
+    "布罗莫火山与伊真火山"
+   ],
+   [
+    "6-9",
+    "Bali: Ubud, temples and coast",
+    "巴厘岛：乌布、寺庙与海岸"
+   ],
+   [
+    "10-13",
+    "Flores and Komodo National Park",
+    "弗洛勒斯岛与科莫多国家公园"
+   ]
+  ],
+  "budget": [
+   30,
+   80,
+   230
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Komodo dragon",
+    "科莫多巨蜥"
+   ],
+   "wiki": "Komodo dragon",
+   "d": [
+    "The world's largest lizard, native to a few islands in Nusa Tenggara.",
+    "世界最大的蜥蜴，仅分布于努沙登加拉少数岛屿。"
+   ]
+  },
+  {
+   "n": [
+    "Sumatran orangutan",
+    "苏门答腊猩猩"
+   ],
+   "wiki": "Sumatran orangutan",
+   "d": [
+    "A critically endangered great ape of northern Sumatra.",
+    "苏门答腊北部的极危大型猿类。"
+   ]
+  },
+  {
+   "n": [
+    "Javan rhinoceros",
+    "爪哇犀"
+   ],
+   "wiki": "Javan rhinoceros",
+   "d": [
+    "Survives only in Ujung Kulon National Park.",
+    "仅残存于乌戎库隆国家公园。"
+   ]
+  },
+  {
+   "n": [
+    "Greater bird-of-paradise",
+    "大极乐鸟"
+   ],
+   "wiki": "Greater bird-of-paradise",
+   "d": [
+    "A Papuan forest bird famed for its courtship display.",
+    "巴布亚森林鸟类，以求偶舞姿闻名。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Komodo National Park",
+    "科莫多国家公园"
+   ],
+   "wiki": "Komodo National Park",
+   "lat": -8.543,
+   "lon": 119.489,
+   "d": [
+    "Dry islands, dragons and rich reefs.",
+    "干燥岛屿、巨蜥与丰富珊瑚礁。"
+   ]
+  },
+  {
+   "n": [
+    "Lorentz National Park",
+    "洛伦茨国家公园"
+   ],
+   "wiki": "Lorentz National Park",
+   "lat": -4.75,
+   "lon": 137.83,
+   "d": [
+    "Stretches from tropical coast to equatorial glaciers in Papua.",
+    "位于巴布亚，从热带海岸延伸至赤道冰川。"
+   ]
+  },
+  {
+   "n": [
+    "Gunung Leuser National Park",
+    "古农列尤择国家公园"
+   ],
+   "wiki": "Gunung Leuser National Park",
+   "lat": 3.5,
+   "lon": 97.5,
+   "d": [
+    "Sumatran rainforest with orangutans, tigers, elephants and rhinos.",
+    "苏门答腊雨林，栖息着猩猩、虎、象和犀牛。"
+   ]
+  },
+  {
+   "n": [
+    "Ujung Kulon National Park",
+    "乌戎库隆国家公园"
+   ],
+   "wiki": "Ujung Kulon National Park",
+   "lat": -6.75,
+   "lon": 105.33,
+   "d": [
+    "Lowland rainforest at Java's western tip.",
+    "爪哇西端的低地雨林。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "The Wallace Line divides Asian and Australasian wildlife. Habitats include rainforest, peat swamp, savanna, the world's largest mangrove area and the Coral Triangle.",
+   "华莱士线分隔亚洲与澳大拉西亚动物区系。生境包括雨林、泥炭沼泽、稀树草原、世界最大面积的红树林和珊瑚三角区。"
+  ],
+  "challenges": [
+   "Forest clearing for plantations and mining, peat fires, plastic waste and reef damage are major issues. Northern Java, including Jakarta, faces land subsidence and flooding.",
+   "为种植园和采矿而毁林、泥炭火灾、塑料垃圾和珊瑚礁受损是重大问题。包括雅加达在内的爪哇北岸面临地面沉降和洪涝。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Gajah Mada",
+    "加查·马达"
+   ],
+   "wiki": "Gajah Mada",
+   "cat": "leader",
+   "life": "c. 1290-1364",
+   "d": [
+    "Majapahit chief minister famed for his oath to unite the archipelago.",
+    "满者伯夷宰相，以统一群岛的誓言闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Diponegoro",
+    "蒂博尼哥罗"
+   ],
+   "wiki": "Diponegoro",
+   "cat": "leader",
+   "life": "1785-1855",
+   "d": [
+    "Javanese prince who led the Java War.",
+    "领导爪哇战争的爪哇王子。"
+   ]
+  },
+  {
+   "n": [
+    "Raden Adjeng Kartini",
+    "卡蒂尼"
+   ],
+   "wiki": "Kartini",
+   "cat": "thought",
+   "life": "1879-1904",
+   "d": [
+    "Advocate of girls' education, honoured every 21 April.",
+    "倡导女子教育，每年4月21日为其纪念日。"
+   ]
+  },
+  {
+   "n": [
+    "Sukarno",
+    "苏加诺"
+   ],
+   "wiki": "Sukarno",
+   "cat": "leader",
+   "life": "1901-1970",
+   "d": [
+    "Independence leader and first president.",
+    "独立运动领袖、首任总统。"
+   ]
+  },
+  {
+   "n": [
+    "Mohammad Hatta",
+    "穆罕默德·哈达"
+   ],
+   "wiki": "Mohammad Hatta",
+   "cat": "leader",
+   "life": "1902-1980",
+   "d": [
+    "Co-proclaimer of independence and first vice-president.",
+    "独立宣言共同签署人、首任副总统。"
+   ]
+  },
+  {
+   "n": [
+    "Pramoedya Ananta Toer",
+    "普拉姆迪亚·阿南达·杜尔"
+   ],
+   "wiki": "Pramoedya Ananta Toer",
+   "cat": "arts",
+   "life": "1925-2006",
+   "d": [
+    "Novelist of the Buru Quartet, much of it composed in detention.",
+    "小说家，著有“布鲁岛四部曲”，多在拘禁期间构思。"
+   ]
+  },
+  {
+   "n": [
+    "B. J. Habibie",
+    "哈比比"
+   ],
+   "wiki": "B. J. Habibie",
+   "cat": "science",
+   "life": "1936-2019",
+   "d": [
+    "Aerospace engineer who became president in 1998 and oversaw early reforms.",
+    "航空工程师，1998年出任总统并推行初期改革。"
+   ]
+  },
+  {
+   "n": [
+    "Susi Susanti",
+    "王莲香"
+   ],
+   "wiki": "Susi Susanti",
+   "cat": "sport",
+   "life": "b. 1971",
+   "d": [
+    "Badminton player who won Indonesia's first Olympic gold in 1992.",
+    "羽毛球运动员，1992年为印尼赢得首枚奥运金牌。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带气候；炎热潮湿；高地较温和",
+  "terrain": "大部分为沿海低地；较大岛屿内陆有山地",
+  "resources": "石油、锡、天然气、镍、木材、铝土矿、铜、肥沃土壤、煤炭、黄金、白银",
+  "hazards": "偶发洪水；严重干旱；海啸；地震；火山；森林火灾；火山活动：印度尼西亚是世界上火山最多的国家，历史上活跃的火山超过75座；爪哇、苏门答腊、巽他群岛、哈马黑拉岛、苏拉威西岛、桑义赫岛和班达海均有显著火山活动；默拉皮火山（2,968米）是印尼最活跃的火山，被列为“十年火山”",
+  "ethnic": "爪哇族40.1%，巽他族15.5%，马来族3.7%，巴塔克族3.6%，马都拉族3%，巴达维族2.9%，米南加保族2.7%，布吉族2.7%，万丹族2%，班贾尔族1.7%，巴厘族1.7%，亚齐族1.4%，达雅族1.4%，萨萨克族1.3%，华人1.2%，其他15%（2010年估计）",
+  "languages": "印度尼西亚语（官方语言，马来语的变体）、英语、荷兰语、地方语言（其中使用最广的是爪哇语）；注：印度尼西亚使用700多种语言",
+  "religions": "穆斯林87.4%，新教徒7.5%，罗马天主教徒3.1%，印度教徒1.7%，其他0.8%（包括佛教徒和儒教徒）（2022年估计）",
+  "govType": "总统制共和国",
+  "independence": "1945年8月17日（宣布脱离荷兰独立）",
+  "holiday": "独立日，8月17日（1945年）",
+  "symbols": "迦楼罗（神话中的鸟）",
+  "colors": "红色、白色",
+  "industries": "石油和天然气、纺织、汽车、电器、服装、鞋类、采矿、水泥、医疗器械、手工艺品、化肥、胶合板、橡胶、加工食品、珠宝和旅游",
+  "agri": "油棕果、大米、甘蔗、玉米、椰子、木薯、香蕉、鸡蛋、鸡肉、芒果/番石榴（2023年）",
+  "expGoods": "煤炭、棕榈油、铁合金、褐煤、服装（2023年）",
+  "impGoods": "成品油、原油、塑料、汽车零部件、集成电路（2023年）",
+  "expPartners": "中国24%、美国9%、印度8%、日本8%、新加坡5%（2023年）",
+  "impPartners": "中国29%、新加坡8%、日本7%、美国5%、马来西亚5%（2023年）",
+  "envIssues": "大规模森林砍伐（多为非法）及相关火灾造成严重烟霾；海洋资源过度开发；车辆排放造成空气污染；废物处理；工业废物和污水造成水污染",
+  "overview": "中高收入经济体，东南亚最大且持续增长的经济体；提高贷款利率以缓和通胀；首都搬迁带动基础设施项目；庞大的旅游业推动绿色经济目标",
+  "highest": "查亚峰 4,884米",
+  "lowest": "印度洋/太平洋 0米"
+ },
+ "unescoZh": {
+  "592": "婆罗浮屠寺庙群",
+  "609": "科莫多国家公园",
+  "642": "普兰巴南寺庙群",
+  "608": "乌戎库隆国家公园",
+  "593": "桑义兰早期人类遗址",
+  "955": "洛伦茨国家公园",
+  "1167": "苏门答腊热带雨林",
+  "1194": "巴厘文化景观：体现“幸福三要素”哲学的苏巴克灌溉系统",
+  "1610": "沙哇伦多的翁比林煤矿遗产",
+  "1671": "日惹宇宙轴线及其历史地标"
+ },
+ "video": {
+  "id": "lMEGm6eYiso",
+  "title": "Indonesia Travel Guide 2026"
+ }
+}

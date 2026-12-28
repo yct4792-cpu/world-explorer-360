@@ -1,0 +1,650 @@
+{
+ "iso3": "MDG",
+ "intro": [
+  "Madagascar, the world's fourth-largest island, split from other lands long ago, so most of its wildlife is found nowhere else. Lemurs, chameleons and baobabs share the island with rice terraces and highland towns. The Malagasy people have both Southeast Asian and African roots, reflected in their language, ancestor traditions and food.",
+  "马达加斯加是世界第四大岛，很早以前便与其他大陆分离，因此大部分野生动植物为当地独有。狐猴、变色龙和猴面包树与梯田、高原城镇共处一岛。马达加斯加人兼有东南亚和非洲血统，体现在语言、祖先崇拜和饮食之中。"
+ ],
+ "history": [
+  [
+   "c. 5th–8th century",
+   "Austronesian settlement",
+   "南岛民族定居",
+   "Seafarers from Island Southeast Asia settled the island, and people from East Africa also arrived. Exact dates are debated.",
+   "来自东南亚岛屿的航海者在岛上定居，东非移民也陆续到来，具体年代尚有争议。"
+  ],
+  [
+   "1500",
+   "First recorded European landing",
+   "有记载的欧洲人首次登岛",
+   "The Portuguese captain Diogo Dias sighted the island after being separated from his fleet.",
+   "葡萄牙船长迪奥戈·迪亚斯与船队失散后发现该岛。"
+  ],
+  [
+   "17th–18th century",
+   "Regional kingdoms and pirates",
+   "地方王国与海盗",
+   "Sakalava, Merina and Betsimisaraka powers rose, while pirates used bays such as Île Sainte-Marie.",
+   "萨卡拉瓦、梅里纳和贝齐米萨拉卡等势力兴起，圣玛丽岛等海湾成为海盗据点。"
+  ],
+  [
+   "c. 1787–1810",
+   "Andrianampoinimerina",
+   "安德里亚纳姆波伊尼梅里纳",
+   "The king united the Merina heartland from Ambohimanga and Antananarivo.",
+   "这位国王以安布希曼加和塔那那利佛为中心统一了梅里纳腹地。"
+  ],
+  [
+   "1817",
+   "Kingdom of Madagascar recognised",
+   "马达加斯加王国获承认",
+   "Britain recognised Radama I as king of Madagascar as he expanded his rule.",
+   "拉达马一世扩张势力，英国承认其为马达加斯加国王。"
+  ],
+  [
+   "1896–1897",
+   "French colony",
+   "法国殖民地",
+   "France annexed the island and sent Queen Ranavalona III into exile.",
+   "法国吞并该岛，并将女王拉纳瓦洛娜三世流放。"
+  ],
+  [
+   "1947",
+   "Malagasy Uprising",
+   "马达加斯加起义",
+   "A revolt against colonial rule was harshly suppressed. Estimates of the dead vary widely, from thousands to tens of thousands.",
+   "反殖民起义遭到严厉镇压。死亡人数估计差异很大，从数千到数万不等。"
+  ],
+  [
+   "1960",
+   "Independence",
+   "独立",
+   "Madagascar became independent on 26 June, with Philibert Tsiranana as president.",
+   "马达加斯加于6月26日独立，菲利贝尔·齐拉纳纳任总统。"
+  ],
+  [
+   "1975",
+   "Socialist republic",
+   "社会主义共和国",
+   "Didier Ratsiraka came to power and followed state-led socialist policies.",
+   "迪迪埃·拉齐拉卡上台，推行国家主导的社会主义政策。"
+  ],
+  [
+   "2009",
+   "Political crisis",
+   "政治危机",
+   "A power struggle and army-backed change of government brought years of international isolation until elections in 2013.",
+   "权力斗争和军方支持的政权更迭使该国多年受到国际孤立，直至2013年选举。"
+  ],
+  [
+   "2025",
+   "Protests and military takeover",
+   "抗议与军方接管",
+   "Youth-led protests over water and power cuts grew into a political crisis, and the military took power in October.",
+   "因停水停电引发的青年抗议演变为政治危机，军方于10月接管政权。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "The 2010 constitution set up a semi-presidential republic with an elected president, a prime minister and a two-chamber parliament. After the military takeover of October 2025, transitional authorities promised new elections.",
+   "2010年宪法确立半总统制，设民选总统、总理和两院制议会。2025年10月军方接管后，过渡当局承诺举行新的选举。"
+  ],
+  "relations": [
+   "Madagascar belongs to the UN, SADC, COMESA, the Indian Ocean Commission and La Francophonie. The African Union suspended it after the 2025 takeover. It claims the Scattered Islands (Îles Éparses) nearby, which France administers.",
+   "马达加斯加是联合国、南部非洲发展共同体、东南非共同市场、印度洋委员会和法语国家组织成员。2025年政权更迭后，非洲联盟中止其成员资格。该国主张对附近由法国管理的埃帕赛群岛拥有主权。"
+  ],
+  "challenges": [
+   "Widespread poverty, water and electricity shortages, weak roads and repeated political crises hold back development. Droughts in the south and cyclones in the east bring frequent food emergencies.",
+   "普遍贫困、水电短缺、道路落后和反复的政治危机阻碍发展。南部干旱和东部气旋常造成粮食危机。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "Local taboos, called fady, vary by village, so visitors should ask a guide. Respect for elders and ancestors is central. In parts of the highlands, families hold famadihana, rewrapping the dead in new cloth.",
+   "各村禁忌“法迪”不尽相同，游客应向当地向导询问。尊敬长者和祖先十分重要。高原部分地区的家庭会举行“翻尸节”，为先人重新裹上新布。"
+  ],
+  "education": [
+   "Primary education is officially compulsory, but costs, distance and poverty cause many children to leave early. Teaching uses Malagasy and French. The University of Antananarivo is the oldest university.",
+   "小学教育名义上为义务教育，但费用、路途和贫困使许多儿童早早辍学。教学使用马达加斯加语和法语。塔那那利佛大学历史最久。"
+  ],
+  "health": [
+   "Public clinics are widespread but short of staff and supplies, and many people live far from care. Malaria, undernutrition and seasonal plague cases remain public health concerns.",
+   "公立诊所分布较广，但缺乏人员和物资，许多人远离医疗点。疟疾、营养不良和季节性鼠疫病例仍是公共卫生问题。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "The lamba is a rectangular cloth wrapped around the body or shoulders, worn by both women and men and used in burials. Straw hats differ by region.",
+   "“兰巴”是一种长方形披布，男女皆可裹身或披肩，也用于葬礼。草帽样式因地区而异。"
+  ],
+  "architecture": [
+   "Highland houses are tall and narrow with steep roofs, first in wood and later in red brick. Coastal homes use palm and ravenala leaves. Royal compounds and stone tombs stand on hilltops.",
+   "高原民居高而窄、屋顶陡峭，早期为木造，后多用红砖。沿海房屋使用棕榈和旅人蕉叶。王室建筑和石墓多建于山顶。"
+  ],
+  "music": [
+   "The valiha, a bamboo tube zither, is the national instrument. Styles include highland hira gasy song and theatre and the fast coastal salegy dance music.",
+   "竹筒琴“瓦利哈”是国家乐器。音乐形式包括高原的歌舞戏“希拉加西”和沿海节奏明快的“萨莱吉”舞曲。"
+  ],
+  "arts": [
+   "Hainteny poetry and kabary speech-making show a love of words. Zafimaniry woodcarving and kabary oratory are listed by UNESCO as intangible heritage. Weavers work with raffia and wild silk.",
+   "“海因特尼”诗歌和“卡巴里”演说体现出对语言的热爱。扎菲马尼里木雕和卡巴里演说列入联合国教科文组织非遗名录。织工使用拉菲草和野蚕丝。"
+  ],
+  "lifestyle": [
+   "Most people are farmers whose year follows the rice crop. Zebu cattle are a sign of wealth, and weekly markets are the main meeting place.",
+   "大多数人务农，一年的节奏随水稻而定。瘤牛是财富的象征，每周集市是主要的聚会场所。"
+  ]
+ },
+ "festivals": [
+  [
+   "Independence Day",
+   "独立日",
+   6,
+   "On the eve of 26 June, families carry paper lanterns and watch fireworks.",
+   "6月26日前夜，家家提着纸灯笼观看烟花。",
+   "Public holidays in Madagascar"
+  ],
+  [
+   "Famadihana",
+   "翻尸节",
+   8,
+   "In the dry winter months, some highland families rewrap ancestors' remains with music and feasting.",
+   "旱季冬月，部分高原家庭伴着音乐和宴席为祖先遗骸更换裹布。",
+   "Famadihana"
+  ],
+  [
+   "Alahamady Be",
+   "马达加斯加新年",
+   3,
+   "The traditional new year, linked to the lunar calendar, is marked at royal sites around March.",
+   "与农历相关的传统新年，约在3月于王室遗址庆祝。",
+   "Alahamady Be"
+  ],
+  [
+   "Martyrs' Day",
+   "烈士日",
+   3,
+   "On 29 March, the country remembers those killed in the 1947 uprising.",
+   "3月29日，全国悼念1947年起义中的遇难者。",
+   "Malagasy Uprising"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Romazava",
+    "罗马扎瓦"
+   ],
+   "wiki": "Romazava",
+   "type": "dish",
+   "d": [
+    "Beef and leafy green stew often called the national dish; some leaves tingle on the tongue.",
+    "牛肉绿叶炖菜，常被称为国菜，其中一些叶子会使舌头微麻。"
+   ]
+  },
+  {
+   "n": [
+    "Ravitoto",
+    "木薯叶炖猪肉"
+   ],
+   "wiki": "Ravitoto",
+   "type": "dish",
+   "d": [
+    "Pounded cassava leaves cooked slowly with pork.",
+    "捣碎的木薯叶与猪肉慢炖。"
+   ]
+  },
+  {
+   "n": [
+    "Vary amin'anana",
+    "青菜粥"
+   ],
+   "wiki": "Malagasy cuisine",
+   "type": "dish",
+   "d": [
+    "Soft rice porridge with greens and ginger, eaten at breakfast.",
+    "加青菜和姜的软米粥，常作早餐。"
+   ]
+  },
+  {
+   "n": [
+    "Mofo gasy",
+    "马达加斯加米糕"
+   ],
+   "wiki": "Mofo gasy",
+   "type": "street",
+   "d": [
+    "Small round rice cakes cooked in moulds and sold in the morning.",
+    "用模具烤制的小圆米糕，清晨街头出售。"
+   ]
+  },
+  {
+   "n": [
+    "Masikita",
+    "牛肉串"
+   ],
+   "wiki": "Malagasy cuisine",
+   "type": "street",
+   "d": [
+    "Small grilled skewers of marinated zebu beef.",
+    "腌制瘤牛肉烤成的小串。"
+   ]
+  },
+  {
+   "n": [
+    "Koba",
+    "花生米蕉糕"
+   ],
+   "wiki": "Koba (sweet)",
+   "type": "sweet",
+   "d": [
+    "Dense cake of rice flour, peanuts and banana steamed in banana leaf.",
+    "米粉、花生和香蕉包入蕉叶蒸成的扎实甜糕。"
+   ]
+  },
+  {
+   "n": [
+    "Ranovola",
+    "焦米茶"
+   ],
+   "wiki": "Ranovola",
+   "type": "drink",
+   "d": [
+    "Toasted-tasting drink made by boiling water in a pot with browned rice.",
+    "在带焦饭的锅中煮水而成，带焙香味。"
+   ]
+  }
+ ],
+ "ingredients": [
+  "Rice, zebu beef, cassava leaves, greens, ginger, tomatoes, coconut, seafood, peanuts and vanilla.",
+  "大米、瘤牛肉、木薯叶、青菜、姜、番茄、椰子、海鲜、花生和香草。"
+ ],
+ "cuisines": [
+  "Rice with a side dish, or laoka, is eaten almost everywhere. The coasts cook with coconut milk and seafood, the highlands use pork, beef and greens, and the dry south relies more on maize and cassava.",
+  "米饭配菜（“拉奥卡”）几乎随处可见。沿海用椰奶和海鲜，高原多用猪肉、牛肉和青菜，干旱的南部更多依赖玉米和木薯。"
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Avenue of the Baobabs",
+    "猴面包树大道"
+   ],
+   "wiki": "Avenue of the Baobabs",
+   "lat": -20.251,
+   "lon": 44.418,
+   "d": [
+    "Giant Grandidier's baobabs lining a dirt road near Morondava.",
+    "穆龙达瓦附近土路两旁高大的格兰迪尔猴面包树。"
+   ]
+  },
+  {
+   "n": [
+    "Tsingy de Bemaraha",
+    "贝马拉哈石林"
+   ],
+   "wiki": "Tsingy de Bemaraha National Park",
+   "lat": -18.67,
+   "lon": 44.72,
+   "d": [
+    "Maze of razor-sharp limestone pinnacles crossed by bridges and ladders.",
+    "刀锋般的石灰岩尖峰迷宫，设有吊桥和梯道。"
+   ]
+  },
+  {
+   "n": [
+    "Royal Hill of Ambohimanga",
+    "安布希曼加皇家蓝山"
+   ],
+   "wiki": "Ambohimanga",
+   "lat": -18.759,
+   "lon": 47.563,
+   "d": [
+    "Fortified royal city and burial place, sacred to many Malagasy.",
+    "设防的王城和王陵，被许多马达加斯加人视为圣地。"
+   ]
+  },
+  {
+   "n": [
+    "Rova of Antananarivo",
+    "塔那那利佛女王宫"
+   ],
+   "wiki": "Rova of Antananarivo",
+   "lat": -18.923,
+   "lon": 47.532,
+   "d": [
+    "Hilltop palace complex of the Merina rulers, rebuilt after a 1995 fire.",
+    "梅里纳统治者的山顶宫殿群，1995年火灾后重建。"
+   ]
+  },
+  {
+   "n": [
+    "Nosy Be",
+    "贝岛"
+   ],
+   "wiki": "Nosy Be",
+   "lat": -13.32,
+   "lon": 48.26,
+   "d": [
+    "Island resort area with beaches, ylang-ylang farms and diving.",
+    "海岛度假区，有沙滩、依兰种植园和潜水点。"
+   ]
+  },
+  {
+   "n": [
+    "Isalo National Park",
+    "伊萨卢国家公园"
+   ],
+   "wiki": "Isalo National Park",
+   "lat": -22.5,
+   "lon": 45.3,
+   "d": [
+    "Eroded sandstone canyons with natural pools and ring-tailed lemurs.",
+    "风化砂岩峡谷，有天然水潭和环尾狐猴。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Île Sainte-Marie",
+    "圣玛丽岛"
+   ],
+   "wiki": "Île Sainte-Marie",
+   "lat": -16.9,
+   "lon": 49.9,
+   "d": [
+    "Slim island with a pirate cemetery and humpback whales from about July to September.",
+    "狭长海岛，有海盗墓地，约7月至9月可观座头鲸。"
+   ]
+  },
+  {
+   "n": [
+    "Red Tsingy",
+    "红石林"
+   ],
+   "wiki": "Tsingy Rouge",
+   "lat": -12.63,
+   "lon": 49.5,
+   "d": [
+    "Red spires shaped by erosion in the far north.",
+    "最北部因侵蚀形成的红色尖塔群。"
+   ]
+  },
+  {
+   "n": [
+    "Zafimaniry villages",
+    "扎菲马尼里村落"
+   ],
+   "wiki": "Zafimaniry",
+   "lat": -20.7,
+   "lon": 47.2,
+   "d": [
+    "Highland villages near Ambositra with finely carved wooden houses.",
+    "安布西特拉附近的高原村落，木屋雕刻精美。"
+   ]
+  }
+ ],
+ "travel": {
+  "season": [
+   "April to November is drier, and September to November is good for baby lemurs. January to March brings cyclones and blocked roads. Check official advice on security.",
+   "4月至11月较干燥，9月至11月可见小狐猴。1月至3月有气旋，道路易中断。安全情况请查看官方建议。"
+  ],
+  "transport": [
+   "Flights reach Antananarivo and Nosy Be. Roads are slow, so many visitors hire a car with driver or take domestic flights. Taxi-brousse minibuses link towns.",
+   "航班抵达塔那那利佛和贝岛。公路行车缓慢，许多游客包车或乘国内航班。“丛林出租”小巴连接各城镇。"
+  ],
+  "itinerary": [
+   [
+    "1-2",
+    "Antananarivo and Ambohimanga",
+    "塔那那利佛与安布希曼加"
+   ],
+   [
+    "3-5",
+    "Andasibe: indri lemurs and rainforest",
+    "安达西贝：大狐猴与雨林"
+   ],
+   [
+    "6-9",
+    "South along the RN7: Antsirabe, Ranomafana and Isalo",
+    "沿7号国道南下：安齐拉贝、拉努马法纳与伊萨卢"
+   ],
+   [
+    "10-12",
+    "Morondava and the Avenue of the Baobabs",
+    "穆龙达瓦与猴面包树大道"
+   ],
+   [
+    "13-14",
+    "Beach time in Nosy Be or Ifaty",
+    "贝岛或伊法蒂海滨休闲"
+   ]
+  ],
+  "budget": [
+   35,
+   100,
+   250
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "Ring-tailed lemur",
+    "环尾狐猴"
+   ],
+   "wiki": "Ring-tailed lemur",
+   "d": [
+    "Sociable lemur of the south with a striped tail.",
+    "南部的群居狐猴，尾巴有黑白环纹。"
+   ]
+  },
+  {
+   "n": [
+    "Indri",
+    "大狐猴"
+   ],
+   "wiki": "Indri",
+   "d": [
+    "One of the largest living lemurs, known for loud, song-like calls.",
+    "现存最大的狐猴之一，以响亮如歌的叫声著称。"
+   ]
+  },
+  {
+   "n": [
+    "Fossa",
+    "马岛獴"
+   ],
+   "wiki": "Fossa (animal)",
+   "d": [
+    "Cat-like predator and the island's largest native carnivore.",
+    "形似猫科的捕食者，岛上最大的本土食肉动物。"
+   ]
+  },
+  {
+   "n": [
+    "Aye-aye",
+    "指猴"
+   ],
+   "wiki": "Aye-aye",
+   "d": [
+    "Nocturnal lemur that taps wood and hooks out grubs with a thin finger.",
+    "夜行狐猴，用细长手指敲击树木并钩出幼虫。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Andasibe-Mantadia National Park",
+    "安达西贝—曼塔迪亚国家公园"
+   ],
+   "wiki": "Andasibe-Mantadia National Park",
+   "lat": -18.93,
+   "lon": 48.42,
+   "d": [
+    "Rainforest within a few hours of the capital, best known for indri.",
+    "距首都数小时车程的雨林，以大狐猴闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Ranomafana National Park",
+    "拉努马法纳国家公园"
+   ],
+   "wiki": "Ranomafana National Park",
+   "lat": -21.25,
+   "lon": 47.42,
+   "d": [
+    "Misty rainforest where the golden bamboo lemur was discovered in the 1980s.",
+    "云雾雨林，20世纪80年代在此发现金竹狐猴。"
+   ]
+  },
+  {
+   "n": [
+    "Masoala National Park",
+    "马苏阿拉国家公园"
+   ],
+   "wiki": "Masoala National Park",
+   "lat": -15.6,
+   "lon": 50.1,
+   "d": [
+    "The largest protected area, joining rainforest, reef and coast.",
+    "最大的保护区，雨林、珊瑚礁与海岸相连。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Humid eastern rainforest, western dry forest, southern spiny thicket, highland grassland, mangroves and reefs each hold unique species.",
+   "东部湿润雨林、西部干燥林、南部多刺灌丛、高原草地、红树林和珊瑚礁各有独特物种。"
+  ],
+  "challenges": [
+   "Slash-and-burn farming, charcoal, illegal rosewood logging and mining have removed much forest, and many lemurs are threatened with extinction.",
+   "刀耕火种、烧炭、非法砍伐红木和采矿使大量森林消失，许多狐猴濒临灭绝。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Andrianampoinimerina",
+    "安德里亚纳姆波伊尼梅里纳"
+   ],
+   "wiki": "Andrianampoinimerina",
+   "cat": "leader",
+   "life": "c. 1745-1810",
+   "d": [
+    "King who united Imerina and set the base for a wider kingdom.",
+    "统一伊梅里纳的国王，为更大的王国奠定基础。"
+   ]
+  },
+  {
+   "n": [
+    "Ranavalona III",
+    "拉纳瓦洛娜三世"
+   ],
+   "wiki": "Ranavalona III",
+   "cat": "leader",
+   "life": "1861-1917",
+   "d": [
+    "Last queen of Madagascar, exiled by France to Réunion and then Algiers.",
+    "末代女王，被法国流放至留尼汪，后至阿尔及尔。"
+   ]
+  },
+  {
+   "n": [
+    "Philibert Tsiranana",
+    "菲利贝尔·齐拉纳纳"
+   ],
+   "wiki": "Philibert Tsiranana",
+   "cat": "leader",
+   "life": "1912-1978",
+   "d": [
+    "Teacher who became the first president of independent Madagascar.",
+    "教师出身，独立后首任总统。"
+   ]
+  },
+  {
+   "n": [
+    "Jean-Joseph Rabearivelo",
+    "让-约瑟夫·拉贝阿里韦洛"
+   ],
+   "wiki": "Jean-Joseph Rabearivelo",
+   "cat": "arts",
+   "life": "c. 1901-1937",
+   "d": [
+    "Pioneer of modern poetry in Malagasy and French.",
+    "以马达加斯加语和法语写作的现代诗歌先驱。"
+   ]
+  },
+  {
+   "n": [
+    "Albert Rakoto Ratsimamanga",
+    "阿尔贝·拉科托·拉齐马曼加"
+   ],
+   "wiki": "Albert Rakoto Ratsimamanga",
+   "cat": "science",
+   "life": "1907-2001",
+   "d": [
+    "Biochemist and diplomat who studied medicinal plants.",
+    "生物化学家兼外交官，研究药用植物。"
+   ]
+  },
+  {
+   "n": [
+    "Rakoto Frah",
+    "拉科托·弗拉"
+   ],
+   "wiki": "Rakoto Frah",
+   "cat": "arts",
+   "life": "1923-2001",
+   "d": [
+    "Master of the sodina flute, once shown on a banknote.",
+    "“索迪纳”笛大师，肖像曾印于纸币。"
+   ]
+  },
+  {
+   "n": [
+    "Jean-Louis Ravelomanantsoa",
+    "让-路易·拉韦洛马南措阿"
+   ],
+   "wiki": "Jean-Louis Ravelomanantsoa",
+   "cat": "sport",
+   "life": "1943-2016",
+   "d": [
+    "Sprinter who reached the Olympic 100 metres final in 1968.",
+    "短跑选手，1968年闯入奥运会100米决赛。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "沿海热带气候，内陆温带气候，南部干旱",
+  "terrain": "狭窄的沿海平原，中部为高原和山地",
+  "resources": "石墨、铬铁矿、煤、铝土矿、稀土元素、盐、石英、油砂、半宝石、云母、鱼类、水力",
+  "hazards": "周期性气旋；干旱；蝗灾。火山活动：马达加斯加的火山在有记载的历史中未曾喷发",
+  "ethnic": "马来—印尼裔（梅里纳族及相关的贝齐寮族）、沿海族群（非洲、马来—印尼和阿拉伯混血——贝齐米萨拉卡族、齐米赫蒂族、安泰萨卡族、萨卡拉瓦族）、法国人、印度人、克里奥尔人、科摩罗人",
+  "languages": "马达加斯加语（官方）99.9%，法语（官方）23.6%，英语8.2%，其他0.6%（2018年估计）",
+  "religions": "马达加斯加耶稣基督教会/马达加斯加路德宗教会/圣公会34%，罗马天主教32.3%，其他基督教8.1%，传统/泛灵信仰1.7%，伊斯兰教1.4%，其他0.6%，无宗教21.9%（2021年估计）",
+  "govType": "半总统制共和国",
+  "independence": "1960年6月26日（脱离法国）",
+  "holiday": "独立日，6月26日（1960年）",
+  "symbols": "旅人蕉、瘤牛",
+  "colors": "红、绿、白",
+  "industries": "肉类加工、海产品、肥皂、啤酒、皮革、制糖、纺织、玻璃制品、水泥、汽车装配厂、造纸、石油、旅游、采矿",
+  "agri": "大米、甘蔗、木薯、红薯、牛奶、香蕉、蔬菜、芒果/番石榴、玉米、土豆（2023年）",
+  "expGoods": "服装、镍、香草、丁香、黄金（2023年）",
+  "impGoods": "成品油、大米、织物、棉织物、小麦（2023年）",
+  "expPartners": "美国16%、法国15%、日本8%、中国6%、韩国6%（2023年）",
+  "impPartners": "中国19%、阿曼13%、法国10%、印度8%、南非5%（2023年）",
+  "envIssues": "森林砍伐和过度放牧造成的侵蚀和土壤退化；荒漠化；农业用火；未经处理的污水和其他有机废物造成的水污染；野生动物保护",
+  "overview": "东非低收入岛屿经济体；自然资源丰富；极端贫困；政治稳定的恢复有助于增长；新冠疫情使税收锐减；香草主要生产国；环境脆弱",
+  "highest": "马鲁穆库特鲁山 2,876米",
+  "lowest": "印度洋 0米"
+ },
+ "unescoZh": {
+  "494": "安德雷法纳干燥森林",
+  "950": "安布希曼加的皇家蓝山行宫",
+  "1257": "阿钦安阿纳雨林"
+ },
+ "video": {
+  "id": "MhJW9QujjBc",
+  "title": "Madagascar - feature documentary - YouTube"
+ }
+}

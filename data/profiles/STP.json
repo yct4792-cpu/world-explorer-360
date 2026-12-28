@@ -1,0 +1,609 @@
+{
+ "iso3": "STP",
+ "history": [
+  [
+   "c. 1470",
+   "Portuguese arrival",
+   "葡萄牙人到来",
+   "Navigators reached the islands, which are generally thought to have been uninhabited.",
+   "航海者抵达群岛，一般认为当时岛上无人居住。"
+  ],
+  [
+   "1493",
+   "Settlement and sugar",
+   "定居与制糖",
+   "A lasting settlement was founded under Álvaro Caminha. Enslaved people from the mainland worked the sugar estates.",
+   "在阿尔瓦罗·卡米尼亚主持下建立永久定居点，来自大陆的被奴役者在甘蔗园劳作。"
+  ],
+  [
+   "1595",
+   "Amador's revolt",
+   "阿马多尔起义",
+   "Amador led a large uprising of enslaved people. He was captured and executed but is honoured as a national hero.",
+   "阿马多尔领导被奴役者大规模起义，后被俘处死，今被尊为民族英雄。"
+  ],
+  [
+   "19th century",
+   "Coffee and cocoa",
+   "咖啡与可可",
+   "New crops revived the economy. After slavery was abolished in 1875, contract labourers from Angola and elsewhere often faced forced conditions.",
+   "新作物振兴了经济。1875年废除奴隶制后，来自安哥拉等地的契约劳工仍常遭强迫劳动。"
+  ],
+  [
+   "1909",
+   "Chocolate makers' boycott",
+   "巧克力商抵制",
+   "British firms including Cadbury stopped buying the islands' cocoa because of reports of slave-like labour.",
+   "因有报道称存在类似奴役的劳动，吉百利等英国公司停止采购当地可可。"
+  ],
+  [
+   "1919",
+   "Eclipse on Príncipe",
+   "普林西比日食观测",
+   "Arthur Eddington observed a total solar eclipse at Roça Sundy, helping to test Einstein's general theory of relativity.",
+   "阿瑟·爱丁顿在松迪庄园观测日全食，为检验爱因斯坦广义相对论提供了证据。"
+  ],
+  [
+   "1953",
+   "Batepá massacre",
+   "巴特帕屠杀",
+   "Colonial authorities and landowners killed many Forros amid rumours of a planned revolt; the event fuelled nationalism.",
+   "殖民当局和庄园主因传言有起义而杀害大批福罗人，此事激发了民族主义。"
+  ],
+  [
+   "1975",
+   "Independence",
+   "独立",
+   "The islands became independent on 12 July, with Manuel Pinto da Costa as first president.",
+   "群岛于7月12日独立，曼努埃尔·平托·达科斯塔任首任总统。"
+  ],
+  [
+   "1990–1991",
+   "Multiparty democracy",
+   "多党民主",
+   "A new constitution ended one-party rule, and the opposition won the first multiparty elections.",
+   "新宪法结束一党制，反对派赢得首次多党选举。"
+  ],
+  [
+   "2025",
+   "Biosphere recognition",
+   "生物圈保护区认定",
+   "UNESCO named São Tomé Island a biosphere reserve. With Príncipe, listed in 2012, the whole country is now covered.",
+   "联合国教科文组织将圣多美岛列为生物圈保护区；连同2012年入选的普林西比，全国均被纳入。"
+  ]
+ ],
+ "politics": {
+  "system": [
+   "The country is a semi-presidential republic. Voters elect a president and a 55-seat National Assembly, and a prime minister leads the government. Príncipe has had autonomous regional government since 1995.",
+   "该国为半总统制共和国。选民选举总统和55席的国民议会，总理领导政府。普林西比自1995年起享有地区自治。"
+  ],
+  "relations": [
+   "It is a member of the UN, African Union, Economic Community of Central African States and the Community of Portuguese Language Countries. Portugal, Angola, Brazil and the EU are key partners; it switched recognition from Taipei to Beijing in 2016.",
+   "该国是联合国、非洲联盟、中部非洲国家经济共同体和葡语国家共同体成员。葡萄牙、安哥拉、巴西和欧盟是重要伙伴。2016年由承认台北转为承认北京。"
+  ],
+  "challenges": [
+   "The economy is small and relies on aid, imported fuel and cocoa. Power cuts, emigration, coalition politics and exposure to climate change are recurring concerns.",
+   "经济规模小，依赖援助、进口燃料和可可。停电、人口外流、联盟政治和气候变化风险是反复出现的问题。"
+  ]
+ },
+ "society": {
+  "customs": [
+   "People are relaxed and polite; greet with bom dia before asking anything. Beachwear belongs on the beach, and permission should be sought before taking portraits.",
+   "人们从容有礼，开口询问前先说一声“早安”（bom dia）。泳装只宜在海滩穿着，拍摄人像前应征得同意。"
+  ],
+  "education": [
+   "Teaching is in Portuguese. Basic schooling is widespread and literacy is high for the region, though advanced study often means going abroad.",
+   "以葡萄牙语授课。基础教育普及，识字率在本地区较高，但深造往往需要出国。"
+  ],
+  "health": [
+   "A central hospital in São Tomé city and local health posts provide care. Malaria has been cut sharply, while complex cases are sent overseas.",
+   "圣多美市有中心医院，各地设有卫生站。疟疾已大幅减少，复杂病例则送往海外治疗。"
+  ]
+ },
+ "culture": {
+  "dress": [
+   "Light cotton clothes and printed wraps are everyday wear. Festival performers dress in striking European-style cloaks, masks and gloves for the Tchiloli drama.",
+   "日常穿着轻便棉衣和印花裹布。在“奇洛利”戏剧中，演员身着醒目的欧式斗篷、面具和手套。"
+  ],
+  "architecture": [
+   "Raised wooden houses are typical, while plantation estates include grand mansions, workers' quarters and even hospitals and railways. The capital has a 16th-century fort and pastel colonial streets.",
+   "典型民居为架高木屋；种植园庄园则包括豪宅、工人宿舍，甚至医院和铁路。首都有16世纪要塞和粉彩殖民街区。"
+  ],
+  "music": [
+   "Ússua and socopé are elegant group dances, while bulawê and puíta are more rhythmic. The band África Negra made island dance music popular.",
+   "“乌苏阿”和“索科佩”是优雅的集体舞，“布拉韦”和“普伊塔”节奏更强。“黑非洲”乐队使岛上舞曲广为流行。"
+  ],
+  "arts": [
+   "The Tchiloli retells the tale of Charlemagne and the Marquis of Mantua in theatre lasting several hours. Poetry in Portuguese is a respected tradition, and artists carve wood and paint.",
+   "“奇洛利”以持续数小时的戏剧演绎查理大帝与曼托瓦侯爵的故事。葡萄牙语诗歌备受尊重，艺术家也从事木雕和绘画。"
+  ],
+  "lifestyle": [
+   "Leve-leve, meaning \"take it easy\", describes the pace of life. Families fish from dugout canoes, tend small cocoa plots and gather for football, church and music.",
+   "“Leve-leve”意为“慢慢来”，正是当地的生活节奏。人们驾独木舟捕鱼，照料小块可可地，并因足球、教堂和音乐相聚。"
+  ]
+ },
+ "festivals": [
+  [
+   "Auto de Floripes",
+   "弗洛里佩斯剧",
+   8,
+   "In Santo António on Príncipe, townspeople stage a medieval tale of Christians and Moors around mid-August.",
+   "8月中旬前后，普林西比圣安东尼奥的居民上演中世纪基督徒与摩尔人的故事。",
+   "Auto de Floripes"
+  ],
+  [
+   "Independence Day",
+   "独立日",
+   7,
+   "Ceremonies, music and dancing take place on 12 July.",
+   "7月12日举行仪式、音乐和舞蹈活动。",
+   "Public holidays in São Tomé and Príncipe"
+  ],
+  [
+   "Rei Amador Day",
+   "阿马多尔王日",
+   1,
+   "4 January honours the leader of the 1595 revolt.",
+   "1月4日，纪念1595年起义领袖。",
+   "Rei Amador"
+  ],
+  [
+   "São Tomé Day",
+   "圣多美日",
+   12,
+   "21 December celebrates the island's patron saint and traditional arrival date of the Portuguese.",
+   "12月21日庆祝本岛主保圣人，也是传统上葡萄牙人登岛的日期。",
+   "Public holidays in São Tomé and Príncipe"
+  ]
+ ],
+ "food": [
+  {
+   "n": [
+    "Calulu",
+    "卡卢卢"
+   ],
+   "wiki": "Calulu",
+   "type": "dish",
+   "d": [
+    "A slow-cooked stew of smoked fish or chicken with okra, greens, herbs and palm oil.",
+    "熏鱼或鸡肉与秋葵、青菜、香草和棕榈油慢炖。"
+   ]
+  },
+  {
+   "n": [
+    "Grilled fish with breadfruit",
+    "烤鱼配面包果"
+   ],
+   "wiki": "Breadfruit",
+   "type": "dish",
+   "d": [
+    "Fresh Atlantic fish served with roasted breadfruit or fried banana.",
+    "新鲜大西洋海鱼，配烤面包果或炸香蕉。"
+   ]
+  },
+  {
+   "n": [
+    "Santola",
+    "桑托拉螃蟹"
+   ],
+   "wiki": "São Tomé and Príncipe cuisine",
+   "type": "dish",
+   "d": [
+    "Local land or sea crab cooked with chilli, garlic and tomato.",
+    "以辣椒、大蒜和番茄烹煮的本地螃蟹。"
+   ]
+  },
+  {
+   "n": [
+    "Fried banana chips",
+    "炸香蕉片"
+   ],
+   "wiki": "Banana chip",
+   "type": "street",
+   "d": [
+    "Thin crisps of green banana or breadfruit sold in small bags.",
+    "青香蕉或面包果炸成薄脆片，小袋出售。"
+   ]
+  },
+  {
+   "n": [
+    "Skewers",
+    "烤肉串"
+   ],
+   "wiki": "Espetada",
+   "type": "street",
+   "d": [
+    "Pork, chicken or beef grilled on sticks at beach and roadside stalls.",
+    "海滩和路边摊炭烤的猪、鸡或牛肉串。"
+   ]
+  },
+  {
+   "n": [
+    "São Tomé chocolate",
+    "圣多美巧克力"
+   ],
+   "wiki": "Chocolate",
+   "type": "sweet",
+   "d": [
+    "Dark chocolate made from island cocoa, some of it produced by small craft makers.",
+    "以本岛可可制成的黑巧克力，部分出自小型手工作坊。"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "n": [
+    "Pico Cão Grande",
+    "大狗峰"
+   ],
+   "wiki": "Pico Cão Grande",
+   "lat": 0.119,
+   "lon": 6.567,
+   "d": [
+    "A dramatic needle of volcanic rock rising more than 300 metres above the forest.",
+    "拔地而起、高出森林300多米的火山岩针峰。"
+   ]
+  },
+  {
+   "n": [
+    "Fort of São Sebastião",
+    "圣塞巴斯蒂昂要塞"
+   ],
+   "wiki": "Fort São Sebastião, São Tomé",
+   "lat": 0.346,
+   "lon": 6.741,
+   "d": [
+    "A 16th-century fort in the capital that houses the National Museum.",
+    "首都的16世纪要塞，现为国家博物馆。"
+   ]
+  },
+  {
+   "n": [
+    "Roça São João dos Angolares",
+    "圣若昂·杜斯·安戈拉雷斯庄园"
+   ],
+   "wiki": "São João dos Angolares",
+   "lat": 0.134,
+   "lon": 6.649,
+   "d": [
+    "A restored plantation house known for art and local tasting menus.",
+    "修复后的种植园大宅，以艺术与本地品尝菜单闻名。"
+   ]
+  },
+  {
+   "n": [
+    "Ilhéu das Rolas",
+    "罗拉斯岛"
+   ],
+   "wiki": "Ilhéu das Rolas",
+   "lat": -0.004,
+   "lon": 6.522,
+   "d": [
+    "A small island with an Equator monument, beaches and blowholes.",
+    "小岛上有赤道纪念碑、海滩和喷水洞。"
+   ]
+  },
+  {
+   "n": [
+    "Roça Sundy",
+    "松迪庄园"
+   ],
+   "wiki": "Roça Sundy",
+   "lat": 1.67,
+   "lon": 7.384,
+   "d": [
+    "A Príncipe estate where Eddington observed the 1919 eclipse.",
+    "普林西比岛上的庄园，爱丁顿1919年在此观测日食。"
+   ]
+  },
+  {
+   "n": [
+    "Banana Beach",
+    "香蕉海滩"
+   ],
+   "wiki": "Príncipe",
+   "lat": 1.69,
+   "lon": 7.44,
+   "d": [
+    "A curving golden beach on Príncipe named after its shape.",
+    "普林西比岛上因形似香蕉而得名的弧形金色沙滩。"
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "n": [
+    "Lagoa Azul",
+    "蓝潟湖"
+   ],
+   "wiki": "Lagoa Azul, São Tomé and Príncipe",
+   "lat": 0.407,
+   "lon": 6.61,
+   "d": [
+    "A clear blue cove in the north with baobabs and good snorkelling.",
+    "北部清澈的蓝色海湾，有猴面包树，适合浮潜。"
+   ]
+  },
+  {
+   "n": [
+    "Boca do Inferno",
+    "地狱之口"
+   ],
+   "wiki": "Água Izé",
+   "lat": 0.21,
+   "lon": 6.74,
+   "d": [
+    "A basalt channel where waves surge and spray, near Água Izé.",
+    "阿瓜伊泽附近的玄武岩水道，海浪在此奔涌喷溅。"
+   ]
+  }
+ ],
+ "travel": {
+  "itinerary": [
+   [
+    "1-2",
+    "São Tomé city: fort, markets and chocolate tasting",
+    "圣多美市：要塞、市场与巧克力品尝"
+   ],
+   [
+    "3-4",
+    "North coast: Lagoa Azul and historic roças",
+    "北海岸：蓝潟湖与历史庄园"
+   ],
+   [
+    "5-7",
+    "South: Boca do Inferno, Pico Cão Grande and Ilhéu das Rolas",
+    "南部：地狱之口、大狗峰与罗拉斯岛"
+   ],
+   [
+    "8-10",
+    "Fly to Príncipe for beaches, forest and Roça Sundy",
+    "飞往普林西比，享受海滩、森林与松迪庄园"
+   ]
+  ],
+  "season": [
+   "June to September is drier and cooler, with a shorter dry spell around January. Turtles nest mainly from about November to March, and whales pass around July to October.",
+   "6月至9月较干燥凉爽，1月前后有短暂少雨期。海龟产卵主要在约11月至次年3月，鲸鱼约7月至10月经过。"
+  ],
+  "transport": [
+   "Flights arrive mainly from Lisbon and nearby African cities. A short flight links São Tomé and Príncipe. Hire a car or driver on São Tomé; roads are slow in the south.",
+   "航班主要来自里斯本及邻近非洲城市。两岛间有短程航班。圣多美岛可租车或雇司机，南部道路车速较慢。"
+  ],
+  "budget": [
+   50,
+   120,
+   300
+  ]
+ },
+ "wildlife": [
+  {
+   "n": [
+    "São Tomé ibis",
+    "圣多美绿鹮"
+   ],
+   "wiki": "Dwarf ibis",
+   "d": [
+    "One of the world's smallest and rarest ibises, found only on São Tomé.",
+    "世界最小、最稀有的鹮之一，仅见于圣多美岛。"
+   ]
+  },
+  {
+   "n": [
+    "Giant sunbird",
+    "巨花蜜鸟"
+   ],
+   "wiki": "Giant sunbird",
+   "d": [
+    "The largest sunbird, a dark blue forest species unique to São Tomé.",
+    "体型最大的太阳鸟，羽色深蓝，为圣多美特有森林鸟类。"
+   ]
+  },
+  {
+   "n": [
+    "Green sea turtle",
+    "绿海龟"
+   ],
+   "wiki": "Green sea turtle",
+   "d": [
+    "Several turtle species nest on island beaches with community protection.",
+    "多种海龟在岛上海滩产卵，受到社区保护。"
+   ]
+  },
+  {
+   "n": [
+    "São Tomé caecilian",
+    "圣多美蚓螈"
+   ],
+   "wiki": "Schistometopum thomense",
+   "d": [
+    "A bright yellow, legless amphibian that lives in damp soil.",
+    "鲜黄色的无足两栖动物，生活在潮湿土壤中。"
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "n": [
+    "Ôbo Natural Park",
+    "奥博自然公园"
+   ],
+   "wiki": "Parque Natural Obô de São Tomé",
+   "lat": 0.2,
+   "lon": 6.55,
+   "d": [
+    "Protects mountain rainforest, orchids and endemic birds across the centre and south-west of São Tomé.",
+    "保护圣多美中部和西南部的山地雨林、兰花和特有鸟类。"
+   ]
+  },
+  {
+   "n": [
+    "Príncipe Natural Park",
+    "普林西比自然公园"
+   ],
+   "wiki": "Príncipe",
+   "lat": 1.58,
+   "lon": 7.38,
+   "d": [
+    "Steep southern forest within the Príncipe biosphere reserve.",
+    "普林西比生物圈保护区内的南部陡峭森林。"
+   ]
+  }
+ ],
+ "nature": {
+  "ecosystems": [
+   "Isolation has produced many unique birds, plants and amphibians. Lowland rainforest, misty peaks, drier northern savanna, mangroves and coral-rich reefs lie close together.",
+   "与大陆隔绝孕育出众多特有鸟类、植物和两栖动物。低地雨林、云雾山峰、较干燥的北部草原、红树林和礁石相距不远。"
+  ],
+  "challenges": [
+   "Illegal logging, sand mining from beaches, invasive species, overfishing, waste and coastal erosion threaten the islands.",
+   "非法伐木、海滩采沙、入侵物种、过度捕捞、垃圾和海岸侵蚀威胁着群岛。"
+  ]
+ },
+ "people": [
+  {
+   "n": [
+    "Rei Amador",
+    "阿马多尔王"
+   ],
+   "wiki": "Rei Amador",
+   "cat": "leader",
+   "life": "d. 1596",
+   "d": [
+    "Leader of the great revolt of enslaved people and now a national hero.",
+    "领导被奴役者大起义的领袖，今为民族英雄。"
+   ]
+  },
+  {
+   "n": [
+    "Caetano da Costa Alegre",
+    "卡埃塔诺·达科斯塔·阿莱格雷"
+   ],
+   "wiki": "Caetano da Costa Alegre",
+   "cat": "arts",
+   "life": "1864-1890",
+   "d": [
+    "Poet whose verses on race and longing were published after his early death.",
+    "诗人，其关于种族与思念的诗作在早逝后出版。"
+   ]
+  },
+  {
+   "n": [
+    "José de Almada Negreiros",
+    "若泽·德·阿尔马达·内格雷罗斯"
+   ],
+   "wiki": "José de Almada Negreiros",
+   "cat": "arts",
+   "life": "1893-1970",
+   "d": [
+    "São Tomé-born artist and writer, a leading figure of Portuguese modernism.",
+    "生于圣多美的艺术家兼作家，葡萄牙现代主义代表人物。"
+   ]
+  },
+  {
+   "n": [
+    "Francisco José Tenreiro",
+    "弗朗西斯科·若泽·滕雷罗"
+   ],
+   "wiki": "Francisco José Tenreiro",
+   "cat": "arts",
+   "life": "1921-1963",
+   "d": [
+    "Geographer and poet associated with Négritude writing in Portuguese.",
+    "地理学家、诗人，葡语“黑人性”文学的代表。"
+   ]
+  },
+  {
+   "n": [
+    "Alda do Espírito Santo",
+    "阿尔达·杜·埃斯皮里图·桑托"
+   ],
+   "wiki": "Alda Neves da Graça do Espírito Santo",
+   "cat": "arts",
+   "life": "1926-2010",
+   "d": [
+    "Poet and politician who wrote the words of the national anthem.",
+    "诗人、政治家，国歌歌词作者。"
+   ]
+  },
+  {
+   "n": [
+    "Manuel Pinto da Costa",
+    "曼努埃尔·平托·达科斯塔"
+   ],
+   "wiki": "Manuel Pinto da Costa",
+   "cat": "leader",
+   "life": "b. 1937",
+   "d": [
+    "First president after independence, elected again from 2011 to 2016.",
+    "独立后首任总统，2011年至2016年再度当选任职。"
+   ]
+  },
+  {
+   "n": [
+    "Conceição Lima",
+    "孔塞桑·利马"
+   ],
+   "wiki": "Conceição Lima",
+   "cat": "arts",
+   "life": "b. 1961",
+   "d": [
+    "Poet and journalist who explores memory, history and island identity.",
+    "诗人、记者，作品探讨记忆、历史与岛屿认同。"
+   ]
+  },
+  {
+   "n": [
+    "Naide Gomes",
+    "奈德·戈麦斯"
+   ],
+   "wiki": "Naide Gomes",
+   "cat": "sport",
+   "life": "b. 1979",
+   "d": [
+    "São Tomé-born long jumper and pentathlete who became a world indoor champion for Portugal.",
+    "生于圣多美的跳远和五项全能运动员，代表葡萄牙夺得室内世锦赛冠军。"
+   ]
+  }
+ ],
+ "zh": {
+  "climate": "热带气候；炎热潮湿；一个雨季（10月至次年5月）",
+  "terrain": "火山地形，多山",
+  "highest": "圣多美峰 2,024米",
+  "lowest": "大西洋 0米",
+  "resources": "鱼类、水力",
+  "hazards": "洪水",
+  "ethnic": "梅斯蒂索人，安哥拉尔人（安哥拉奴隶后裔），福罗人（获释奴隶后裔），塞尔维萨人（来自安哥拉、莫桑比克和佛得角的契约劳工），通加人（契约劳工在岛上所生子女），欧洲人（主要为葡萄牙人），亚洲人（多为华人）",
+  "languages": "葡萄牙语98.4%（官方语言），福罗语36.2%，佛得角语8.5%，法语6.8%，安哥拉尔语6.6%，英语4.9%，普林西比语1%，其他（包括手语）2.4%；也使用其他以葡萄牙语为基础的克里奥尔语（2012年估计）",
+  "religions": "天主教55.7%，基督复临安息日会4.1%，神召会3.4%，新使徒教会2.9%，马纳教会2.3%，普世神国教会2%，耶和华见证人1.2%，其他6.2%，无宗教21.2%，未说明1%（2012年估计）",
+  "govType": "半总统制共和国",
+  "independence": "1975年7月12日（脱离葡萄牙）",
+  "holiday": "独立日，7月12日（1975年）",
+  "symbols": "棕榈树",
+  "colors": "绿、黄、红、黑",
+  "industries": "轻型建筑、纺织、肥皂、啤酒、鱼类加工、木材",
+  "agri": "大蕉、油棕果、芋头、香蕉、水果、可可豆、山药、椰子、木薯、蔬菜（2023年）",
+  "expGoods": "原油、可可豆、车辆零部件、棕榈油、飞机零部件（2023年）",
+  "impGoods": "船舶、成品油、大米、发电机组、汽车（2023年）",
+  "expPartners": "巴基斯坦54%，德国11%，荷兰7%，法国5%，阿联酋3%（2023年）",
+  "impPartners": "葡萄牙35%，安哥拉13%，加蓬11%，日本8%，中国6%（2023年）",
+  "envIssues": "森林砍伐和非法伐木；水土流失和地力耗竭；城市污水处理不足；生物多样性问题",
+  "overview": "中低收入的中非岛国经济体；因干旱和管理不善可可产量下降；与尼日利亚合作石油开发；政府拥有90%的土地；债务高企，部分源于燃料补贴；旅游业受新冠疫情重创"
+ },
+ "unescoZh": {},
+ "video": {
+  "id": "GoofW8MaD7E",
+  "title": "SÃO TOMÉ & PRÍNCIPE TRAVEL DOCUMENTARY 🇸🇹 - YouTube"
+ },
+ "intro": [
+  "São Tomé and Príncipe is a pair of green volcanic islands in the Gulf of Guinea, close to the Equator. Portuguese colonists brought enslaved Africans to grow sugar, and later coffee and cocoa on large estates called roças. Today visitors come for rainforest, rare birds, quiet beaches, fine chocolate and the easy-going motto leve-leve.",
+  "圣多美和普林西比由几内亚湾赤道附近的两座葱绿火山岛组成。葡萄牙殖民者曾运来被奴役的非洲人种植甘蔗，后又在名为“罗萨”的大庄园种植咖啡和可可。如今，雨林、珍稀鸟类、宁静海滩、优质巧克力和“慢慢来”（leve-leve）的生活态度吸引着游客。"
+ ],
+ "ingredients": [
+  "Fish, breadfruit, plantain, taro, coconut, palm oil, okra, jackfruit, mango, cocoa, coffee, vanilla and pepper.",
+  "鱼、面包果、大蕉、芋头、椰子、棕榈油、秋葵、波罗蜜、芒果、可可、咖啡、香草和胡椒。"
+ ],
+ "cuisines": [
+  "Both islands blend African and Portuguese cooking. Angolar fishing towns are known for seafood stews, families of Cabo Verdean descent cook maize-and-bean cachupa, and Príncipe has its own fish and leaf dishes.",
+  "两岛菜肴融合非洲与葡萄牙风味。安哥拉尔人的渔镇以海鲜炖菜著称，佛得角后裔烹制玉米豆类“卡丘帕”，普林西比则有自己的鱼和菜叶佳肴。"
+ ]
+}
