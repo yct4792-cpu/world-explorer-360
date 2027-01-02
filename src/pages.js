@@ -33,17 +33,19 @@ const show = (c, key) => { const x = c.ind[key]; if (!x) return '—'; const u =
 function viewCompare(view) {
   let sel = store.get('cmp', ['MYS', 'CHN', 'USA']).filter(k => C[k]), tab = store.get('cmptab', 'side'), mk = store.get('cmpm', 'gdpPC'), region = '', xk = 'gdpPC', yk = 'lifeExp';
   view.innerHTML = `<div class="wrap"><h1>${T('Compare the world', '全球比较')}</h1><p class="muted small">${T('Figures carry their own year, so compare with care. Source: World Factbook final edition; UNESCO 2026.', '各项数据年份不一，比较时请注意。来源：《世界概况》最终版；世界遗产为2026年数据。')}</p>
-    <div class="scroller" id="tabs">${[['side', T('Side by side', '并排比较')], ['rank', T('Rankings', '排行榜')], ['plot', T('Scatter chart', '散点图')]].map(([id, n]) => `<button type="button" class="chip" data-t="${id}">${n}</button>`).join('')}</div><div id="body" style="margin-top:12px"></div></div>`;
+    <div class="scroller" id="tabs">${[['side', T('Side by side', '并排比较')], ['lead', T('Leaders', '领导人')], ['rank', T('Rankings', '排行榜')], ['plot', T('Scatter chart', '散点图')]].map(([id, n]) => `<button type="button" class="chip" data-t="${id}">${n}</button>`).join('')}</div><div id="body" style="margin-top:12px"></div></div>`;
   const options = cur => METRICS.map(m => `<option value="${m[0]}" ${m[0] === cur ? 'selected' : ''}>${esc(T(m[1], m[2]))}</option>`).join('');
   const all = IDS.slice().sort(byName);
   function draw() {
     $$('#tabs .chip').forEach(b => b.classList.toggle('on', b.dataset.t === tab));
     const body = $('#body');
-    if (tab === 'side') {
+    if (tab === 'lead') drawLeaders(body);
+    else if (tab === 'side') {
       body.innerHTML = `<div class="row"><select id="add"><option value="">${T('＋ Add a country (up to 4)', '＋ 添加国家（最多4个）')}</option>${all.map(k => `<option value="${k}">${esc(cname(C[k]))}</option>`).join('')}</select>${sel.map(k => `<button type="button" class="chip on" data-rm="${k}">${esc(cname(C[k]))} ✕</button>`).join('')}</div>
         <div class="tablewrap" style="margin-top:12px"><table><tr><th>${T('Indicator', '指标')}</th>${sel.map(k => `<th>${flag(C[k], 'mini')}<a href="#/c/${k}">${esc(cname(C[k]))}</a></th>`).join('')}</tr>
+        <tr><th>${T('Leader', '领导人')}</th>${sel.map(k => { const p = (C[k].ruler || [])[0]; return `<td>${p ? `<button type="button" class="who mini" data-lead="${k}:0">${face(k, 0, 'sm')}<b>${esc(pname(p))}</b><small>${esc(roleName(p.role))}</small></button>` : '—'}</td>`; }).join('')}</tr>
         ${METRICS.map(([key, en, zh]) => { const max = Math.max(...sel.map(k => Math.abs((C[k].ind[key] || [0])[0])), 1e-9); return `<tr><th>${esc(T(en, zh))}</th>${sel.map(k => { const x = C[k].ind[key]; return `<td>${esc(show(C[k], key))} <span class="muted small">${x && x[1] ? x[1] : ''}</span>${x ? `<div class="bar"><div class="t"><i style="width:${Math.abs(x[0]) / max * 100}%"></i></div></div>` : ''}</td>`; }).join('')}</tr>`; }).join('')}</table></div>`;
-      $$('#body .flag').forEach(f => f.style.width = '34px');
+      $$('#body .flag').forEach(f => f.style.width = '34px'); lazyFaces(body);
       $('#add').onchange = e => { if (e.target.value) { sel = [...sel.filter(k => k !== e.target.value), e.target.value].slice(-4); store.set('cmp', sel); draw(); } };
     } else if (tab === 'rank') {
       const ids = IDS.filter(k => C[k].ind[mk] && (!region || C[k].region === region)).sort((a, b) => C[b].ind[mk][0] - C[a].ind[mk][0]);

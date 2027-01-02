@@ -1,0 +1,200 @@
+# The person who leads each country, then (optional) the other top office holder. Edit a line, then build again.
+# ISO3|role|name|中文名|Wikipedia title (blank = name)|role2|name2|中文名2|Wikipedia title 2
+# Checked: 2027-01-02 (Wikipedia list of heads of state and government, stored copy of 28 Dec 2026, plus news searches)
+AFG|SL|Hibatullah Akhundzada|海巴图拉·阿洪扎达||APM|Hasan Akhund|哈桑·阿洪德|
+AGO|P|João Lourenço|若昂·洛伦索|
+ALB|PM|Edi Rama|埃迪·拉马||P|Bajram Begaj|巴伊拉姆·贝加伊|
+AND|PM|Xavier Espot Zamora|沙维尔·埃斯波特·萨莫拉||COP|Emmanuel Macron|埃马纽埃尔·马克龙|
+ARE|P|Mohamed bin Zayed Al Nahyan|穆罕默德·本·扎耶德||PM|Mohammed bin Rashid Al Maktoum|穆罕默德·本·拉希德|
+ARG|P|Javier Milei|哈维尔·米莱|
+ARM|PM|Nikol Pashinyan|尼科尔·帕希尼扬||P|Vahagn Khachaturyan|瓦哈根·哈恰图良|
+ATG|PM|Gaston Browne|加斯顿·布朗||K|Charles III|查尔斯三世|
+AUS|PM|Anthony Albanese|安东尼·阿尔巴尼斯||K|Charles III|查尔斯三世|
+AUT|CH|Christian Stocker|克里斯蒂安·施托克尔||P|Alexander Van der Bellen|亚历山大·范德贝伦|
+AZE|P|Ilham Aliyev|伊利哈姆·阿利耶夫||PM|Ali Asadov|阿里·阿萨多夫|
+BDI|P|Évariste Ndayishimiye|埃瓦里斯特·恩达伊施米耶||PM|Nestor Ntahontuye|内斯特·恩塔洪图耶|
+BEL|CPM|Bart De Wever|巴特·德韦弗||K|Philippe|菲利普国王|Philippe of Belgium
+BEN|P|Romuald Wadagni|罗穆亚尔德·瓦达尼|
+BFA|P|Ibrahim Traoré|易卜拉欣·特拉奥雷|Ibrahim Traoré|PM|Jean Emmanuel Ouédraogo|让·埃马纽埃尔·韦德拉奥果|
+BGD|PM|Tarique Rahman|塔里克·拉赫曼||P|Mirza Fakhrul Islam Alamgir|米尔扎·法赫鲁尔·伊斯兰·阿拉姆吉尔|
+BGR|PM|Rumen Radev|鲁门·拉德夫||P|Iliana Iotova|伊利亚娜·约托娃|
+BHR|K|Hamad bin Isa Al Khalifa|哈马德国王||CPPM|Salman bin Hamad Al Khalifa|萨勒曼王储|Salman, Crown Prince of Bahrain
+BHS|PM|Philip Davis|菲利普·戴维斯|Philip Davis (Bahamian politician)|K|Charles III|查尔斯三世|
+BIH|CCM|Borjana Krišto|博里亚娜·克里什托||CPRE|Željka Cvijanović|热莉卡·茨维亚诺维奇|
+BLR|P|Alexander Lukashenko|亚历山大·卢卡申科||PM|Alexander Turchin|亚历山大·图尔钦|
+BLZ|PM|Johnny Briceño|约翰尼·布里塞尼奥||K|Charles III|查尔斯三世|
+BOL|P|Rodrigo Paz|罗德里戈·帕斯|Rodrigo Paz
+BRA|P|Luiz Inácio Lula da Silva|卢拉|
+BRB|PM|Mia Mottley|米娅·莫特利||P|Jeffrey Bostic|杰弗里·博斯蒂克|
+BRN|SUPM|Hassanal Bolkiah|哈桑纳尔·博尔基亚苏丹|
+BTN|PM|Tshering Tobgay|策林·托杰||K|Jigme Khesar Namgyel Wangchuck|吉格梅·凯萨尔国王|
+BWA|P|Duma Boko|杜马·博科|
+CAF|P|Faustin-Archange Touadéra|福斯坦-阿尔尚热·图瓦德拉||PM|Félix Moloua|费利克斯·莫卢阿|
+CAN|PM|Mark Carney|马克·卡尼||K|Charles III|查尔斯三世|
+CHE|CHP|Ignazio Cassis|伊尼亚齐奥·卡西斯|
+CHL|P|José Antonio Kast|何塞·安东尼奥·卡斯特|
+CHN|GSP|Xi Jinping|习近平||PR|Li Qiang|李强|
+CIV|P|Alassane Ouattara|阿拉萨内·瓦塔拉||PM|Robert Beugré Mambé|罗贝尔·伯格雷·曼贝|
+CMR|P|Paul Biya|保罗·比亚||PM|Joseph Ngute|约瑟夫·恩古特|
+COD|P|Félix Tshisekedi|费利克斯·齐塞克迪||PM|Judith Suminwa|朱迪思·苏米努瓦|
+COG|P|Denis Sassou Nguesso|德尼·萨苏-恩格索||PM|Anatole Collinet Makosso|阿纳托尔·科利内·马科索|
+COL|P|Abelardo de la Espriella|阿韦拉多·德拉埃斯普列利亚|
+COM|P|Azali Assoumani|阿扎利·阿苏马尼|
+CPV|PM|Francisco Carvalho|弗朗西斯科·卡瓦略|Francisco Carvalho (Cape Verdean politician)|P|José Maria Neves|若泽·马里亚·内韦斯|
+CRI|P|Laura Fernández|劳拉·费尔南德斯|Laura Fernández Delgado
+CUB|FSP|Miguel Díaz-Canel|米格尔·迪亚斯-卡内尔||PM|Manuel Marrero Cruz|曼努埃尔·马雷罗|
+CYP|P|Nikos Christodoulides|尼科斯·赫里斯托祖利迪斯|
+CZE|PM|Andrej Babiš|安德烈·巴比什||P|Petr Pavel|彼得·帕维尔|
+DEU|CH|Friedrich Merz|弗里德里希·默茨||P|Frank-Walter Steinmeier|弗兰克-瓦尔特·施泰因迈尔|
+DJI|P|Ismaïl Omar Guelleh|伊斯梅尔·奥马尔·盖莱||PM|Abdoulkader Kamil Mohamed|阿卜杜勒卡德尔·卡米勒·穆罕默德|
+DMA|PM|Roosevelt Skerrit|罗斯福·斯凯里特||P|Sylvanie Burton|西尔瓦妮·伯顿|
+DNK|PMS|Mette Frederiksen|梅特·弗雷泽里克森||K|Frederik X|弗雷德里克十世|
+DOM|P|Luis Abinader|路易斯·阿比纳德尔|
+DZA|P|Abdelmadjid Tebboune|阿卜杜勒马吉德·特本||PM|Sifi Ghrieb|西菲·格里卜|
+ECU|P|Daniel Noboa|丹尼尔·诺沃亚|
+EGY|P|Abdel Fattah el-Sisi|阿卜杜勒-法塔赫·塞西||PM|Mostafa Madbouly|穆斯塔法·马德布利|
+ERI|P|Isaias Afwerki|伊萨亚斯·阿费沃基|
+ESP|CPM|Pedro Sánchez|佩德罗·桑切斯||K|Felipe VI|费利佩六世|
+EST|PM|Kristen Michal|克里斯滕·米哈尔||P|Ülle Madise|于勒·马迪塞|
+ETH|PM|Abiy Ahmed|阿比·艾哈迈德||P|Taye Atske Selassie|塔耶·阿茨克·塞拉西|
+FIN|PM|Petteri Orpo|彼得里·奥尔波||P|Alexander Stubb|亚历山大·斯图布|
+FJI|PM|Sitiveni Rabuka|西蒂韦尼·兰布卡||P|Naiqama Lalabalavu|奈卡马·拉拉巴拉武|
+FRA|P|Emmanuel Macron|埃马纽埃尔·马克龙||PM|Sébastien Lecornu|塞巴斯蒂安·勒科尔尼|
+FSM|P|Wesley Simina|韦斯利·西米纳|
+GAB|P|Brice Oligui Nguema|布里斯·奥利吉·恩圭马|
+GBR|PMS|Andy Burnham|安迪·伯纳姆||K|Charles III|查尔斯三世|
+GEO|PM|Irakli Kobakhidze|伊拉克利·科巴希泽||P|Mikheil Kavelashvili|米哈伊尔·卡韦拉什维利|
+GHA|P|John Mahama|约翰·马哈马|
+GIN|P|Mamady Doumbouya|马马迪·敦布亚||PM|Bah Oury|阿马杜·乌里·巴|
+GMB|P|Adama Barrow|阿达马·巴罗|
+GNB|TP|Horta Inta-A Na Man|奥尔塔·因塔-阿·纳曼||PM|Ilídio Vieira Té|伊利迪奥·维埃拉·特|
+GNQ|P|Teodoro Obiang Nguema Mbasogo|特奥多罗·奥比昂||PM|Manuel Osa Nsue Nsua|曼努埃尔·奥萨·恩苏埃·恩苏阿|
+GRC|PM|Kyriakos Mitsotakis|基里亚科斯·米佐塔基斯||P|Konstantinos Tasoulas|康斯坦丁诺斯·塔苏拉斯|
+GRD|PM|Dickon Mitchell|迪肯·米切尔||K|Charles III|查尔斯三世|
+GTM|P|Bernardo Arévalo|贝尔纳多·阿雷瓦洛|
+GUY|P|Irfaan Ali|伊尔凡·阿里|
+HND|P|Nasry Asfura|纳斯里·阿斯富拉|
+HRV|PM|Andrej Plenković|安德烈·普连科维奇||P|Zoran Milanović|佐兰·米拉诺维奇|
+HTI|APM|Alix Didier Fils-Aimé|阿利克斯·迪迪埃·菲斯-艾梅|
+HUN|PM|Péter Magyar|毛焦尔·彼得||P|András Baka|鲍考·安德拉什|
+IDN|P|Prabowo Subianto|普拉博沃·苏比延多|
+IND|PM|Narendra Modi|纳伦德拉·莫迪||P|Droupadi Murmu|德劳帕迪·穆尔穆|
+IRL|TS|Micheál Martin|米歇尔·马丁||P|Catherine Connolly|凯瑟琳·康诺利|
+IRN|SL|Mojtaba Khamenei|穆杰塔巴·哈梅内伊||P|Masoud Pezeshkian|马苏德·佩泽希齐扬|
+IRQ|PM|Ali al-Zaidi|阿里·扎伊迪||P|Nizar Amidi|尼扎尔·阿米迪|
+ISL|PM|Kristrún Frostadóttir|克里斯特伦·弗罗斯塔多蒂尔||P|Halla Tómasdóttir|哈德拉·托马斯多蒂尔|
+ISR|PM|Gadi Eisenkot|加迪·艾森科特||P|Isaac Herzog|伊萨克·赫尔佐格|
+ITA|PM|Giorgia Meloni|焦尔吉娅·梅洛尼||P|Sergio Mattarella|塞尔焦·马塔雷拉|
+JAM|PM|Andrew Holness|安德鲁·霍尔尼斯||K|Charles III|查尔斯三世|
+JOR|K|Abdullah II|阿卜杜拉二世|Abdullah II of Jordan|PM|Jafar Hassan|贾法尔·哈桑|
+JPN|PMS|Sanae Takaichi|高市早苗||EMP|Naruhito|德仁天皇|
+KAZ|P|Kassym-Jomart Tokayev|卡瑟姆若马尔特·托卡耶夫||PM|Olzhas Bektenov|奥尔扎斯·别克捷诺夫|
+KEN|P|William Ruto|威廉·鲁托|
+KGZ|P|Sadyr Japarov|萨德尔·扎帕罗夫||CAB|Adylbek Kasymaliev|阿德尔别克·卡瑟马利耶夫|
+KHM|PM|Hun Manet|洪玛奈||K|Norodom Sihamoni|诺罗敦·西哈莫尼国王|
+KIR|P|Taneti Maamau|塔内希·马茂|
+KNA|PM|Terrance Drew|特伦斯·德鲁||K|Charles III|查尔斯三世|
+KOR|P|Lee Jae Myung|李在明||PM|Han Seong-sook|韩圣淑|
+KWT|EM|Mishal Al-Ahmad Al-Jaber Al-Sabah|米沙勒埃米尔||PM|Ahmad Al-Abdullah Al-Sabah|艾哈迈德·阿卜杜拉·萨巴赫|
+LAO|GSP|Thongloun Sisoulith|通伦·西苏里||PM|Saleumxay Kommasith|沙伦赛·贡玛西|
+LBN|PM|Nawaf Salam|纳瓦夫·萨拉姆||P|Joseph Aoun|约瑟夫·奥恩|
+LBR|P|Joseph Boakai|约瑟夫·博阿凯|
+LBY|PM|Abdul Hamid Dbeibeh|阿卜杜勒哈米德·德贝巴||CPC|Mohamed al-Menfi|穆罕默德·门菲|
+LCA|PM|Philip J. Pierre|菲利普·皮埃尔||K|Charles III|查尔斯三世|
+LIE|PM|Brigitte Haas|布丽吉特·哈斯||PRI|Hans-Adam II|汉斯-亚当二世亲王|Hans-Adam II, Prince of Liechtenstein
+LKA|P|Anura Kumara Dissanayake|阿努拉·库马拉·迪萨纳亚克||PM|Harini Amarasuriya|哈里妮·阿马拉苏里亚|
+LSO|PM|Sam Matekane|萨姆·马泰卡内||K|Letsie III|莱齐耶三世国王|Letsie III
+LTU|PM|Mindaugas Sinkevičius|明道加斯·辛克维丘斯||P|Gitanas Nausėda|吉塔纳斯·瑙塞达|
+LUX|PM|Luc Frieden|吕克·弗里登||GD|Guillaume V|纪尧姆五世大公|Guillaume V, Grand Duke of Luxembourg
+LVA|PM|Andris Kulbergs|安德里斯·库尔贝格斯||P|Edgars Rinkēvičs|埃德加斯·林克维奇|
+MAR|K|Mohammed VI|穆罕默德六世|Mohammed VI of Morocco|PMS|Fatima Ezzahra El Mansouri|法蒂玛·扎赫拉·曼苏里|Fatima-Zahra Mansouri
+MCO|PRI|Albert II|阿尔贝二世亲王|Albert II, Prince of Monaco|MIN|Christophe Mirmand|克里斯托夫·米尔芒|
+MDA|PM|Vasile Tofan|瓦西里·托凡||P|Maia Sandu|马娅·桑杜|
+MDG|P|Michael Randrianirina|米夏埃尔·兰德里亚尼里纳||PM|Mamitiana Rajaonarison|马米蒂亚纳·拉乔纳里森|
+MDV|P|Mohamed Muizzu|穆罕默德·穆伊祖|
+MEX|P|Claudia Sheinbaum|克劳迪娅·辛鲍姆|
+MHL|P|Hilda Heine|希尔达·海涅|
+MKD|PM|Hristijan Mickoski|赫里斯蒂扬·米茨科斯基||P|Gordana Siljanovska-Davkova|戈尔达娜·西利亚诺夫斯卡-达夫科娃|
+MLI|TP|Assimi Goïta|阿西米·戈伊塔||PM|Abdoulaye Maïga|阿卜杜拉耶·马伊加|
+MLT|PM|Robert Abela|罗伯特·阿贝拉||P|Myriam Spiteri Debono|米里亚姆·斯皮泰里·德博诺|
+MMR|P|Min Aung Hlaing|敏昂莱|
+MNE|PM|Milojko Spajić|米洛伊科·斯帕伊奇||P|Jakov Milatović|亚科夫·米拉托维奇|
+MNG|PM|Nyam-Osoryn Uchral|尼亚姆奥索尔·乌奇拉尔||AP|Sandagiin Byambatsogt|桑达格·宾巴朝格特|
+MOZ|P|Daniel Chapo|丹尼尔·查波||PM|Benvinda Levi|本温达·莱维|
+MRT|P|Mohamed Ould Ghazouani|穆罕默德·乌尔德·加祖瓦尼||PM|Mokhtar Ould Djay|穆赫塔尔·乌尔德·贾伊|
+MUS|PM|Navin Ramgoolam|纳文·拉姆古兰||P|Dharam Gokhool|达拉姆·戈库尔|
+MWI|P|Peter Mutharika|彼得·穆塔里卡|
+MYS|PMS|Anwar Ibrahim|安华·依布拉欣||YDPA|Sultan Ibrahim Iskandar|苏丹依布拉欣|Ibrahim Iskandar of Johor
+NAM|P|Netumbo Nandi-Ndaitwah|内通博·南迪-恩代特瓦|
+NER|TP|Abdourahamane Tiani|阿卜杜拉赫曼·齐亚尼||PM|Ali Lamine Zeine|阿里·拉明·泽内|
+NGA|P|Bola Tinubu|博拉·蒂努布|
+NIC|COPR|Daniel Ortega|丹尼尔·奥尔特加||COPR|Rosario Murillo|罗萨里奥·穆里略|
+NLD|PMS|Rob Jetten|罗布·耶滕||K|Willem-Alexander|威廉-亚历山大国王|Willem-Alexander of the Netherlands
+NOR|PMS|Jonas Gahr Støre|约纳斯·加尔·斯特勒||K|Haakon VIII|哈康八世|Haakon VIII
+NPL|PM|Balendra Shah|巴伦德拉·沙阿||P|Ram Chandra Paudel|拉姆·钱德拉·鲍德尔|
+NRU|P|David Adeang|戴维·阿迪昂|
+NZL|CPM|Christopher Luxon|克里斯托弗·拉克森||K|Charles III|查尔斯三世|
+OMN|SUPM|Haitham bin Tariq|海赛姆苏丹|
+PAK|PM|Shehbaz Sharif|夏巴兹·谢里夫||P|Asif Ali Zardari|阿西夫·阿里·扎尔达里|
+PAN|P|José Raúl Mulino|何塞·劳尔·穆利诺|
+PER|P|Keiko Fujimori|藤森庆子|
+PHL|P|Ferdinand Marcos Jr.|费迪南德·马科斯（小马科斯）|Bongbong Marcos
+PLW|P|Surangel Whipps Jr.|苏朗格尔·惠普斯|
+PNG|PM|James Marape|詹姆斯·马拉佩||K|Charles III|查尔斯三世|
+POL|PM|Donald Tusk|唐纳德·图斯克||P|Karol Nawrocki|卡罗尔·纳夫罗茨基|
+PRK|GSS|Kim Jong Un|金正恩||PR|Pak Thae-song|朴泰成|
+PRT|PM|Luís Montenegro|路易斯·蒙特内格罗||P|António José Seguro|安东尼奥·若泽·塞古罗|
+PRY|P|Pedro Alliana|佩德罗·阿利亚纳|
+PSE|P|Mahmoud Abbas|马哈茂德·阿巴斯||PM|Mohammad Mustafa|穆罕默德·穆斯塔法|
+QAT|EM|Tamim bin Hamad Al Thani|塔米姆埃米尔||PM|Mohammed bin Abdulrahman Al Thani|穆罕默德·本·阿卜杜勒拉赫曼·阿勒萨尼|Mohammed bin Abdulrahman bin Jassim Al Thani
+ROU|PM|Luca Niculescu|卢卡·尼库列斯库||P|Nicușor Dan|尼库绍尔·丹|
+RUS|P|Vladimir Putin|弗拉基米尔·普京||PM|Mikhail Mishustin|米哈伊尔·米舒斯京|
+RWA|P|Paul Kagame|保罗·卡加梅||PM|Justin Nsengiyumva|贾斯汀·恩森吉尤姆瓦|
+SAU|CPPM|Mohammed bin Salman|穆罕默德·本·萨勒曼||K|Salman|萨勒曼国王|Salman of Saudi Arabia
+SDN|SC|Abdel Fattah al-Burhan|阿卜杜勒-法塔赫·布尔汉||PM|Kamil Idris|卡米勒·伊德里斯|
+SEN|P|Bassirou Diomaye Faye|巴西鲁·迪奥马耶·法耶||PM|Ahmadou Al Aminou Lo|艾哈迈杜·阿米努·洛|
+SGP|PM|Lawrence Wong|黄循财||P|Tharman Shanmugaratnam|尚达曼|
+SLB|PM|Matthew Wale|马修·瓦莱||K|Charles III|查尔斯三世|
+SLE|P|Julius Maada Bio|朱利叶斯·马达·比奥|
+SLV|P|Nayib Bukele|纳伊布·布克尔|
+SMR|CR|Gerardo Giovagnoli|杰拉尔多·焦瓦尼奥利||CR|William Casali|威廉·卡萨利|
+SOM|P|Hassan Sheikh Mohamud|哈桑·谢赫·马哈茂德||PM|Hamza Abdi Barre|哈姆扎·阿卜迪·巴雷|
+SRB|PM|Đuro Macut|久罗·马楚特||AP|Aleksandar Čupić|亚历山大·丘皮奇|
+SSD|P|Salva Kiir|萨尔瓦·基尔|Salva Kiir Mayardit
+STP|PM|Américo Ramos|阿梅里科·拉莫斯||P|Carlos Vila Nova|卡洛斯·维拉·诺瓦|
+SUR|P|Jennifer Geerlings-Simons|珍妮弗·海林斯-西蒙斯|
+SVK|PM|Robert Fico|罗伯特·菲佐||P|Peter Pellegrini|彼得·佩列格里尼|
+SVN|PM|Janez Janša|亚内兹·扬沙||P|Nataša Pirc Musar|纳塔莎·皮尔茨·穆萨尔|
+SWE|PMS|Ulf Kristersson|乌尔夫·克里斯特松||K|Carl XVI Gustaf|卡尔十六世·古斯塔夫|
+SWZ|K|Mswati III|姆斯瓦蒂三世||PM|Russell Dlamini|拉塞尔·德拉米尼|
+SYC|P|Patrick Herminie|帕特里克·埃尔米尼|
+SYR|TP|Ahmed al-Sharaa|艾哈迈德·沙拉|
+TCD|P|Mahamat Déby|穆罕默德·代比||PM|Allamaye Halina|阿拉马耶·哈利纳|
+TGO|PCM|Faure Gnassingbé|福雷·纳辛贝||P|Jean-Lucien Savi de Tové|让-吕西安·萨维·德托韦|
+THA|PM|Anutin Charnvirakul|阿努廷·参威拉军||K|Vajiralongkorn|哇集拉隆功国王|
+TJK|P|Emomali Rahmon|埃莫马利·拉赫蒙||PM|Qohir Rasulzoda|科希尔·拉苏尔佐达|
+TKM|P|Serdar Berdimuhamedow|谢尔达尔·别尔德穆哈梅多夫|
+TLS|PM|Xanana Gusmão|沙纳纳·古斯芒||P|José Ramos-Horta|若泽·拉莫斯-奥尔塔|
+TON|PM|Fatafehi Fakafānua|法塔费希·法卡法努阿|Lord Fakafanua|K|Tupou VI|图普六世国王|
+TTO|PM|Kamla Persad-Bissessar|卡姆拉·珀塞德-比塞萨尔||P|Christine Kangaloo|克里斯汀·坎加卢|
+TUN|P|Kais Saied|凯斯·赛义德||PM|Sara Zaafarani|萨拉·扎法拉尼|
+TUR|P|Recep Tayyip Erdoğan|雷杰普·塔伊普·埃尔多安|
+TUV|PM|Feleti Teo|费莱蒂·泰奥||K|Charles III|查尔斯三世|
+TWN|P|Lai Ching-te|赖清德||PR|Cho Jung-tai|卓荣泰|
+TZA|P|Samia Suluhu Hassan|萨米娅·苏卢胡·哈桑||PM|Mwigulu Nchemba|姆维古卢·恩琴巴|
+UGA|P|Yoweri Museveni|约韦里·穆塞韦尼||PM|Robinah Nabbanja|罗比娜·纳班贾|
+UKR|P|Volodymyr Zelenskyy|弗拉基米尔·泽连斯基||PM|Serhii Koretskyi|谢尔盖·科列茨基|
+UNK|PM|Albin Kurti|阿尔宾·库尔蒂||P|Justina Shiroka Pula|尤斯蒂娜·希罗卡·普拉|
+URY|P|Yamandú Orsi|亚曼杜·奥尔西|
+USA|P|Donald Trump|唐纳德·特朗普|
+UZB|P|Shavkat Mirziyoyev|沙夫卡特·米尔济约耶夫||PM|Abdulla Aripov|阿卜杜拉·阿里波夫|
+VAT|POPE|Pope Leo XIV|教宗良十四世||GOV|Raffaella Petrini|拉法埃拉·彼得里尼|
+VCT|PM|Godwin Friday|戈德温·弗赖迪||K|Charles III|查尔斯三世|
+VEN|AP|Delcy Rodríguez|德尔西·罗德里格斯|
+VNM|GSP|Tô Lâm|苏林|To Lam|PM|Lê Minh Hưng|黎明兴|Le Minh Hung
+VUT|PM|Jotham Napat|约瑟姆·纳帕特||P|Nikenike Vurobaravu|尼克尼克·武罗巴拉武|
+WSM|PM|Laʻauli Leuatea Schmidt|拉奥利·勒瓦泰·施密特|La'auli Leuatea Schmidt|HOS|Tuimalealiʻifano Sualauvi II|图伊马莱阿利法诺·苏阿劳维二世|Tuimalealiʻifano Vaʻaletoʻa Sualauvi II
+YEM|CPLC|Rashad al-Alimi|拉沙德·阿里米||PM|Shaya al-Zindani|沙亚·津达尼|
+ZAF|P|Cyril Ramaphosa|西里尔·拉马福萨|
+ZMB|P|Hakainde Hichilema|哈凯恩德·希奇莱马|
+ZWE|P|Emmerson Mnangagwa|埃默森·姆南加古瓦|

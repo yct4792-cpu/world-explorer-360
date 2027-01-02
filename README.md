@@ -13,7 +13,7 @@ from Chrome on Android or added to the iPhone home screen.
 ## Sources
 World Factbook final edition (factbook.json archive), UNESCO list snapshot 23 Aug 2026, Natural Earth,
 NASA-derived textures from the three-globe package, flag-icons, world-countries, d3, topojson.
-Office holders checked 28 Dec 2026. Photos and summaries load live from Wikipedia.
+Office holders checked 2 Jan 2027 (Leaders list: `data/rulers.txt`, shown under Compare). Photos and summaries load live from Wikipedia.
 
 ## Not checked
 The written text was produced by AI and not fact-checked line by line. Wikipedia photos and YouTube

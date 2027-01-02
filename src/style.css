@@ -38,7 +38,7 @@ main{min-height:60vh}
 .scroller{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
 .scroller::-webkit-scrollbar{display:none}
 .scroller>*{flex:none}
-.flag{display:block;border-radius:5px;box-shadow:0 0 0 1px rgba(0,0,0,.14);background:#fff;aspect-ratio:4/3;object-fit:cover}
+.flag{display:block;height:auto;border-radius:5px;box-shadow:0 0 0 1px rgba(0,0,0,.14);background:#fff;aspect-ratio:4/3;object-fit:cover}
 /* globe */
 .globewrap{position:relative;height:calc(100vh - var(--toph) - var(--navh) - env(safe-area-inset-top) - env(safe-area-inset-bottom));height:calc(100dvh - var(--toph) - var(--navh) - env(safe-area-inset-top) - env(safe-area-inset-bottom));min-height:340px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#eaf4ff 0%,var(--bg) 72%);touch-action:none}
 :root[data-theme=dark] .globewrap{background:radial-gradient(ellipse at 50% 42%,#1b2a40 0%,#0b0e14 75%)}
@@ -200,3 +200,23 @@ textarea{width:100%;min-height:110px}
 .article th,.article td{min-width:0;padding:5px 8px}
 .article figure{margin:12px 0}
 .article figcaption{font-size:13px;color:var(--ink2)}
+
+/* leaders */
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}
+.lcard{background:var(--card,#fff);border:1px solid rgba(127,127,127,.22);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.lcard .where{display:flex;align-items:center;gap:6px;font-size:.85rem;min-width:0}
+.lcard .where .flag{width:24px;flex:none}
+.who,.also{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;min-width:0;overflow-wrap:anywhere}
+.who{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+.who small,.also small{display:block;opacity:.7;font-size:.74rem;line-height:1.25}
+.who b{font-size:.92rem;line-height:1.25}
+.also{display:flex;align-items:center;gap:8px;text-align:left;border-top:1px solid rgba(127,127,127,.18);padding-top:8px;border-radius:0}
+.also b{display:block;font-size:.8rem;line-height:1.2}
+.face{display:grid;place-items:center;flex:none;width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#dbe7fb,#fde7c2) center 18%/cover no-repeat;color:#2b3a55;font-weight:700;font-size:1.5rem}
+.face i{font-style:normal}
+.face.has i{visibility:hidden}
+.face.sm{width:40px;height:40px;font-size:.8rem}
+.who.mini{width:100%}
+.who.mini .face{width:56px;height:56px}
+.who.mini b{font-size:.82rem}
+.lcard p{margin:0}

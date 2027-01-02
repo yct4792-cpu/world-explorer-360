@@ -12,6 +12,16 @@ js = lambda p: json.loads(rd(p))
 leaders = js('data/leaders.json'); checked = leaders.pop('_checked', '')
 fixes = js('data/fixes.json')
 
+def read_rulers():
+    out = {}
+    for line in rd('data/rulers.txt').splitlines():
+        if not line.strip() or line.startswith('#'): continue
+        p = line.split('|')
+        people = [{'role': p[i], 'n': p[i + 1], 'zh': p[i + 2], 'w': (p[i + 3] if i + 3 < len(p) else '') or p[i + 1]} for i in range(1, len(p) - 2, 4) if p[i]]
+        out[p[0]] = people
+    return out
+rulers = read_rulers()
+
 def num(text):
     """First number in a Factbook string, with million/billion/trillion, plus the year it refers to."""
     if not text: return None
@@ -45,6 +55,7 @@ for f in sorted(glob.glob('data/base/*.json')):
     if 'currencies' in fx: b['currencies'] = fx['currencies']
     if fx.get('note'): b['fixNote'] = [fx['note'], fx.get('noteZh', fx['note'])]
     if k in leaders: b['lead'] = leaders[k]
+    if k in rulers: b['ruler'] = rulers[k]
     ind = {}
     for key in IND:
         r = num(fb.get(key))
@@ -60,13 +71,13 @@ for f in sorted(glob.glob('data/base/*.json')):
 flags = {b['iso2']: rd(f"vendor/flags/{b['iso2'].lower()}.svg") for b in countries.values()}
 uri = lambda p, mime: f'data:{mime};base64,' + base64.b64encode(open(p, 'rb').read()).decode()
 data = {
-    'built': '2026-12-29', 'leadersChecked': checked, 'c': countries, 'flags': flags,
+    'built': '2027-01-02', 'leadersChecked': checked, 'c': countries, 'flags': flags,
     'topo': js('vendor/countries.topo.json'), 'water': js('vendor/water.json'),
     'disputed': js('vendor/disputed.json'), 'places': js('vendor/places.json'),
 }
 blob = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 libs = '\n'.join(rd(f'vendor/{n}') for n in ['d3-array.min.js', 'd3-geo.min.js', 'topojson-client.min.js'])
-app = '\n'.join(rd(f'src/{n}') for n in ['core.js', 'popup.js', 'globe.js', 'maps.js', 'country.js', 'pages.js'])
+app = '\n'.join(rd(f'src/{n}') for n in ['core.js', 'popup.js', 'globe.js', 'maps.js', 'country.js', 'leaders.js', 'pages.js'])
 html = rd('src/index.html')
 for key, val in {'/*CSS*/': rd('src/style.css'), '/*LIBS*/': libs, '/*APP*/': app,
                  '"__DATA__"': blob(data), '"__TEX__"': blob({'earth': uri('vendor/earth.jpg', 'image/jpeg'), 'topo': uri('vendor/topo.png', 'image/png')})}.items():

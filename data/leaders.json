@@ -297,11 +297,19 @@
   "headGovZh": "总理沙亚·穆赫辛·津达尼（2026年1月15日起）",
   "source": "https://rulers.org/2026-01.html"
  },
- "_checked": "2026-12-28",
+ "_checked": "2027-01-02",
  "KAZ": {
   "note": "2026 constitution: a single-chamber Kurultai (145 seats) replaced the two-chamber parliament; elected 23 August 2026 (Adilet 110, Auyl 10, Respublica 9, Aq Zhol 8, NSDP 8). Erlan Karin appointed vice president on 31 August 2026; Olzhas Bektenov stays prime minister. This replaces the parliament description from the Factbook.",
   "noteZh": "2026年新宪法以一院制“库鲁尔泰”（145席）取代两院制议会；2026年8月23日选举（Adilet党110席、Auyl党10席、Respublica党9席、Aq Zhol党8席、全国社会民主党8席）。8月31日叶尔兰·卡林出任副总统，别克捷诺夫续任总理。以上内容取代《世界概况》中的议会介绍。",
   "source": "https://euronews.com/2026/09/01/kazakhstan-enters-a-new-political-era-after-historic-parliamentary-reform",
   "legislatureReplaced": true
+ },
+ "CHE": {
+  "headState": "President of the Swiss Confederation Ignazio CASSIS (for 2027, since 1 January 2027)",
+  "headStateZh": "瑞士联邦主席伊尼亚齐奥·卡西斯（2027年度，2027年1月1日起）",
+  "headGov": "President of the Swiss Confederation Ignazio CASSIS (for 2027, since 1 January 2027)",
+  "headGovZh": "瑞士联邦主席伊尼亚齐奥·卡西斯（2027年度，2027年1月1日起）",
+  "source": "https://www.swissinfo.ch/eng/swiss-politics/ignazio-cassis-elected-as-next-swiss-president/92512400",
+  "note": "The seven-member Federal Council governs; the presidency rotates each year."
  }
 }
